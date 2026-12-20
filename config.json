@@ -1,0 +1,72 @@
+{
+  "name": "HDX10",
+  "open_hour_utc": 6,
+  "slots_per_day": 20,
+  "pool_max_items": 120,
+  "pool_max_per_source": 10,
+  "news_window_hours": 26,
+  "corporate_window_hours": 72,
+  "corporate_max_per_lab": 3,
+  "max_tokens": 6000,
+  "reasoning_effort": "low",
+  "show_previous_quote": true,
+
+  "models": [
+    { "tk": "CLD", "lab": "anthropic", "maker": "Anthropic", "region": "West",
+      "prefer": ["^anthropic/claude-fable-[\\d.]+$", "^anthropic/claude-opus-[\\d.]+$"], "fallback": "anthropic/claude-opus-4.5" },
+    { "tk": "GPT", "lab": "openai", "maker": "OpenAI", "region": "West",
+      "prefer": ["^openai/gpt-\\d+(\\.\\d+)?$", "^openai/gpt-\\d+(\\.\\d+)?-[a-z]+$"], "fallback": "openai/gpt-5" },
+    { "tk": "GEM", "lab": "google", "maker": "Google", "region": "West",
+      "prefer": ["^google/gemini-[\\d.]+-pro(-preview)?(-[\\d-]+)?$"], "fallback": "google/gemini-2.5-pro" },
+    { "tk": "GRK", "lab": "xai", "maker": "xAI", "region": "West",
+      "prefer": ["^x-ai/grok-[\\d.]+$", "^x-ai/grok-[\\d.]+-[a-z]+$"], "fallback": "x-ai/grok-4" },
+    { "tk": "MIS", "lab": "mistral", "maker": "Mistral", "region": "West",
+      "prefer": ["^mistralai/mistral-large", "^mistralai/mistral-medium"], "fallback": "mistralai/mistral-large" },
+    { "tk": "DSK", "lab": "deepseek", "maker": "DeepSeek", "region": "East",
+      "prefer": ["^deepseek/deepseek-v[\\d.]+(-pro)?$", "^deepseek/deepseek-v[\\d.]+", "^deepseek/deepseek-chat"], "fallback": "deepseek/deepseek-chat" },
+    { "tk": "QWN", "lab": "qwen", "maker": "Alibaba", "region": "East",
+      "prefer": ["^qwen/qwen[\\d.]*-max"], "fallback": "qwen/qwen-max" },
+    { "tk": "KIM", "lab": "moonshot", "maker": "Moonshot", "region": "East",
+      "prefer": ["^moonshotai/kimi-k[\\d.]+"], "fallback": "moonshotai/kimi-k2" },
+    { "tk": "GLM", "lab": "zhipu", "maker": "Z.ai", "region": "East",
+      "prefer": ["^z-ai/glm-[\\d.]+$", "^z-ai/glm-[\\d.]+"], "fallback": "z-ai/glm-4.6" },
+    { "tk": "MMX", "lab": "minimax", "maker": "MiniMax", "region": "East",
+      "prefer": ["^minimax/minimax-m[\\d.]+"], "fallback": "minimax/minimax-m2" }
+  ],
+
+  "exclude_model_words": ["mini", "nano", "lite", "vl", "vision", "audio", "image", "tts", "embed", "search", "guard", "coder", "codex", "oss", "distill", "free", "online", "exp", "chat-latest", "deep-research"],
+
+  "sources": [
+    { "name": "BBC", "region": "West", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "BBC Science", "region": "West", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+    { "name": "The Guardian", "region": "West", "url": "https://www.theguardian.com/world/rss" },
+    { "name": "NPR", "region": "West", "url": "https://feeds.npr.org/1004/rss.xml" },
+    { "name": "DW", "region": "West", "url": "https://rss.dw.com/rdf/rss-en-all" },
+    { "name": "France 24", "region": "West", "url": "https://www.france24.com/en/rss" },
+    { "name": "Reuters", "region": "West", "url": "https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "AP", "region": "West", "url": "https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "Al Jazeera", "region": "Global", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "The Hindu", "region": "Global", "url": "https://www.thehindu.com/news/international/feeder/default.rss" },
+    { "name": "SCMP", "region": "East", "url": "https://www.scmp.com/rss/91/feed" },
+    { "name": "China Daily", "region": "East", "url": "https://www.chinadaily.com.cn/rss/world_rss.xml" },
+    { "name": "Xinhua", "region": "East", "url": "https://news.google.com/rss/search?q=site:english.news.cn+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "NHK World", "region": "East", "url": "https://news.google.com/rss/search?q=site:www3.nhk.or.jp/nhkworld+when:1d&hl=en-US&gl=US&ceid=US:en" },
+    { "name": "Nature", "region": "Science", "url": "https://www.nature.com/nature.rss" },
+    { "name": "Science", "region": "Science", "url": "https://www.science.org/rss/news_current.xml" },
+    { "name": "MIT Technology Review", "region": "Science", "url": "https://www.technologyreview.com/feed/" }
+  ],
+
+  "corporate_sources": [
+    { "lab": "anthropic", "name": "Anthropic", "url": "https://news.google.com/rss/search?q=site:anthropic.com&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "openai", "name": "OpenAI", "url": "https://openai.com/news/rss.xml" },
+    { "lab": "google", "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
+    { "lab": "google", "name": "Google", "url": "https://blog.google/technology/ai/rss/" },
+    { "lab": "xai", "name": "xAI", "url": "https://news.google.com/rss/search?q=site:x.ai&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "mistral", "name": "Mistral", "url": "https://news.google.com/rss/search?q=site:mistral.ai&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "deepseek", "name": "DeepSeek", "url": "https://news.google.com/rss/search?q=site:deepseek.com&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "qwen", "name": "Qwen (Alibaba)", "url": "https://news.google.com/rss/search?q=site:qwen.ai+OR+site:qwenlm.github.io+OR+site:alibabacloud.com/blog&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "moonshot", "name": "Moonshot", "url": "https://news.google.com/rss/search?q=site:moonshot.ai+OR+site:kimi.com&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "zhipu", "name": "Z.ai", "url": "https://news.google.com/rss/search?q=site:z.ai+OR+site:zhipuai.cn&hl=en-US&gl=US&ceid=US:en" },
+    { "lab": "minimax", "name": "MiniMax", "url": "https://news.google.com/rss/search?q=site:minimax.io+OR+site:minimaxi.com&hl=en-US&gl=US&ceid=US:en" }
+  ]
+}

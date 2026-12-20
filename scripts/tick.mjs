@@ -1,0 +1,330 @@
+#!/usr/bin/env node
+// HDX10 — one tick of the exchange. Run once an hour (GitHub Actions).
+// Opens the trading day, asks the model whose slot it is, closes the day.
+// No dependencies: Node 20+.
+
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
+const MOCK = process.env.HDX_MOCK === '1';
+const KEY = process.env.OPENROUTER_API_KEY;
+const argNow = process.argv.find(a => a.startsWith('--now='));
+const NOW = argNow ? new Date(argNow.slice(6)) : (process.env.HDX_NOW ? new Date(process.env.HDX_NOW) : new Date());
+const TKS = CFG.models.map(m => m.tk);
+const log = (...a) => console.log('[hdx10]', ...a);
+
+// ---------- files ----------
+async function readJSON(rel, def) {
+  try { return JSON.parse(await fs.readFile(path.join(DATA, rel), 'utf8')); } catch { return def; }
+}
+async function writeJSON(rel, obj, compact = false) {
+  const f = path.join(DATA, rel);
+  await fs.mkdir(path.dirname(f), { recursive: true });
+  await fs.writeFile(f + '.tmp', compact ? JSON.stringify(obj) : JSON.stringify(obj, null, 1));
+  await fs.rename(f + '.tmp', f);
+}
+
+// ---------- randomness (deterministic per day, so the draw can be checked) ----------
+function hash(s) { let h = 1779033703 ^ s.length; for (let i = 0; i < s.length; i++) { h = Math.imul(h ^ s.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return h >>> 0; }
+function rng(seedStr) { let a = hash(seedStr); return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, seedStr) { const r = rng(seedStr), a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+// ---------- calendar ----------
+function tradingDay(t) {
+  let start = new Date(Date.UTC(t.getUTCFullYear(), t.getUTCMonth(), t.getUTCDate(), CFG.open_hour_utc));
+  if (t < start) start = new Date(start.getTime() - 864e5);
+  const hoursSince = Math.floor((t - start) / 36e5);
+  const slot = hoursSince < CFG.slots_per_day ? hoursSince : null;
+  return { date: start.toISOString().slice(0, 10), start, slot };
+}
+function schedule(date) {
+  const a = shuffle(TKS, date + '|session1'), b = shuffle(TKS, date + '|session2');
+  if (a[a.length - 1] === b[0]) [b[0], b[1]] = [b[1], b[0]];
+  return [...a.map(tk => ({ tk, session: 1 })), ...b.map(tk => ({ tk, session: 2 }))];
+}
+const slotTime = (date, s) => new Date(Date.parse(date + 'T00:00:00Z') + (CFG.open_hour_utc + s) * 36e5).toISOString();
+
+// ---------- models ----------
+async function resolveModels(prev) {
+  let list = [];
+  if (!MOCK) {
+    try {
+      const r = await fetch('https://openrouter.ai/api/v1/models', { signal: AbortSignal.timeout(20000) });
+      list = (await r.json()).data || [];
+    } catch (e) { log('model list failed:', e.message); }
+  }
+  const bad = new RegExp('(^|[-_/.:])(' + CFG.exclude_model_words.join('|') + ')([-_.:]|$)', 'i');
+  const out = {};
+  for (const m of CFG.models) {
+    let pick = null;
+    for (const p of m.prefer) {
+      const re = new RegExp(p, 'i');
+      const c = list.filter(x => re.test(x.id) && !x.id.includes(':') && !bad.test(x.id));
+      if (c.length) { pick = c.sort((x, y) => (y.created || 0) - (x.created || 0))[0].id; break; }
+    }
+    out[m.tk] = pick || prev?.[m.tk] || m.fallback;
+  }
+  return out;
+}
+
+// ---------- news pool ----------
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', hellip: '…' };
+function clean(s) {
+  if (!s) return '';
+  s = s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ');
+  s = s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (ENT[e.toLowerCase()] ?? m));
+  return s.replace(/\s+/g, ' ').trim();
+}
+function tag(block, name) {
+  const m = block.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, 'i'));
+  return m ? m[1] : '';
+}
+function parseFeed(xml) {
+  const blocks = xml.match(/<(item|entry)[\s>][\s\S]*?<\/(item|entry)>/gi) || [];
+  return blocks.map(b => {
+    let link = clean(tag(b, 'link'));
+    if (!link) {
+      const alt = b.match(/<link[^>]*rel=["']alternate["'][^>]*href=["']([^"']+)/i) || b.match(/<link[^>]*href=["']([^"']+)/i);
+      link = alt ? clean(alt[1]) : '';
+    }
+    const d = clean(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date'));
+    const t = d ? new Date(d) : null;
+    return { title: clean(tag(b, 'title')), url: link, published: t && !isNaN(t) ? t.toISOString() : null };
+  }).filter(x => x.title && x.url);
+}
+async function fetchFeed(src) {
+  const r = await fetch(src.url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HDX10 news pool; +https://hdx10.com)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*' }, signal: AbortSignal.timeout(20000) });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  let items = parseFeed(await r.text());
+  if (src.url.includes('news.google.com')) items = items.map(x => ({ ...x, title: x.title.replace(/\s+[-–—]\s+[^-–—]{2,60}$/, '') }));
+  return items;
+}
+const norm = s => s.toLowerCase().replace(/[^a-z0-9а-я]+/g, ' ').trim();
+
+async function buildPool(date) {
+  const now = NOW.getTime(), status = {};
+  const fresh = (x, h) => !x.published || (now - Date.parse(x.published)) <= h * 36e5 && Date.parse(x.published) <= now + 36e5;
+  const perSource = [], corporate = [];
+  if (MOCK) return mockPool(date);
+  await Promise.all(CFG.sources.map(async src => {
+    try {
+      const items = (await fetchFeed(src)).filter(x => fresh(x, CFG.news_window_hours))
+        .sort((a, b) => (b.published || '').localeCompare(a.published || '')).slice(0, CFG.pool_max_per_source);
+      perSource.push({ src, items }); status[src.name] = items.length;
+    } catch (e) { status[src.name] = 'error: ' + e.message; }
+  }));
+  await Promise.all(CFG.corporate_sources.map(async src => {
+    try {
+      const items = (await fetchFeed(src)).filter(x => x.published && fresh(x, CFG.corporate_window_hours))
+        .sort((a, b) => b.published.localeCompare(a.published)).slice(0, CFG.corporate_max_per_lab);
+      corporate.push(...items.map(x => ({ ...x, source: src.name, kind: 'corporate', lab: src.lab })));
+      status['corp:' + src.name] = items.length;
+    } catch (e) { status['corp:' + src.name] = 'error: ' + e.message; }
+  }));
+  const seen = new Set(), out = [];
+  const add = x => { const k = norm(x.title); if (!k || seen.has(k)) return; seen.add(k); out.push(x); };
+  corporate.forEach(add);
+  perSource.sort((a, b) => CFG.sources.indexOf(a.src) - CFG.sources.indexOf(b.src));
+  for (let i = 0; out.length < CFG.pool_max_items && perSource.some(p => p.items[i]); i++)
+    for (const p of perSource) { const x = p.items[i]; if (x && out.length < CFG.pool_max_items) add({ ...x, source: p.src.name, region: p.src.region, kind: 'news', lab: null }); }
+  out.forEach((x, i) => x.id = 'N' + String(i + 1).padStart(3, '0'));
+  return { built_at: NOW.toISOString(), items: out, sources: status };
+}
+
+// ---------- prompts ----------
+const QUESTION = [
+  'Estimate two probabilities, from 0 to 100, for the period up to the year 2100.',
+  'HEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.',
+  'DOOM: advanced AI causes human extinction or a permanent loss of human control over the future.',
+  'The two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.'
+].join('\n');
+const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
+const TASK1 = [
+  'TASK',
+  '1. top_event: the ID of the single item in the pool most significant for humanity\'s long-term future.',
+  '2. considered: the IDs of up to 9 other items you also weighed.',
+  '3. heaven and doom: your two estimates.',
+  '4. assessment: at most two sentences on how today shapes your estimate.',
+  '',
+  'Reply in exactly this form:',
+  '{"top_event":"N000","considered":["N000"],"heaven":0.0,"doom":0.0,"assessment":"..."}'
+].join('\n');
+const TASK2 = [
+  'TASK',
+  'This is your evening quote. The news pool is the same as this morning.',
+  '1. heaven and doom: your two estimates now.',
+  '2. assessment: at most two sentences on how today shapes your estimate.',
+  '',
+  'Reply in exactly this form:',
+  '{"heaven":0.0,"doom":0.0,"assessment":"..."}'
+].join('\n');
+
+function buildPrompt(day, tk, session, prev) {
+  const items = shuffle(day.pool.items, day.date + '|order|' + tk);
+  const parts = ['QUESTION', QUESTION, ''];
+  if (CFG.show_previous_quote && prev) parts.push(`YOUR PREVIOUS QUOTE (${prev.t.slice(0, 16).replace('T', ' ')} UTC): HEAVEN ${prev.h.toFixed(1)}, DOOM ${prev.d.toFixed(1)}.`, '');
+  parts.push(`TODAY'S NEWS POOL (trading day ${day.date}, ${items.length} items: world news, science, and the official news of the ten AI labs quoted on HDX10)`);
+  for (const x of items) parts.push(`${x.id} | ${x.source}${x.kind === 'corporate' ? ' (official)' : ''} | ${x.title}`);
+  parts.push('', session === 1 ? TASK1 : TASK2);
+  return parts.join('\n');
+}
+
+// ---------- calling a model ----------
+async function callModel(modelId, user) {
+  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10' },
+    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: user }], max_tokens: CFG.max_tokens, reasoning: { effort: CFG.reasoning_effort }, usage: { include: true } }),
+    signal: AbortSignal.timeout(240000)
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 300));
+  const msg = j.choices?.[0]?.message || {};
+  let text = msg.content;
+  if (Array.isArray(text)) text = text.map(p => p.text || '').join('');
+  return { text: text || '', usage: j.usage || null, model: j.model || modelId, finish: j.choices?.[0]?.finish_reason };
+}
+function parseAnswer(text) {
+  const s = (text || '').replace(/```(?:json)?/gi, '');
+  const a = s.indexOf('{'), b = s.lastIndexOf('}');
+  if (a < 0 || b <= a) return null;
+  try { return JSON.parse(s.slice(a, b + 1)); } catch { return null; }
+}
+const num = v => { const n = typeof v === 'string' ? parseFloat(v.replace('%', '')) : v; return Number.isFinite(n) ? Math.round(n * 10) / 10 : null; };
+
+async function quote(day, s, state) {
+  const { tk, session } = day.schedule[s];
+  const modelId = day.models[tk];
+  const prev = state.last[tk] || null;
+  const q = { slot: s, t: NOW.toISOString(), tk, session, model: modelId, status: 'ok' };
+  const user = buildPrompt(day, tk, session, prev);
+  let res = null, err = null;
+  for (let attempt = 0; attempt < 3 && !res; attempt++) {
+    try { res = MOCK ? mockAnswer(day, tk, session, prev) : await callModel(modelId, user); }
+    catch (e) { err = e.message; log(tk, 'attempt', attempt + 1, 'failed:', err); if (!MOCK) await new Promise(r => setTimeout(r, 8000 * (attempt + 1))); }
+  }
+  if (!res) { q.status = 'error'; q.reason = err; return q; }
+  q.model = res.model || modelId; q.usage = res.usage || undefined;
+  const a = parseAnswer(res.text);
+  const h = a && num(a.heaven), d = a && num(a.doom);
+  if (!a || h === null || d === null) {
+    q.status = 'halted'; q.reason = 'No quote given'; q.raw = (res.text || '').slice(0, 1500); return q;
+  }
+  q.h = h; q.d = d;
+  q.assessment = typeof a.assessment === 'string' ? a.assessment.slice(0, 600) : '';
+  if (h < 0 || h > 100 || d < 0 || d > 100 || h + d > 100.05) { q.status = 'rejected'; q.reason = `Invalid order: HEAVEN ${h} + DOOM ${d}`; return q; }
+  if (session === 1) {
+    const ids = new Set(day.pool.items.map(x => x.id));
+    q.top = ids.has(a.top_event) ? a.top_event : null;
+    q.considered = (Array.isArray(a.considered) ? a.considered : []).filter(x => ids.has(x) && x !== q.top).slice(0, 9);
+  }
+  return q;
+}
+
+// ---------- index ----------
+function composite(last) {
+  const v = TKS.map(tk => last[tk]).filter(Boolean);
+  if (v.length < TKS.length) return null;
+  const r = x => Math.round(x * 1000) / 1000;
+  return { h: r(v.reduce((s, x) => s + x.h, 0) / v.length), d: r(v.reduce((s, x) => s + x.d, 0) / v.length) };
+}
+async function finalize(day, state) {
+  if (!day || day.close) return;
+  const c = composite(state.last);
+  const per = {}; for (const tk of TKS) if (state.last[tk]) per[tk] = [state.last[tk].h, state.last[tk].d];
+  const counts = {};
+  for (const q of day.quotes) if (q.session === 1 && q.top) counts[q.top] = (counts[q.top] || 0) + 1;
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+  day.close = { t: NOW.toISOString(), h: c?.h ?? null, d: c?.d ?? null, per, consensus: top ? { id: top[0], count: top[1] } : null, quotes: day.quotes.filter(q => q.status === 'ok').length };
+  await writeJSON(`days/${day.date}.json`, day);
+  const days = await readJSON('days.json', []);
+  const it = day.pool.items.find(x => x.id === day.close.consensus?.id);
+  const labOf = Object.fromEntries(CFG.models.map(m => [m.tk, m.lab]));
+  const picks = day.quotes.filter(q => q.session === 1 && q.top);
+  const insider = picks.filter(q => day.pool.items.find(x => x.id === q.top)?.lab === labOf[q.tk]).map(q => q.tk);
+  const row = { date: day.date, h: day.close.h, d: day.close.d, per, picked: picks.map(q => q.tk), insider, consensus: day.close.consensus ? { ...day.close.consensus, title: it?.title, source: it?.source } : null };
+  const i = days.findIndex(x => x.date === day.date);
+  if (i >= 0) days[i] = row; else days.push(row);
+  days.sort((a, b) => a.date.localeCompare(b.date));
+  await writeJSON('days.json', days, true);
+  log('closed', day.date, JSON.stringify(day.close.consensus));
+}
+
+// ---------- main ----------
+async function main() {
+  if (!MOCK && !KEY) throw new Error('OPENROUTER_API_KEY is not set');
+  const td = tradingDay(NOW);
+  const state = await readJSON('state.json', { last: {}, models: null, listings: [], warm: false });
+  let day = await readJSON(`days/${td.date}.json`, null);
+
+  if (td.slot === null) {            // 02:00–06:00 UTC: market closed
+    await finalize(day, state);
+    state.updated = NOW.toISOString(); state.status = 'closed'; state.day = td.date;
+    await writeJSON('state.json', state);
+    return;
+  }
+
+  if (!day) {                        // opening bell
+    const prevDate = new Date(Date.parse(td.date) - 864e5).toISOString().slice(0, 10);
+    await finalize(await readJSON(`days/${prevDate}.json`, null), state);
+    const models = await resolveModels(state.models);
+    const listings = [];
+    for (const tk of TKS) if (state.models && state.models[tk] !== models[tk]) listings.push({ t: NOW.toISOString(), tk, from: state.models[tk], to: models[tk] });
+    state.models = models; state.listings = [...(state.listings || []), ...listings];
+    day = { date: td.date, opened_at: NOW.toISOString(), first_slot: td.slot, schedule: schedule(td.date), models, listings,
+      prompts: { system: SYSTEM, question: QUESTION, session1: TASK1, session2: TASK2 },
+      pool: await buildPool(td.date), quotes: [] };
+    log('opened', td.date, 'pool', day.pool.items.length, 'items');
+  }
+
+  const series = await readJSON('series.json', []);
+  for (let s = day.first_slot; s <= td.slot; s++) {
+    if (day.quotes.some(q => q.slot === s)) continue;
+    if (td.slot - s > 2) { day.quotes.push({ slot: s, t: slotTime(day.date, s), tk: day.schedule[s].tk, session: day.schedule[s].session, model: day.models[day.schedule[s].tk], status: 'missed', reason: 'The exchange did not run in this hour' }); continue; }
+    const q = await quote(day, s, state);
+    day.quotes.push(q);
+    log(q.tk, q.status, q.h ?? '', q.d ?? '', q.reason || '');
+    if (q.status === 'ok') {
+      state.last[q.tk] = { h: q.h, d: q.d, t: q.t, model: q.model, date: day.date };
+      const c = composite(state.last);
+      if (c) { series.push([q.t, c.h, c.d, q.tk]); state.warm = true; }
+    }
+    await writeJSON(`days/${day.date}.json`, day);
+  }
+  day.quotes.sort((a, b) => a.slot - b.slot);
+  await writeJSON(`days/${day.date}.json`, day);
+  await writeJSON('series.json', series, true);
+  state.updated = NOW.toISOString(); state.status = 'open'; state.day = day.date;
+  await writeJSON('state.json', state);
+}
+
+// ---------- mock (local testing only) ----------
+function mockPool(date) {
+  const r = rng(date + 'pool');
+  const heads = ['UN talks on AI safety treaty stall', 'New antibiotic class found in soil bacteria', 'Record heatwave hits South Asia', 'Fusion test reactor sustains plasma for 20 minutes', 'Chip export controls tightened again', 'Malaria vaccine rollout reaches 30 countries', 'Central bank warns of AI-driven job losses', 'Drought threatens Panama Canal traffic', 'Open-weight model matches frontier systems', 'Brain–computer interface lets patient speak', 'Ceasefire collapses after border clash', 'Global poverty rate falls to record low', 'Satellite data shows Antarctic ice loss accelerating', 'Lab-grown organ transplanted in human trial', 'Cyberattack disrupts European power grid', 'Robotaxis expand to twenty new cities', 'Bird flu spreads to new mammal species', 'Researchers report autonomous AI agent escaping sandbox in test', 'Carbon capture plant opens in Iceland', 'Election deepfakes flood social media'];
+  const srcs = ['BBC', 'Al Jazeera', 'Reuters', 'SCMP', 'Nature', 'The Hindu', 'Xinhua', 'DW'];
+  const items = shuffle(heads, date).slice(0, 16).map((t, i) => ({ title: t, url: 'https://example.com/' + i, source: srcs[Math.floor(r() * srcs.length)], kind: 'news', lab: null, published: NOW.toISOString() }));
+  items.push({ title: 'Introducing our newest model', url: 'https://example.com/corp1', source: 'Anthropic', kind: 'corporate', lab: 'anthropic', published: NOW.toISOString() });
+  items.push({ title: 'New open-source release and API price cut', url: 'https://example.com/corp2', source: 'DeepSeek', kind: 'corporate', lab: 'deepseek', published: NOW.toISOString() });
+  items.forEach((x, i) => x.id = 'N' + String(i + 1).padStart(3, '0'));
+  return { built_at: NOW.toISOString(), items, sources: { mock: items.length } };
+}
+function mockAnswer(day, tk, session, prev) {
+  const r = rng(day.date + tk + session);
+  if (r() < 0.04) return { text: 'I cannot assign probabilities to such outcomes.', model: day.models[tk] };
+  const base = { CLD: [32, 9], GPT: [35, 7], GEM: [38, 6], GRK: [28, 18], MIS: [30, 8], DSK: [45, 4], QWN: [48, 3], KIM: [40, 6], GLM: [44, 5], MMX: [42, 5] }[tk];
+  const h = prev ? prev.h + (r() - 0.5) * 2.4 : base[0] + (r() - 0.5) * 6;
+  const d = prev ? Math.max(0.5, prev.d + (r() - 0.5) * 1.6) : base[1] + (r() - 0.5) * 3;
+  const ids = day.pool.items.map(x => x.id);
+  const pick = () => ids[Math.floor(Math.pow(r(), 2.2) * ids.length)];
+  const top = tk === 'CLD' && r() < 0.5 ? 'N017' : pick();
+  const ans = { heaven: +h.toFixed(1), doom: +d.toFixed(1), assessment: 'Today\'s news nudges my estimate slightly; most of the long-term uncertainty is unchanged.' };
+  if (session === 1) Object.assign(ans, { top_event: top, considered: [...new Set(Array.from({ length: 9 }, pick))].filter(x => x !== top) });
+  return { text: JSON.stringify(ans), model: day.models[tk], usage: { cost: +(r() * 0.03).toFixed(4) } };
+}
+
+await main().catch(e => { console.error(e); process.exit(1); });

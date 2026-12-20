@@ -279,6 +279,24 @@ async function main() {
       prompts: { system: SYSTEM, question: QUESTION, session1: TASK1, session2: TASK2 },
       pool: await buildPool(td.date), quotes: [] };
     log('opened', td.date, 'pool', day.pool.items.length, 'items');
+    if (!state.launched) {           // the very first run: every machine quotes at once
+      day.auction = true;
+      day.first_slot = Math.max(td.slot + 1, CFG.slots_per_day / 2);
+      const series0 = await readJSON('series.json', []);
+      for (const tk of TKS) {
+        const q = await quote({ ...day, schedule: { [-1]: { tk, session: 1 } } }, -1, state);
+        q.auction = true; day.quotes.push(q);
+        log('auction', q.tk, q.status, q.h ?? '', q.d ?? '', q.reason || '');
+        if (q.status === 'ok') {
+          state.last[q.tk] = { h: q.h, d: q.d, t: q.t, model: q.model, date: day.date };
+          const c = composite(state.last);
+          if (c) series0.push([q.t, c.h, c.d, q.tk]);
+        }
+      }
+      state.launched = NOW.toISOString();
+      await writeJSON('series.json', series0, true);
+      await writeJSON(`days/${day.date}.json`, day);
+    }
   }
 
   const series = await readJSON('series.json', []);

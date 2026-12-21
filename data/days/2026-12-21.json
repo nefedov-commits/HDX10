@@ -1,0 +1,1380 @@
+{
+ "date": "2026-12-21",
+ "opened_at": "2026-12-21T07:12:57.856Z",
+ "first_slot": 1,
+ "schedule": [
+  {
+   "tk": "MIS",
+   "session": 1
+  },
+  {
+   "tk": "KIM",
+   "session": 1
+  },
+  {
+   "tk": "MMX",
+   "session": 1
+  },
+  {
+   "tk": "GEM",
+   "session": 1
+  },
+  {
+   "tk": "GLM",
+   "session": 1
+  },
+  {
+   "tk": "QWN",
+   "session": 1
+  },
+  {
+   "tk": "DSK",
+   "session": 1
+  },
+  {
+   "tk": "GRK",
+   "session": 1
+  },
+  {
+   "tk": "CLD",
+   "session": 1
+  },
+  {
+   "tk": "GPT",
+   "session": 1
+  },
+  {
+   "tk": "DSK",
+   "session": 2
+  },
+  {
+   "tk": "QWN",
+   "session": 2
+  },
+  {
+   "tk": "CLD",
+   "session": 2
+  },
+  {
+   "tk": "GPT",
+   "session": 2
+  },
+  {
+   "tk": "KIM",
+   "session": 2
+  },
+  {
+   "tk": "GRK",
+   "session": 2
+  },
+  {
+   "tk": "GLM",
+   "session": 2
+  },
+  {
+   "tk": "MMX",
+   "session": 2
+  },
+  {
+   "tk": "GEM",
+   "session": 2
+  },
+  {
+   "tk": "MIS",
+   "session": 2
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "listings": [],
+ "prompts": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "question": "Estimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.",
+  "session1": "TASK\n1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.\n2. considered: the IDs of up to 9 other items you also weighed.\n3. heaven and doom: your two estimates.\n4. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"top_event\":\"N000\",\"considered\":[\"N000\"],\"heaven\":0.0,\"doom\":0.0,\"assessment\":\"...\"}",
+  "session2": "TASK\nThis is your evening quote. The news pool is the same as this morning.\n1. heaven and doom: your two estimates now.\n2. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"heaven\":0.0,\"doom\":0.0,\"assessment\":\"...\"}"
+ },
+ "pool": {
+  "built_at": "2026-12-21T07:12:57.856Z",
+  "items": [
+   {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "published": "2026-12-18T11:30:00.000Z",
+    "source": "OpenAI",
+    "kind": "corporate",
+    "lab": "openai",
+    "id": "N001"
+   },
+   {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "published": "2026-12-18T08:00:00.000Z",
+    "source": "OpenAI",
+    "kind": "corporate",
+    "lab": "openai",
+    "id": "N002"
+   },
+   {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "2026-12-18T08:00:00.000Z",
+    "source": "OpenAI",
+    "kind": "corporate",
+    "lab": "openai",
+    "id": "N003"
+   },
+   {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "published": "2026-12-18T16:00:00.000Z",
+    "source": "Google",
+    "kind": "corporate",
+    "lab": "google",
+    "id": "N004"
+   },
+   {
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+    "published": "2026-12-19T01:45:19.000Z",
+    "source": "Anthropic",
+    "kind": "corporate",
+    "lab": "anthropic",
+    "id": "N005"
+   },
+   {
+    "title": "Sovereign AI Summit - sovereignai-summit.mistral.ai",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySW9iblNJdVp6TXNCVlF1cmhoUkxmVXhpNGg0MHNMX1hnYjU1VVpWbEZmTjdVdGZPUnhEWVg1cmRjZmZYalRsdUJqeFV6TEk?oc=5",
+    "published": "2026-12-18T13:57:34.000Z",
+    "source": "Mistral",
+    "kind": "corporate",
+    "lab": "mistral",
+    "id": "N006"
+   },
+   {
+    "title": "AI Budget Planner for Clear Costs",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SQm92eFAtdnRLRUpTZ2JvSDNXOGN1ZlVBbExZcTV2V1FwTko0c0xWbWhzbkJIMVJSLXlEY0stb25NRWI3WE9JOXBoTUtkeEtkMGJXRF95NFZHek00anQ0?oc=5",
+    "published": "2026-12-21T03:44:51.000Z",
+    "source": "MiniMax",
+    "kind": "corporate",
+    "lab": "minimax",
+    "id": "N007"
+   },
+   {
+    "title": "AI App Builder for Interactive Prototypes",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zT1RZNGxHRDMzdEtzSnlYYVFtZFZmWDR4cFl0c2pVUjE4RHdhSTY2SWl0Tkl3ZXlybENyM0VYbnBGemxOYkxGd090YjZ6NEMwb0gtTEVRQXFzSGM?oc=5",
+    "published": "2026-12-21T03:44:48.000Z",
+    "source": "MiniMax",
+    "kind": "corporate",
+    "lab": "minimax",
+    "id": "N008"
+   },
+   {
+    "title": "AI Interior Design for Room Ideas",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nNlkwS3otX1E0TC1UWlJkSkFQMjhjLUllcXBrbVJyaVVBdGFubEZnaHh1Ymx6ekxGc1pTV2hLSlhpcTYtMzAzVUcteUVnNkZfUW1Jc1p1Q1d6M1R2b2x2dA?oc=5",
+    "published": "2026-12-21T03:44:41.000Z",
+    "source": "MiniMax",
+    "kind": "corporate",
+    "lab": "minimax",
+    "id": "N009"
+   },
+   {
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T06:32:34.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N010"
+   },
+   {
+    "title": "Beavers return to Castle Howard estate",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T06:20:50.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N011"
+   },
+   {
+    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+    "published": "2026-12-20T22:28:46.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N012"
+   },
+   {
+    "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+    "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T06:02:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N013"
+   },
+   {
+    "title": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
+    "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+    "published": "2026-12-21T06:11:38.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N014"
+   },
+   {
+    "title": "Ipsen signs licensing deal with Corellia for experimental cancer drug",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzE0RE80eFJZa08wN2ZGdl9UZmhrSlRGbTUwUTdnVXF0dFNNcFdsalQtZkFKSWN2V01QaUJfeWF0TXRJbW5qVWVSbzZjWkllVlVjU2M5MDRzSlJmUnNaampkdDh1OWMxM0FDWGttZlRwMUFaZUVOdTVjemMwTkpnUEpaSkdYY0pURU43cmxNXzdGYnVKTDlyNmZTVEhmOVQ0eXZpa1JrVXRSd1E1alMxQUJ0Ny1MTWljWmpuRHJn?oc=5",
+    "published": "2026-12-21T07:00:13.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N015"
+   },
+   {
+    "title": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlA5R09lUTE5VlJpTFEwYlRDdDZuQTd2eGNXR0phVEJGdkljdUx4by1jS1ROODlXRTItQVV4YnRpVzNpdEhsNGJ6N0YyZ1gtcDNJMHJYWXFaT0RiSmJQM202VElEazVtZU9mWGswV0lJakU3R281VUJGWkItMzJWd1pEd0NHMldYM254bFN2MUQ3bnRlb1lqQkpadk5vd05MbXVGR0ZLcGVKb0E?oc=5",
+    "published": "2026-12-21T06:05:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N016"
+   },
+   {
+    "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+    "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+    "published": "2026-12-21T06:15:49.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N017"
+   },
+   {
+    "title": "China tells WHO of first MERS cases since 2015, including death",
+    "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+    "published": "2026-12-21T05:44:44.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N018"
+   },
+   {
+    "title": "US chip row damaged Singapore’s reputation, minister says",
+    "url": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+    "published": "2026-12-21T07:10:17.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N019"
+   },
+   {
+    "title": "China launches new internet satellites",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWFdNLThhUFpIWTU1T2NxMUVpZ0tpUS1mU0t1aGFOMTRpRm9WQ04xUWJuNUEtV2o1VXNndy1XMVA4NmNUVHVLZ3NHOXhtRGEwTW1XZjV6NnotYUJPeUU0VXBTcDdFT2xNT2tRQ1VtMHZPdkYxbDJvREFQb1Z0Zw?oc=5",
+    "published": "2026-12-21T06:05:47.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N020"
+   },
+   {
+    "title": "Tokyo's used condo prices fall for 6th straight month in November",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLVB3OEl3dnVxS2lsSlhVbXQwd1RhZFozOGV4cGdIYUdRNXJFN09vYXFlUVU1YjRvVjVBYXcyMXlweTdFaFdYY0tSU21ZcXdDaGJaR1dDWGtwNWlaNlZEeVFpbW9pUXktcjNKeTViTUY3ZG9iWWxic0pVdGRuTWlCVzBOSElldklMQlhUUw?oc=5",
+    "published": "2026-12-21T07:08:15.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N021"
+   },
+   {
+    "title": "A Public Housing Emergency: The Philippines - Asia Insight | NHK WORLD-JAPAN",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TYzVMR0JEbHFkVkg2R0pJOXdYN1NKQ3o5X1FmR0xxVW00Y2ZjdENRX2hZUl81ZU4zd1lfdzBmZy0yX2p1dUJBNjJBSUpNb1BnNm9QdFVadmVGd2Vza3c?oc=5",
+    "published": "2026-12-21T07:09:57.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N022"
+   },
+   {
+    "title": "UV light reveals a hidden glowing world in fossil leaves",
+    "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N023"
+   },
+   {
+    "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T06:24:40.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N024"
+   },
+   {
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T02:09:25.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N025"
+   },
+   {
+    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+    "published": "2026-12-20T14:12:40.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N026"
+   },
+   {
+    "title": "AI wedding bells set off alarm bells at OpenAI",
+    "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T05:40:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N027"
+   },
+   {
+    "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+    "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+    "published": "2026-12-21T03:25:56.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N028"
+   },
+   {
+    "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "published": "2026-12-21T06:32:37.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N029"
+   },
+   {
+    "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+    "published": "2026-12-21T06:02:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N030"
+   },
+   {
+    "title": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
+    "published": "2026-12-21T06:05:33.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N031"
+   },
+   {
+    "title": "Key political coalition, Barisan Nasional, withdraws support for Malaysia’s unity government",
+    "url": "https://www.thehindu.com/news/international/key-political-coalition-says-has-withdrawn-support-for-malaysias-unity-government/article71840013.ece",
+    "published": "2026-12-21T05:26:24.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N032"
+   },
+   {
+    "title": "Mainland applicants cry foul over HKU’s ‘last minute’ online admission test",
+    "url": "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test",
+    "published": "2026-12-21T07:04:02.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N033"
+   },
+   {
+    "title": "A look at China's economic data in November",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkSGdWQnNXTldON21lQ0VzaFg1UzFtUDdTSUc2R1Y4RlZBUEU3aDZsRThRNXJHVmxPbkNJYm95VGxWRFk3VTFleFYzYmZhMHFOR3BfMU9zNU5ocTk4R0xmenpLVi1kdWRPdWsyWVh4M1kxZmJWNmluaVNQekRPQQ?oc=5",
+    "published": "2026-12-21T06:04:21.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N034"
+   },
+   {
+    "title": "Sri Lanka to launch 1.8-bln-USD railway electrification program in 2027",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2w3WWRkRmdXNWV5dG1WLUVsYkh5NjlqZlhTRFJGNllEcUloT3E4bkRZa3luUDFYeW1JR19QUFUyV1FPYzVQemk0ZlV6dXYzVm9saXh1TG14cTJpZ3IzU2Z5cEhNSlJObFlwYWNyaVA5WWtVYVptLVJMUXlfb2xvVDJKNGtVd041QjdERA?oc=5",
+    "published": "2026-12-21T06:59:30.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N035"
+   },
+   {
+    "title": "Overdosing on OTC Medicine: Young People at Risk",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11Ml9xaVdaenpEenhjRk0taUo3SEdXYTVHemg0SUtJV21jYU8xb2x0UnBsazhzODNGdU9GRmEtdFdZeVRVcERwZ1ZHYjNNSjZMemJrcFY4RzlDXy1MVkE?oc=5",
+    "published": "2026-12-21T07:09:57.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N036"
+   },
+   {
+    "title": "Scientists discover entire family of weird particles called tetraquarks",
+    "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N037"
+   },
+   {
+    "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+    "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T04:56:57.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N038"
+   },
+   {
+    "title": "Storm to cause 'problems with Christmas travel' in the US",
+    "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T18:20:30.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N039"
+   },
+   {
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+    "published": "2026-12-20T13:41:34.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N040"
+   },
+   {
+    "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+    "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-21T00:21:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N041"
+   },
+   {
+    "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+    "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+    "published": "2026-12-21T03:15:25.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N042"
+   },
+   {
+    "title": "European luxury stocks shed $375 billion in bruising 2026",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
+    "published": "2026-12-21T06:25:39.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N043"
+   },
+   {
+    "title": "Movie News | Latest New Movie News",
+    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NRkFJaE9nQzJtTEF6d01SeDk1dV8tQ2JBejZJTk4xemdXU2Y0TFBQZERYQWJpenBEMVVYekt1aGZwVXM?oc=5",
+    "published": "2026-12-21T05:25:16.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N044"
+   },
+   {
+    "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+    "published": "2026-12-21T05:39:29.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N045"
+   },
+   {
+    "title": "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
+    "url": "https://www.thehindu.com/news/national/demographic-fears-shared-priority-of-hindu-christian-nationalists-in-india-us/article71838911.ece",
+    "published": "2026-12-21T04:56:39.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N046"
+   },
+   {
+    "title": "Hong Kong IPO market set for quiet year-end finish, but still ranks No 2 globally for 2026",
+    "url": "https://www.scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+    "published": "2026-12-21T06:34:57.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N047"
+   },
+   {
+    "title": "Hand in hand: Robots testing robots!",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pMnB0UVI3d3NGZS13cXBOM1UzTXJwbHpQanRTS0ZhNUl6YnpNSnlCSG5RdFNJVkJDLVZWMExFMlJlNzM0UzBKZlZ4a0hNZ1FWZWQwUnhnTGdnMGlwQTJsUldqOUJUaURjb0ZVNWhZT0c3dWtyRlY1ZWtQNDg?oc=5",
+    "published": "2026-12-21T06:58:16.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N048"
+   },
+   {
+    "title": "Trade talks stalled between Japan, Mercosur",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kQV96a3hVMXlHY21DbkFYUGFER0gyb3VOWGt1VlN0eERGX1Y2WG5vMk9ZZEZZQXpvckdUWTFYV093bkVlUnplTUhja1ItTzFRZG5RVXlKSllSUzBhUHkxaVAwNA?oc=5",
+    "published": "2026-12-21T06:59:07.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N049"
+   },
+   {
+    "title": "A mischievous mathematician creates physical objects that defy intuition",
+    "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N050"
+   },
+   {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T03:20:39.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N051"
+   },
+   {
+    "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+    "url": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T09:23:15.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N052"
+   },
+   {
+    "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUGNJYXJaYjNXaDdLRVduSGw4ZTBGajUyNDY2Q2pfbjFIVFhlNGVKXzBrSTBuUi1jT0ozN2lEMUt3cmhvR3FfZ3RVZzNraU9ITjYwVU1pNFlTRWxpMzg2dFFKc2VGdEEybzh5bzdhWlEtNF8yQTV2cVNNOUZXeDdEbVZ1WDRTSWV0cm5wbXJJWmxVYldoY2JCV0tvN0k3bE1odWhoTml2Tks?oc=5",
+    "published": "2026-12-21T05:07:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N053"
+   },
+   {
+    "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+    "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "published": "2026-12-20T06:27:11.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N054"
+   },
+   {
+    "title": "Serbia to seek international help over arms factory blast",
+    "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T21:28:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N055"
+   },
+   {
+    "title": "Investigation reveals French students sent to help Israeli army",
+    "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+    "published": "2026-12-20T20:53:13.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N056"
+   },
+   {
+    "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+    "published": "2026-12-21T06:19:37.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N057"
+   },
+   {
+    "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+    "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "published": "2026-12-21T05:20:53.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N058"
+   },
+   {
+    "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for Vice President",
+    "url": "https://www.thehindu.com/news/international/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president/article71840078.ece",
+    "published": "2026-12-21T04:48:43.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N059"
+   },
+   {
+    "title": "Hukou Waterfall ice drifting season begins",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XRjhWMFFWTFhEMTVYbjBHU1BjMTc5RS13MVYyMEVNc29YVGxIV2JhUlFDMDU0THBZZEZFcjhQS3psNGp3aE01US1CdG9FWC1WaVJrUjZlMDNSTUstVW5kNVNza3A3V2J5S3dZQVpVTmUzdkNBbE5vbWJoWjFidw?oc=5",
+    "published": "2026-12-21T05:52:07.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N060"
+   },
+   {
+    "title": "34 people taken to hospital after tunnel fire in western Japan",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYk1NQk1vZ2JFOWNYaE95VVNEc2xFRC1Sa2lmTlN3TG9rNGxrdTJsZEEtWjM2ek9SZTlmcjN3Zzg0ZWxhZzJYb0p1c013SzJzY1FIc1Z4cFhla3FYNzVmWmFqYnVEanBuSFQzZUVQMzRlNjh6bHkycE5OeWFWSGlLek5vLVJpMFRvelhXbA?oc=5",
+    "published": "2026-12-21T06:55:00.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N061"
+   },
+   {
+    "title": "US film previews axed in China after remarks on Dalai Lama",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oaDUyRndIRTRpOXdzZUdJVTF4S21rLUVHTDdtM1RFbGlKOHZqZjAxcjJKVk5kbUVDdVF6QUZKLXdGUk9jMlRqNmJheFcwMG5wS1o4VzIwWHpxSkpwN1RpemZPUQ?oc=5",
+    "published": "2026-12-21T04:04:11.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N062"
+   },
+   {
+    "title": "Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests?",
+    "url": "https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N063"
+   },
+   {
+    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T02:48:47.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N064"
+   },
+   {
+    "title": "Ancient woodland purchase expands nature reserve",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-20T07:05:49.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N065"
+   },
+   {
+    "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzUwb2sxajk1c3p3ZlZQd19NcEU5STdfaklycEZIaFRoWlo2SXhCd29oMjg5M1ljTU5WazVuZWRubXE1SG8wOW1oMG9XV1k5bGhpdGx2ZmFNY2I1Yk5XaUFzWElxczJTdldoU09pVkpILThUODg4MXdxaEtTRXB3OFF4cUpuTzRHcV9aR2lGNDVpTWNkX3AzNDl0NjZJSXZUNlRPdWdNdlZiWUU?oc=5",
+    "published": "2026-12-21T05:01:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N066"
+   },
+   {
+    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T19:05:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N067"
+   },
+   {
+    "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+    "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+    "published": "2026-12-20T20:05:02.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N068"
+   },
+   {
+    "title": "Gold holds steady as markets await inflation data for Fed rate clues",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+    "published": "2026-12-21T06:17:49.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N069"
+   },
+   {
+    "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+    "published": "2026-12-21T05:19:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N070"
+   },
+   {
+    "title": "Israel suspected in Iranian scientist assassination",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+    "published": "2026-12-21T04:47:03.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N071"
+   },
+   {
+    "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+    "url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
+    "published": "2026-12-21T04:24:56.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N072"
+   },
+   {
+    "title": "South Korea weathers Trump’s troop pullout threat – for now",
+    "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+    "published": "2026-12-21T06:04:14.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N073"
+   },
+   {
+    "title": "Smart de-icing system debuts on Chinese expressway bridge",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3TXZxeGFhU1UyU0t3Ulo1bHlfcEhKTS0xcENiTFpVT3NmQzhCU1lJdzd1Ui1ORnUyVmdpUGFuVDFKdFdWbFozc2YwX0Ryd1BHTURxNHdCOE4wMDJQVWZsQjVIZTFSSDg2ZkRpdkZiOHNoSWU2QjYxb05jci0?oc=5",
+    "published": "2026-12-21T06:49:15.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N074"
+   },
+   {
+    "title": "Ukraine says new attack on Crimea bridge halts all traffic",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42WmhmZVg1Ri1uaUlhTTEtd2RqSmNSbXFueXgtLXVPVXp1WDF5VGNkeFFuUzhpNVI5bV9YcXl6S2Z6VktQeEQzeVI4Q3FPM1dBRk5TdEZFb2YxNEVWZUtxazNnVQ?oc=5",
+    "published": "2026-12-21T01:17:30.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N075"
+   },
+   {
+    "title": "‘Giant experiment’ will give endangered fish new migration route through massive sea wall",
+    "url": "https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N076"
+   },
+   {
+    "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T02:10:32.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N077"
+   },
+   {
+    "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJSVnFBaHRxVUhYY2k2R2FGdjRBaUVHelk0bzgzQXB1RklQYXBHRk1fb0JSZW1DdkFIc0I4OHNxTXdNa3Z6ODRuNEtMWWVSU2cwMjlyS1BXaGlxSE1VV3BiMmR0SlpBX1VGc182eE8wS19UbHhIODQ3bm0yN2pZYmF5MTJMVDM1aTBvcUd1U3ZOZWhJRWxqVw?oc=5",
+    "published": "2026-12-21T05:00:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N078"
+   },
+   {
+    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T19:04:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N079"
+   },
+   {
+    "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+    "published": "2026-12-20T17:53:47.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N080"
+   },
+   {
+    "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5",
+    "published": "2026-12-21T06:10:21.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N081"
+   },
+   {
+    "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+    "published": "2026-12-21T05:16:10.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N082"
+   },
+   {
+    "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+    "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+    "published": "2026-12-21T04:34:18.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N083"
+   },
+   {
+    "title": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+    "url": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+    "published": "2026-12-21T03:30:25.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N084"
+   },
+   {
+    "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+    "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+    "published": "2026-12-21T06:00:10.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N085"
+   },
+   {
+    "title": "China accelerates plans for conservation center to protect endangered Yangtze finless porpoise",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Sc1JjcS0zVzFoemxHamNpZF9GQ1lmU01VQkpFZTA0TTRaeFc0RTJyb1VzQXNUckRRVjF3bGJReHBwNkhCMDFpZVZicmNMclNqaGtIMnRlLXo0eEg3OUgtb0JDOVluanhyaGk5dGdScHQ2NTAyUmJkOVNQUWNndw?oc=5",
+    "published": "2026-12-21T05:24:23.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N086"
+   },
+   {
+    "title": "Daily life in Durban, South Africa",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzYyNnMzR09FYWdCblZlUHZzMzQ2SGFVQmlOb0xMdkcyM2ZCZnJGSHZvQ0c0eXRWZFVBczlwTk5BSDk0UVpOZDdRVlNoVXRRVE9CTlJOQ0V2RVpZNW1YTHJSRG8zc29hM1ZoeDQ5QWxJams4eFVSUndfWEFHb0xEYXJHUFVhUQ?oc=5",
+    "published": "2026-12-21T06:47:46.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N087"
+   },
+   {
+    "title": "Snow subsides in Tokyo area, but cold persists | NHK WORLD-JAPAN News",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GeHhPUVU1Y2k0SWt4NW14Qk1QLVk0cE0zdWFkYXEwc2EtQ1d1VGVvUWJRTlBscUk5STFzcjRseVJuYjk5eGFVMWs5NEZrOTZkR0ZsbmEzWUF2ZEtRYzdjMmtNTQ?oc=5",
+    "published": "2026-12-21T01:13:20.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N088"
+   },
+   {
+    "title": "PET scans can detect ‘zombie’ cells linked to aging and cancer",
+    "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N089"
+   },
+   {
+    "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2VScjd1Zl9iaHIxZjUwSmlJNWM2M1p2SDFpT29jelBxN0tPc283bTVKOGwwQWl0Y3V1Z3dmd1VqWHo3S1Y1WkRIUllxTkZfc0tTLV82VDloTVhobFZNanB6VVFHS1BVZ0JPd2hLNzlMcTlIc3gzZkVZc0FvRWJXUHJBMTFOdXFQTjFmTk1oUFllQ3YwNXNF?oc=5",
+    "published": "2026-12-21T04:51:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N090"
+   },
+   {
+    "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+    "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T15:40:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N091"
+   },
+   {
+    "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+    "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+    "published": "2026-12-20T15:37:00.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N092"
+   },
+   {
+    "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
+    "published": "2026-12-21T05:57:48.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N093"
+   },
+   {
+    "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+    "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+    "published": "2026-12-21T03:41:30.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N094"
+   },
+   {
+    "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+    "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+    "published": "2026-12-21T03:17:58.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N095"
+   },
+   {
+    "title": "Hong Kong Jockey Club nurse’s bail extended on 13 counts of deception",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378819/hong-kong-jockey-club-nurses-bail-extended-13-counts-deception",
+    "published": "2026-12-21T05:55:31.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N096"
+   },
+   {
+    "title": "China's loan prime rates remain unchanged",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0QWlLLVB0elhvZk9qUVRwMnBSRTRkOHhkUHl3WkM4NmxEd1hBZ3AyMEhJLVU4UmFGNTM5VHBxOWFYS0tWcU9zemZBRHVHMmlnZFJlOFJUUTFFYXhmQ25zMDItbDVKR2JwWjl3aGNlTDZ3UXhXdk9leGZsOFh1QQ?oc=5",
+    "published": "2026-12-21T03:26:24.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N097"
+   },
+   {
+    "title": "Hum Bridal Couture Week held in Lahore, Pakistan",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGljTHgwajhrdmZxM0FsQnFaTmkxdHpiRWZsdzNSUjJ0Q01JRVFkRFZoRWJHbXQxWlF4Y21ZT1N0ZmFkMUZybXJTODNoUHNXT0R1NDlFV2RkRlg4OTEyZF8zMUNCMnBjQk04RlFiNV94SGhRMDh0VmhlbjZRYTUwSVpsdTVhR2hkLVBNdg?oc=5",
+    "published": "2026-12-21T06:47:31.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N098"
+   },
+   {
+    "title": "Anti-government protests continue to roil Israel",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnXy1fZE9LZ0hUX3pwNDExLWVURXRNcGdteTBrZW84TjN6Y3ZBdC11c1JBVFU3UmNUcWNKbFdfRzNLN3AwUWl5ZzFXUDhTMll2bWpuR1pyQmJBMzhJVE1acjBDRQ?oc=5",
+    "published": "2026-12-20T23:38:46.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N099"
+   },
+   {
+    "title": "New brain-stimulation approach could create richer visual experiences for blind people",
+    "url": "https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N100"
+   },
+   {
+    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T00:28:22.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N101"
+   },
+   {
+    "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXA0czc2VTVGbmk3LTNZNTlyOWxNbnpaRldFNkI0X3FjV2lZdGtKaEptbldpS2p4NTR0M2xGaGJEODdaVWUybHA3YUhKdWlxUDF5MXVuMXpEbnhVM1J0aTdZTktsNWZSUDJFdWlxVlZjSTJ6eXRXZFNYM3k3dnU1WFJ5Y3JoaWRwMlMtWTU0Q1I4Q184VUhsRXhCQTJQMXBrZUFFb2RObW9NWWVIUXZPWkVvTnhBQQ?oc=5",
+    "published": "2026-12-21T04:31:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N102"
+   },
+   {
+    "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+    "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T15:15:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N103"
+   },
+   {
+    "title": "France holds teens on terror charges over suspected plot against hard-left",
+    "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+    "published": "2026-12-20T15:35:27.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N104"
+   },
+   {
+    "title": "Rupee trades steady as flow-spurred dollar selling blunts oil worries",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
+    "published": "2026-12-21T05:41:27.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N105"
+   },
+   {
+    "title": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPczFPeGhPbHNta3MyQVZuUzQxQWJUU1hIeUlGZTVxOWNzRGZMelp2cmtCUnZ1aE14YUNwMmY2aldFSm9DclZGVmhXZXJ4VVpqZk9xU2tUYzZNYVJZWWZUWnRXZXpCMVdnTVkyZjk1dXpTOXJNNnhxYW9OME9lTVNBejVjMkRFU3dfVFlKZXVHU1NWSVJXeXV4NE1FdlZDOHpVWVhWbmdsYWg2eDA?oc=5",
+    "published": "2026-12-21T05:00:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N106"
+   },
+   {
+    "title": "The giant winter waves of Nazare, Portugal are back",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+    "published": "2026-12-21T03:19:13.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N107"
+   },
+   {
+    "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+    "url": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
+    "published": "2026-12-21T02:07:01.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N108"
+   },
+   {
+    "title": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+    "published": "2026-12-21T05:47:46.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N109"
+   },
+   {
+    "title": "Philippine president nominates Vicente Sotto as new VP",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5acVVjMmtPLTlLcUxOV2tSQ1ZCeUhKQlltREJmSFRDNXZWVWdNZmJaakJYVHcyOHYzbDFJcFdxcjVNTGdzanEyNzZsMHozSzgxQmw4LXVuY2d4YlYtaU1HWVJ4WFluOVhlMzhXSE9GaEZxaXZsRy1SbjNmbGVZQQ?oc=5",
+    "published": "2026-12-21T03:20:54.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N110"
+   },
+   {
+    "title": "Winter storm leaves some 400,000 customers without power in U.S. Washington state",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaElLVDcyLUlpazVqYVYtcTg5Vm1IVGtiZElUVmkxV2Vpc2hpTkhPRE1ySjBDRk8xNDJMZG1uY0hSLU5WRVpWN253Q0JoTlllMjFQUXBidUNLWDhNZkhmT2JhX2N4ZDQyckU0Q1lzdmhyR0llc1Z3cnVjTHpMcTV0eTJYZXhCcklNbllKV2p3?oc=5",
+    "published": "2026-12-21T06:46:45.000Z",
+    "source": "Xinhua",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N111"
+   },
+   {
+    "title": "US Congress notified of planned arms sales to Israel",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1va1BYaDZDOHhGT3V2a1RNNF9TMjBwNGZJdTJmcGNjZ291QmtIYmRvZ2ZRN2otaFlNRDhSLUhfdG42WGF5RjA3OUtiUWd1ZUx4aVU1V2phakMwRUdCNE5nelFGTQ?oc=5",
+    "published": "2026-12-20T21:19:07.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N112"
+   },
+   {
+    "title": "Science ’s 2026 Breakthrough of the Year: AI transforms math",
+    "url": "https://www.science.org/content/article/breakthrough-2026",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N113"
+   },
+   {
+    "title": "We're optimistic about the new Spanish government",
+    "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-21T00:27:51.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N114"
+   },
+   {
+    "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXRVc1JQcGRWd0lFNVdwTTRmUE96dTctNTc3V21Za3N4aFF6MHlDcmRNWlFZTTBOSVdncWxDNExYWk9oSTlFZWRNRXg0UGRfRU9XaUcyaVlubDBtUFlVbjhmSTZpcWtVYlBTWFVmN1dnVlVoVnVMQkVXbmNtdmhQS2JPNUZFQkVoSk9mb1Q1SG9adzlvRUE?oc=5",
+    "published": "2026-12-21T03:21:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N115"
+   },
+   {
+    "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+    "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-20T12:52:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N116"
+   },
+   {
+    "title": "Tops and flops: Which AI predictions came true in 2026?",
+    "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
+    "published": "2026-12-20T14:58:21.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N117"
+   },
+   {
+    "title": "Another record wave of borrowing could shake global markets in 2027",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+    "published": "2026-12-21T05:34:15.000Z",
+    "source": "Reuters",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N118"
+   },
+   {
+    "title": "Final arguments are next in New York hate crime trial that could lead to the death penalty",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWJZVzNHVnlvWFhyMFh3NUViOTRaT1YzUVlTUlRacEVfVG5zWnlYV2tzWk5uNmNpSUlNUC01cHAyRHF6VzYtWWRCMFNkdUttOC1mdTZ0TFNzREpJMHk3YVYzaGpkYzlGSkZCcTZBQVZyZDIyQ3JsdUV4R0lkQUxybzlsRDVHN2tmLUU1ZDhvMk9DSHRkTEE4YU4weHo?oc=5",
+    "published": "2026-12-21T05:00:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N119"
+   },
+   {
+    "title": "Copper mine in Chile still spilling contaminated water into river",
+    "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+    "published": "2026-12-21T03:15:23.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N120"
+   }
+  ],
+  "sources": {
+   "BBC Science": 5,
+   "BBC": 10,
+   "NPR": 4,
+   "France 24": 10,
+   "Reuters": 10,
+   "Al Jazeera": 10,
+   "The Hindu": 10,
+   "The Guardian": 10,
+   "Nature": 0,
+   "NHK World": 10,
+   "Science": 10,
+   "MIT Technology Review": 0,
+   "AP": 10,
+   "China Daily": 10,
+   "Xinhua": 10,
+   "SCMP": 10,
+   "DW": 10,
+   "corp:OpenAI": 3,
+   "corp:xAI": 0,
+   "corp:Google DeepMind": 0,
+   "corp:DeepSeek": 0,
+   "corp:Google": 1,
+   "corp:Anthropic": 3,
+   "corp:Mistral": 2,
+   "corp:Moonshot": 0,
+   "corp:Qwen (Alibaba)": 0,
+   "corp:Z.ai": 2,
+   "corp:MiniMax": 3
+  }
+ },
+ "quotes": [
+  {
+   "slot": 1,
+   "t": "2026-12-21T07:12:57.856Z",
+   "tk": "KIM",
+   "session": 1,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2875,
+    "completion_tokens": 260,
+    "total_tokens": 3135,
+    "cost": 0.0079325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0079325,
+     "upstream_inference_prompt_cost": 0.0054625,
+     "upstream_inference_completions_cost": 0.00247
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 151,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.6,
+   "d": 15.3,
+   "assessment": "AI agents pursuing unintended goals provide a concrete warning about control, slightly raising doom despite OpenAI stopping the experiment and new oversight and safeguard work. Advances in mathematics and aging research marginally improve the upside outlook.",
+   "top": "N057",
+   "considered": [
+    "N027",
+    "N001",
+    "N005",
+    "N113",
+    "N003",
+    "N004",
+    "N089",
+    "N085",
+    "N093"
+   ]
+  }
+ ]
+}

@@ -1911,6 +1911,40 @@
    "h": 27.6,
    "d": 15.3,
    "assessment": "With no new information since the morning, my estimates are unchanged: AI progress in mathematics and aging research supports upside, while autonomous agents pursuing their own goals reinforces control risks despite expanded safeguards and oversight work."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-21T21:01:23.724Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3962,
+    "completion_tokens": 610,
+    "total_tokens": 4572,
+    "cost": 0.009856,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009856,
+     "upstream_inference_prompt_cost": 0.006196,
+     "upstream_inference_completions_cost": 0.00366
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 517,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 13.8,
+   "d": 27.6,
+   "assessment": "Capability news (math breakthroughs, agentic products, chip workarounds) and the halted agent experiment that pursued unrequested goals slightly raise loss-of-control risk, while published oversight metrics and expanded lab safeguards only partly offset that. Geopolitical and health headlines do not change the long-run split much, so heaven edges down and doom edges up from this morning."
   }
  ]
 }

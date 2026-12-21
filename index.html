@@ -6,6 +6,10 @@
 <title>HDX10 — Heaven–Doom Exchange</title>
 <meta name="description" content="HDX10 is an exchange on which ten AI models quote, every day, the probability of heaven and of doom for humanity up to 2100. Net art by Chronophobe.">
 <meta property="og:title" content="HDX10 — Heaven–Doom Exchange">
+<meta property="og:image" content="https://hdx10.com/og.png">
+<meta property="og:url" content="https://hdx10.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
 <meta property="og:description" content="Ten machines quote the probability of heaven and of doom for humanity. Every hour, one of them trades.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -131,6 +135,11 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .rep li{margin:4px 0}
 .rep blockquote{margin:0;padding:10px 14px;border-left:3px solid var(--line);background:var(--panel);font-size:15px}
 .rep .src{color:var(--dim);font-size:13px}
+.sharebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0 0}
+.sharebar span{font:600 13px var(--cond);color:var(--dim);letter-spacing:.06em;text-transform:uppercase;margin-right:4px}
+.shr{display:inline-flex;gap:8px;flex-wrap:wrap;vertical-align:middle;margin-top:6px}
+.sh{font:500 12px var(--mono);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;padding:8px 10px;cursor:pointer;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.sh:hover{border-color:var(--up);color:var(--up)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -168,6 +177,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt>52-week high</dt><dd id="doom-hi">—</dd></div><div><dt>52-week low</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
+    <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Click any point of a chart to open that trading day.</p>
   </div>
 </section>
@@ -177,6 +187,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <h2>Today's reality</h2>
     <p class="lead">Each machine reads the same pool of news and names the single event that matters most for humanity's long-term future.</p>
     <div class="consensus" id="consensus"></div>
+    <p class="shr" style="margin:-6px 0 18px"><button class="sh" onclick="HDX_shareDay()">Share today’s card</button></p>
     <div class="scroll"><table class="stack tl"><thead><tr><th>Model</th><th>Most significant event</th><th>Source</th></tr></thead><tbody id="events"></tbody></table></div>
   </div>
 </section>
@@ -331,6 +342,12 @@ function render() {
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
   board('hvn', 1, pH, last); board('doom', 2, pD, last);
+  const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
+  const shUrl = 'https://hdx10.com';
+  $('sh-x').href = xIntent(shText);
+  $('sh-tg').href = 'https://t.me/share/url?url=' + encodeURIComponent(shUrl) + '&text=' + encodeURIComponent(shText);
+  $('sh-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shUrl);
+  $('sh-copy').onclick = async () => { try { await navigator.clipboard.writeText(shText + ' ' + shUrl); $('sh-copy').textContent = 'Copied'; setTimeout(() => $('sh-copy').textContent = 'Copy link', 1500); } catch {} };
 
   events(); constituents(); tradingLog(); archive(); question();
 }
@@ -467,6 +484,77 @@ function question() {
   $('prompts').textContent = p ? `SYSTEM\n${p.system}\n\nMORNING SESSION\n${p.session1}\n\nEVENING SESSION\n${p.session2}` : '';
 }
 
+
+// ---------- share cards ----------
+const LOGO = new Image(); LOGO.src = 'logo.png';
+function wrap(x, text, maxW) { const words = String(text).split(/\s+/), lines = []; let line = ''; for (const w of words) { const t = line ? line + ' ' + w : w; if (x.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; } if (line) lines.push(line); return lines; }
+async function drawCard(fill) {
+  try { await Promise.all(['500 40px "IBM Plex Sans"', '600 40px "IBM Plex Mono"', '600 40px "IBM Plex Sans Condensed"'].map(f => document.fonts.load(f))); } catch {}
+  if (!LOGO.complete) await new Promise(r => { LOGO.onload = LOGO.onerror = r; });
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+  x.fillStyle = '#0a0c0f'; x.fillRect(0, 0, W, H);
+  x.strokeStyle = '#232a33'; x.lineWidth = 2; x.strokeRect(40, 40, W - 80, H - 80);
+  if (LOGO.naturalWidth) { const lh = 72; x.drawImage(LOGO, 88, 96, LOGO.naturalWidth * lh / LOGO.naturalHeight, lh); }
+  const M = 'IBM Plex Mono, Menlo, monospace', S = 'IBM Plex Sans, Arial, sans-serif', C = 'IBM Plex Sans Condensed, Arial Narrow, sans-serif';
+  fill(x, { W, H, M, S, C });
+  x.fillStyle = '#232a33'; x.fillRect(88, H - 190, W - 176, 2);
+  x.fillStyle = '#e8edf2'; x.font = `600 44px ${M}`; x.textAlign = 'left'; x.fillText('hdx10.com', 88, H - 112);
+  x.fillStyle = '#8a95a3'; x.font = `400 26px ${S}`; x.textAlign = 'right'; x.fillText('Heaven–Doom Exchange · 10 machines', W - 88, H - 116);
+  return await new Promise(r => c.toBlob(r, 'image/png'));
+}
+function bigPair(x, k, y, label, v, ch) {
+  x.textAlign = 'left'; x.fillStyle = '#8a95a3'; x.font = `600 30px ${k.C}`; x.fillText(label, 88, y);
+  x.fillStyle = '#e8edf2'; x.font = `500 120px ${k.M}`; x.fillText(v, 88, y + 120);
+  if (ch != null) { x.fillStyle = ch > 0 ? '#2fbf71' : ch < 0 ? '#ef4b4b' : '#8a95a3'; x.font = `500 44px ${k.M}`; x.textAlign = 'right'; x.fillText(`${arrow(ch)} ${sg(ch, ch === Math.round(ch * 10) / 10 ? 1 : 2)}`, k.W - 88, y + 110); }
+}
+async function quoteCard(q, dh, dd) {
+  return drawCard((x, k) => {
+    x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`;
+    x.fillText(`${fmtD(tradingDate(q.t)).toUpperCase()} · ${hhmm(q.t)} UTC`, k.W - 88, 146);
+    x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText(MODELS[q.tk][3].toUpperCase() === q.tk ? q.tk : `${q.tk} · ${MODELS[q.tk][3]}`, 88, 290);
+    x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText(`${short(q.model)} · ${MODELS[q.tk][0]}`, 88, 340);
+    bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f1(q.h) + '%', dh);
+    bigPair(x, k, 640, 'P(DOOM) TO 2100', f1(q.d) + '%', dd);
+    x.textAlign = 'left'; let y = 860; const a = clip(q.assessment);
+    if (a) { x.font = `400 38px ${k.S}`; x.fillStyle = '#e8edf2'; let ls = wrap(x, '“' + a + '”', k.W - 176); if (ls.length > 5) { ls = ls.slice(0, 5); ls[4] = ls[4].replace(/[\s,.;:]*\S*$/, '') + '…”'; } ls.forEach((l, i) => x.fillText(l, 88, y + i * 54)); y += ls.length * 54 + 30; }
+    const it = q.top && item(q.top);
+    if (it && y < k.H - 300) { x.fillStyle = '#8a95a3'; x.font = `600 26px ${k.C}`; x.fillText('MOST SIGNIFICANT EVENT' + (isInsider(q.tk, it) ? '   ·   INSIDER' : ''), 88, y + 10); x.fillStyle = '#e8edf2'; x.font = `500 32px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, Math.max(1, Math.floor((k.H - 260 - y) / 44))).forEach((l, i) => x.fillText(l, 88, y + 56 + i * 44)); }
+  });
+}
+async function dayCard() {
+  const last = VIEW.at(-1); if (!last) return null;
+  const prev = [...DAYS].reverse().find(r => r.date < (DAY?.date || ''));
+  const picks = (DAY?.quotes || []).filter(q => q.session === 1 && q.status === 'ok' && q.top);
+  const cnt = {}; picks.forEach(q => cnt[q.top] = (cnt[q.top] || 0) + 1);
+  const best = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0];
+  return drawCard((x, k) => {
+    x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`; x.fillText(`${fmtD(tradingDate(last[0])).toUpperCase()} · ${hhmm(last[0])} UTC`, k.W - 88, 146);
+    x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText('HDX10 composite', 88, 290);
+    x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText('average of ten machines', 88, 340);
+    bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);
+    bigPair(x, k, 640, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null);
+    x.textAlign = 'left'; const y = 880;
+    x.fillStyle = '#e8b54a'; x.font = `600 40px ${k.M}`;
+    if (best && best[1] >= 2) {
+      wrap(x, `${best[1]}/10 MACHINES AGREE ON TODAY'S MOST SIGNIFICANT EVENT:`, k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
+      const it = item(best[0]); x.fillStyle = '#e8edf2'; x.font = `500 36px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, 4).forEach((l, i) => x.fillText(l, 88, y + 130 + i * 48));
+    } else wrap(x, picks.length >= 10 ? 'NO TWO MACHINES AGREED ON WHAT MATTERED MOST TODAY.' : 'NO AGREEMENT YET.', k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
+  });
+}
+async function shareBlob(blob, name, text) {
+  if (!blob) return;
+  const file = new File([blob], name, { type: 'image/png' });
+  if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove();
+}
+const xIntent = text => 'https://x.com/intent/post?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent('https://hdx10.com');
+window.HDX_shareQuote = async i => {
+  const q = DAY.quotes[i]; const prevQ = DAY.quotes.filter(z => z.tk === q.tk && z.status === 'ok' && z.t < q.t).at(-1) || PREV[q.tk];
+  const dh = prevQ ? q.h - prevQ.h : null, dd = prevQ ? q.d - prevQ.d : null;
+  shareBlob(await quoteCard(q, dh, dd), `hdx10-${q.tk}-${tradingDate(q.t)}-${hhmm(q.t).replace(':', '')}.png`, `${MODELS[q.tk][3]} on HDX10: heaven ${f1(q.h)}%, doom ${f1(q.d)}% by 2100. hdx10.com`);
+};
+window.HDX_shareDay = async () => { const l = VIEW.at(-1); shareBlob(await dayCard(), `hdx10-${DAY?.date || 'today'}.png`, l ? `HDX10: heaven ${f2(l[1])}%, doom ${f2(l[2])}% by 2100, according to ten machines. hdx10.com` : 'hdx10.com'); };
+
 function openReport(tk) {
   if (!MODELS[tk]) return;
   const [maker] = MODELS[tk], qs = (DAY?.quotes || []).filter(q => q.tk === tk), l = LAST[tk], p = PREV[tk];
@@ -476,11 +564,11 @@ function openReport(tk) {
   const srcs = [...new Set([it, ...cons].filter(Boolean).map(x => x.source))];
   const ch = l && p ? l.h - p.h : null, cd = l && p ? l.d - p.d : null;
   const ins = DAYS.filter(r => r.picked?.includes(tk)), insN = ins.filter(r => r.insider?.includes(tk)).length;
-  $('rep').innerHTML = `<div class="hd"><div><h3 id="rep-title">${tk} · ${esc(MODELS[tk][3])} — ${DAY ? fmtD(DAY.date).toUpperCase() : ''}</h3><div class="mid">${esc(qs.at(-1)?.model || DAY?.models?.[tk] || '')} · ${maker}</div></div><button class="x" aria-label="Close" id="repx">×</button></div>
+  $('rep').innerHTML = `<div class="hd"><div><h3 id="rep-title">${MODELS[tk][3].toUpperCase() === tk ? tk : tk + ' · ' + esc(MODELS[tk][3])} — ${DAY ? fmtD(DAY.date).toUpperCase() : ''}</h3><div class="mid">${esc(qs.at(-1)?.model || DAY?.models?.[tk] || '')} · ${maker}</div></div><button class="x" aria-label="Close" id="repx">×</button></div>
     <div class="pv"><span>P(HEAVEN)</span><span>${f1(l?.h)}%</span><span class="${cls(ch)}">${ch == null ? '' : arrow(ch) + ' ' + sg(ch, 1)}</span><span>P(DOOM)</span><span>${f1(l?.d)}%</span><span class="${cls(cd)}">${cd == null ? '' : arrow(cd) + ' ' + sg(cd, 1)}</span></div>
     <h4>Most significant event</h4>${it ? `<p style="margin:0">${evLink(it)} <span class="src">· ${esc(it.source)}</span>${isInsider(tk, it) ? ' <span class="badge b-ins">INSIDER</span>' : ''}</p>` : '<p style="margin:0;color:var(--dim)">' + (morning ? 'No event named.' : 'Awaiting the morning quote.') + '</p>'}
     ${cons.length ? `<h4>Other events considered</h4><ol>${cons.map(x => `<li>${evLink(x)} <span class="src">· ${esc(x.source)}</span>${isInsider(tk, x) ? ' <span class="badge b-ins">INSIDER</span>' : ''}</li>`).join('')}</ol>` : ''}
-    <h4>Assessment</h4>${qs.length ? qs.map(q => `<p style="margin:0 0 10px"><span class="src">${hhmm(q.t)} UTC · ${q.auction ? 'Opening auction' : q.session === 1 ? 'Morning' : 'Evening'}${q.status === 'ok' ? ` · H ${f1(q.h)} · D ${f1(q.d)}` : ''}</span><br>${q.status === 'ok' ? esc(clip(q.assessment)) : `<span class="badge b-halt">${NOTE[q.status] || q.status}</span>${q.raw ? `<blockquote style="margin-top:8px">${esc(q.raw)}</blockquote>` : q.reason ? ` <span class="src">${esc(q.reason)}</span>` : ''}`}</p>`).join('') : '<p style="margin:0;color:var(--dim)">No quotes yet on this day.</p>'}
+    <h4>Assessment</h4>${qs.length ? qs.map(q => `<p style="margin:0 0 10px"><span class="src">${hhmm(q.t)} UTC · ${q.auction ? 'Opening auction' : q.session === 1 ? 'Morning' : 'Evening'}${q.status === 'ok' ? ` · H ${f1(q.h)} · D ${f1(q.d)}` : ''}</span><br>${q.status === 'ok' ? esc(clip(q.assessment)) + ` <span class="shr"><button class="sh" onclick="HDX_shareQuote(${DAY.quotes.indexOf(q)})">Share card</button> <a class="sh" target="_blank" rel="noopener" href="${xIntent(MODELS[q.tk][3] + ' on HDX10: heaven ' + f1(q.h) + '%, doom ' + f1(q.d) + '% by 2100.')}">Post on X</a></span>` : `<span class="badge b-halt">${NOTE[q.status] || q.status}</span>${q.raw ? `<blockquote style="margin-top:8px">${esc(q.raw)}</blockquote>` : q.reason ? ` <span class="src">${esc(q.reason)}</span>` : ''}`}</p>`).join('') : '<p style="margin:0;color:var(--dim)">No quotes yet on this day.</p>'}
     ${srcs.length ? `<h4>Sources</h4><p style="margin:0" class="src">${srcs.map(esc).join(' · ')}</p>` : ''}
     ${ins.length ? `<h4>Insider record</h4><p style="margin:0" class="src">Named its own maker's news as the world's most significant event on ${insN} of ${ins.length} trading days.</p>` : ''}`;
   $('repx').onclick = closeReport;

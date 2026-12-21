@@ -377,6 +377,7 @@ function draw(svg, k, color) {
 
 const item = id => DAY?.pool.items.find(x => x.id === id);
 const isInsider = (tk, it) => it && it.lab && it.lab === MODELS[tk][1];
+const clip = t => String(t || '').replace(/\s*\((?:N\d{3}(?:,\s*)?)+\)/g, '').replace(/\bN\d{3}\b/g, '').replace(/\s+([,.;])/g, '$1').trim();
 const evLink = it => it ? `<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title)}</a>` : '—';
 
 function events() {
@@ -430,12 +431,12 @@ function tradingLog() {
     const dh = q.status === 'ok' && pv ? q.h - pv.h : null, dd = q.status === 'ok' && pv ? q.d - pv.d : null;
     if (q.status === 'ok') prevQ[q.tk] = q;
     rows.push(`<tr class="click" data-tk="${q.tk}"><td>${hhmm(q.t)}</td><td class="tk">${q.tk}</td><td>${q.session === 1 ? 'Morning' : 'Evening'}</td>` +
-      (q.status === 'ok' ? `<td>${f1(q.h)} <span class="${cls(dh)}">${dh == null ? '' : sg(dh, 1)}</span></td><td>${f1(q.d)} <span class="${cls(dd)}">${dd == null ? '' : sg(dd, 1)}</span></td><td class="txt">${esc(q.assessment || '')}</td>`
+      (q.status === 'ok' ? `<td>${f1(q.h)} <span class="${cls(dh)}">${dh == null ? '' : sg(dh, 1)}</span></td><td>${f1(q.d)} <span class="${cls(dd)}">${dd == null ? '' : sg(dd, 1)}</span></td><td class="txt">${esc(clip(q.assessment))}</td>`
         : `<td></td><td></td><td class="txt"><span class="badge b-halt">${NOTE[q.status] || q.status}</span></td>`) + `</tr>`);
   });
   (DAY.quotes || []).filter(q => q.auction).forEach(q => {
     rows.unshift(`<tr class="click" data-tk="${q.tk}"><td>${hhmm(q.t)}</td><td class="tk">${q.tk}</td><td>Opening auction</td>` +
-      (q.status === 'ok' ? `<td>${f1(q.h)}</td><td>${f1(q.d)}</td><td class="txt">${esc(q.assessment || '')}</td>` : `<td></td><td></td><td class="txt"><span class="badge b-halt">${NOTE[q.status] || q.status}</span></td>`) + `</tr>`);
+      (q.status === 'ok' ? `<td>${f1(q.h)}</td><td>${f1(q.d)}</td><td class="txt">${esc(clip(q.assessment))}</td>` : `<td></td><td></td><td class="txt"><span class="badge b-halt">${NOTE[q.status] || q.status}</span></td>`) + `</tr>`);
   });
   $('log').innerHTML = rows.reverse().join('');
 }
@@ -466,7 +467,7 @@ function openReport(tk) {
     <div class="pv"><span>P(HEAVEN)</span><span>${f1(l?.h)}%</span><span class="${cls(ch)}">${ch == null ? '' : arrow(ch) + ' ' + sg(ch, 1)}</span><span>P(DOOM)</span><span>${f1(l?.d)}%</span><span class="${cls(cd)}">${cd == null ? '' : arrow(cd) + ' ' + sg(cd, 1)}</span></div>
     <h4>Most significant event</h4>${it ? `<p style="margin:0">${evLink(it)} <span class="src">· ${esc(it.source)}</span>${isInsider(tk, it) ? ' <span class="badge b-ins">INSIDER</span>' : ''}</p>` : '<p style="margin:0;color:var(--dim)">' + (morning ? 'No event named.' : 'Awaiting the morning quote.') + '</p>'}
     ${cons.length ? `<h4>Other events considered</h4><ol>${cons.map(x => `<li>${evLink(x)} <span class="src">· ${esc(x.source)}</span>${isInsider(tk, x) ? ' <span class="badge b-ins">INSIDER</span>' : ''}</li>`).join('')}</ol>` : ''}
-    <h4>Assessment</h4>${qs.length ? qs.map(q => `<p style="margin:0 0 10px"><span class="src">${hhmm(q.t)} UTC · ${q.auction ? 'Opening auction' : q.session === 1 ? 'Morning' : 'Evening'}${q.status === 'ok' ? ` · H ${f1(q.h)} · D ${f1(q.d)}` : ''}</span><br>${q.status === 'ok' ? esc(q.assessment || '') : `<span class="badge b-halt">${NOTE[q.status] || q.status}</span>${q.raw ? `<blockquote style="margin-top:8px">${esc(q.raw)}</blockquote>` : q.reason ? ` <span class="src">${esc(q.reason)}</span>` : ''}`}</p>`).join('') : '<p style="margin:0;color:var(--dim)">No quotes yet on this day.</p>'}
+    <h4>Assessment</h4>${qs.length ? qs.map(q => `<p style="margin:0 0 10px"><span class="src">${hhmm(q.t)} UTC · ${q.auction ? 'Opening auction' : q.session === 1 ? 'Morning' : 'Evening'}${q.status === 'ok' ? ` · H ${f1(q.h)} · D ${f1(q.d)}` : ''}</span><br>${q.status === 'ok' ? esc(clip(q.assessment)) : `<span class="badge b-halt">${NOTE[q.status] || q.status}</span>${q.raw ? `<blockquote style="margin-top:8px">${esc(q.raw)}</blockquote>` : q.reason ? ` <span class="src">${esc(q.reason)}</span>` : ''}`}</p>`).join('') : '<p style="margin:0;color:var(--dim)">No quotes yet on this day.</p>'}
     ${srcs.length ? `<h4>Sources</h4><p style="margin:0" class="src">${srcs.map(esc).join(' · ')}</p>` : ''}
     ${ins.length ? `<h4>Insider record</h4><p style="margin:0" class="src">Named its own maker's news as the world's most significant event on ${insN} of ${ins.length} trading days.</p>` : ''}`;
   $('repx').onclick = closeReport;

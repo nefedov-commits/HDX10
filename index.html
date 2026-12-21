@@ -50,7 +50,9 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding
 .dot.open{background:var(--up);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
 .archive-bar{background:#1d1708;border-bottom:1px solid #4a3a12;color:var(--warn);font:500 14px var(--mono)}
-.archive-bar .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;padding-block:10px;justify-content:space-between}
+.archive-bar{position:sticky;top:0;z-index:5}
+.backlive{font:600 14px var(--mono);color:var(--bg);background:var(--warn);text-decoration:none;border-radius:4px;padding:10px 14px}
+.archive-bar .wrap{align-items:center;display:flex;flex-wrap:wrap;gap:8px 20px;padding-block:10px;justify-content:space-between}
 .tape{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;background:#0d1014}
 .tape div{display:inline-block;padding:10px 0;animation:roll 70s linear infinite}
 .tape span{margin-right:40px;font-size:14px}
@@ -73,7 +75,7 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .board .name b{color:var(--ink);font-size:18px;margin-right:8px}
 .board .val{font:500 clamp(40px,6vw,60px)/1.05 var(--mono);margin:6px 0 2px}
 .board .chg{font:500 17px var(--mono)}
-.board svg{display:block;width:100%;height:240px;margin-top:10px;cursor:crosshair}
+.board svg{display:block;width:100%;height:240px;margin-top:10px;}
 .board dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;margin:8px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
 .board dt{color:var(--dim)}.board dd{margin:0;font-family:var(--mono)}
 .empty{display:grid;place-items:center;height:240px;color:var(--dim);font:14px var(--mono);text-align:center;padding:0 20px}
@@ -152,7 +154,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking</a>
   </div>
 </header>
-<div class="archive-bar band" id="archbar" hidden><div class="wrap"><span id="archtxt"></span><a href="#">Back to live market</a></div></div>
+<div class="archive-bar band" id="archbar" hidden><div class="wrap"><span id="archtxt"></span><a href="#" class="backlive">← Back to live market</a></div></div>
 <div class="tape" aria-label="Constituent quotes"><div id="tape"></div></div>
 
 <main>
@@ -178,7 +180,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       </article>
     </div>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
-    <p class="hint">Percentages up to the year 2100. Click any point of a chart to open that trading day.</p>
+    <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
   </div>
 </section>
 
@@ -402,7 +404,6 @@ function draw(svg, k, color) {
     [ln, c, tx].forEach(el => el.setAttribute('visibility', 'visible'));
   };
   svg.onpointerleave = () => svg.querySelectorAll('.hv').forEach(el => el.setAttribute('visibility', 'hidden'));
-  svg.onclick = e => { location.hash = '#/day/' + tradingDate(near(e)[0]); };
 }
 
 const item = id => DAY?.pool.items.find(x => x.id === id);

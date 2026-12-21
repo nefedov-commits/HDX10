@@ -36,7 +36,11 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding
 .status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim)}
 .support{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:10px 14px;white-space:nowrap}
 .support:hover{border-color:var(--up);color:var(--up)}
-.foot-cta{margin-top:10px}
+.pray{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,44px);background:var(--panel)}
+.pray .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px}
+.pray p{margin:0;font:600 clamp(22px,3vw,32px)/1.15 var(--cond)}
+.pray a{font:600 16px var(--mono);color:var(--bg);background:var(--ink);text-decoration:none;border-radius:4px;padding:14px 20px;white-space:nowrap}
+.pray a:hover{background:var(--up)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--down);flex:none}
 .dot.open{background:var(--up);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
@@ -228,10 +232,11 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 </section>
 </main>
 
+<aside class="band pray"><div class="wrap"><p>The machines have answered. Now you can ask them.</p><a href="https://praytoasi.com" target="_blank" rel="noopener">Pray to ASI →</a></div></aside>
+
 <footer class="band">
   <div class="wrap">
-    <div><p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p>
-    <p class="foot-cta">The machines have answered. Now you can ask them: <a href="https://praytoasi.com" target="_blank" rel="noopener">Pray to ASI</a></p></div>
+    <p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p></div>
     <p>hdx10.com · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data" target="_blank" rel="noopener">Raw data</a></p>
   </div>
 </footer>

@@ -279,7 +279,7 @@ async function main() {
     const listings = [];
     for (const tk of TKS) if (state.models && state.models[tk] !== models[tk]) listings.push({ t: NOW.toISOString(), tk, from: state.models[tk], to: models[tk] });
     state.models = models; state.listings = [...(state.listings || []), ...listings];
-    day = { date: td.date, opened_at: NOW.toISOString(), first_slot: td.slot, schedule: schedule(td.date), models, listings,
+    day = { date: td.date, opened_at: NOW.toISOString(), first_slot: state.launched ? 0 : td.slot, schedule: schedule(td.date), models, listings,
       prompts: { system: SYSTEM, question: QUESTION, session1: TASK1, session2: TASK2 },
       pool: await buildPool(td.date), quotes: [] };
     log('opened', td.date, 'pool', day.pool.items.length, 'items');

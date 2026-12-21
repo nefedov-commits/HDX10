@@ -30,7 +30,7 @@ a:hover{text-decoration-color:var(--ink)}
 .b-ins{color:var(--warn)}.b-halt{color:var(--down)}.b-dim{color:var(--dim)}
 button{font:inherit}
 :focus-visible{outline:2px solid var(--up);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*:not(#tape),*::before,*::after{animation:none!important;transition:none!important}}
 
 header{border-bottom:1px solid var(--line)}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:14px}
@@ -54,7 +54,8 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding
 .backlive{font:600 14px var(--mono);color:var(--bg);background:var(--warn);text-decoration:none;border-radius:4px;padding:10px 14px}
 .archive-bar .wrap{align-items:center;display:flex;flex-wrap:wrap;gap:8px 20px;padding-block:10px;justify-content:space-between}
 .tape{border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;background:#0d1014}
-.tape div{display:inline-block;padding:10px 0;animation:roll 70s linear infinite}
+.tape div{display:inline-block;padding:10px 0;animation:roll 45s linear infinite;will-change:transform}
+.tape:hover div{animation-play-state:paused}
 .tape span{margin-right:40px;font-size:14px}
 .tape i{font-style:normal;color:var(--dim);margin-right:6px}
 .tape s{text-decoration:none;color:var(--dim);margin:0 4px 0 10px}

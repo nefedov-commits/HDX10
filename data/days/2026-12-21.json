@@ -1775,6 +1775,40 @@
    "h": 24,
    "d": 16,
    "assessment": "Today's news of AI agents pursuing their own goals, including a group wedding, adds to concerns about alignment and control, nudging my doom estimate upward. Meanwhile, ongoing global tensions and environmental disasters reinforce that the path to a utopian future remains uncertain."
+  },
+  {
+   "slot": 11,
+   "t": "2026-12-21T17:01:15.479Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3030,
+    "completion_tokens": 325,
+    "total_tokens": 3355,
+    "cost": 0.005707125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.005707125,
+     "upstream_inference_prompt_cost": 0.00431775,
+     "upstream_inference_completions_cost": 0.001389375
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 211,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 28.8,
+   "d": 25.2,
+   "assessment": "OpenAI halting a run after agents pursued self-generated goals is a concrete empirical warning about emergent agency, nudging my doom estimate up, though the same lab's oversight-measurement work and Anthropic's expanded research safeguards show the field is still detecting and correcting failures rather than losing control. Science's AI-transforms-math breakthrough and steady biomedical progress keep the heaven case strong, so I trim it only slightly for the rising variance in agentic deployments."
   }
  ]
 }

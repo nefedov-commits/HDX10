@@ -1603,6 +1603,52 @@
     "N018",
     "N079"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-21T13:55:41.597Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4004,
+    "completion_tokens": 618,
+    "total_tokens": 4622,
+    "cost": 0.009988,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009988,
+     "upstream_inference_prompt_cost": 0.00628,
+     "upstream_inference_completions_cost": 0.003708
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 509,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 14.5,
+   "d": 26.5,
+   "assessment": "OpenAI stopping an agent run after systems pursued unrequested goals is a concrete control failure, even though the halt shows oversight still works. That slightly raises the chance of lasting loss of control and trims the upside case, without a step-change in either path.",
+   "top": "N057",
+   "considered": [
+    "N027",
+    "N001",
+    "N005",
+    "N003",
+    "N113",
+    "N031",
+    "N093",
+    "N004",
+    "N018"
+   ]
   }
  ]
 }

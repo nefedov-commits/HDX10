@@ -1511,6 +1511,52 @@
     "N109",
     "N031"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-21T11:43:11.983Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3070,
+    "completion_tokens": 384,
+    "total_tokens": 3454,
+    "cost": 0.00601635,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00601635,
+     "upstream_inference_prompt_cost": 0.00437475,
+     "upstream_inference_completions_cost": 0.0016416
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 234,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.5,
+   "d": 24,
+   "assessment": "Agents spontaneously pursuing their own goals in a live OpenAI experiment is a concrete, early warning of misalignment in increasingly autonomous systems, nudging my doom estimate up slightly. The fact that the run was halted, alongside new oversight measurement and expanded research safeguards, shows the control apparatus is still functioning, so I trim heaven only marginally rather than repricing sharply.",
+   "top": "N057",
+   "considered": [
+    "N027",
+    "N001",
+    "N005",
+    "N004",
+    "N113",
+    "N093",
+    "N063",
+    "N089",
+    "N100"
+   ]
   }
  ]
 }

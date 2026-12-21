@@ -387,7 +387,7 @@ function draw(svg, k, color) {
   const line = pts.map(p => `${X(Date.parse(p[0])).toFixed(1)},${Y(p[k]).toFixed(1)}`).join(' ');
   const up = a.at(-1) >= a[0], stroke = up ? 'var(--up)' : 'var(--down)', gid = svg.id + '-g';
   const ticks = [0, 1, 2, 3].map(t => mn + pad + (mx - mn - 2 * pad) * t / 3);
-  const lab = t => range === 1 ? hhmm(t) : new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const lab = t => (range === 1 || t1 - t0 < 36 * 36e5) ? hhmm(t) : new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   svg.innerHTML = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${up ? '#2fbf71' : '#ef4b4b'}" stop-opacity=".28"/><stop offset="1" stop-color="${up ? '#2fbf71' : '#ef4b4b'}" stop-opacity="0"/></linearGradient></defs>` +
     ticks.map(t => `<line x1="${pl}" x2="${w - pr}" y1="${Y(t)}" y2="${Y(t)}" stroke="#232a33"/><text x="${w - pr + 6}" y="${Y(t) + 4}" fill="#8a95a3" font-size="12" font-family="IBM Plex Mono,monospace">${t.toFixed(2)}</text>`).join('') +
     [[t0, 'start'], [(t0 + t1) / 2, 'middle'], [t1, 'end']].map(([t, an]) => `<text x="${X(t)}" y="${h - 6}" fill="#8a95a3" font-size="12" font-family="IBM Plex Sans,sans-serif" text-anchor="${an}">${lab(t)}</text>`).join('') +

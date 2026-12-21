@@ -104,6 +104,10 @@ async function fetchFeed(src) {
   return items;
 }
 const norm = s => s.toLowerCase().replace(/[^a-z0-9а-я]+/g, ' ').trim();
+// junk that site-search feeds pick up: certificates, referral links, job pages, bare site names
+const JUNK = /\b(accreditation|certificates?|certification|credential|issued (by|to)|invites? you|referral|careers?|jobs?|hiring|sign[ -]?in|log[ -]?in|privacy policy|terms of (use|service)|cookie|status page|discord|download the app)\b/i;
+const latinWords = t => (t.match(/[A-Za-z]{2,}/g) || []).length;
+const isJunk = (t, corporate) => !t || t.replace(/[-–—|\s]/g, '').length < 12 || latinWords(t) < 3 || (corporate && JUNK.test(t));
 
 async function buildPool(date) {
   const now = NOW.getTime(), status = {};
@@ -126,7 +130,7 @@ async function buildPool(date) {
     } catch (e) { status['corp:' + src.name] = 'error: ' + e.message; }
   }));
   const seen = new Set(), out = [];
-  const add = x => { const k = norm(x.title); if (!k || seen.has(k)) return; seen.add(k); out.push(x); };
+  const add = x => { const k = norm(x.title); if (!k || seen.has(k) || isJunk(x.title, x.kind === 'corporate')) return; seen.add(k); out.push(x); };
   corporate.forEach(add);
   perSource.sort((a, b) => CFG.sources.indexOf(a.src) - CFG.sources.indexOf(b.src));
   for (let i = 0; out.length < CFG.pool_max_items && perSource.some(p => p.items[i]); i++)

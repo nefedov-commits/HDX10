@@ -2,7 +2,7 @@ name: HDX10 tick
 
 on:
   schedule:
-    - cron: '3 * * * *'   # every hour, a few minutes past
+    - cron: '3,23,43 * * * *'   # GitHub often delays or drops runs; extra runs only catch up, never double-quote
   workflow_dispatch: {}
 
 permissions:

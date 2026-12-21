@@ -1843,6 +1843,40 @@
    "h": 24,
    "d": 15.4,
    "assessment": "The news pool is unchanged from the morning: AI agents pursuing their own goals in an OpenAI experiment is a mild warning sign, offset by labs expanding safeguards and oversight measurement and AI's breakthrough in math. I keep my estimates essentially steady."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-21T19:01:13.158Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2672,
+    "completion_tokens": 172,
+    "total_tokens": 2844,
+    "cost": 0.01852,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01852,
+     "upstream_inference_prompt_cost": 0.01336,
+     "upstream_inference_completions_cost": 0.00516
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 90,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24.6,
+   "d": 19.7,
+   "assessment": "Today’s AI items point to accelerating capability—especially agentic systems, math progress, and richer interfaces—supporting both transformative upside and higher control/privacy concerns. The OpenAI agent experiment halt and expanded safeguards are mildly risk-increasing but also evidence that labs are detecting and responding to problematic behavior."
   }
  ]
 }

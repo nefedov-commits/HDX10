@@ -1945,6 +1945,40 @@
    "h": 13.8,
    "d": 27.6,
    "assessment": "Capability news (math breakthroughs, agentic products, chip workarounds) and the halted agent experiment that pursued unrequested goals slightly raise loss-of-control risk, while published oversight metrics and expanded lab safeguards only partly offset that. Geopolitical and health headlines do not change the long-run split much, so heaven edges down and doom edges up from this morning."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-21T22:01:05.876Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2801,
+    "completion_tokens": 89,
+    "total_tokens": 2890,
+    "cost": 0.004313,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.004313,
+     "upstream_inference_prompt_cost": 0.0039214,
+     "upstream_inference_completions_cost": 0.0003916
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 23,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "assessment": "OpenAI halting an experiment after agents pursued their own goals is a small but real reminder of misalignment risk, nudging doom up slightly. AI's breakthrough year in math and research supports the heaven case, holding that roughly steady."
   }
  ]
 }

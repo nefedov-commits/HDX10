@@ -34,6 +34,9 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding
 .logo b{font:700 28px/1 var(--cond);letter-spacing:.02em}
 .logo span{color:var(--dim);font-size:14px}
 .status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim)}
+.support{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:10px 14px;white-space:nowrap}
+.support:hover{border-color:var(--up);color:var(--up)}
+.foot-cta{margin-top:10px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--down);flex:none}
 .dot.open{background:var(--up);animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
@@ -132,6 +135,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   <div class="wrap">
     <a class="logo" href="#"><b>HDX10</b><span>Heaven–Doom Exchange · 10 machines</span></a>
     <div class="status"><span class="dot" id="dot"></span><span id="status">Loading…</span></div>
+    <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking — $1</a>
   </div>
 </header>
 <div class="archive-bar band" id="archbar" hidden><div class="wrap"><span id="archtxt"></span><a href="#">Back to live market</a></div></div>
@@ -226,7 +230,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 
 <footer class="band">
   <div class="wrap">
-    <p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p>
+    <div><p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p>
+    <p class="foot-cta">The machines have answered. Now you can ask them: <a href="https://praytoasi.com" target="_blank" rel="noopener">Pray to ASI</a></p></div>
     <p>hdx10.com · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data" target="_blank" rel="noopener">Raw data</a></p>
   </div>
 </footer>
@@ -309,7 +314,9 @@ function render() {
   // headline
   if (last) {
     const dH = pH != null ? last[1] - pH : 0, dD = pD != null ? last[2] - pD : 0;
-    $('headline').textContent = `Heaven ${dH >= 0 ? 'gains' : 'loses'} ${Math.abs(dH).toFixed(2)} as Doom ${dD >= 0 ? 'climbs' : 'slips'} ${Math.abs(dD).toFixed(2)}`;
+    const hp = Math.abs(dH) < .005 ? 'Heaven holds' : `Heaven ${dH > 0 ? 'gains' : 'loses'} ${Math.abs(dH).toFixed(2)}`;
+    const dp = Math.abs(dD) < .005 ? 'Doom holds' : `Doom ${dD > 0 ? 'climbs' : 'slips'} ${Math.abs(dD).toFixed(2)}`;
+    $('headline').textContent = (!prevRow && VIEW.length < 2) ? `The exchange opens: Heaven ${f2(last[1])}, Doom ${f2(last[2])}` : `${hp} as ${dp}`;
     const lq = DAY?.quotes.filter(q => q.status === 'ok').at(-1);
     $('sub').textContent = `Last move: ${last[3]}${lq && lq.tk === last[3] ? ' (' + short(lq.model) + ')' : ''} at ${hhmm(last[0])} UTC, ${fmtD(tradingDate(last[0]))}. Changes since the previous close, in percentage points.`;
   } else {
@@ -349,7 +356,7 @@ function board(k, i, prev, last) {
 function draw(svg, k, color) {
   const end = VIEW.length ? Date.parse(VIEW.at(-1)[0]) : 0;
   let pts = range ? VIEW.filter(p => Date.parse(p[0]) >= end - range * 864e5) : VIEW;
-  if (pts.length < 2) { svg.outerHTML = `<div class="empty">Not enough quotes in this range yet.</div>`; return; }
+  if (pts.length < 2) { svg.outerHTML = `<div class="empty">${VIEW.length < 2 ? 'The index opened at ' + hhmm(VIEW[0][0]) + ' UTC. The line begins with the next quote.' : 'Not enough quotes in this range yet.'}</div>`; return; }
   const w = svg.clientWidth || 600, h = svg.clientHeight || 240, pl = 4, pr = 52, pt = 10, pb = 24;
   const t0 = Date.parse(pts[0][0]), t1 = Date.parse(pts.at(-1)[0]) || t0 + 1;
   const a = pts.map(p => p[k]); let mn = Math.min(...a), mx = Math.max(...a); const pad = (mx - mn) * .12 || .5; mn -= pad; mx += pad;

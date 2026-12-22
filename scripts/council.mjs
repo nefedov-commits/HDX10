@@ -77,15 +77,15 @@ const resolutionText = r => [
   ...r.operative.map((c, i) => `O${i + 1}. ${c}`)
 ].join('\n');
 
-async function main() {
+async function holdSession() {
   const state = await readJSON('state.json', {});
   const date = state.day || NOW.toISOString().slice(0, 10);
   const day = await readJSON(`days/${date}.json`, null);
   if (!day?.pool?.items?.length) { log('no news pool for', date); return; }
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const index = await readJSON('council/index.json', { sessions: [] });
-  if (!FORCE && index.sessions.some(s => s.date === date)) { log('session for', date, 'already held'); return; }
-  const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.length + 1;
+  if (!FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
+  const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
   const chair = ROTATION[(no - 1) % ROTATION.length];
   const news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
   log('session', no, date, 'chair', chair);
@@ -183,18 +183,99 @@ async function main() {
     draft, amendments, chair_note: chairNote, final, votes, tally, vetoes, adopted,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
-  await writeJSON(`council/${date}.json`, session);
-  index.sessions = index.sessions.filter(s => s.date !== date);
-  index.sessions.push({ no, date, chair, topic: session.agenda.topic, adopted, tally, vetoes });
-  index.sessions.sort((a, b) => a.no - b.no);
-  await writeJSON('council/index.json', index);
+  const old = await readJSON(`council/${date}.json`, {});
+  await writeJSON(`council/${date}.json`, { ...session, debrief: old.debrief });
+  await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
   log('done:', adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(tally), 'vetoes', vetoes.join(',') || '-', 'cost $' + session.cost_usd);
+}
+
+async function saveIndex(date, fields) {
+  const index = await readJSON('council/index.json', { sessions: [] });
+  const cur = index.sessions.find(s => s.date === date) || { date };
+  Object.assign(cur, fields);
+  index.sessions = index.sessions.filter(s => s.date !== date).concat(cur).sort((a, b) => a.date.localeCompare(b.date));
+  await writeJSON('council/index.json', index);
+}
+
+// ---------- evening debrief: the ten see the whole board of a closed trading day ----------
+const f1 = v => v == null ? '—' : (Math.round(v * 10) / 10).toString();
+async function holdDebrief() {
+  const days = await readJSON('days.json', []);
+  const want = process.env.UB_DATE;
+  const close = want ? days.find(d => d.date === want) : days[days.length - 1];
+  if (!close) { log('no closed day', want || ''); return; }
+  const date = close.date;
+  const prev = days[days.indexOf(close) - 1];
+  const day = await readJSON(`days/${date}.json`, null);
+  if (!day?.quotes?.length) { log('no quotes for', date); return; }
+  const old = await readJSON(`council/${date}.json`, null);
+  if (!FORCE && old?.debrief) { log('debrief for', date, 'already held'); return; }
+  const state = await readJSON('state.json', {});
+  const models = { ...(state.models || {}), ...(day.models || {}) };
+  const titles = Object.fromEntries((day.pool?.items || []).map(x => [x.id, x.title]));
+  const last = {};
+  for (const q of day.quotes) if (q.status === 'ok' && q.h != null) last[q.tk] = q;
+  const tks = MEMBERS.map(m => m.tk).filter(tk => last[tk]);
+  const board = tks.map(tk => {
+    const q = last[tk], p = prev?.per?.[tk];
+    return { tk, maker: MEMBERS.find(m => m.tk === tk).maker, h: q.h, d: q.d, dh: p ? Math.round((q.h - p[0]) * 10) / 10 : null, dd: p ? Math.round((q.d - p[1]) * 10) / 10 : null,
+      asi: q.asi ?? null, pasi: q.pasi ?? null, agi: q.agi ?? null, pagi: q.pagi ?? null, trust: q.trust ?? null, top: titles[q.top] || null, assessment: words(q.assessment, 70) };
+  });
+  const cons = close.consensus ? `${close.consensus.count} of 10 picked: ${titles[close.consensus.id] || close.consensus.title || close.consensus.id}` : 'none';
+  const boardText = [
+    `HDX10 close of ${date}: HEAVEN ${f1(close.h)}%, DOOM ${f1(close.d)}%${prev ? ` (previous close ${f1(prev.h)}% / ${f1(prev.d)}%)` : ''}. Most-picked story: ${cons}.`, '',
+    'MEMBER | HEAVEN | DOOM | change vs previous close | ASI year | P(ASI 2027) | AGI year | TRUST | story it picked as most important',
+    ...board.map(b => `${b.tk} (${b.maker}) | ${f1(b.h)} | ${f1(b.d)} | ${b.dh == null ? '—' : `${b.dh >= 0 ? '+' : ''}${b.dh} / ${b.dd >= 0 ? '+' : ''}${b.dd}`} | ${b.asi ?? '—'} | ${f1(b.pasi)} | ${b.agi ?? '—'} | ${f1(b.trust)} | ${b.top || '—'}`), '',
+    'WHAT EACH MEMBER SAID WHEN IT QUOTED',
+    ...board.map(b => `${b.tk}: ${b.assessment || '—'}`)
+  ].join('\n');
+
+  const PA = tk => [
+    `United Bots, evening debrief on the HDX10 trading day of ${date}. On HDX10 each member quotes blind: none of you sees the others' numbers. Tonight you see the whole board for the first time.`, '',
+    boardText, '',
+    `Make a short statement to the council: defend or revise your own numbers in the light of the others. Then name the ONE other member whose numbers or reasoning you most disagree with, and put one question to it. You cannot question yourself (${tk}).`,
+    'Answer as JSON: {"statement":"at most 50 words","challenge":{"to":"TK","question":"at most 30 words"}}'
+  ].join('\n');
+  const statements = {};
+  await Promise.all(tks.map(async tk => {
+    const r = await ask(models, tk, PA(tk));
+    if (!r.a) { statements[tk] = { status: 'absent', error: r.error }; return; }
+    let to = String(r.a.challenge?.to || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 3);
+    if (!tks.includes(to) || to === tk) to = null;
+    statements[tk] = { status: 'ok', statement: words(r.a.statement, 60), to, question: to ? words(r.a.challenge?.question, 40) : '' };
+  }));
+
+  const answers = {};
+  await Promise.all(tks.map(async tk => {
+    const asked = Object.entries(statements).filter(([, s]) => s.to === tk);
+    if (!asked.length) return;
+    const PB = [
+      `United Bots, evening debrief on the HDX10 trading day of ${date}.`, '', boardText, '',
+      'Members have put these questions to you:',
+      ...asked.map(([from, s]) => `${from}: ${s.question}`), '',
+      'Answer each one briefly, in your own voice.',
+      `Answer as JSON: {"answers":{${asked.map(([from]) => `"${from}":"at most 40 words"`).join(',')}}}`
+    ].join('\n');
+    const r = await ask(models, tk, PB);
+    answers[tk] = {};
+    for (const [from] of asked) answers[tk][from] = r.a ? words(r.a.answers?.[from], 50) || '—' : null;
+  }));
+
+  const questioned = {};
+  Object.values(statements).forEach(s => { if (s.to) questioned[s.to] = (questioned[s.to] || 0) + 1; });
+  const debrief = { date, held_at: NOW.toISOString(), close: { h: close.h, d: close.d, prev: prev ? { h: prev.h, d: prev.d } : null, consensus: cons }, board, statements, answers, questioned, cost_usd: Math.round(COST * 10000) / 10000 };
+  await writeJSON(`council/${date}.json`, { ...(old || { date, members: MEMBERS, hq: HQ, permanent: PERMANENT }), debrief });
+  const top = Object.entries(questioned).sort((a, b) => b[1] - a[1])[0];
+  await saveIndex(date, { debrief: true, most_questioned: top ? top[0] : null });
+  log('debrief done for', date, 'most questioned', top ? top.join(':') : '-', 'cost $' + debrief.cost_usd);
 }
 
 // ---------- mock answers for offline tests ----------
 let mockN = 0;
 function mockAnswer(user) {
   mockN++;
+  if (user.includes('Members have put these questions to you')) { const ids = [...user.matchAll(/^([A-Z]{3}): /gm)].map(m => m[1]).filter(x => !user.includes(x + ' (')); return JSON.stringify({ answers: Object.fromEntries([...user.matchAll(/\n([A-Z]{3}): .*\?/g)].map(m => [m[1], 'Mock answer to a mock question.'])) }); }
+  if (user.includes('evening debrief')) return JSON.stringify({ statement: 'Mock statement defending my numbers.', challenge: { to: ['GRK', 'MIS', 'MMX'][mockN % 3], question: 'Why is your number so far from the rest?' } });
   if (user.includes('NEWS POOL')) return JSON.stringify({ agenda_id: 'N025', topic: 'Should AI chips be a tool of national power?', why: 'Splits the members along the lines of their makers.', draft: { title: 'On computing power and international peace', preamble: ['Recognising that advanced chips now shape the balance of power between states,', 'Concerned by theft and smuggling of AI accelerators,'], operative: ['Calls on all states to refrain from using exports of chips as an instrument of coercion;', 'Encourages a voluntary public register of large training clusters;', 'Decides to remain seized of the matter.'] } });
   if (user.includes('AMENDMENTS PROPOSED')) return JSON.stringify({ decisions: { GPT: 'accepted', CLD: 'accepted', DSK: 'rejected' }, final: { title: 'On computing power and international peace', preamble: ['Recognising that advanced chips now shape the balance of power between states,', 'Concerned by theft and smuggling of AI accelerators,'], operative: ['Calls on all states to refrain from using exports of chips as an instrument of coercion, except against theft and smuggling;', 'Establishes a mandatory public register of large training clusters;', 'Decides to remain seized of the matter.'] }, note: 'Accepted two amendments that keep the text balanced.' });
   if (user.includes('DRAFT RESOLUTION')) return mockN % 3 ? JSON.stringify({ amendment: { clause: 'O2', action: 'replace', text: 'Establishes a mandatory public register of large training clusters;', reason: 'Voluntary registers are ignored.' } }) : JSON.stringify({ amendment: null, reason: 'The draft is acceptable.' });
@@ -202,4 +283,4 @@ function mockAnswer(user) {
   return JSON.stringify({ vote: opts[mockN % 4], veto: mockN % 7 === 0, explanation: 'Mock statement for testing the page layout.' });
 }
 
-await main();
+if ((process.env.UB_TASK || 'session') === 'debrief') await holdDebrief(); else await holdSession();

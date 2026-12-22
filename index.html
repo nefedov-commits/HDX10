@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HDX10 — Heaven–Doom Exchange</title>
-<meta name="description" content="Now: HEAVEN 23.55% · DOOM 19.46% · ASI ETA 2037 · P(ASI in 2027) 3.17% · AGI ETA 2033 · P(AGI in 2027) 10.45% · RACE USA 61.0% / China 27.5% · PAUSE 7.00% · LABOR 2045 (2026-12-22 17:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
+<meta name="description" content="Now: HEAVEN 23.61% · DOOM 19.29% · ASI ETA 2037 · P(ASI in 2027) 3.13% · AGI ETA 2033 · P(AGI in 2027) 10.35% · RACE USA 61.1% / China 27.4% · PAUSE 6.90% · LABOR 2045 · TRUST 34.70% (2026-12-22 18:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
 <meta property="og:title" content="HDX10 — Heaven–Doom Exchange">
 <meta property="og:image" content="https://hdx10.com/og.png">
 <meta property="og:url" content="https://hdx10.com">
@@ -177,7 +177,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <header class="band">
   <div class="wrap">
     <a class="logo" href="#"><img src="logo-96.png" alt="HDX10" width="123" height="32"><span>Heaven–Doom Exchange · 10 machines</span></a>
-    <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-22 17:01 UTC</span></div>
+    <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-22 18:01 UTC</span></div>
     <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking</a>
   </div>
 </header>
@@ -187,7 +187,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <main>
 <section class="band">
   <div class="wrap">
-    <h1 id="headline">Heaven 23.55%, Doom 19.46%</h1>
+    <h1 id="headline">Heaven 23.61%, Doom 19.29%</h1>
     <p class="lead" id="sub"></p>
     <div class="ranges" role="group" aria-label="Chart range">
       <button data-r="1">1D</button><button data-r="7">1W</button><button data-r="30" aria-pressed="true">1M</button><button data-r="365">1Y</button><button data-r="0">All</button>
@@ -195,33 +195,33 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards">
       <article class="board">
         <div class="top"><div class="name"><b>HVN</b>P(heaven) composite</div><div class="chg" id="hvn-chg"></div></div>
-        <div class="val" id="hvn-val">23.55%</div>
+        <div class="val" id="hvn-val">23.61%</div>
         <div id="hvn-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="hvn-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="hvn-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="hvn-lo">—</dd></div></dl>
       </article>
       <article class="board">
         <div class="top"><div class="name"><b>DOOM</b>P(doom) composite</div><div class="chg" id="doom-chg"></div></div>
-        <div class="val" id="doom-val">19.46%</div>
+        <div class="val" id="doom-val">19.29%</div>
         <div id="doom-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="doom-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
     <article class="board pboard" id="trustb">
       <div class="top"><div class="name"><b>TRUST</b>How much the machines say you should rely on their numbers, average of ten</div><div class="chg" id="trust-chg"></div></div>
-      <div class="val" id="trust-val">—</div>
+      <div class="val" id="trust-val">34.70%</div>
       <div id="trust-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="trust-prev">—</dd></div><div><dt>Most confident</dt><dd id="trust-hi">—</dd></div><div><dt>Least confident</dt><dd id="trust-lo">—</dd></div></dl>
     </article>
     <div class="boards pboard">
     <article class="board" id="pasi">
       <div class="top"><div class="name"><b>P(ASI)</b>Superintelligence by the end of <span id="pasi-y">2027</span>, average of ten</div><div class="chg" id="pasi-chg"></div></div>
-      <div class="val" id="pasi-val">3.17%</div>
+      <div class="val" id="pasi-val">3.13%</div>
       <div id="pasi-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pasi-prev">—</dd></div><div><dt>High</dt><dd id="pasi-hi">—</dd></div><div><dt>Low</dt><dd id="pasi-lo">—</dd></div></dl>
     </article>
     <article class="board" id="pagib">
       <div class="top"><div class="name"><b>P(AGI)</b>Human-level AI by the end of <span id="pagi-y">2027</span>, average of ten</div><div class="chg" id="pagi-chg"></div></div>
-      <div class="val" id="pagi-val">10.45%</div>
+      <div class="val" id="pagi-val">10.35%</div>
       <div id="pagi-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pagi-prev">—</dd></div><div><dt>High</dt><dd id="pagi-hi">—</dd></div><div><dt>Low</dt><dd id="pagi-lo">—</dd></div></dl>
     </article>
@@ -246,9 +246,9 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="top"><div class="name"><b>RACE</b>Where the first superintelligence is built, average of ten models</div></div>
       <div class="bar3" id="race-bar" role="img" aria-label="RACE split"></div>
       <dl class="r3">
-        <div><dt><i class="sw" style="background:var(--hvn)"></i>USA</dt><dd id="race-us">61.0%</dd><div class="chg" id="race-us-chg"></div></div>
-        <div><dt><i class="sw" style="background:var(--warn)"></i>CHINA</dt><dd id="race-cn">27.5%</dd><div class="chg" id="race-cn-chg"></div></div>
-        <div><dt><i class="sw" style="background:#4a5563"></i>ELSEWHERE</dt><dd id="race-ot">11.5%</dd><div class="chg" id="race-ot-chg"></div></div>
+        <div><dt><i class="sw" style="background:var(--hvn)"></i>USA</dt><dd id="race-us">61.1%</dd><div class="chg" id="race-us-chg"></div></div>
+        <div><dt><i class="sw" style="background:var(--warn)"></i>CHINA</dt><dd id="race-cn">27.4%</dd><div class="chg" id="race-cn-chg"></div></div>
+        <div><dt><i class="sw" style="background:#4a5563"></i>ELSEWHERE</dt><dd id="race-ot">11.4%</dd><div class="chg" id="race-ot-chg"></div></div>
       </dl>
       <div class="bias" id="race-bias"></div>
     </article>
@@ -260,7 +260,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards pboard">
     <article class="board" id="pauseb">
       <div class="top"><div class="name"><b>P(PAUSE)</b>Global treaty to stop or cap AI by 2030, average of ten</div><div class="chg" id="pause-chg"></div></div>
-      <div class="val" id="pause-val">7.00%</div>
+      <div class="val" id="pause-val">6.90%</div>
       <div id="pause-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pause-prev">—</dd></div><div><dt>High</dt><dd id="pause-hi">—</dd></div><div><dt>Low</dt><dd id="pause-lo">—</dd></div></dl>
     </article>
@@ -336,7 +336,9 @@ RACE: the probabilities that the first ASI is built in the USA, in China, or els
 PAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.
 LABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.
 LAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or &quot;other&quot;.
-OWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.</div>
+OWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.
+
+TRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.</div>
       <details><summary>Read the exact prompts sent to the models</summary><div class="q" id="prompts" style="margin-top:10px">SYSTEM
 You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.
 
@@ -344,20 +346,20 @@ MORNING SESSION
 TASK
 1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.
 2. considered: the IDs of up to 9 other items you also weighed.
-3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates.
+3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate.
 4. assessment: at most two sentences on how today shapes your estimate.
 
 Reply in exactly this form:
-{&quot;top_event&quot;:&quot;N000&quot;,&quot;considered&quot;:[&quot;N000&quot;],&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}
+{&quot;top_event&quot;:&quot;N000&quot;,&quot;considered&quot;:[&quot;N000&quot;],&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}
 
 EVENING SESSION
 TASK
 This is your evening quote. The news pool is the same as this morning.
-1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab: your other estimates now.
+1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab, trust: your other estimates now.
 2. assessment: at most two sentences on how today shapes your estimate.
 
 Reply in exactly this form:
-{&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}</div><p style="margin-top:10px"><a href="https://github.com/nefedov-commits/HDX10/blob/main/scripts/tick.mjs">The exchange's source code</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data">Every quote, raw</a></p></details>
+{&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}</div><p style="margin-top:10px"><a href="https://github.com/nefedov-commits/HDX10/blob/main/scripts/tick.mjs">The exchange's source code</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data">Every quote, raw</a></p></details>
     </div>
     <div>
       <h2>Rules of the exchange</h2>

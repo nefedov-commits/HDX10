@@ -318,6 +318,30 @@ async function asiAuction() {
   log('ASI auction', out.eta, out.p, out.quotes.map(q => `${q.tk}:${q.asi ?? '-'}/${q.pasi ?? '-'}`).join(' '));
 }
 
+// ---------- static snapshot in index.html (for search engines, AI assistants, link previews) ----------
+const esc = t => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+async function writeSnapshot(state, day, open) {
+  const file = new URL('../index.html', import.meta.url);
+  let html; try { html = await fs.readFile(file, 'utf8'); } catch { return; }
+  const c = composite(state.last); if (!c) return;
+  // time of the latest quote, so the file only changes when the market does
+  const lastT = Object.values(state.last).map(l => l.t).filter(Boolean).sort().at(-1) || NOW.toISOString();
+  const when = lastT.slice(0, 16).replace('T', ' ') + ' UTC';
+  const eta = c.eta != null ? Math.round(c.eta) : null;
+  const line = `HEAVEN ${c.h.toFixed(2)}% · DOOM ${c.d.toFixed(2)}%` + (eta ? ` · ASI ETA ${eta > 2100 ? 'after 2100' : eta}` : '') + (c.p != null ? ` · P(ASI in ${PY}) ${c.p.toFixed(2)}%` : '');
+  const set = (id, text) => { html = html.replace(new RegExp(`(<[^>]*\\bid="${id}"[^>]*>)[^<]*(</)`), `$1${esc(text)}$2`); };
+  set('hvn-val', c.h.toFixed(2) + '%'); set('doom-val', c.d.toFixed(2) + '%');
+  if (c.p != null) set('pasi-val', c.p.toFixed(2) + '%');
+  if (eta) set('eta-yr', eta > 2100 ? 'after 2100' : String(eta));
+  set('headline', `Heaven ${c.h.toFixed(2)}%, Doom ${c.d.toFixed(2)}%`);
+  set('status', (open ? 'Market open' : 'Market closed') + ` · as of ${when}`);
+  const pr = day?.prompts;
+  if (pr) { set('question', pr.question); set('prompts', `SYSTEM\n${pr.system}\n\nMORNING SESSION\n${pr.session1}\n\nEVENING SESSION\n${pr.session2}`); }
+  const desc = `Now: ${line} (${when}). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.`;
+  html = html.replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
+  await fs.writeFile(file, html);
+}
+
 // ---------- main ----------
 async function main() {
   if (!MOCK && !KEY) throw new Error('OPENROUTER_API_KEY is not set');
@@ -330,6 +354,7 @@ async function main() {
     await finalize(day, state);
     state.updated = NOW.toISOString(); state.status = 'closed'; state.day = td.date;
     await writeJSON('state.json', state);
+    await writeSnapshot(state, day, false);
     return;
   }
 
@@ -383,6 +408,7 @@ async function main() {
   await writeJSON('series.json', series, true);
   state.updated = NOW.toISOString(); state.status = 'open'; state.day = day.date;
   await writeJSON('state.json', state);
+  await writeSnapshot(state, day, true);
 }
 
 // ---------- mock (local testing only) ----------

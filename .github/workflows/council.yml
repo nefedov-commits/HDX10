@@ -1,6 +1,15 @@
 name: United Bots council
 
 on:
+  schedule:
+    # Warsaw 10:00 resolution session, 12:30 debrief of the previous close. GitHub often delays or drops
+    # scheduled runs, so each has catch-up runs; a task already held that day is skipped.
+    - cron: '0 9 * * *'
+    - cron: '25 9 * * *'
+    - cron: '50 9 * * *'
+    - cron: '30 11 * * *'
+    - cron: '55 11 * * *'
+    - cron: '25 12 * * *'
   workflow_dispatch:
     inputs:
       task:
@@ -36,17 +45,15 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           UB_FORCE: ${{ github.event.inputs.force }}
-          UB_TASK: ${{ github.event.inputs.task || 'session' }}
+          UB_TASK: ${{ github.event.inputs.task }}
           UB_DATE: ${{ github.event.inputs.date }}
         run: node scripts/council.mjs
       - name: Publish the record
-        env:
-          UB_TASK: ${{ github.event.inputs.task || 'session' }}
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
           git add data/council
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
-          git commit -m "United Bots ${UB_TASK:-session} $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git commit -m "United Bots $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           exit 1

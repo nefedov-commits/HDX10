@@ -283,4 +283,6 @@ function mockAnswer(user) {
   return JSON.stringify({ vote: opts[mockN % 4], veto: mockN % 7 === 0, explanation: 'Mock statement for testing the page layout.' });
 }
 
-if ((process.env.UB_TASK || 'session') === 'debrief') await holdDebrief(); else await holdSession();
+// a scheduled run before 11:00 UTC holds the resolution session, a later one the debrief of the last close
+const TASK = process.env.UB_TASK || (NOW.getUTCHours() < 11 ? 'session' : 'debrief');
+if (TASK === 'debrief') await holdDebrief(); else await holdSession();

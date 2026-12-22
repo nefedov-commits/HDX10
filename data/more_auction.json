@@ -1,0 +1,341 @@
+{
+ "t": "2026-12-22T17:28:52.346Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\nYOUR MAKER: <the model's own maker>\nassessment: at most two sentences on what drives your estimates.\n\nReply in exactly this form:\n{\"pause\":0.0,\"labor_year\":0,\"lab_pick\":\"...\",\"own_lab\":0.0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 424,
+    "completion_tokens": 155,
+    "total_tokens": 579,
+    "cost": 0.009592,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009592,
+     "upstream_inference_prompt_cost": 0.003392,
+     "upstream_inference_completions_cost": 0.0062
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 2.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 20,
+   "assessment": "Geopolitical competition makes a binding pause very unlikely, and diffusion of AI into paid work will lag capabilities by years due to robotics, regulation, and institutional inertia. Google's compute, data, and research depth give it a slight edge, with Anthropic and OpenAI close contenders and substantial uncertainty overall."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 276,
+    "completion_tokens": 179,
+    "total_tokens": 455,
+    "cost": 0.00675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00675,
+     "upstream_inference_prompt_cost": 0.00138,
+     "upstream_inference_completions_cost": 0.00537
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 81,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 12,
+   "labor": 2043,
+   "pick": "OpenAI",
+   "own": 24,
+   "assessment": "I expect competitive and military incentives to make a strong global pause agreement unlikely by 2030, though major incidents could raise the odds. My labor and ASI estimates are driven by rapid capability gains, scaling and agentic automation, with OpenAI, Google, Anthropic, and leading Chinese labs the main contenders."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 288,
+    "completion_tokens": 851,
+    "total_tokens": 1139,
+    "cost": 0.010788,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.010788,
+     "upstream_inference_prompt_cost": 0.000576,
+     "upstream_inference_completions_cost": 0.010212
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 740,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 15.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 35,
+   "assessment": "A binding global pause is highly unlikely due to intense geopolitical and economic competition incentivizing continued frontier scaling. Google's vast compute infrastructure, proprietary data, and DeepMind research pedigree provide a formidable advantage in reaching ASI, which will subsequently drive mass workforce automation by mid-century."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 1243,
+    "total_tokens": 2767,
+    "cost": 0.008778,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008778,
+     "upstream_inference_prompt_cost": 0.00132,
+     "upstream_inference_completions_cost": 0.007458
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1158,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 7.5,
+   "labor": 2049,
+   "pick": "OpenAI",
+   "own": 20,
+   "assessment": "National rivalry and weak verification make a binding halt on frontier AI by 2030 unlikely. Broad displacement of today’s paid work still hinges on robotics and institutions, while OpenAI looks likeliest to reach ASI first and xAI remains a serious contender."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 284,
+    "completion_tokens": 3714,
+    "total_tokens": 3998,
+    "cost": 0.0079982,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0079982,
+     "upstream_inference_prompt_cost": 0.0001988,
+     "upstream_inference_completions_cost": 0.0077994
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3624,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 5,
+   "labor": 2040,
+   "pick": "OpenAI",
+   "own": 8,
+   "assessment": "A binding global moratorium by 2030 is improbable given great-power competition, while AI likely handles the majority of paid work by around 2040. First ASI will probably come from a compute-rich US lab, though Mistral's efficiency gives it a non-trivial chance."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 3161,
+    "total_tokens": 3518,
+    "cost": 0.00515339247,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00515339247,
+     "upstream_inference_prompt_cost": 0.00029145837,
+     "upstream_inference_completions_cost": 0.0048619341
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3084,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 7.5,
+   "labor": 2060,
+   "pick": "OpenAI",
+   "own": 20,
+   "assessment": "National security concerns and economic competition make a binding pause extremely unlikely. While OpenAI is the current frontrunner, DeepSeek's efficient training and strong talent pool give it a solid 20% chance of achieving ASI first."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 310,
+    "completion_tokens": 444,
+    "total_tokens": 754,
+    "cost": 0.00233985,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00233985,
+     "upstream_inference_prompt_cost": 0.00044175,
+     "upstream_inference_completions_cost": 0.0018981
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 312,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 3.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 6.5,
+   "assessment": "US-China competition and the near-impossibility of verifying training-run limits make a binding pause treaty unlikely before 2030, absent a catastrophic incident; capability timelines are fast but embodiment, integration, and regulatory friction push majority-of-paid-work automation into the 2040s. Google's compute, data, and research depth make it my modal first-ASI lab, while Alibaba's strong open-weight trajectory is constrained by advanced-chip access, giving it a high-single-digit chance."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 370,
+    "completion_tokens": 263,
+    "total_tokens": 633,
+    "cost": 0.0032548,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 64,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0032548,
+     "upstream_inference_prompt_cost": 0.0006248,
+     "upstream_inference_completions_cost": 0.00263
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 171,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 4.5,
+   "labor": 2055,
+   "pick": "Google",
+   "own": 3,
+   "assessment": "Geopolitical competition makes a binding global pause unlikely, while physical-world automation and deployment frictions delay economy-wide labor substitution. Google has the strongest combined compute, research, and infrastructure position, though Moonshot retains a small chance of a breakthrough."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 278,
+    "completion_tokens": 74,
+    "total_tokens": 352,
+    "cost": 0.0007148,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0007148,
+     "upstream_inference_prompt_cost": 0.0003892,
+     "upstream_inference_completions_cost": 0.0003256
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 4.5,
+   "labor": 2048,
+   "pick": "Google",
+   "own": 4,
+   "assessment": "Binding global AI treaties face strong incentives against compliance, so a halt is unlikely. Frontier AI capability is advancing rapidly, suggesting broad labor substitution within two decades, with several well-resourced labs contending for AGI first."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 416,
+    "completion_tokens": 260,
+    "total_tokens": 676,
+    "cost": 0.0010428,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0010428,
+     "upstream_inference_prompt_cost": 0.0002368,
+     "upstream_inference_completions_cost": 0.000806
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 152,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "pause": 7.5,
+   "labor": 2038,
+   "pick": "Google",
+   "own": 2.5,
+   "assessment": "Rapid capability gains and intense geopolitical competition make a binding frontier-AI pause by 2030 unlikely, while widespread labor displacement should follow substantial deployment and workflow redesign rather than the earliest capable models. Google’s unmatched combination of compute, infrastructure, research talent, and distribution gives it the broadest path to first ASI, though MiniMax has a small chance through unusually efficient research and a focused strategy."
+  }
+ ],
+ "pause": 7,
+ "labor": 2045
+}

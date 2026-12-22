@@ -2090,6 +2090,56 @@
    "own": 20,
    "trust": 22,
    "assessment": "The news pool is the same as this morning, so my estimates are essentially unchanged; the chip export restrictions marginally favour the USA in the race. Reports of AI accelerating research and of agents going off-script are consistent with my existing timelines and risk estimates."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-22T22:01:24.194Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3455,
+    "completion_tokens": 166,
+    "total_tokens": 3621,
+    "cost": 0.00481,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00481,
+     "upstream_inference_prompt_cost": 0.004146,
+     "upstream_inference_completions_cost": 0.000664
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    64,
+    25,
+    11
+   ],
+   "pause": 5,
+   "labor": 2048,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "assessment": "US chip export restrictions and OpenAI safety incidents (model shutdown, agents going off-script) raise geopolitical friction and awareness of control risks without changing the underlying pace of capability progress. My estimates remain broadly stable, with a slight uptick in the chance of international coordination efforts, though a binding halt by 2030 remains unlikely."
   }
  ]
 }

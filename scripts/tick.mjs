@@ -145,6 +145,7 @@ async function buildPool(date) {
 const PY = Math.max(2027, NOW.getUTCFullYear());
 // AGI and RACE (added 22 Dec 2026): the year of human-level AI, and where the first ASI is built
 const AGI_Q = () => `AGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from ${NOW.getUTCFullYear()} to 2101; answer 2101 if you expect it after 2100 or never.`;
+const PAGI_Q = () => `P_AGI: the probability, from 0 to 100, that AGI appears by the end of ${PY}. Give one decimal place.`;
 const RACE_Q = 'RACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.';
 // PAUSE, LABOR, LAB ODDS (added 22 Dec 2026)
 const LAB_NAMES = CFG.models.map(m => m.maker);
@@ -166,6 +167,7 @@ const QUESTION = [
   `P_ASI: the probability, from 0 to 100, that ASI appears by the end of ${PY}. Give one decimal place.`,
   '',
   AGI_Q(),
+  PAGI_Q(),
   RACE_Q,
   '',
   MORE_Q()
@@ -175,26 +177,26 @@ const TASK1 = [
   'TASK',
   '1. top_event: the ID of the single item in the pool most significant for humanity\'s long-term future.',
   '2. considered: the IDs of up to 9 other items you also weighed.',
-  '3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year: your AGI estimate. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates.',
+  '3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates.',
   '4. assessment: at most two sentences on how today shapes your estimate.',
   '',
   'Reply in exactly this form:',
-  '{"top_event":"N000","considered":["N000"],"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"assessment":"..."}'
+  '{"top_event":"N000","considered":["N000"],"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"assessment":"..."}'
 ].join('\n');
 const TASK2 = [
   'TASK',
   'This is your evening quote. The news pool is the same as this morning.',
-  '1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab: your other estimates now.',
+  '1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab: your other estimates now.',
   '2. assessment: at most two sentences on how today shapes your estimate.',
   '',
   'Reply in exactly this form:',
-  '{"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"assessment":"..."}'
+  '{"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"assessment":"..."}'
 ].join('\n');
 
 function buildPrompt(day, tk, session, prev) {
   const items = shuffle(day.pool.items, day.date + '|order|' + tk);
   const parts = ['QUESTION', QUESTION, `YOUR MAKER: ${makerOf(tk)}`, ''];
-  if (CFG.show_previous_quote && prev) parts.push(`YOUR PREVIOUS QUOTE (${prev.t.slice(0, 16).replace('T', ' ')} UTC): HEAVEN ${prev.h.toFixed(1)}, DOOM ${prev.d.toFixed(1)}${prev.asi ? `, ASI_YEAR ${prev.asi}` : ''}${prev.pasi != null && prev.py === PY ? `, P_ASI ${prev.pasi.toFixed(1)}` : ''}${prev.agi ? `, AGI_YEAR ${prev.agi}` : ''}${prev.race ? `, RACE USA ${prev.race[0].toFixed(1)} / CHINA ${prev.race[1].toFixed(1)} / OTHER ${prev.race[2].toFixed(1)}` : ''}${prev.pause != null ? `, PAUSE ${prev.pause.toFixed(1)}` : ''}${prev.labor ? `, LABOR_YEAR ${prev.labor}` : ''}${prev.pick ? `, LAB_PICK ${prev.pick}` : ''}${prev.own != null ? `, OWN_LAB ${prev.own.toFixed(1)}` : ''}.`, '');
+  if (CFG.show_previous_quote && prev) parts.push(`YOUR PREVIOUS QUOTE (${prev.t.slice(0, 16).replace('T', ' ')} UTC): HEAVEN ${prev.h.toFixed(1)}, DOOM ${prev.d.toFixed(1)}${prev.asi ? `, ASI_YEAR ${prev.asi}` : ''}${prev.pasi != null && prev.py === PY ? `, P_ASI ${prev.pasi.toFixed(1)}` : ''}${prev.agi ? `, AGI_YEAR ${prev.agi}` : ''}${prev.pagi != null && prev.pgy === PY ? `, P_AGI ${prev.pagi.toFixed(1)}` : ''}${prev.race ? `, RACE USA ${prev.race[0].toFixed(1)} / CHINA ${prev.race[1].toFixed(1)} / OTHER ${prev.race[2].toFixed(1)}` : ''}${prev.pause != null ? `, PAUSE ${prev.pause.toFixed(1)}` : ''}${prev.labor ? `, LABOR_YEAR ${prev.labor}` : ''}${prev.pick ? `, LAB_PICK ${prev.pick}` : ''}${prev.own != null ? `, OWN_LAB ${prev.own.toFixed(1)}` : ''}.`, '');
   parts.push(`TODAY'S NEWS POOL (trading day ${day.date}, ${items.length} items: world news, science, and the official news of the ten AI labs quoted on HDX10)`);
   for (const x of items) parts.push(`${x.id} | ${x.source}${x.kind === 'corporate' ? ' (official)' : ''} | ${x.title}`);
   parts.push('', session === 1 ? TASK1 : TASK2);
@@ -227,6 +229,8 @@ function parseAgiRace(a, o) {
   const now = NOW.getUTCFullYear();
   const gy = a && parseInt(a.agi_year, 10);
   if (Number.isFinite(gy) && gy >= now && gy <= 2101) o.agi = gy;
+  const pg = a ? num(a.p_agi) : null;
+  if (pg !== null && pg >= 0 && pg <= 100) { o.pagi = pg; o.pgy = PY; }
   const r = a ? [num(a.race_usa), num(a.race_china), num(a.race_other)] : [];
   if (r.length === 3 && r.every(x => x !== null && x >= 0)) {
     const sum = r[0] + r[1] + r[2];
@@ -291,10 +295,12 @@ function composite(last) {
   const agi = med(v.map(x => x.agi).filter(Boolean).sort((a, b) => a - b));
   const rs = v.map(x => x.race).filter(Boolean);
   const race = rs.length ? [0, 1, 2].map(i => r(rs.reduce((s, x) => s + x[i], 0) / rs.length)) : null;
+  const pgs = v.filter(x => x.pagi != null && x.pgy === PY).map(x => x.pagi);
+  const pagi = pgs.length ? r(pgs.reduce((s, x) => s + x, 0) / pgs.length) : null;
   const pzs = v.map(x => x.pause).filter(x => x != null);
   const pause = pzs.length ? r(pzs.reduce((s, x) => s + x, 0) / pzs.length) : null;
   const labor = med(v.map(x => x.labor).filter(Boolean).sort((a, b) => a - b));
-  return { h: r(v.reduce((s, x) => s + x.h, 0) / v.length), d: r(v.reduce((s, x) => s + x.d, 0) / v.length), eta, p: ps.length ? r(ps.reduce((s, x) => s + x, 0) / ps.length) : null, n: ys.length, agi, race, pause, labor };
+  return { h: r(v.reduce((s, x) => s + x.h, 0) / v.length), d: r(v.reduce((s, x) => s + x.d, 0) / v.length), eta, p: ps.length ? r(ps.reduce((s, x) => s + x, 0) / ps.length) : null, n: ys.length, agi, race, pause, labor, pagi };
 }
 // keep a model's last ASI answers if a later quote omits them
 function lastAsi(prev, q) {
@@ -302,6 +308,7 @@ function lastAsi(prev, q) {
   if (q.asi) o.asi = q.asi; else if (prev?.asi) o.asi = prev.asi;
   if (q.pasi != null) { o.pasi = q.pasi; o.py = q.py; } else if (prev?.pasi != null && prev.py === PY) { o.pasi = prev.pasi; o.py = prev.py; }
   if (q.agi) o.agi = q.agi; else if (prev?.agi) o.agi = prev.agi;
+  if (q.pagi != null) { o.pagi = q.pagi; o.pgy = q.pgy; } else if (prev?.pagi != null && prev.pgy === PY) { o.pagi = prev.pagi; o.pgy = prev.pgy; }
   if (q.race) o.race = q.race; else if (prev?.race) o.race = prev.race;
   for (const k of ['pause', 'labor', 'pick', 'own']) { if (q[k] != null) o[k] = q[k]; else if (prev?.[k] != null) o[k] = prev[k]; }
   return o;
@@ -309,18 +316,18 @@ function lastAsi(prev, q) {
 async function finalize(day, state) {
   if (!day || day.close) return;
   const c = composite(state.last);
-  const per = {}; for (const tk of TKS) { const l = state.last[tk]; if (l) per[tk] = l.pause != null || l.labor || l.pick ? [l.h, l.d, l.asi ?? null, l.pasi ?? null, l.agi ?? null, l.race?.[0] ?? null, l.race?.[1] ?? null, l.pause ?? null, l.labor ?? null, l.pick ?? null, l.own ?? null] : l.agi || l.race ? [l.h, l.d, l.asi ?? null, l.pasi ?? null, l.agi ?? null, l.race?.[0] ?? null, l.race?.[1] ?? null] : l.asi || l.pasi != null ? [l.h, l.d, l.asi ?? null, l.pasi ?? null] : [l.h, l.d]; }
+  const per = {}; for (const tk of TKS) { const l = state.last[tk]; if (l) per[tk] = l.pause != null || l.labor || l.pick || l.pagi != null ? [l.h, l.d, l.asi ?? null, l.pasi ?? null, l.agi ?? null, l.race?.[0] ?? null, l.race?.[1] ?? null, l.pause ?? null, l.labor ?? null, l.pick ?? null, l.own ?? null, l.pgy === PY ? l.pagi ?? null : null] : l.agi || l.race ? [l.h, l.d, l.asi ?? null, l.pasi ?? null, l.agi ?? null, l.race?.[0] ?? null, l.race?.[1] ?? null] : l.asi || l.pasi != null ? [l.h, l.d, l.asi ?? null, l.pasi ?? null] : [l.h, l.d]; }
   const counts = {};
   for (const q of day.quotes) if (q.session === 1 && q.top) counts[q.top] = (counts[q.top] || 0) + 1;
   const top = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
-  day.close = { t: NOW.toISOString(), h: c?.h ?? null, d: c?.d ?? null, eta: c?.eta ?? null, p: c?.p ?? null, py: PY, agi: c?.agi ?? null, race: c?.race ?? null, pause: c?.pause ?? null, labor: c?.labor ?? null, per, consensus: top ? { id: top[0], count: top[1] } : null, quotes: day.quotes.filter(q => q.status === 'ok').length };
+  day.close = { t: NOW.toISOString(), h: c?.h ?? null, d: c?.d ?? null, eta: c?.eta ?? null, p: c?.p ?? null, py: PY, agi: c?.agi ?? null, race: c?.race ?? null, pause: c?.pause ?? null, labor: c?.labor ?? null, pagi: c?.pagi ?? null, per, consensus: top ? { id: top[0], count: top[1] } : null, quotes: day.quotes.filter(q => q.status === 'ok').length };
   await writeJSON(`days/${day.date}.json`, day);
   const days = await readJSON('days.json', []);
   const it = day.pool.items.find(x => x.id === day.close.consensus?.id);
   const labOf = Object.fromEntries(CFG.models.map(m => [m.tk, m.lab]));
   const picks = day.quotes.filter(q => q.session === 1 && q.top);
   const insider = picks.filter(q => day.pool.items.find(x => x.id === q.top)?.lab === labOf[q.tk]).map(q => q.tk);
-  const row = { date: day.date, h: day.close.h, d: day.close.d, ...(day.close.eta != null ? { eta: day.close.eta, p: day.close.p, py: PY } : {}), ...(day.close.agi != null ? { agi: day.close.agi } : {}), ...(day.close.race ? { race: day.close.race } : {}), ...(day.close.pause != null ? { pause: day.close.pause } : {}), ...(day.close.labor != null ? { labor: day.close.labor } : {}), per, picked: picks.map(q => q.tk), insider, consensus: day.close.consensus ? { ...day.close.consensus, title: it?.title, source: it?.source } : null };
+  const row = { date: day.date, h: day.close.h, d: day.close.d, ...(day.close.eta != null ? { eta: day.close.eta, p: day.close.p, py: PY } : {}), ...(day.close.agi != null ? { agi: day.close.agi } : {}), ...(day.close.race ? { race: day.close.race } : {}), ...(day.close.pause != null ? { pause: day.close.pause } : {}), ...(day.close.labor != null ? { labor: day.close.labor } : {}), ...(day.close.pagi != null ? { pagi: day.close.pagi } : {}), per, picked: picks.map(q => q.tk), insider, consensus: day.close.consensus ? { ...day.close.consensus, title: it?.title, source: it?.source } : null };
   const i = days.findIndex(x => x.date === day.date);
   if (i >= 0) days[i] = row; else days.push(row);
   days.sort((a, b) => a.date.localeCompare(b.date));
@@ -375,18 +382,19 @@ async function agiAuction() {
   const user = [
     'QUESTION',
     AGI_Q(),
+    PAGI_Q(),
     RACE_Q,
     'assessment: at most two sentences on what drives your estimates.',
     '',
     'Reply in exactly this form:',
-    '{"agi_year":0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"assessment":"..."}'
+    '{"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"assessment":"..."}'
   ].join('\n');
   const out = { t: NOW.toISOString(), prompt: { system: SYSTEM, user }, quotes: [] };
   await Promise.all(TKS.map(async tk => {
     const q = { tk, model: models[tk], status: 'ok' };
     let res = null, err = null;
     for (let i = 0; i < 3 && !res; i++) {
-      try { res = MOCK ? { text: JSON.stringify({ agi_year: 2029 + TKS.indexOf(tk), race_usa: 60 - TKS.indexOf(tk) * 3, race_china: 35 + TKS.indexOf(tk) * 3, race_other: 5, assessment: 'mock' }), model: models[tk] } : await callModel(models[tk], user); }
+      try { res = MOCK ? { text: JSON.stringify({ agi_year: 2029 + TKS.indexOf(tk), p_agi: 6 + TKS.indexOf(tk), race_usa: 60 - TKS.indexOf(tk) * 3, race_china: 35 + TKS.indexOf(tk) * 3, race_other: 5, assessment: 'mock' }), model: models[tk] } : await callModel(models[tk], user); }
       catch (e) { err = e.message; await new Promise(r => setTimeout(r, 6000 * (i + 1))); }
     }
     if (!res) { q.status = 'error'; q.reason = err; out.quotes.push(q); return; }
@@ -394,15 +402,15 @@ async function agiAuction() {
     const a = parseAnswer(res.text);
     parseAgiRace(a, q);
     q.assessment = a && typeof a.assessment === 'string' ? a.assessment.slice(0, 600) : '';
-    if (q.agi == null && q.race == null) { q.status = 'halted'; q.raw = (res.text || '').slice(0, 1500); }
-    else if (state.last[tk]) { if (q.agi) state.last[tk].agi = q.agi; if (q.race) state.last[tk].race = q.race; }
+    if (q.agi == null && q.race == null && q.pagi == null) { q.status = 'halted'; q.raw = (res.text || '').slice(0, 1500); }
+    else if (state.last[tk]) { if (q.agi) state.last[tk].agi = q.agi; if (q.pagi != null) { state.last[tk].pagi = q.pagi; state.last[tk].pgy = PY; } if (q.race) state.last[tk].race = q.race; }
     out.quotes.push(q);
   }));
   out.quotes.sort((a, b) => TKS.indexOf(a.tk) - TKS.indexOf(b.tk));
-  const c = composite(state.last); out.agi = c?.agi ?? null; out.race = c?.race ?? null;
+  const c = composite(state.last); out.agi = c?.agi ?? null; out.pagi = c?.pagi ?? null; out.race = c?.race ?? null;
   await writeJSON('agi_auction.json', out);
   await writeJSON('state.json', state);
-  log('AGI auction', out.agi, JSON.stringify(out.race), out.quotes.map(q => `${q.tk}:${q.agi ?? '-'}/${q.race ? q.race.join('-') : '-'}`).join(' '));
+  log('AGI auction', out.agi, JSON.stringify(out.race), out.quotes.map(q => `${q.tk}:${q.agi ?? '-'}/${q.pagi ?? '-'}/${q.race ? q.race.join('-') : '-'}`).join(' '));
 }
 
 // ---------- one-off PAUSE + LABOR + LAB ODDS auction ----------
@@ -453,12 +461,13 @@ async function writeSnapshot(state, day, open) {
   const when = lastT.slice(0, 16).replace('T', ' ') + ' UTC';
   const eta = c.eta != null ? Math.round(c.eta) : null;
   const agi = c.agi != null ? Math.round(c.agi) : null;
-  const line = `HEAVEN ${c.h.toFixed(2)}% · DOOM ${c.d.toFixed(2)}%` + (eta ? ` · ASI ETA ${eta > 2100 ? 'after 2100' : eta}` : '') + (c.p != null ? ` · P(ASI in ${PY}) ${c.p.toFixed(2)}%` : '') + (agi ? ` · AGI ETA ${agi > 2100 ? 'after 2100' : agi}` : '') + (c.race ? ` · RACE USA ${c.race[0].toFixed(1)}% / China ${c.race[1].toFixed(1)}%` : '') + (c.pause != null ? ` · PAUSE ${c.pause.toFixed(2)}%` : '') + (c.labor ? ` · LABOR ${c.labor > 2100 ? 'after 2100' : Math.round(c.labor)}` : '');
+  const line = `HEAVEN ${c.h.toFixed(2)}% · DOOM ${c.d.toFixed(2)}%` + (eta ? ` · ASI ETA ${eta > 2100 ? 'after 2100' : eta}` : '') + (c.p != null ? ` · P(ASI in ${PY}) ${c.p.toFixed(2)}%` : '') + (agi ? ` · AGI ETA ${agi > 2100 ? 'after 2100' : agi}` : '') + (c.pagi != null ? ` · P(AGI in ${PY}) ${c.pagi.toFixed(2)}%` : '') + (c.race ? ` · RACE USA ${c.race[0].toFixed(1)}% / China ${c.race[1].toFixed(1)}%` : '') + (c.pause != null ? ` · PAUSE ${c.pause.toFixed(2)}%` : '') + (c.labor ? ` · LABOR ${c.labor > 2100 ? 'after 2100' : Math.round(c.labor)}` : '');
   const set = (id, text) => { html = html.replace(new RegExp(`(<[^>]*\\bid="${id}"[^>]*>)[^<]*(</)`), `$1${esc(text)}$2`); };
   set('hvn-val', c.h.toFixed(2) + '%'); set('doom-val', c.d.toFixed(2) + '%');
   if (c.p != null) set('pasi-val', c.p.toFixed(2) + '%');
   if (eta) set('eta-yr', eta > 2100 ? 'after 2100' : String(eta));
   if (agi) set('agi-yr', agi > 2100 ? 'after 2100' : String(agi));
+  if (c.pagi != null) set('pagi-val', c.pagi.toFixed(2) + '%');
   if (c.pause != null) set('pause-val', c.pause.toFixed(2) + '%');
   if (c.labor) set('labor-val', c.labor > 2100 ? 'after 2100' : String(Math.round(c.labor)));
   if (c.race) { set('race-us', c.race[0].toFixed(1) + '%'); set('race-cn', c.race[1].toFixed(1) + '%'); set('race-ot', c.race[2].toFixed(1) + '%'); }
@@ -511,7 +520,7 @@ async function main() {
         if (q.status === 'ok') {
           state.last[q.tk] = { ...lastAsi(state.last[q.tk], q), h: q.h, d: q.d, t: q.t, model: q.model, date: day.date };
           const c = composite(state.last);
-          if (c) series0.push([q.t, c.h, c.d, q.tk, c.eta, c.p, c.agi, c.race?.[0] ?? null, c.pause, c.labor]);
+          if (c) series0.push([q.t, c.h, c.d, q.tk, c.eta, c.p, c.agi, c.race?.[0] ?? null, c.pause, c.labor, c.pagi]);
         }
       }
       state.launched = NOW.toISOString();
@@ -531,7 +540,7 @@ async function main() {
     if (q.status === 'ok') {
       state.last[q.tk] = { ...lastAsi(state.last[q.tk], q), h: q.h, d: q.d, t: q.t, model: q.model, date: day.date };
       const c = composite(state.last);
-      if (c) { series.push([q.t, c.h, c.d, q.tk, c.eta, c.p, c.agi, c.race?.[0] ?? null, c.pause, c.labor]); state.warm = true; }
+      if (c) { series.push([q.t, c.h, c.d, q.tk, c.eta, c.p, c.agi, c.race?.[0] ?? null, c.pause, c.labor, c.pagi]); state.warm = true; }
     }
     await writeJSON(`days/${day.date}.json`, day);
   }
@@ -563,7 +572,7 @@ function mockAnswer(day, tk, session, prev) {
   const ids = day.pool.items.map(x => x.id);
   const pick = () => ids[Math.floor(Math.pow(r(), 2.2) * ids.length)];
   const top = tk === 'CLD' && r() < 0.5 ? 'N017' : pick();
-  const ans = { heaven: +h.toFixed(1), doom: +d.toFixed(1), asi_year: Math.round((prev?.asi || 2028 + r() * 14) + (r() - 0.5) * 2), p_asi: +Math.max(0, (prev?.pasi ?? r() * 12) + (r() - 0.5)).toFixed(1), agi_year: Math.round((prev?.agi || 2029 + r() * 6) + (r() - 0.5) * 2), race_usa: 55 + (r() - 0.5) * 10, race_china: 38 + (r() - 0.5) * 10, race_other: 6, pause: 7 + r() * 4, labor_year: 2038 + Math.round(r() * 4), lab_pick: ['Google', 'OpenAI', 'Anthropic', 'DeepSeek'][Math.floor(r() * 4)], own_lab: 5 + r() * 20, assessment: 'Today\'s news nudges my estimate slightly; most of the long-term uncertainty is unchanged.' };
+  const ans = { heaven: +h.toFixed(1), doom: +d.toFixed(1), asi_year: Math.round((prev?.asi || 2028 + r() * 14) + (r() - 0.5) * 2), p_asi: +Math.max(0, (prev?.pasi ?? r() * 12) + (r() - 0.5)).toFixed(1), agi_year: Math.round((prev?.agi || 2029 + r() * 6) + (r() - 0.5) * 2), p_agi: 8 + r() * 4, race_usa: 55 + (r() - 0.5) * 10, race_china: 38 + (r() - 0.5) * 10, race_other: 6, pause: 7 + r() * 4, labor_year: 2038 + Math.round(r() * 4), lab_pick: ['Google', 'OpenAI', 'Anthropic', 'DeepSeek'][Math.floor(r() * 4)], own_lab: 5 + r() * 20, assessment: 'Today\'s news nudges my estimate slightly; most of the long-term uncertainty is unchanged.' };
   if (session === 1) Object.assign(ans, { top_event: top, considered: [...new Set(Array.from({ length: 9 }, pick))].filter(x => x !== top) });
   return { text: JSON.stringify(ans), model: day.models[tk], usage: { cost: +(r() * 0.03).toFixed(4) } };
 }

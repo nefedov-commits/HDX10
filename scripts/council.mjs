@@ -17,7 +17,7 @@ const log = (...a) => console.log('[united-bots]', ...a);
 const MEMBERS = CFG.models.map(m => ({ tk: m.tk, maker: m.maker }));
 const HQ = { Anthropic: 'USA', OpenAI: 'USA', Google: 'USA', xAI: 'USA', Mistral: 'France', DeepSeek: 'China', Alibaba: 'China', Moonshot: 'China', 'Z.ai': 'China', MiniMax: 'China' };
 const PERMANENT = ['GPT', 'DSK', 'MIS'];           // one veto per home country of the labs: USA, China, EU
-const ROTATION = ['MIS', 'CLD', 'DSK', 'GEM', 'QWN', 'GPT', 'KIM', 'GRK', 'GLM', 'MMX'];
+const ROTATION = ['CLD', 'MIS', 'DSK', 'GEM', 'QWN', 'GPT', 'KIM', 'GRK', 'GLM', 'MMX'];
 const YES_NEEDED = 6;                               // of 10, and no veto
 
 async function readJSON(rel, def) { try { return JSON.parse(await fs.readFile(path.join(DATA, rel), 'utf8')); } catch { return def; } }
@@ -85,7 +85,7 @@ async function main() {
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const index = await readJSON('council/index.json', { sessions: [] });
   if (!FORCE && index.sessions.some(s => s.date === date)) { log('session for', date, 'already held'); return; }
-  const no = index.sessions.length + 1;
+  const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.length + 1;
   const chair = ROTATION[(no - 1) % ROTATION.length];
   const news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
   log('session', no, date, 'chair', chair);

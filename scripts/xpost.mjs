@@ -106,9 +106,9 @@ async function accessToken() {
   return { token: j.access_token, scope: j.scope || '' };
 }
 
-async function api(path, token, body) {
+async function api(path, token, body, method) {
   const r = await fetch('https://api.x.com/2' + path, {
-    method: body ? 'POST' : 'GET',
+    method: method || (body ? 'POST' : 'GET'),
     headers: { Authorization: 'Bearer ' + token, ...(body ? { 'Content-Type': 'application/json' } : {}) },
     body: body ? JSON.stringify(body) : undefined,
   });
@@ -134,6 +134,15 @@ try {
     const { token, scope } = await accessToken();
     const me = await api('/users/me', token);
     Object.assign(status, { ok: /tweet\.write/.test(scope), username: me.data && me.data.username, scope, ...(/tweet\.write/.test(scope) ? {} : { error: 'token has no tweet.write scope' }) });
+  } else if (MODE === 'repost') {
+    // replace today's post: delete the earlier one, publish the current draft
+    const { token } = await accessToken();
+    const old = posted[day.date];
+    if (old && old.id) { await api('/tweets/' + old.id, token, null, 'DELETE'); status.deleted = old.id; }
+    const res = await api('/tweets', token, { text: draft });
+    posted[day.date] = { id: res.data && res.data.id, at: status.at };
+    writeJSON(POSTED, posted);
+    Object.assign(status, { ok: true, posted: posted[day.date] });
   } else if (MODE === 'post' || (MODE === 'auto' && config.x_autopost)) {
     if (!day) throw new Error('no closed day yet');
     if (posted[day.date]) { status.ok = true; status.note = 'already posted'; }

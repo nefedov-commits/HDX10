@@ -67,7 +67,7 @@ const key = () => crypto.createHash('sha256').update('hdx10-x|' + CSECRET).diges
 function loadRefresh() {
   const box = readJSON(TOKEN, null);
   // a new X_REFRESH_TOKEN secret (fresh login) wins over the stored chain
-  if (box && SEED && box.seed !== seedHash()) { console.log('new X_REFRESH_TOKEN secret, using it'); return SEED; }
+  if (box && SEED && box.seed && box.seed !== seedHash()) { console.log('new X_REFRESH_TOKEN secret, using it'); return SEED; }
   if (box) {
     try {
       const d = crypto.createDecipheriv('aes-256-gcm', key(), Buffer.from(box.iv, 'base64'));

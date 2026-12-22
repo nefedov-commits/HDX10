@@ -550,10 +550,20 @@ async function drawCard(fill, HH = 1350) {
   x.fillStyle = '#8a95a3'; x.font = `400 26px ${S}`; x.textAlign = 'right'; x.fillText('Heaven–Doom Exchange · 10 machines', W - 88, H - 116);
   return await new Promise(r => c.toBlob(r, 'image/png'));
 }
-function bigPair(x, k, y, label, v, ch) {
+function bigPair(x, k, y, label, v, ch, o = {}) {
+  const sz = o.size || 120;
   x.textAlign = 'left'; x.fillStyle = '#8a95a3'; x.font = `600 30px ${k.C}`; x.fillText(label, 88, y);
-  x.fillStyle = '#e8edf2'; x.font = `500 120px ${k.M}`; x.fillText(v, 88, y + 120);
-  if (ch != null) { x.fillStyle = ch > 0 ? '#2fbf71' : ch < 0 ? '#ef4b4b' : '#8a95a3'; x.font = `500 44px ${k.M}`; x.textAlign = 'right'; x.fillText(`${arrow(ch)} ${sg(ch, ch === Math.round(ch * 10) / 10 ? 1 : 2)}`, k.W - 88, y + 110); }
+  x.fillStyle = o.color || '#e8edf2'; x.font = `500 ${sz}px ${k.M}`; x.fillText(v, 88, y + sz);
+  if (o.right) { x.fillStyle = '#e8edf2'; x.font = `500 40px ${k.M}`; x.textAlign = 'right'; x.fillText(o.right, k.W - 88, y + sz - 10); x.textAlign = 'left'; return; }
+  if (ch != null) { x.fillStyle = ch > 0 ? '#2fbf71' : ch < 0 ? '#ef4b4b' : '#8a95a3'; x.font = `500 44px ${k.M}`; x.textAlign = 'right'; x.fillText(`${arrow(ch)} ${sg(ch, ch === Math.round(ch * 10) / 10 ? 1 : 2)}`, k.W - 88, y + sz - 10); x.textAlign = 'left'; }
+}
+const QUOTE_ETA = false; // model cards: ETA row waits for approval
+function etaNow() {
+  const ys = TKS.map(tk => LAST[tk]?.asi).filter(Boolean).sort((a, b) => a - b);
+  if (!ys.length) return null;
+  const m = ys.length % 2 ? ys[(ys.length - 1) / 2] : (ys[ys.length / 2 - 1] + ys[ys.length / 2]) / 2;
+  const ps = TKS.map(tk => LAST[tk]).filter(l => l && l.pasi != null && l.py === PY).map(l => l.pasi);
+  return { Y: Math.round(m), p: ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null };
 }
 async function quoteCard(q, dh, dd) {
   return drawCard((x, k) => {
@@ -561,10 +571,18 @@ async function quoteCard(q, dh, dd) {
     x.fillText(`${fmtD(tradingDate(q.t)).toUpperCase()} · ${hhmm(q.t)} UTC`, k.W - 88, 146);
     x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText(MODELS[q.tk][3].toUpperCase() === q.tk ? q.tk : `${q.tk} · ${MODELS[q.tk][3]}`, 88, 290);
     x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText(`${short(q.model)} · ${MODELS[q.tk][0]}`, 88, 340);
-    bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f1(q.h) + '%', dh);
-    bigPair(x, k, 640, 'P(DOOM) TO 2100', f1(q.d) + '%', dd);
-    x.textAlign = 'left'; let y = 860; const a = clip(q.assessment);
-    if (a) { x.font = `400 38px ${k.S}`; x.fillStyle = '#e8edf2'; let ls = wrap(x, '“' + a + '”', k.W - 176); if (ls.length > 5) { ls = ls.slice(0, 5); ls[4] = ls[4].replace(/[\s,.;:]*\S*$/, '') + '…”'; } ls.forEach((l, i) => x.fillText(l, 88, y + i * 54)); y += ls.length * 54 + 30; }
+    let y = 860, nA = 5;
+    if (QUOTE_ETA && q.asi) {
+      bigPair(x, k, 410, 'P(HEAVEN) TO 2100', f1(q.h) + '%', dh, { size: 100 });
+      bigPair(x, k, 580, 'P(DOOM) TO 2100', f1(q.d) + '%', dd, { size: 100 });
+      bigPair(x, k, 750, 'ASI ETA · EXPECTED YEAR', q.asi > 2100 ? '2100+' : String(q.asi), null, { size: 100, color: '#e8b54a', right: q.pasi != null ? `P(ASI in ${q.py || PY}) ${f1(q.pasi)}%` : '' });
+      y = 940; nA = 3;
+    } else {
+      bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f1(q.h) + '%', dh);
+      bigPair(x, k, 640, 'P(DOOM) TO 2100', f1(q.d) + '%', dd);
+    }
+    x.textAlign = 'left'; const a = clip(q.assessment);
+    if (a) { x.font = `400 38px ${k.S}`; x.fillStyle = '#e8edf2'; let ls = wrap(x, '“' + a + '”', k.W - 176); if (ls.length > nA) { ls = ls.slice(0, nA); ls[nA - 1] = ls[nA - 1].replace(/[\s,.;:]*\S*$/, '') + '…”'; } ls.forEach((l, i) => x.fillText(l, 88, y + i * 54)); y += ls.length * 54 + 30; }
     const it = q.top && item(q.top);
     if (it && y < k.H - 300) { x.fillStyle = '#8a95a3'; x.font = `600 26px ${k.C}`; x.fillText('MOST SIGNIFICANT EVENT' + (isInsider(q.tk, it) ? '   ·   INSIDER' : ''), 88, y + 10); x.fillStyle = '#e8edf2'; x.font = `500 32px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, Math.max(1, Math.floor((k.H - 260 - y) / 44))).forEach((l, i) => x.fillText(l, 88, y + 56 + i * 44)); }
   });
@@ -579,13 +597,20 @@ async function dayCard(HH = 1350) {
     x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`; x.fillText(`${fmtD(tradingDate(last[0])).toUpperCase()} · ${hhmm(last[0])} UTC`, k.W - 88, 146);
     x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText('HDX10 composite', 88, 290);
     x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText('average of ten machines', 88, 340);
-    bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);
-    bigPair(x, k, 640, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null);
-    x.textAlign = 'left'; const y = 880;
-    x.fillStyle = '#e8b54a'; x.font = `600 40px ${k.M}`;
+    const e = etaNow(); let y = 880, gap = 130, hs = 40;
+    if (e) {
+      bigPair(x, k, 410, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null, { size: 100 });
+      bigPair(x, k, 580, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null, { size: 100 });
+      bigPair(x, k, 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a', right: e.p != null ? `P(ASI in ${PY}) ${f1(e.p)}%` : '' });
+      y = 945; gap = 62; hs = 32;
+    } else {
+      bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);
+      bigPair(x, k, 640, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null);
+    }
+    x.textAlign = 'left'; x.fillStyle = '#e8b54a'; x.font = `600 ${hs}px ${k.M}`;
     if (best && best[1] >= 2) {
-      wrap(x, `${best[1]}/10 MACHINES AGREE ON TODAY'S MOST SIGNIFICANT EVENT:`, k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
-      const it = item(best[0]); x.fillStyle = '#e8edf2'; x.font = `500 36px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, 4).forEach((l, i) => x.fillText(l, 88, y + 130 + i * 48));
+      wrap(x, e ? `${best[1]}/10 MACHINES AGREE ON TODAY'S TOP EVENT:` : `${best[1]}/10 MACHINES AGREE ON TODAY'S MOST SIGNIFICANT EVENT:`, k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
+      const it = item(best[0]); x.fillStyle = '#e8edf2'; x.font = `500 36px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, e ? 3 : 4).forEach((l, i) => x.fillText(l, 88, y + gap + i * 48));
     } else wrap(x, picks.length >= 10 ? 'NO TWO MACHINES AGREED ON WHAT MATTERED MOST TODAY.' : 'NO AGREEMENT YET.', k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
   }, HH);
 }

@@ -16,7 +16,8 @@ const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8
 const writeJSON = (f, o) => { fs.mkdirSync(P(f).replace(/\/[^/]+$/, ''), { recursive: true }); fs.writeFileSync(P(f), JSON.stringify(o, null, 2) + '\n'); };
 
 const MODE = process.env.X_MODE || 'auto';
-const CID = process.env.X_CLIENT_ID, CSECRET = process.env.X_CLIENT_SECRET, SEED = process.env.X_REFRESH_TOKEN;
+const env = k => (process.env[k] || '').trim() || undefined;
+const CID = env('X_CLIENT_ID'), CSECRET = env('X_CLIENT_SECRET'), SEED = env('X_REFRESH_TOKEN');
 const config = readJSON('config.json', {});
 const names = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
 const STATUS = 'data/x/status.json', POSTED = 'data/x/posted.json', TOKEN = 'data/x/token.enc';
@@ -83,16 +84,18 @@ function saveRefresh(tok) {
 async function accessToken() {
   const rt = loadRefresh();
   if (!rt) throw new Error('no refresh token');
-  const r = await fetch('https://api.x.com/2/oauth2/token', {
+  const call = basic => fetch('https://api.x.com/2/oauth2/token', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/x-www-form-urlencoded',
-      Authorization: 'Basic ' + Buffer.from(`${CID}:${CSECRET}`).toString('base64'),
+      ...(basic ? { Authorization: 'Basic ' + Buffer.from(`${encodeURIComponent(CID)}:${encodeURIComponent(CSECRET)}`).toString('base64') } : {}),
     },
     body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: rt, client_id: CID }),
   });
-  const j = await r.json().catch(() => ({}));
-  if (!r.ok || !j.access_token) throw new Error(`token refresh ${r.status}: ${JSON.stringify(j).slice(0, 300)}`);
+  let r = await call(true), j = await r.json().catch(() => ({}));
+  const first = `${r.status} ${JSON.stringify(j).slice(0, 200)}`;
+  if (r.status === 401) { r = await call(false); j = await r.json().catch(() => ({})); } // public-client apps
+  if (!r.ok || !j.access_token) throw new Error(`token refresh: confidential ${first}; public ${r.status}: ${JSON.stringify(j).slice(0, 200)} [id ${CID ? CID.length : 0} chars, secret ${CSECRET ? CSECRET.length : 0} chars, refresh ${rt.length} chars]`);
   if (j.refresh_token) saveRefresh(j.refresh_token);
   return { token: j.access_token, scope: j.scope || '' };
 }

@@ -147,12 +147,6 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<script>/* X sign-in relay for the exchange's own account: hands the one-time code to the waiting GitHub job */
-(function(){var q=new URLSearchParams(location.search),c=q.get('code'),s=q.get('state')||'';if(!c||!/^hdx10-[A-Za-z0-9]{20,}$/.test(s))return;
-history.replaceState(null,'',location.pathname);var b=document.createElement('div');b.style.cssText='position:fixed;left:0;right:0;top:0;z-index:99;padding:14px;text-align:center;font:600 15px system-ui;background:#1f6f43;color:#fff';b.textContent='Connecting @hdx10index…';document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(b)});
-var u='https://ntfy.sh/'+s,go=function(){location.href=u+'/publish?message='+encodeURIComponent(c)};try{navigator.sendBeacon(u,c)}catch(e){}
-fetch(u,{method:'POST',body:c}).then(function(r){if(r.ok)b.textContent='X connected. You can close this tab.';else go()}).catch(go)})();
-</script>
 
 <header class="band">
   <div class="wrap">

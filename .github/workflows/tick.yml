@@ -48,7 +48,6 @@ jobs:
         run: |
           case "$X_MODE" in
             diag) node scripts/xdiag.mjs ;;
-            login) node scripts/xlogin.mjs ;;
             *) node scripts/xpost.mjs ;;
           esac
       - name: Publish quotes

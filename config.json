@@ -10,6 +10,7 @@
   "max_tokens": 6000,
   "reasoning_effort": "low",
   "show_previous_quote": true,
+  "x_autopost": false,
 
   "models": [
     { "tk": "CLD", "lab": "anthropic", "maker": "Anthropic", "region": "West",

@@ -1,0 +1,142 @@
+// HDX10 → X (@hdx10index). One post per closed trading day.
+// OAuth 2.0 user context: X rotates refresh tokens, so the newest one is kept
+// in data/x/token.enc, encrypted with a key derived from X_CLIENT_SECRET.
+//
+// X_MODE: auto  – post the latest closed day if params.x_autopost is true (default)
+//         check – refresh the token and read @me, post nothing
+//         post  – post the latest closed day now (if not posted yet)
+//         draft – print the post text only (no network, no secrets)
+
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const P = f => ROOT + f;
+const readJSON = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8')); } catch { return d; } };
+const writeJSON = (f, o) => { fs.mkdirSync(P(f).replace(/\/[^/]+$/, ''), { recursive: true }); fs.writeFileSync(P(f), JSON.stringify(o, null, 2) + '\n'); };
+
+const MODE = process.env.X_MODE || 'auto';
+const CID = process.env.X_CLIENT_ID, CSECRET = process.env.X_CLIENT_SECRET, SEED = process.env.X_REFRESH_TOKEN;
+const config = readJSON('config.json', {});
+const names = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
+const STATUS = 'data/x/status.json', POSTED = 'data/x/posted.json', TOKEN = 'data/x/token.enc';
+
+// ---------- the post ----------
+const f2 = n => n.toFixed(2);
+const arrow = n => (n > 0 ? '▲' : n < 0 ? '▼' : '=') + Math.abs(n).toFixed(2);
+const dateLabel = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const label = tk => names[tk] && names[tk] !== tk ? names[tk] : tk;
+
+export function compose(day, prev) {
+  const lines = [`HDX10 · close ${dateLabel(day.date)}`, ''];
+  const dh = prev ? day.h - prev.h : 0, dd = prev ? day.d - prev.d : 0;
+  lines.push(`HEAVEN ${f2(day.h)}${prev ? '  ' + arrow(dh) : ''}`);
+  lines.push(`DOOM   ${f2(day.d)}${prev ? '  ' + arrow(dd) : ''}`);
+  const n = Object.keys(day.per || {}).length || 10;
+  if (prev && prev.per) {
+    let best = null;
+    for (const [tk, [h, d]] of Object.entries(day.per)) {
+      const p = prev.per[tk]; if (!p) continue;
+      const move = Math.abs(h - p[0]) + Math.abs(d - p[1]);
+      if (!best || move > best.move) best = { tk, move, h, d, ph: p[0], pd: p[1] };
+    }
+    if (best && best.move >= 1) {
+      const part = Math.abs(best.d - best.pd) >= Math.abs(best.h - best.ph)
+        ? `Doom ${best.pd} → ${best.d}` : `Heaven ${best.ph} → ${best.h}`;
+      lines.push('', `Biggest move: ${label(best.tk)}, ${part}.`);
+    }
+  }
+  const c = day.consensus;
+  if (c && c.title) {
+    const head = `Top story for ${c.count} of ${n} models: `;
+    const src = c.source ? ` (${c.source})` : '';
+    const room = 270 - lines.join('\n').length - head.length - src.length - 4;
+    const t = c.title.length > room ? c.title.slice(0, room - 1).trimEnd() + '…' : c.title;
+    lines.push('', `${head}“${t}”${src}`);
+  }
+  if (day.insider && day.insider.length) lines.push('', `INSIDER: ${day.insider.map(label).join(', ')} rated news about its own lab.`);
+  let text = lines.join('\n');
+  if ([...text].length > 280) text = [...text].slice(0, 279).join('') + '…';
+  return text;
+}
+
+// ---------- token storage ----------
+const key = () => crypto.createHash('sha256').update('hdx10-x|' + CSECRET).digest();
+function loadRefresh() {
+  const box = readJSON(TOKEN, null);
+  if (box) {
+    try {
+      const d = crypto.createDecipheriv('aes-256-gcm', key(), Buffer.from(box.iv, 'base64'));
+      d.setAuthTag(Buffer.from(box.tag, 'base64'));
+      return Buffer.concat([d.update(Buffer.from(box.ct, 'base64')), d.final()]).toString('utf8');
+    } catch { console.log('stored token unreadable, falling back to X_REFRESH_TOKEN'); }
+  }
+  return SEED;
+}
+function saveRefresh(tok) {
+  const iv = crypto.randomBytes(12);
+  const c = crypto.createCipheriv('aes-256-gcm', key(), iv);
+  const ct = Buffer.concat([c.update(tok, 'utf8'), c.final()]);
+  writeJSON(TOKEN, { iv: iv.toString('base64'), tag: c.getAuthTag().toString('base64'), ct: ct.toString('base64'), updated: new Date().toISOString() });
+}
+
+async function accessToken() {
+  const rt = loadRefresh();
+  if (!rt) throw new Error('no refresh token');
+  const r = await fetch('https://api.x.com/2/oauth2/token', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded',
+      Authorization: 'Basic ' + Buffer.from(`${CID}:${CSECRET}`).toString('base64'),
+    },
+    body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: rt, client_id: CID }),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || !j.access_token) throw new Error(`token refresh ${r.status}: ${JSON.stringify(j).slice(0, 300)}`);
+  if (j.refresh_token) saveRefresh(j.refresh_token);
+  return { token: j.access_token, scope: j.scope || '' };
+}
+
+async function api(path, token, body) {
+  const r = await fetch('https://api.x.com/2' + path, {
+    method: body ? 'POST' : 'GET',
+    headers: { Authorization: 'Bearer ' + token, ...(body ? { 'Content-Type': 'application/json' } : {}) },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(`${path} ${r.status}: ${JSON.stringify(j).slice(0, 300)}`);
+  return j;
+}
+
+// ---------- main ----------
+const days = readJSON('data/days.json', []);
+const day = days[days.length - 1], prev = days[days.length - 2];
+const posted = readJSON(POSTED, {});
+const draft = day ? compose(day, prev) : null;
+
+if (MODE === 'draft') { console.log(draft); console.log(`\n(${[...(draft || '')].length} chars)`); process.exit(0); }
+if (!CID || !CSECRET) { console.log('X secrets not set, skipping'); process.exit(0); }
+
+const status = { mode: MODE, at: new Date().toISOString(), day: day && day.date, draft };
+try {
+  if (MODE === 'check') {
+    const { token, scope } = await accessToken();
+    const me = await api('/users/me', token);
+    Object.assign(status, { ok: true, username: me.data && me.data.username, scope });
+  } else if (MODE === 'post' || (MODE === 'auto' && config.x_autopost)) {
+    if (!day) throw new Error('no closed day yet');
+    if (posted[day.date]) { status.ok = true; status.note = 'already posted'; }
+    else {
+      const { token } = await accessToken();
+      const res = await api('/tweets', token, { text: draft });
+      posted[day.date] = { id: res.data && res.data.id, at: status.at };
+      writeJSON(POSTED, posted);
+      Object.assign(status, { ok: true, posted: posted[day.date] });
+    }
+  } else { process.exit(0); }
+} catch (e) {
+  Object.assign(status, { ok: false, error: String(e.message || e) });
+  console.log(status.error);
+}
+writeJSON(STATUS, status);
+console.log(JSON.stringify(status, null, 2));

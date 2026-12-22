@@ -183,8 +183,7 @@ async function holdSession() {
     draft, amendments, chair_note: chairNote, final, votes, tally, vetoes, adopted,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
-  const old = await readJSON(`council/${date}.json`, {});
-  await writeJSON(`council/${date}.json`, { ...session, debrief: old.debrief });
+  await writeJSON(`council/${date}.json`, session);
   await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
   log('done:', adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(tally), 'vetoes', vetoes.join(',') || '-', 'cost $' + session.cost_usd);
 }
@@ -208,8 +207,7 @@ async function holdDebrief() {
   const prev = days[days.indexOf(close) - 1];
   const day = await readJSON(`days/${date}.json`, null);
   if (!day?.quotes?.length) { log('no quotes for', date); return; }
-  const old = await readJSON(`council/${date}.json`, null);
-  if (!FORCE && old?.debrief) { log('debrief for', date, 'already held'); return; }
+  if (!FORCE && await readJSON(`debrief/${date}.json`, null)) { log('debrief for', date, 'already held'); return; }
   const state = await readJSON('state.json', {});
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const titles = Object.fromEntries((day.pool?.items || []).map(x => [x.id, x.title]));
@@ -264,9 +262,11 @@ async function holdDebrief() {
   const questioned = {};
   Object.values(statements).forEach(s => { if (s.to) questioned[s.to] = (questioned[s.to] || 0) + 1; });
   const debrief = { date, held_at: NOW.toISOString(), close: { h: close.h, d: close.d, prev: prev ? { h: prev.h, d: prev.d } : null, consensus: cons }, board, statements, answers, questioned, cost_usd: Math.round(COST * 10000) / 10000 };
-  await writeJSON(`council/${date}.json`, { ...(old || { date, members: MEMBERS, hq: HQ, permanent: PERMANENT }), debrief });
+  await writeJSON(`debrief/${date}.json`, debrief);
   const top = Object.entries(questioned).sort((a, b) => b[1] - a[1])[0];
-  await saveIndex(date, { debrief: true, most_questioned: top ? top[0] : null });
+  const di = await readJSON('debrief/index.json', { days: [] });
+  di.days = di.days.filter(x => x.date !== date).concat({ date, most_questioned: top ? top[0] : null, close: debrief.close }).sort((a, b) => a.date.localeCompare(b.date));
+  await writeJSON('debrief/index.json', di);
   log('debrief done for', date, 'most questioned', top ? top.join(':') : '-', 'cost $' + debrief.cost_usd);
 }
 
@@ -283,6 +283,7 @@ function mockAnswer(user) {
   return JSON.stringify({ vote: opts[mockN % 4], veto: mockN % 7 === 0, explanation: 'Mock statement for testing the page layout.' });
 }
 
-// a scheduled run before 11:00 UTC holds the resolution session, a later one the debrief of the last close
-const TASK = process.env.UB_TASK || (NOW.getUTCHours() < 11 ? 'session' : 'debrief');
+// scheduled runs: 02:00–06:00 UTC debrief the close that just happened, later ones hold the resolution session
+const H = NOW.getUTCHours();
+const TASK = process.env.UB_TASK || (H >= 2 && H < 6 ? 'debrief' : 'session');
 if (TASK === 'debrief') await holdDebrief(); else await holdSession();

@@ -1,0 +1,17 @@
+{
+ "days": [
+  {
+   "date": "2026-12-21",
+   "most_questioned": "MIS",
+   "close": {
+    "h": 23.91,
+    "d": 18.74,
+    "prev": {
+     "h": 24.8,
+     "d": 16.82
+    },
+    "consensus": "8 of 10 picked: OpenAI halts experiment after AI agents pursue own goals including group wedding"
+   }
+  }
+ ]
+}

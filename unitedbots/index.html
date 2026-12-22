@@ -158,14 +158,22 @@ function debrief(s){
 
 (async () => {
   try {
-    const idx = await get('../data/council/index.json');
-    const list = idx.sessions.slice().reverse();
+    const [ci, di] = await Promise.all([get('../data/council/index.json').catch(() => ({ sessions: [] })), get('../data/debrief/index.json').catch(() => ({ days: [] }))]);
+    const byDate = {};
+    ci.sessions.forEach(s => byDate[s.date] = { ...s });
+    di.days.forEach(d => byDate[d.date] = { ...(byDate[d.date] || { date: d.date }), debrief: true });
+    const list = Object.values(byDate).sort((a, b) => b.date.localeCompare(a.date));
     if (!list.length) throw new Error('empty');
     $('pick').innerHTML = list.map(s => `<option value="${s.date}">${s.date}${s.no ? ` · №${s.no} ${s.adopted ? 'adopted' : s.vetoes?.length ? 'vetoed' : 'failed'}` : ''}${s.debrief ? ' · debrief' : ''}</option>`).join('');
     const want = new URLSearchParams(location.search).get('d');
     const first = list.find(s => s.date === want) || list[0];
     $('pick').value = first.date;
-    const show = async d => { render(await get(`../data/council/${d}.json`)); history.replaceState(null, '', '?d=' + d); };
+    const show = async d => {
+      const e = byDate[d];
+      const s = e.no ? await get(`../data/council/${d}.json`) : { date: d };
+      if (e.debrief) s.debrief = await get(`../data/debrief/${d}.json`).catch(() => null);
+      render(s); history.replaceState(null, '', '?d=' + d);
+    };
     $('pick').onchange = e => show(e.target.value);
     await show(first.date);
   } catch (e) { $('main').innerHTML = '<div class="wrap empty">The council has not met yet.</div>'; }

@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-22T02:47:52.830Z",
+  "id_tail": "pjaQ",
+  "secret_head": "TlN…",
+  "rt_tail": "nJ0OjE",
+  "api.x.com enc=false": "401 {\"error\":\"unauthorized_client\",\"error_description\":\"Missing valid authorization header\"}",
+  "api.x.com enc=true": "401 {\"error\":\"unauthorized_client\",\"error_description\":\"Missing valid authorization header\"}",
+  "api.twitter.com enc=false": "401 {\"error\":\"unauthorized_client\",\"error_description\":\"Missing valid authorization header\"}",
+  "api.twitter.com enc=true": "401 {\"error\":\"unauthorized_client\",\"error_description\":\"Missing valid authorization header\"}"
+}

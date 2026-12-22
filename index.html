@@ -324,6 +324,8 @@ function computeLast() {
     let last = null;
     for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, carried: true }; }
     if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py };
+    const sl = !ASOF && STATE?.last?.[tk];   // ASI answers given outside the trading log (the ASI auction)
+    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } }
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;

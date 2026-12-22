@@ -9,6 +9,10 @@ on:
         description: 'X: auto | check | post'
         required: false
         default: 'auto'
+      task:
+        description: 'tick | asi (one-off ASI auction)'
+        required: false
+        default: 'tick'
       x_state:
         required: false
         default: ''
@@ -35,6 +39,7 @@ jobs:
       - name: Run the exchange
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          HDX_TASK: ${{ github.event.inputs.task || 'tick' }}
         run: node scripts/tick.mjs
       - name: Post the close to X
         continue-on-error: true

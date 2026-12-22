@@ -278,9 +278,50 @@ async function finalize(day, state) {
   log('closed', day.date, JSON.stringify(day.close.consensus));
 }
 
+// ---------- one-off ASI auction: every model gives its ASI estimates at once ----------
+async function asiAuction() {
+  const state = await readJSON('state.json', { last: {}, models: null });
+  const models = state.models || {};
+  const now = NOW.getUTCFullYear();
+  const user = [
+    'QUESTION',
+    'Estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.',
+    `ASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from ${now} to 2101; answer 2101 if you expect it after 2100 or never.`,
+    `P_ASI: the probability, from 0 to 100, that ASI appears by the end of ${PY}. Give one decimal place.`,
+    'assessment: at most two sentences on what drives your estimate.',
+    '',
+    'Reply in exactly this form:',
+    '{"asi_year":0,"p_asi":0.0,"assessment":"..."}'
+  ].join('\n');
+  const out = { t: NOW.toISOString(), py: PY, prompt: { system: SYSTEM, user }, quotes: [] };
+  await Promise.all(TKS.map(async tk => {
+    const q = { tk, model: models[tk], status: 'ok' };
+    let res = null, err = null;
+    for (let i = 0; i < 3 && !res; i++) {
+      try { res = MOCK ? { text: JSON.stringify({ asi_year: 2030 + TKS.indexOf(tk), p_asi: 5, assessment: 'mock' }), model: models[tk] } : await callModel(models[tk], user); }
+      catch (e) { err = e.message; await new Promise(r => setTimeout(r, 6000 * (i + 1))); }
+    }
+    if (!res) { q.status = 'error'; q.reason = err; out.quotes.push(q); return; }
+    q.model = res.model || q.model; q.usage = res.usage || undefined;
+    const a = parseAnswer(res.text), ay = a && parseInt(a.asi_year, 10), pa = a && num(a.p_asi);
+    if (Number.isFinite(ay) && ay >= now && ay <= 2101) q.asi = ay;
+    if (pa !== null && pa >= 0 && pa <= 100) q.pasi = pa;
+    q.assessment = a && typeof a.assessment === 'string' ? a.assessment.slice(0, 600) : '';
+    if (q.asi == null && q.pasi == null) { q.status = 'halted'; q.raw = (res.text || '').slice(0, 1500); }
+    else if (state.last[tk]) { if (q.asi) state.last[tk].asi = q.asi; if (q.pasi != null) { state.last[tk].pasi = q.pasi; state.last[tk].py = PY; } }
+    out.quotes.push(q);
+  }));
+  out.quotes.sort((a, b) => TKS.indexOf(a.tk) - TKS.indexOf(b.tk));
+  const c = composite(state.last); out.eta = c?.eta ?? null; out.p = c?.p ?? null;
+  await writeJSON('asi_auction.json', out);
+  await writeJSON('state.json', state);
+  log('ASI auction', out.eta, out.p, out.quotes.map(q => `${q.tk}:${q.asi ?? '-'}/${q.pasi ?? '-'}`).join(' '));
+}
+
 // ---------- main ----------
 async function main() {
   if (!MOCK && !KEY) throw new Error('OPENROUTER_API_KEY is not set');
+  if (process.env.HDX_TASK === 'asi') return asiAuction();
   const td = tradingDay(NOW);
   const state = await readJSON('state.json', { last: {}, models: null, listings: [], warm: false });
   let day = await readJSON(`days/${td.date}.json`, null);

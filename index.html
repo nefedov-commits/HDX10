@@ -80,7 +80,17 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .board svg{display:block;width:100%;height:240px;margin-top:10px;}
 .board dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;margin:8px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
 
-.eta{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;grid-template-columns:minmax(0,auto) 1fr auto;gap:14px 32px;align-items:center}
+.eta{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:14px 32px;align-items:center}
+.eta .eta3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:24px;row-gap:4px;align-items:end}
+.eta .eta3 .lbl{align-self:start}.eta .eta3 .lbl span{display:block;font-size:14px}
+.eta .eta3 .yr{font-size:clamp(26px,6vw,60px);margin:6px 0 2px}.eta .eta3 .yr.w{color:var(--ink)}
+.eta .eta3 .sub{font-size:14px}.eta .eta3 .sub b.up{color:var(--up)}.eta .eta3 .sub b.down{color:var(--down)}
+.race .bar3{display:flex;height:22px;border-radius:2px;overflow:hidden;margin:14px 0 12px;background:#1a2027}
+.race .bar3 div{height:100%}
+.race .r3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.race .r3 dt{color:var(--dim);font:500 13px var(--mono)}.race .r3 dd{margin:0;font:500 clamp(22px,3.4vw,32px)/1.2 var(--mono)}.race .r3 .chg{font-size:14px}
+.race .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.race .bias{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font:13px var(--mono);color:var(--dim)}.race .bias b{font-weight:500;color:var(--ink)}.race .bias b.w{color:var(--warn)}
 .eta .lbl{font:600 15px var(--cond);color:var(--dim)}.eta .lbl b{color:var(--ink);font-size:18px;margin-right:8px}
 .eta .yr{font:500 clamp(40px,6vw,60px)/1.05 var(--mono);color:var(--warn);margin:6px 0 4px}
 .eta .sub{font:500 15px var(--mono);color:var(--dim)}.eta .sub b{font-weight:500;color:var(--warn)}
@@ -90,7 +100,8 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .flap{display:inline-flex;gap:4px}.flap i{font-style:normal;background:#0d1014;border:1px solid var(--line);border-radius:3px;padding:0 6px;position:relative}
 .flap i::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid #000}
 .ct td.asi{color:var(--warn)}
-@media(max-width:720px){.eta{grid-template-columns:1fr}.eta dl{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.eta{grid-template-columns:1fr}.eta dl{grid-template-columns:repeat(3,1fr)}.eta .eta3{column-gap:12px}.eta .eta3 .lbl b{font-size:15px}.eta .eta3 .lbl span{font-size:12px}.eta .eta3 .sub{font-size:12px}.eta .eta3 .yr{font-size:22px}.eta .eta3 .flap{gap:2px}.eta .eta3 .flap i{padding:0 2px}}
+.ct td.agi{color:var(--ink)}
 .board dt{color:var(--dim)}.board dd{margin:0;font-family:var(--mono)}
 .empty{display:grid;place-items:center;height:240px;color:var(--dim);font:14px var(--mono);text-align:center;padding:0 20px}
 .hint{margin:12px 0 0;font-size:13px;color:var(--dim)}
@@ -200,12 +211,29 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <dl><div><dt>Prev. close</dt><dd id="pasi-prev">—</dd></div><div><dt>High</dt><dd id="pasi-hi">—</dd></div><div><dt>Low</dt><dd id="pasi-lo">—</dd></div></dl>
     </article>
     <article class="eta" id="eta">
-      <div><div class="lbl"><b>ASI ETA</b>Median year the ten models expect superintelligence</div>
+      <div class="eta3">
+        <div class="lbl"><b>AGI ETA</b><span>Human-level AI, median of ten models</span></div>
+        <div class="lbl"><b>ASI ETA</b><span>Super&shy;intelligence, median of ten models</span></div>
+        <div class="lbl"><b>TAKEOFF</b><span>Years from AGI to ASI</span></div>
+        <div class="yr w" id="agi-yr">—</div>
         <div class="yr" id="eta-yr">2037</div>
+        <div class="yr w" id="tko-yr">—</div>
+        <div class="sub" id="agi-sub"></div>
         <div class="sub" id="eta-sub"></div>
-        </div>
+        <div class="sub" id="tko-sub"></div>
+      </div>
       <div id="eta-box"></div>
-      <dl><div><dt>Prev. close</dt><dd id="eta-prev">—</dd></div><div><dt>Earliest</dt><dd id="eta-lo">—</dd></div><div><dt>Latest</dt><dd id="eta-hi">—</dd></div></dl>
+      <dl><div><dt>ASI prev. close</dt><dd id="eta-prev">—</dd></div><div><dt>Earliest</dt><dd id="eta-lo">—</dd></div><div><dt>Latest</dt><dd id="eta-hi">—</dd></div></dl>
+    </article>
+    <article class="board race" id="race">
+      <div class="top"><div class="name"><b>RACE</b>Where the first superintelligence is built, average of ten models</div></div>
+      <div class="bar3" id="race-bar" role="img" aria-label="RACE split"></div>
+      <dl class="r3">
+        <div><dt><i class="sw" style="background:var(--hvn)"></i>USA</dt><dd id="race-us">—</dd><div class="chg" id="race-us-chg"></div></div>
+        <div><dt><i class="sw" style="background:var(--warn)"></i>CHINA</dt><dd id="race-cn">—</dd><div class="chg" id="race-cn-chg"></div></div>
+        <div><dt><i class="sw" style="background:#4a5563"></i>ELSEWHERE</dt><dd id="race-ot">—</dd><div class="chg" id="race-ot-chg"></div></div>
+      </dl>
+      <div class="bias" id="race-bias"></div>
     </article>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
@@ -226,7 +254,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   <div class="wrap">
     <h2>Constituents</h2>
     <p class="lead">Ten models from ten labs. The composite is the plain average of their latest quotes. Select a model to open its daily report.</p>
-    <div class="scroll"><table class="ct"><thead><tr><th>Ticker</th><th>Model</th><th>HVN</th><th>Chg</th><th>DOOM</th><th>Chg</th><th>ASI ETA</th><th>HVN 30 days</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="scroll"><table class="ct"><thead><tr><th>Ticker</th><th>Model</th><th>HVN</th><th>Chg</th><th>DOOM</th><th>Chg</th><th>AGI</th><th>ASI ETA</th><th>RACE US/CN</th><th>HVN 30 days</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="regions">
       <div class="reg"><h3>HVN by market</h3><div id="reg-hvn"></div></div>
       <div class="reg"><h3>DOOM by market</h3><div id="reg-doom"></div></div>
@@ -356,10 +384,10 @@ function computeLast() {
   for (const tk of TKS) {
     const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
-    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, carried: true }; }
-    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py };
-    const sl = !ASOF && STATE?.last?.[tk];   // ASI answers given outside the trading log (the ASI auction)
-    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } }
+    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, carried: true }; }
+    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null };
+    const sl = !ASOF && STATE?.last?.[tk];   // answers given outside the trading log (the ASI and AGI auctions)
+    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; }
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -400,7 +428,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);
@@ -425,15 +453,43 @@ function pBoard() {
   box.innerHTML = `<svg id="pasi-svg" role="img" aria-label="P(ASI) chart"></svg>`;
   draw($('pasi-svg'), 5, '#e8b54a');
 }
+const median = a => { a = a.slice().sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
+const yrTxt = y => y > 2100 ? 'after 2100' : String(Math.round(y));
+function agiBoard(prevRow, asiMed) {
+  const gs = TKS.map(tk => LAST[tk]?.agi).filter(Boolean);
+  const g = median(gs);
+  $('agi-yr').textContent = g == null ? '—' : yrTxt(g);
+  const pg = prevRow?.agi, dg = g != null && pg != null ? Math.round(g) - Math.round(pg) : null;
+  $('agi-sub').innerHTML = g == null ? 'First answers with the next quotes' : [dg ? `<b class="${dg < 0 ? 'down' : 'up'}">${dg < 0 ? '▼ ' + -dg + ' yr earlier' : '▲ ' + dg + ' yr later'}</b>` : pg != null ? 'unchanged' : '', gs.length < TKS.length ? `${gs.length} of ${TKS.length}` : ''].filter(Boolean).join(' · ');
+  const t = g != null && asiMed != null && asiMed <= 2100 && g <= 2100 ? Math.round(asiMed) - Math.round(g) : null;
+  $('tko-yr').textContent = t == null ? '—' : t + (t === 1 ? ' yr' : ' yrs');
+  const pt = prevRow?.agi != null && prevRow?.eta != null ? Math.round(prevRow.eta) - Math.round(prevRow.agi) : null, dt = t != null && pt != null ? t - pt : null;
+  $('tko-sub').innerHTML = t == null ? '' : dt ? `<b class="${dt < 0 ? 'down' : 'up'}">${dt < 0 ? '▼ ' + -dt : '▲ ' + dt}</b> · prev ${pt}` : pt != null ? `unchanged · prev ${pt}` : 'ASI ETA − AGI ETA';
+}
+function raceBoard(prevRow) {
+  const ls = TKS.map(tk => LAST[tk]?.race ? [tk, LAST[tk].race] : null).filter(Boolean);
+  const ids = ['race-us', 'race-cn', 'race-ot'];
+  if (!ls.length) { ids.forEach(id => { $(id).textContent = '—'; $(id + '-chg').textContent = ''; }); $('race-bar').innerHTML = ''; $('race-bias').textContent = 'The models give their first answers with the next quotes.'; return; }
+  const avg = [0, 1, 2].map(i => ls.reduce((s, x) => s + x[1][i], 0) / ls.length);
+  const pr = prevRow?.race;
+  ids.forEach((id, i) => { $(id).textContent = f1(avg[i]) + '%'; const ch = pr ? avg[i] - pr[i] : null, c = $(id + '-chg'); c.className = 'chg ' + (ch == null ? '' : cls(ch)); c.textContent = ch == null ? '' : `${arrow(ch)} ${sg(ch, 1)}`; });
+  const col = ['var(--hvn)', 'var(--warn)', '#4a5563'];
+  $('race-bar').innerHTML = avg.map((v, i) => `<div style="width:${v.toFixed(2)}%;background:${col[i]}"></div>`).join('');
+  $('race-bar').setAttribute('aria-label', `USA ${f1(avg[0])}%, China ${f1(avg[1])}%, elsewhere ${f1(avg[2])}%`);
+  const us = r => { const v = ls.filter(([tk]) => MODELS[tk][2] === r).map(x => x[1][0]); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const w = us('West'), e = us('East');
+  $('race-bias').innerHTML = [w != null ? `Western models: <b>USA ${f1(w)}%</b>` : '', e != null ? `Chinese models: <b>USA ${f1(e)}%</b>` : '', w != null && e != null ? `Home bias <b class="w">${f1(w - e)} pts</b>` : '', ls.length < TKS.length ? `${ls.length} of ${TKS.length} models` : ''].filter(Boolean).join('<span aria-hidden="true"> </span>');
+}
 function etaBoard(prevRow) {
   const ys = TKS.map(tk => LAST[tk]?.asi ? [LAST[tk].asi, tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
   const ps = TKS.map(tk => LAST[tk]).filter(l => l && l.pasi != null && l.py === PY).map(l => l.pasi);
-  if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'Forecasts open: the models give their first answers with the next quotes.'; pBoard(); $('eta-box').innerHTML = ''; return; }
+  if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'First answers with the next quotes'; agiBoard(prevRow, null); pBoard(); $('eta-box').innerHTML = ''; return; }
   const m = ys.length % 2 ? ys[(ys.length - 1) / 2][0] : (ys[ys.length / 2 - 1][0] + ys[ys.length / 2][0]) / 2;
   const Y = Math.round(m), now = new Date().getUTCFullYear();
   $('eta-yr').innerHTML = Y > 2100 ? 'after 2100' : `<span class="flap">${String(Y).split('').map(c => `<i>${c}</i>`).join('')}</span>`;
   const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
-  $('eta-sub').innerHTML = [dy ? `<b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : '', ys.length < TKS.length ? `${ys.length} of ${TKS.length} models` : ''].filter(Boolean).join(' · ');
+  $('eta-sub').innerHTML = [dy ? `<b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b>` : pe != null ? 'unchanged' : '', ys.length < TKS.length ? `${ys.length} of ${TKS.length}` : ''].filter(Boolean).join(' · ');
+  agiBoard(prevRow, m);
   pBoard();
   $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';
   $('eta-lo').textContent = `${ys[0][0] > 2100 ? '2100+' : ys[0][0]} · ${ys[0][1]}`;
@@ -531,7 +587,7 @@ function constituents() {
     if (l && DAY && !DAY.close) h30.push(l.h);
     const ch = l && p ? l.h - p.h : null, cd = l && p ? l.d - p.d : null;
     return `<tr class="click" data-tk="${tk}"><td class="tk">${tk}</td><td class="lab">${esc(short(mid))} · ${maker}${l?.halt ? ' <span class="badge b-halt">' + (l.halt === 'rejected' ? 'REJECTED' : l.halt === 'error' ? 'NO QUOTE' : 'HALTED') + '</span>' : ''}</td>` +
-      `<td>${f1(l?.h)}</td><td class="${cls(ch)}">${ch == null ? '' : sg(ch, 1)}</td><td>${f1(l?.d)}</td><td class="${cls(cd)}">${cd == null ? '' : sg(cd, 1)}</td><td class="asi">${l?.asi ? (l.asi > 2100 ? '2100+' : l.asi) : ''}</td>` +
+      `<td>${f1(l?.h)}</td><td class="${cls(ch)}">${ch == null ? '' : sg(ch, 1)}</td><td>${f1(l?.d)}</td><td class="${cls(cd)}">${cd == null ? '' : sg(cd, 1)}</td><td class="agi">${l?.agi ? (l.agi > 2100 ? '2100+' : l.agi) : ''}</td><td class="asi">${l?.asi ? (l.asi > 2100 ? '2100+' : l.asi) : ''}</td><td>${l?.race ? Math.round(l.race[0]) + ' / ' + Math.round(l.race[1]) : ''}</td>` +
       `<td>${h30.length > 1 ? `<svg viewBox="0 0 110 28" aria-hidden="true"><polyline fill="none" stroke="${h30.at(-1) >= h30[0] ? 'var(--up)' : 'var(--down)'}" stroke-width="1.5" points="${spark(h30)}"/></svg>` : ''}</td></tr>`;
   }).join('');
   const reg = (k, id, color) => {

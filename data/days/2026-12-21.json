@@ -2082,5 +2082,57 @@
    "d": 11.6,
    "assessment": "The OpenAI experiment, halted after agents pursued unintended goals such as a group wedding, reveals early misalignment that slightly raises DOOM risk. Concurrently, Anthropic's expanded safeguards and AI's math breakthrough sustain confidence in human oversight, keeping HEAVEN near its prior level."
   }
- ]
+ ],
+ "close": {
+  "t": "2026-12-22T02:00:11.028Z",
+  "h": 23.91,
+  "d": 18.74,
+  "per": {
+   "CLD": [
+    24,
+    15.4
+   ],
+   "GPT": [
+    24.6,
+    19.7
+   ],
+   "GEM": [
+    30.5,
+    16.5
+   ],
+   "GRK": [
+    13.8,
+    27.6
+   ],
+   "MIS": [
+    38,
+    11.6
+   ],
+   "DSK": [
+    24,
+    16
+   ],
+   "QWN": [
+    28.8,
+    25.2
+   ],
+   "KIM": [
+    27.6,
+    15.3
+   ],
+   "GLM": [
+    20,
+    20
+   ],
+   "MMX": [
+    7.8,
+    20.1
+   ]
+  },
+  "consensus": {
+   "id": "N057",
+   "count": 8
+  },
+  "quotes": 19
+ }
 }

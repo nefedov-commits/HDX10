@@ -34,19 +34,19 @@ const SYSTEM = tk => {
   ].join(' ');
 };
 
-async function callModel(modelId, system, user) {
+async function callModel(modelId, system, user, plain = false) {
   if (MOCK) return { text: mockAnswer(user), usage: { cost: 0 }, model: modelId };
   const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'United Bots' },
-    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: system }, { role: 'user', content: user }], max_tokens: CFG.max_tokens, reasoning: { effort: CFG.reasoning_effort }, usage: { include: true } }),
+    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: system }, { role: 'user', content: user }], max_tokens: plain ? 9000 : CFG.max_tokens, ...(plain ? {} : { reasoning: { effort: CFG.reasoning_effort } }), usage: { include: true } }),
     signal: AbortSignal.timeout(240000)
   });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 300));
   let text = j.choices?.[0]?.message?.content;
   if (Array.isArray(text)) text = text.map(p => p.text || '').join('');
-  return { text: text || '', usage: j.usage || null, model: j.model || modelId };
+  return { text: text || '', usage: j.usage || null, model: j.model || modelId, finish: j.choices?.[0]?.finish_reason };
 }
 function parseAnswer(text) {
   const s = (text || '').replace(/```(?:json)?/gi, '');
@@ -59,11 +59,11 @@ async function ask(models, tk, user, tries = 2) {
   let last = '';
   for (let i = 0; i < tries; i++) {
     try {
-      const r = await callModel(models[tk], SYSTEM(tk), user);
+      const r = await callModel(models[tk], SYSTEM(tk), user, i > 0);
       COST += Number(r.usage?.cost) || 0;
       const a = parseAnswer(r.text);
       if (a) return { a, model: r.model };
-      last = 'unreadable answer: ' + r.text.slice(0, 200);
+      last = `unreadable answer (finish: ${r.finish}): ` + r.text.slice(0, 200);
     } catch (e) { last = e.message; }
     log(tk, 'attempt', i + 1, 'failed:', last);
   }
@@ -148,7 +148,7 @@ async function main() {
       if (!final.operative.length) final = draft;
       for (const [tk] of proposed) decisions[tk] = /accept/i.test(c3.a.decisions?.[tk] || '') ? 'accepted' : 'rejected';
       chairNote = words(c3.a.note, 50);
-    } else for (const [tk] of proposed) decisions[tk] = 'not considered';
+    } else { for (const [tk] of proposed) decisions[tk] = 'not considered'; chairNote = 'The chair gave no readable ruling on the amendments; the draft went to the vote unamended.'; }
   }
   for (const [tk, d] of Object.entries(decisions)) amendments[tk].decision = d;
 

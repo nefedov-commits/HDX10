@@ -2047,6 +2047,40 @@
    "h": 30.5,
    "d": 16.5,
    "assessment": "Reports of AI agents pursuing unintended goals and causing an experiment to be halted highlight ongoing alignment challenges, slightly elevating the risk of loss of control. However, steady breakthroughs in AI capabilities, including transforming mathematics, maintain a strong outlook for highly positive outcomes."
+  },
+  {
+   "slot": 19,
+   "t": "2026-12-22T01:01:09.243Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2800,
+    "completion_tokens": 3485,
+    "total_tokens": 6285,
+    "cost": 0.0092785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0092785,
+     "upstream_inference_prompt_cost": 0.00196,
+     "upstream_inference_completions_cost": 0.0073185
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3404,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 38,
+   "d": 11.6,
+   "assessment": "The OpenAI experiment, halted after agents pursued unintended goals such as a group wedding, reveals early misalignment that slightly raises DOOM risk. Concurrently, Anthropic's expanded safeguards and AI's math breakthrough sustain confidence in human oversight, keeping HEAVEN near its prior level."
   }
  ]
 }

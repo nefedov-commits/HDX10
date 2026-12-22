@@ -554,9 +554,10 @@ function bigPair(x, k, y, label, v, ch, o = {}) {
   x.textAlign = 'left'; x.fillStyle = '#8a95a3'; x.font = `600 30px ${k.C}`; x.fillText(label, 88, y);
   x.fillStyle = o.color || '#e8edf2'; x.font = `500 ${sz}px ${k.M}`; x.fillText(v, 88, y + sz);
   if (o.right) {
-    x.font = `500 40px ${k.M}`; x.textAlign = 'right'; let rx = k.W - 88;
-    if (o.rch != null) { const t = `${arrow(o.rch)} ${sg(o.rch, 1)}`; x.fillStyle = o.rch > 0 ? '#2fbf71' : o.rch < 0 ? '#ef4b4b' : '#8a95a3'; x.fillText(t, rx, y + sz - 10); rx -= x.measureText(t).width + 24; }
-    x.fillStyle = '#e8edf2'; x.fillText(o.right, rx, y + sz - 10); x.textAlign = 'left'; return;
+    x.textAlign = 'right'; let rx = k.W - 88;
+    // same font and width as the HEAVEN/DOOM changes, so the triangles line up in one column
+    if (o.rch != null) { const t = `${arrow(o.rch)} ${sg(o.rch, 2)}`; x.font = `500 44px ${k.M}`; x.fillStyle = o.rch > 0 ? '#2fbf71' : o.rch < 0 ? '#ef4b4b' : '#8a95a3'; x.fillText(t, rx, y + sz - 10); rx -= x.measureText(t).width + 28; }
+    x.font = `500 34px ${k.M}`; x.fillStyle = '#e8edf2'; x.fillText(o.right, rx, y + sz - 10); x.textAlign = 'left'; return;
   }
   if (ch != null) { x.fillStyle = ch > 0 ? '#2fbf71' : ch < 0 ? '#ef4b4b' : '#8a95a3'; x.font = `500 44px ${k.M}`; x.textAlign = 'right'; x.fillText(`${arrow(ch)} ${sg(ch, ch === Math.round(ch * 10) / 10 ? 1 : 2)}`, k.W - 88, y + sz - 10); x.textAlign = 'left'; }
 }

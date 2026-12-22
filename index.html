@@ -222,7 +222,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="eta3">
         <div class="lbl"><b>AGI ETA</b><span>Human-level AI, median of ten models</span></div>
         <div class="lbl"><b>ASI ETA</b><span>Super&shy;intelligence, median of ten models</span></div>
-        <div class="lbl"><b>TAKEOFF</b><span>Years from AGI to ASI</span></div>
+        <div class="lbl"><b>TAKEOFF / YEARS</b><span>From AGI to ASI</span></div>
         <div class="yr w" id="agi-yr">—</div>
         <div class="yr" id="eta-yr">2037</div>
         <div class="yr w" id="tko-yr">—</div>
@@ -484,9 +484,9 @@ function agiBoard(prevRow, asiMed) {
   const pg = prevRow?.agi, dg = g != null && pg != null ? Math.round(g) - Math.round(pg) : null;
   $('agi-sub').innerHTML = g == null ? 'First answers with the next quotes' : [dg ? `<b class="${dg < 0 ? 'down' : 'up'}">${dg < 0 ? '▼ ' + -dg + ' yr earlier' : '▲ ' + dg + ' yr later'}</b>` : pg != null ? 'unchanged' : '', gs.length < TKS.length ? `${gs.length} of ${TKS.length}` : ''].filter(Boolean).join(' · ');
   const t = g != null && asiMed != null && asiMed <= 2100 && g <= 2100 ? Math.round(asiMed) - Math.round(g) : null;
-  $('tko-yr').textContent = t == null ? '—' : t + (t === 1 ? ' yr' : ' yrs');
+  $('tko-yr').textContent = t == null ? '—' : String(t);
   const pt = prevRow?.agi != null && prevRow?.eta != null ? Math.round(prevRow.eta) - Math.round(prevRow.agi) : null, dt = t != null && pt != null ? t - pt : null;
-  $('tko-sub').innerHTML = t == null ? '' : dt ? `<b class="${dt < 0 ? 'down' : 'up'}">${dt < 0 ? '▼ ' + -dt : '▲ ' + dt}</b> · prev ${pt}` : pt != null ? `unchanged · prev ${pt}` : 'ASI ETA − AGI ETA';
+  $('tko-sub').innerHTML = t == null ? '' : dt ? `<b class="${dt < 0 ? 'down' : 'up'}">${dt < 0 ? '▼ ' + -dt : '▲ ' + dt}</b> · prev ${pt}` : pt != null ? `unchanged · prev ${pt}` : '';
 }
 function raceBoard(prevRow) {
   const ls = TKS.map(tk => LAST[tk]?.race ? [tk, LAST[tk].race] : null).filter(Boolean);

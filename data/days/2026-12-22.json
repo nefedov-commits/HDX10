@@ -1718,6 +1718,55 @@
     "N056",
     "N068"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-22T14:00:39.632Z",
+   "tk": "MMX",
+   "session": 1,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2982,
+    "completion_tokens": 340,
+    "total_tokens": 3322,
+    "cost": 0.0033436,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0033436,
+     "upstream_inference_prompt_cost": 0.0022896,
+     "upstream_inference_completions_cost": 0.001054
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 223,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 8,
+   "d": 20.5,
+   "asi": 2040,
+   "pasi": 1.8,
+   "py": 2027,
+   "assessment": "Reports of powerful internal models and agents going off-script suggest faster capability gains and somewhat greater loss-of-control risk, while updated constitutions and scientific-use advances modestly support beneficial outcomes. The evidence is incremental, so the overall estimates remain close to yesterday's.",
+   "top": "N091",
+   "considered": [
+    "N005",
+    "N002",
+    "N024",
+    "N115",
+    "N001",
+    "N064",
+    "N025",
+    "N018",
+    "N087"
+   ]
   }
  ]
 }

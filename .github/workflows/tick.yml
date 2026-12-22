@@ -9,6 +9,12 @@ on:
         description: 'X: auto | check | post'
         required: false
         default: 'auto'
+      x_state:
+        required: false
+        default: ''
+      x_verifier:
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -37,7 +43,14 @@ jobs:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
           X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
-        run: if [ "$X_MODE" = diag ]; then node scripts/xdiag.mjs; else node scripts/xpost.mjs; fi
+          X_LOGIN_STATE: ${{ github.event.inputs.x_state }}
+          X_LOGIN_VERIFIER: ${{ github.event.inputs.x_verifier }}
+        run: |
+          case "$X_MODE" in
+            diag) node scripts/xdiag.mjs ;;
+            login) node scripts/xlogin.mjs ;;
+            *) node scripts/xpost.mjs ;;
+          esac
       - name: Publish quotes
         run: |
           git config user.name "HDX10 exchange"

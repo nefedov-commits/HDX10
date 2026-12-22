@@ -81,9 +81,9 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .board dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;margin:8px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
 
 .eta{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:14px 32px;align-items:center}
-.eta .eta3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:24px;row-gap:4px;align-items:end}
+.eta .eta3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:24px;row-gap:4px;align-items:baseline}
 .eta .eta3 .lbl{align-self:start}.eta .eta3 .lbl span{display:block;font-size:14px}
-.eta .eta3 .yr{font-size:clamp(26px,6vw,60px);margin:6px 0 2px}.eta .eta3 .yr.w{color:var(--ink)}
+.eta .eta3 .yr{font-size:clamp(26px,6vw,60px);line-height:1.1;margin:6px 0 2px}.eta .eta3 .yr.w{color:var(--ink)}
 .eta .eta3 .sub{font-size:14px}.eta .eta3 .sub b.up{color:var(--up)}.eta .eta3 .sub b.down{color:var(--down)}
 .race .bar3{display:flex;height:22px;border-radius:2px;overflow:hidden;margin:14px 0 12px;background:#1a2027}
 .race .bar3 div{height:100%}
@@ -508,7 +508,7 @@ function etaBoard(prevRow) {
   if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'First answers with the next quotes'; agiBoard(prevRow, null); pBoard(); $('eta-box').innerHTML = ''; return; }
   const m = ys.length % 2 ? ys[(ys.length - 1) / 2][0] : (ys[ys.length / 2 - 1][0] + ys[ys.length / 2][0]) / 2;
   const Y = Math.round(m), now = new Date().getUTCFullYear();
-  $('eta-yr').innerHTML = Y > 2100 ? 'after 2100' : `<span class="flap">${String(Y).split('').map(c => `<i>${c}</i>`).join('')}</span>`;
+  $('eta-yr').textContent = Y > 2100 ? 'after 2100' : String(Y);
   const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
   $('eta-sub').innerHTML = [dy ? `<b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b>` : pe != null ? 'unchanged' : '', ys.length < TKS.length ? `${ys.length} of ${TKS.length}` : ''].filter(Boolean).join(' · ');
   agiBoard(prevRow, m);

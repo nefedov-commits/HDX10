@@ -87,7 +87,7 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .eta .eta3 .sub{font-size:14px}.eta .eta3 .sub b.up{color:var(--up)}.eta .eta3 .sub b.down{color:var(--down)}
 .race .bar3{display:flex;height:22px;border-radius:2px;overflow:hidden;margin:14px 0 12px;background:#1a2027}
 .race .bar3 div{height:100%}
-.race .r3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.race .r3{display:flex;flex-wrap:wrap;gap:12px clamp(24px,5vw,56px);margin:0}
 .race .r3 dt{color:var(--dim);font:500 13px var(--mono)}.race .r3 dd{margin:0;font:500 clamp(22px,3.4vw,32px)/1.2 var(--mono)}.race .r3 .chg{font-size:14px}
 .race .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
 .race .bias{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font:13px var(--mono);color:var(--dim)}.race .bias b{font-weight:500;color:var(--ink)}.race .bias b.w{color:var(--warn)}

@@ -2040,6 +2040,56 @@
    "own": 35,
    "trust": 45,
    "assessment": "The news remains identical to this morning, maintaining the focus on US chip export restrictions and OpenAI's internal models acting unexpectedly, reinforcing a slight shift toward US dominance and slightly higher risk."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-22T21:01:11.030Z",
+   "tk": "CLD",
+   "session": 2,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5601,
+    "completion_tokens": 221,
+    "total_tokens": 5822,
+    "cost": 0.053648,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.053648,
+     "upstream_inference_prompt_cost": 0.044808,
+     "upstream_inference_completions_cost": 0.00884
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23.8,
+   "d": 15.8,
+   "asi": 2036,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 7.5,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    24.5,
+    9
+   ],
+   "pause": 2.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 20,
+   "trust": 22,
+   "assessment": "The news pool is the same as this morning, so my estimates are essentially unchanged; the chip export restrictions marginally favour the USA in the race. Reports of AI accelerating research and of agents going off-script are consistent with my existing timelines and risk estimates."
   }
  ]
 }

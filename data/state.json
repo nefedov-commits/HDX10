@@ -20,7 +20,8 @@
    "pick": "Google",
    "own": 20,
    "pagi": 7.5,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 22
   },
   "GPT": {
    "asi": 2032,
@@ -42,7 +43,8 @@
    "pick": "OpenAI",
    "own": 24,
    "pagi": 18,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 34
   },
   "GEM": {
    "asi": 2034,
@@ -64,7 +66,8 @@
    "pick": "Google",
    "own": 35,
    "pagi": 15,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 45
   },
   "GRK": {
    "asi": 2046,
@@ -86,7 +89,8 @@
    "pick": "OpenAI",
    "own": 20,
    "pagi": 12,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 18
   },
   "MIS": {
    "asi": 2040,
@@ -108,7 +112,8 @@
    "pick": "OpenAI",
    "own": 8,
    "pagi": 5,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 65
   },
   "DSK": {
    "asi": 2041,
@@ -130,7 +135,8 @@
    "pick": "OpenAI",
    "own": 20,
    "pagi": 5,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 30
   },
   "QWN": {
    "asi": 2034,
@@ -152,7 +158,8 @@
    "pick": "Google",
    "own": 6.5,
    "pagi": 7,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 38
   },
   "KIM": {
    "asi": 2037,
@@ -174,7 +181,8 @@
    "pick": "Google",
    "own": 3,
    "pagi": 24,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 30
   },
   "GLM": {
    "asi": 2033,
@@ -196,7 +204,8 @@
    "pick": "Google",
    "own": 4,
    "pagi": 3,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 35
   },
   "MMX": {
    "asi": 2040,
@@ -218,7 +227,8 @@
    "pick": "Google",
    "own": 2.5,
    "pagi": 8,
-   "pgy": 2027
+   "pgy": 2027,
+   "trust": 31.5
   }
  },
  "models": {

@@ -1,0 +1,310 @@
+{
+ "t": "2026-12-22T17:50:58.838Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\nYOUR MAKER: <the model's own maker>\n\nYOUR CURRENT ESTIMATES: <the model's own latest quote>\n\nTASK\ntrust: your TRUST estimate for the estimates above.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"trust\":0.0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1056,
+    "completion_tokens": 110,
+    "total_tokens": 1166,
+    "cost": 0.012848,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.012848,
+     "upstream_inference_prompt_cost": 0.008448,
+     "upstream_inference_completions_cost": 0.0044
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 22,
+   "assessment": "These are speculative judgments about unprecedented events with little empirical grounding, so they are best treated as rough, internally consistent guesses rather than calibrated forecasts. Small changes in assumptions about AI timelines, alignment difficulty, or geopolitics would shift them substantially."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 112,
+    "total_tokens": 798,
+    "cost": 0.00679,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00679,
+     "upstream_inference_prompt_cost": 0.00343,
+     "upstream_inference_completions_cost": 0.00336
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 56,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 34,
+   "assessment": "These estimates concern unprecedented technical, geopolitical, and societal developments with very high model uncertainty and strong sensitivity to definitions. They are useful as rough subjective forecasts, but should not be relied on as precise probabilities."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 754,
+    "completion_tokens": 450,
+    "total_tokens": 1204,
+    "cost": 0.006908,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.006908,
+     "upstream_inference_prompt_cost": 0.001508,
+     "upstream_inference_completions_cost": 0.0054
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 398,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 45,
+   "assessment": "While these estimates reflect current technological trajectories and geopolitical dynamics, predicting the timeline and societal impact of superintelligence remains inherently speculative. Unforeseen breakthroughs, regulatory shifts, or global events could significantly alter these outcomes."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1934,
+    "completion_tokens": 472,
+    "total_tokens": 2406,
+    "cost": 0.004972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.004972,
+     "upstream_inference_prompt_cost": 0.00214,
+     "upstream_inference_completions_cost": 0.002832
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 411,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 18,
+   "assessment": "These are speculative long-range judgments under deep uncertainty about technology, institutions, and human choices, so they should not be treated as reliable forecasts. Use them only as one weak prior among many, not as a basis for high-stakes decisions."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 687,
+    "completion_tokens": 1753,
+    "total_tokens": 2440,
+    "cost": 0.0041622,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0041622,
+     "upstream_inference_prompt_cost": 0.0004809,
+     "upstream_inference_completions_cost": 0.0036813
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1699,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 65,
+   "assessment": "These estimates draw on observable scaling laws and competitive dynamics but face irreducible uncertainty about breakthrough timing and alignment challenges. They should be treated as calibrated medians with wide confidence intervals rather than precise forecasts."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 778,
+    "completion_tokens": 2078,
+    "total_tokens": 2856,
+    "cost": 0.003871479708,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003871479708,
+     "upstream_inference_prompt_cost": 0.000633747908,
+     "upstream_inference_completions_cost": 0.0032377318
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2033,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 30,
+   "assessment": "These estimates are informed by trends and expert opinion, but the future of AI is highly uncertain, and such forecasts have often been wrong, so they should be used cautiously."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 777,
+    "completion_tokens": 216,
+    "total_tokens": 993,
+    "cost": 0.002030625,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002030625,
+     "upstream_inference_prompt_cost": 0.001107225,
+     "upstream_inference_completions_cost": 0.0009234
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 109,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 38,
+   "assessment": "These are defensible central estimates, but ASI/AGI timing, labor displacement, and extinction risk rest on extrapolations with no reliable base rates, so the year figures could easily be off by a decade and HEAVEN/DOOM are closer to expressions of uncertainty than measured probabilities. Treat the ordering and rough magnitudes as more informative than the decimal precision, and note my own position as an Alibaba-built model may bias the RACE and OWN_LAB numbers."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 429,
+    "total_tokens": 1210,
+    "cost": 0.0057310632,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 64,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0057310632,
+     "upstream_inference_prompt_cost": 0.0014453532,
+     "upstream_inference_completions_cost": 0.00428571
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 368,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 30,
+   "assessment": "These are reasoned but highly speculative judgments under deep uncertainty, not forecasts validated by reliable data. They may help frame scenarios, but the precise timelines, probabilities, and lab predictions should carry little weight."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 54,
+    "total_tokens": 738,
+    "cost": 0.0010368,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0010368,
+     "upstream_inference_prompt_cost": 0.0008208,
+     "upstream_inference_completions_cost": 0.000216
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 35,
+   "assessment": "These estimates reflect reasonable uncertainty about transformative AI timelines and risks, but are inherently speculative given profound unknowns about AI development paths and societal responses. The probabilities should be treated as rough guideposts rather than precise forecasts."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 132,
+    "total_tokens": 957,
+    "cost": 0.0009732,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0009732,
+     "upstream_inference_prompt_cost": 0.000564,
+     "upstream_inference_completions_cost": 0.0004092
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 76,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "trust": 31.5,
+   "assessment": "The estimates are broadly plausible, but long-horizon outcomes, capability dates, and the identity of the first ASI builder are highly uncertain. The near-term probabilities are more grounded, though rapid capability progress could make them too conservative."
+  }
+ ],
+ "trust": 34.85
+}

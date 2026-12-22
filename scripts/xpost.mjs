@@ -62,9 +62,12 @@ export function compose(day, prev) {
 }
 
 // ---------- token storage ----------
+const seedHash = () => SEED ? crypto.createHash('sha256').update('seed|' + SEED).digest('hex').slice(0, 16) : null;
 const key = () => crypto.createHash('sha256').update('hdx10-x|' + CSECRET).digest();
 function loadRefresh() {
   const box = readJSON(TOKEN, null);
+  // a new X_REFRESH_TOKEN secret (fresh login) wins over the stored chain
+  if (box && SEED && box.seed !== seedHash()) { console.log('new X_REFRESH_TOKEN secret, using it'); return SEED; }
   if (box) {
     try {
       const d = crypto.createDecipheriv('aes-256-gcm', key(), Buffer.from(box.iv, 'base64'));
@@ -78,7 +81,7 @@ function saveRefresh(tok) {
   const iv = crypto.randomBytes(12);
   const c = crypto.createCipheriv('aes-256-gcm', key(), iv);
   const ct = Buffer.concat([c.update(tok, 'utf8'), c.final()]);
-  writeJSON(TOKEN, { iv: iv.toString('base64'), tag: c.getAuthTag().toString('base64'), ct: ct.toString('base64'), updated: new Date().toISOString() });
+  writeJSON(TOKEN, { seed: seedHash(), iv: iv.toString('base64'), tag: c.getAuthTag().toString('base64'), ct: ct.toString('base64'), updated: new Date().toISOString() });
 }
 
 async function accessToken() {
@@ -125,7 +128,7 @@ try {
   if (MODE === 'check') {
     const { token, scope } = await accessToken();
     const me = await api('/users/me', token);
-    Object.assign(status, { ok: true, username: me.data && me.data.username, scope });
+    Object.assign(status, { ok: /tweet\.write/.test(scope), username: me.data && me.data.username, scope, ...(/tweet\.write/.test(scope) ? {} : { error: 'token has no tweet.write scope' }) });
   } else if (MODE === 'post' || (MODE === 'auto' && config.x_autopost)) {
     if (!day) throw new Error('no closed day yet');
     if (posted[day.date]) { status.ok = true; status.note = 'already posted'; }

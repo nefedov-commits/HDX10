@@ -253,13 +253,13 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     </article>
     <div class="boards pboard">
     <article class="board" id="pauseb">
-      <div class="top"><div class="name"><b>PAUSE</b>Global AI halt or limit by 2030, average of ten</div><div class="chg" id="pause-chg"></div></div>
+      <div class="top"><div class="name"><b>P(PAUSE)</b>Global treaty to stop or cap AI by 2030, average of ten</div><div class="chg" id="pause-chg"></div></div>
       <div class="val" id="pause-val">7.00%</div>
       <div id="pause-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pause-prev">—</dd></div><div><dt>High</dt><dd id="pause-hi">—</dd></div><div><dt>Low</dt><dd id="pause-lo">—</dd></div></dl>
     </article>
     <article class="board" id="laborb">
-      <div class="top"><div class="name"><b>LABOR</b>Half of today's paid work, median year</div><div class="chg" id="labor-chg"></div></div>
+      <div class="top"><div class="name"><b>LABOR ETA</b>Year AI does half of all paid work, median of ten</div><div class="chg" id="labor-chg"></div></div>
       <div class="val" id="labor-val">2045</div>
       <div id="labor-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="labor-prev">—</dd></div><div><dt>Earliest</dt><dd id="labor-lo">—</dd></div><div><dt>Latest</dt><dd id="labor-hi">—</dd></div></dl>
@@ -467,7 +467,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'PAUSE', prevRow); yearChart('labor', 'labor', 9, 'LABOR', prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);

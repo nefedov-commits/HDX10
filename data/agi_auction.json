@@ -1,8 +1,8 @@
 {
- "t": "2026-12-22T17:10:56.645Z",
+ "t": "2026-12-22T17:33:14.604Z",
  "prompt": {
   "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
-  "user": "QUESTION\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\nassessment: at most two sentences on what drives your estimates.\n\nReply in exactly this form:\n{\"agi_year\":0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"assessment\":\"...\"}"
+  "user": "QUESTION\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\nassessment: at most two sentences on what drives your estimates.\n\nReply in exactly this form:\n{\"agi_year\":0,\"p_agi\":0.0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"assessment\":\"...\"}"
  },
  "quotes": [
   {
@@ -10,10 +10,10 @@
    "model": "anthropic/claude-fable-5.2",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 293,
-    "completion_tokens": 144,
-    "total_tokens": 437,
-    "cost": 0.008104,
+    "prompt_tokens": 344,
+    "completion_tokens": 165,
+    "total_tokens": 509,
+    "cost": 0.009352,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -22,9 +22,9 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.008104,
-     "upstream_inference_prompt_cost": 0.002344,
-     "upstream_inference_completions_cost": 0.00576
+     "upstream_inference_cost": 0.009352,
+     "upstream_inference_prompt_cost": 0.002752,
+     "upstream_inference_completions_cost": 0.0066
     },
     "completion_tokens_details": {
      "reasoning_tokens": 0,
@@ -33,22 +33,24 @@
     }
    },
    "agi": 2033,
+   "pagi": 7.5,
+   "pgy": 2027,
    "race": [
-    68,
-    24,
-    8
+    66,
+    25,
+    9
    ],
-   "assessment": "Rapid capability gains and massive compute investment suggest AGI in the early 2030s, though reliability, autonomy and continual learning gaps add uncertainty. The USA leads in frontier labs, chips and capital, with China a strong second and a small chance of others such as the UK or a multinational effort."
+   "assessment": "Rapid capability gains and massive compute investment suggest AGI within roughly a decade, but remaining gaps in reliability, long-horizon autonomy, and continual learning make very near-term arrival unlikely. The USA leads in compute, capital, and frontier labs, with China as the main challenger and a small chance of elsewhere."
   },
   {
    "tk": "GPT",
    "model": "openai/gpt-5.5",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 198,
-    "completion_tokens": 190,
-    "total_tokens": 388,
-    "cost": 0.00669,
+    "prompt_tokens": 237,
+    "completion_tokens": 186,
+    "total_tokens": 423,
+    "cost": 0.006765,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -57,33 +59,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.00669,
-     "upstream_inference_prompt_cost": 0.00099,
-     "upstream_inference_completions_cost": 0.0057
+     "upstream_inference_cost": 0.006765,
+     "upstream_inference_prompt_cost": 0.001185,
+     "upstream_inference_completions_cost": 0.00558
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 84,
+     "reasoning_tokens": 70,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2031,
+   "agi": 2030,
+   "pagi": 18,
+   "pgy": 2027,
    "race": [
-    61,
-    24,
-    15
+    68,
+    18,
+    14
    ],
-   "assessment": "Rapid scaling, algorithmic progress, and large investment make AGI plausible in the early 2030s, though bottlenecks in reliability, autonomy, and data could delay it. The USA currently leads in frontier labs, compute access, and semiconductor ecosystem, while China remains the strongest challenger and other regions have meaningful but smaller chances."
+   "assessment": "Rapid scaling, better agents, and heavy investment make AGI plausible this decade, but reliability, autonomy, data/compute bottlenecks, and deployment frictions keep my median from being earlier. The USA leads in frontier labs, chips, and capital, while China remains the main alternative and other regions could matter via open-source or multinational efforts."
   },
   {
    "tk": "GEM",
    "model": "google/gemini-3.1-pro-preview",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 206,
-    "completion_tokens": 563,
-    "total_tokens": 769,
-    "cost": 0.007168,
+    "prompt_tokens": 251,
+    "completion_tokens": 786,
+    "total_tokens": 1037,
+    "cost": 0.009934,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -92,33 +96,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.007168,
-     "upstream_inference_prompt_cost": 0.000412,
-     "upstream_inference_completions_cost": 0.006756
+     "upstream_inference_cost": 0.009934,
+     "upstream_inference_prompt_cost": 0.000502,
+     "upstream_inference_completions_cost": 0.009432
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 468,
+     "reasoning_tokens": 654,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
    "agi": 2032,
+   "pagi": 15,
+   "pgy": 2027,
    "race": [
     65,
     25,
     10
    ],
-   "assessment": "Current scaling laws and massive capital investments heavily favor the USA for initial breakthroughs, pointing toward an early 2030s AGI. China's state-backed resources and rapid integration make it the strongest single-nation competitor, while distributed global efforts trail in compute."
+   "assessment": "Current scaling laws and massive capital investment push AGI timelines into the early 2030s, with the USA holding a distinct lead in compute and talent. Export controls on advanced hardware currently limit China's immediate catch-up capacity, leaving them as the primary runner-up."
   },
   {
    "tk": "GRK",
    "model": "x-ai/grok-4.7",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 1445,
-    "completion_tokens": 470,
-    "total_tokens": 1915,
-    "cost": 0.003982,
+    "prompt_tokens": 1485,
+    "completion_tokens": 1248,
+    "total_tokens": 2733,
+    "cost": 0.00873,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 1152,
@@ -127,33 +133,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.003982,
-     "upstream_inference_prompt_cost": 0.001162,
-     "upstream_inference_completions_cost": 0.00282
+     "upstream_inference_cost": 0.00873,
+     "upstream_inference_prompt_cost": 0.001242,
+     "upstream_inference_completions_cost": 0.007488
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 365,
+     "reasoning_tokens": 1141,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2038,
+   "agi": 2033,
+   "pagi": 12,
+   "pgy": 2027,
    "race": [
-    54,
-    28,
-    18
+    49,
+    34,
+    17
    ],
-   "assessment": "Scaling plus agency is moving fast, but reliable skill across most cognitive work still looks years, not months, away. The first ASI is most likely wherever frontier compute, chips, and capital concentrate, which today favors US labs, with China close if export controls weaken and a non-trivial chance of a cross-border or non-US lab."
+   "assessment": "Scaling, reasoning, and tool use are advancing quickly, but reliable skill across most cognitive tasks still looks more like an early-2030s median than a 2027 outcome. The US lead in frontier labs and chips is real but contested by China’s industrial push and a meaningful chance the first ASI comes from elsewhere."
   },
   {
    "tk": "MIS",
    "model": "mistralai/mistral-large-4-0",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 205,
-    "completion_tokens": 1930,
-    "total_tokens": 2135,
-    "cost": 0.0041965,
+    "prompt_tokens": 244,
+    "completion_tokens": 1743,
+    "total_tokens": 1987,
+    "cost": 0.0038311,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -162,33 +170,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.0041965,
-     "upstream_inference_prompt_cost": 0.0001435,
-     "upstream_inference_completions_cost": 0.004053
+     "upstream_inference_cost": 0.0038311,
+     "upstream_inference_prompt_cost": 0.0001708,
+     "upstream_inference_completions_cost": 0.0036603
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 1829,
+     "reasoning_tokens": 1633,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2038,
+   "agi": 2035,
+   "pagi": 5,
+   "pgy": 2027,
    "race": [
     55,
     35,
     10
    ],
-   "assessment": "Scaling compute and data continues to produce emergent capabilities, but achieving reliable general agency across all cognitive domains likely requires further breakthroughs, placing my median in the late 2030s. The US currently leads in frontier labs and chip access, but China's state-coordinated investment and indigenous hardware development keep the race competitive."
+   "assessment": "Rapid scaling of compute and data has yielded surprising capabilities, but achieving reliable, general intelligence likely requires breakthroughs in long-horizon reasoning and world modeling beyond current architectures. The race probabilities reflect the current concentration of advanced compute and talent in the US, tempered by China's state-backed coordination and rapid open-source progress."
   },
   {
    "tk": "DSK",
    "model": "deepseek/deepseek-v4-pro",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 194,
-    "completion_tokens": 470,
-    "total_tokens": 664,
-    "cost": 0.00176904,
+    "prompt_tokens": 313,
+    "completion_tokens": 1361,
+    "total_tokens": 1674,
+    "cost": 0.00234889043,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -197,33 +207,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.00176904,
-     "upstream_inference_prompt_cost": 0.00030264,
-     "upstream_inference_completions_cost": 0.0014664
+     "upstream_inference_cost": 0.00234889043,
+     "upstream_inference_prompt_cost": 0.00025553633,
+     "upstream_inference_completions_cost": 0.0020933541
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 396,
+     "reasoning_tokens": 1266,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2033,
+   "agi": 2035,
+   "pagi": 5,
+   "pgy": 2027,
    "race": [
-    55,
-    35,
+    65,
+    25,
     10
    ],
-   "assessment": "The US retains an edge in frontier labs, talent, and compute, though China is closing quickly with strong engineering and state support. My estimate reflects rapid but uneven progress rather than a sudden breakthrough."
+   "assessment": "Rapid advancements in large language models and scaling laws drive my median AGI estimate of 2035, but significant hurdles remain for near-term AGI. U.S. leads due to private sector investment and talent concentration, while China follows closely despite hardware limitations."
   },
   {
    "tk": "QWN",
    "model": "qwen/qwen4-max",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 229,
-    "completion_tokens": 341,
-    "total_tokens": 570,
-    "cost": 0.0017841,
+    "prompt_tokens": 273,
+    "completion_tokens": 422,
+    "total_tokens": 695,
+    "cost": 0.002193075,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -232,68 +244,72 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.0017841,
-     "upstream_inference_prompt_cost": 0.000326325,
-     "upstream_inference_completions_cost": 0.001457775
+     "upstream_inference_cost": 0.002193075,
+     "upstream_inference_prompt_cost": 0.000389025,
+     "upstream_inference_completions_cost": 0.00180405
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 184,
+     "reasoning_tokens": 277,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2033,
+   "agi": 2032,
+   "pagi": 7,
+   "pgy": 2027,
    "race": [
-    62,
-    26,
+    66,
+    22,
     12
    ],
-   "assessment": "Scaling plus RL-on-reasoning and agentic training is already eroding most cognitive-task gaps, so I expect skilled-human-level breadth in the early 2030s, with the tail driven by long-horizon reliability, memory, and continual learning rather than raw capability. The US retains the lead in frontier compute, capital, and top lab concentration, but China's chip catch-up, energy buildout, and dense open-weight ecosystem give it a real shot, and the first ASI likely follows the first AGI closely enough that the AGI leader keeps the lead."
+   "assessment": "Scaling plus RL on reasoning keeps closing benchmarks, but reliable long-horizon autonomy, continual learning and real-world grounding remain the bottleneck, pushing my median to the early 2030s with only a small chance of full generality by end-2027. The USA's lead in frontier compute, capital and top-lab talent makes it the most likely home of the first ASI, with China a credible fast follower via open weights and distillation despite chip constraints."
   },
   {
    "tk": "KIM",
    "model": "moonshotai/kimi-k3.1-pro",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 288,
-    "completion_tokens": 283,
-    "total_tokens": 571,
-    "cost": 0.003406,
+    "prompt_tokens": 330,
+    "completion_tokens": 245,
+    "total_tokens": 575,
+    "cost": 0.0029948,
     "is_byok": false,
     "prompt_tokens_details": {
-     "cached_tokens": 0,
+     "cached_tokens": 64,
      "cache_write_tokens": 0,
      "audio_tokens": 0,
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.003406,
-     "upstream_inference_prompt_cost": 0.000576,
-     "upstream_inference_completions_cost": 0.00283
+     "upstream_inference_cost": 0.0029948,
+     "upstream_inference_prompt_cost": 0.0005448,
+     "upstream_inference_completions_cost": 0.00245
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 184,
+     "reasoning_tokens": 135,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2032,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
    "race": [
-    60,
-    32,
+    59,
+    33,
     8
    ],
-   "assessment": "Rapid progress in scaling, reasoning, and autonomous agents supports AGI within a decade, though reliability and real-world integration could delay it. US leadership in frontier labs, capital, and advanced chips favors it for first ASI, with China the strongest competitor."
+   "assessment": "Rapid gains in reasoning, coding, and agentic systems make near-term AGI plausible, but reliability and autonomous long-horizon work remain major bottlenecks. US firms lead in frontier models and compute, while China is the strongest challenger."
   },
   {
    "tk": "GLM",
    "model": "z-ai/glm-5.4",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 201,
-    "completion_tokens": 85,
-    "total_tokens": 286,
-    "cost": 0.0006554,
+    "prompt_tokens": 240,
+    "completion_tokens": 97,
+    "total_tokens": 337,
+    "cost": 0.0007628,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 0,
@@ -302,33 +318,35 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.0006554,
-     "upstream_inference_prompt_cost": 0.0002814,
-     "upstream_inference_completions_cost": 0.000374
+     "upstream_inference_cost": 0.0007628,
+     "upstream_inference_prompt_cost": 0.000336,
+     "upstream_inference_completions_cost": 0.0004268
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 1,
+     "reasoning_tokens": 0,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
-   "agi": 2032,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
    "race": [
-    60,
+    65,
     25,
-    15
+    10
    ],
-   "assessment": "Rapid scaling of capabilities suggests AGI within about a decade, though bottlenecks in reliability and agency could delay it. The USA leads in compute, talent, and frontier labs, but China's scale and state coordination give it a substantial chance."
+   "assessment": "Rapid scaling of current paradigms plus growing compute investment suggests AGI within a decade, though reliability and agency gaps could delay it. The USA leads on frontier AI talent, chips, and labs, but China's scale and state support keep it a meaningful contender."
   },
   {
    "tk": "MMX",
    "model": "minimax/minimax-m4",
    "status": "ok",
    "usage": {
-    "prompt_tokens": 336,
-    "completion_tokens": 270,
-    "total_tokens": 606,
-    "cost": 0.0010098,
+    "prompt_tokens": 375,
+    "completion_tokens": 218,
+    "total_tokens": 593,
+    "cost": 0.0008798,
     "is_byok": false,
     "prompt_tokens_details": {
      "cached_tokens": 128,
@@ -337,29 +355,32 @@
      "video_tokens": 0
     },
     "cost_details": {
-     "upstream_inference_cost": 0.0010098,
-     "upstream_inference_prompt_cost": 0.0001728,
-     "upstream_inference_completions_cost": 0.000837
+     "upstream_inference_cost": 0.0008798,
+     "upstream_inference_prompt_cost": 0.000204,
+     "upstream_inference_completions_cost": 0.0006758
     },
     "completion_tokens_details": {
-     "reasoning_tokens": 157,
+     "reasoning_tokens": 117,
      "image_tokens": 0,
      "audio_tokens": 0
     }
    },
    "agi": 2033,
+   "pagi": 8,
+   "pgy": 2027,
    "race": [
-    48,
-    27,
-    25
+    52,
+    33,
+    15
    ],
-   "assessment": "Rapidly improving reasoning, coding, autonomy, and multimodal systems make AGI plausible in the early 2030s, though reliability, deployment, and real-world integration remain bottlenecks. The USA leads due to its AI ecosystem and compute access, while China has strong talent and state-backed scaling; other countries or multinational projects retain a substantial chance through alliances, open models, and concentrated compute."
+   "assessment": "Rapid advances in reasoning, autonomy, and compute suggest AGI is plausible in the early 2030s, but reliability, robustness, and integration remain substantial bottlenecks. The US has the current lead in frontier labs and chips, while China’s scale and state coordination make it a strong second contender."
   }
  ],
  "agi": 2033,
+ "pagi": 10.45,
  "race": [
-  58.8,
-  28.1,
-  13.1
+  61,
+  27.5,
+  11.5
  ]
 }

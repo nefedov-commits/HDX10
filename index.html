@@ -653,7 +653,7 @@ function events() {
 function constituents() {
   const spark = arr => { const mn = Math.min(...arr), mx = Math.max(...arr), r = mx - mn || 1; return arr.map((v, i) => `${(i / (arr.length - 1) * 110).toFixed(1)},${(26 - (v - mn) / r * 24).toFixed(1)}`).join(' '); };
   const date = DAY?.date || ASOF || '';
-  $('rows').innerHTML = TKS.map(tk => {
+  $('rows').innerHTML = [...TKS].sort().map(tk => {
     const l = LAST[tk], p = PREV[tk], [maker] = MODELS[tk];
     const mid = DAY?.models?.[tk] || STATE?.models?.[tk] || '';
     const h30 = DAYS.filter(r => r.date <= date && r.per?.[tk]).slice(-30).map(r => r.per[tk][0]);

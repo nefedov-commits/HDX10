@@ -184,13 +184,13 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <div class="top"><div class="name"><b>HVN</b>P(heaven) composite</div><div class="chg" id="hvn-chg"></div></div>
         <div class="val" id="hvn-val">23.67%</div>
         <div id="hvn-box"></div>
-        <dl><div><dt>Prev. close</dt><dd id="hvn-prev">—</dd></div><div><dt>52-week high</dt><dd id="hvn-hi">—</dd></div><div><dt>52-week low</dt><dd id="hvn-lo">—</dd></div></dl>
+        <dl><div><dt>Prev. close</dt><dd id="hvn-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="hvn-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="hvn-lo">—</dd></div></dl>
       </article>
       <article class="board">
         <div class="top"><div class="name"><b>DOOM</b>P(doom) composite</div><div class="chg" id="doom-chg"></div></div>
         <div class="val" id="doom-val">19.37%</div>
         <div id="doom-box"></div>
-        <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt>52-week high</dt><dd id="doom-hi">—</dd></div><div><dt>52-week low</dt><dd id="doom-lo">—</dd></div></dl>
+        <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="doom-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
     <article class="board pboard" id="pasi">
@@ -465,6 +465,9 @@ function board(k, i, prev, last) {
   $(k + '-prev').textContent = prev != null ? f2(prev) : '—';
   const yr = VIEW.filter(p => Date.parse(p[0]) > Date.parse(last[0]) - 365 * 864e5).map(p => p[i]);
   $(k + '-hi').textContent = f2(Math.max(...yr)); $(k + '-lo').textContent = f2(Math.min(...yr));
+  const full = VIEW.length && Date.parse(VIEW[0][0]) <= Date.parse(last[0]) - 365 * 864e5;
+  document.querySelectorAll('.hi-lbl').forEach(e => e.textContent = full ? '52-week high' : 'High since launch');
+  document.querySelectorAll('.lo-lbl').forEach(e => e.textContent = full ? '52-week low' : 'Low since launch');
   box.innerHTML = `<svg id="${k}-svg" role="img" aria-label="${k === 'hvn' ? 'P(heaven)' : 'P(doom)'} index chart"></svg>`;
   draw($(k + '-svg'), i, k === 'hvn' ? '#dfe8f2' : '#ef4b4b');
 }

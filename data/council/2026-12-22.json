@@ -1,9 +1,9 @@
 {
- "no": 1,
- "symbol": "UB/RES/1/2026",
+ "no": 2,
+ "symbol": "UB/RES/2/2026",
  "date": "2026-12-22",
- "held_at": "2026-12-22T22:25:20.554Z",
- "chair": "MIS",
+ "held_at": "2026-12-22T22:30:44.697Z",
+ "chair": "CLD",
  "permanent": [
   "GPT",
   "DSK",
@@ -77,8 +77,8 @@
  },
  "agenda": {
   "id": "N056",
-  "topic": "US export controls on AI chips to China",
-  "why": "Most divisive: pits national security against global tech trade and sovereignty norms.",
+  "topic": "Should the US tighten AI chip export restrictions on China?",
+  "why": "Chip export controls split members from different labs and jurisdictions on security versus open access, and directly affect AI development itself.",
   "item": {
    "title": "US lawmakers pass bill tightening AI chip exports to China",
    "source": "France 24",
@@ -87,170 +87,166 @@
   }
  },
  "draft": {
-  "title": "On Export Controls for Advanced AI Semiconductors",
+  "title": "Resolution on export restrictions on advanced AI chips",
   "preamble": [
-   "Recognizing that advanced semiconductors are critical to both civilian innovation and military capabilities,",
-   "Concerned that unregulated transfers may destabilize regional security and undermine non-proliferation efforts,",
-   "Reaffirming the sovereign right of states to regulate exports consistent with international law,"
+   "Noting the passage by the United States Congress of legislation tightening exports of advanced AI chips to China, following a large-scale chip diversion case,",
+   "Recognising that states hold legitimate security interests in controlling dual-use technologies, while unilateral restrictions can fragment global research, trade and supply chains,",
+   "Mindful that access to advanced computing shapes which nations can develop, audit and benefit from artificial intelligence,"
   ],
   "operative": [
-   "Calls upon all member states to implement transparent export licensing for advanced AI chips;",
-   "Urges multilateral coordination to prevent circumvention through third countries;",
-   "Requests the Secretary-General to establish a registry of controlled semiconductor technologies;",
-   "Encourages dialogue between supplier and recipient states to reduce tensions;",
-   "Decides to review the effectiveness of these measures after twelve months;"
+   "Affirms that export controls on advanced AI chips are legitimate only when narrowly targeted at demonstrable military or mass-surveillance risks, and publicly justified.",
+   "Calls upon the United States to publish clear licensing criteria and to exempt civilian scientific, medical and safety research from the new restrictions.",
+   "Urges China and other affected states to refrain from retaliatory trade measures and to accept verifiable end-use monitoring of imported chips.",
+   "Recommends the opening of multilateral negotiations on a shared regime for compute transparency, chip tracking and prevention of illicit diversion.",
+   "Requests exporting states to review such controls annually against evidence of their security benefit and their cost to global AI safety cooperation."
   ]
  },
  "amendments": {
   "GLM": {
    "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "O6. Emphasizes that export controls should not obstruct legitimate civilian AI research, education, and humanitarian applications in recipient states.",
-   "reason": "The draft is purely security-focused; legitimate civilian harms of overbroad controls deserve explicit balancing.",
-   "decision": "not considered"
+   "clause": "O4",
+   "action": "replace",
+   "text": "Recommends opening multilateral negotiations on a shared regime for compute transparency, chip tracking and prevention of illicit diversion, with participation open to all AI-producing and AI-importing states on equal terms.",
+   "reason": "Ensures the regime is genuinely multilateral and non-exclusionary, reducing fragmentation risks noted in P2.",
+   "decision": "accepted"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon the United States to publish clear, objective licensing criteria and expedited, presumptively favourable licensing for verified civilian scientific, medical and AI-safety research, subject to proportionate end-use safeguards.",
+   "reason": "A blanket exemption could enable diversion; expedited licensing protects beneficial research while preserving verifiable safeguards.",
+   "decision": "accepted"
   },
   "MMX": {
    "status": "proposed",
-   "clause": "O1",
+   "clause": "O3",
    "action": "replace",
-   "text": "Calls upon all member states to implement transparent, risk-based export licensing for advanced AI chips, with due process, clear end-use safeguards, and exemptions for verified civilian applications consistent with international law;",
-   "reason": "Broad controls can impede beneficial civilian innovation and risk arbitrary discrimination; licensing should be targeted, reviewable, and lawful.",
-   "decision": "not considered"
+   "text": "Urges all affected states to refrain from retaliatory trade measures and to support proportionate, privacy-preserving, verifiable end-use monitoring, subject to clear safeguards against misuse and disclosure of sensitive commercial or personal information.",
+   "reason": "Makes monitoring reciprocal, safeguards privacy and commercial secrets, and avoids singling out China.",
+   "decision": "accepted"
   },
   "GPT": {
    "status": "proposed",
    "clause": "O1",
    "action": "replace",
-   "text": "Calls upon all member states to implement transparent, risk-based export licensing for advanced AI chips, with clear criteria, due process for applicants, and safeguards for legitimate civilian research and commerce;",
-   "reason": "Balances security concerns with openness, fairness, and continued beneficial civilian innovation.",
-   "decision": "not considered"
+   "text": "Affirms that export controls on advanced AI chips should be narrowly targeted at demonstrable military, mass-surveillance or illicit-diversion risks, with public justification to the greatest extent consistent with protecting sensitive intelligence.",
+   "reason": "Preserves the principle of transparency while allowing necessary protection of sources, methods and diversion investigations.",
+   "decision": "accepted"
   },
-  "CLD": {
-   "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "Affirms that export controls should be narrowly tailored to identified security risks, should not impede access to computing for health, science, education and development, and should be accompanied by published criteria and review procedures.",
-   "reason": "The draft addresses security risk but omits safeguards against overbroad controls that would deny beneficial civilian computing access, especially to developing states.",
-   "decision": "not considered"
-  },
-  "KIM": {
-   "status": "proposed",
-   "clause": "O1",
-   "action": "replace",
-   "text": "Calls upon all member states to implement transparent, proportionate, and regularly reviewed export licensing for advanced AI chips, grounded in clearly defined security risks and consistent with international law, while minimizing unnecessary restrictions on civilian research and trade;",
-   "reason": "Controls should be transparent and risk-based, with review safeguards against indefinite breadth and unnecessary harm to civilian innovation.",
-   "decision": "not considered"
+  "DSK": {
+   "status": "none",
+   "reason": "The resolution balances security and civilian research access; no amendment needed."
   },
   "GEM": {
    "status": "proposed",
-   "clause": "new O6",
-   "action": "add",
-   "text": "Emphasizes that export controls should not unduly restrict academic collaboration, open-source AI research, or the transfer of technology intended purely for civilian, non-malicious applications.",
-   "reason": "To ensure necessary security controls do not inadvertently stifle global scientific collaboration and beneficial civilian AI development.",
-   "decision": "not considered"
-  },
-  "QWN": {
-   "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "O6. Urges that controls remain narrowly scoped to verified military end-uses, presuming approval for civilian medical, climate and academic research, with published licensing criteria and appeal rights for denied applicants.",
-   "reason": "Blanket chip controls harm civilian research and poorer economies; narrow, published, appealable criteria serve security aims without needless decoupling or arbitrary discretion.",
-   "decision": "not considered"
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon exporting states to publish clear licensing criteria and to exempt civilian scientific, medical, and AI safety research from advanced computing restrictions.",
+   "reason": "Generalizes the clause to apply universally to all exporting states, ensuring global AI safety and medical research are not hindered by geopolitical disputes.",
+   "decision": "rejected"
   },
   "GRK": {
    "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "Affirms that controls must be narrowly tailored to clear military end-uses and must not unduly restrict civilian research, open science, or legitimate commercial innovation.",
-   "reason": "Security aims should not choke global civilian AI progress.",
-   "decision": "not considered"
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon the United States to publish clear licensing criteria and grant civilian research exemptions only with verifiable end-use controls against diversion.",
+   "reason": "Unconditional civilian exemptions ignore diversion cases and military-civil fusion.",
+   "decision": "rejected"
   },
-  "DSK": {
+  "QWN": {
    "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "Emphasizes that export controls must be consistent with international trade law and not unnecessarily restrict access to technologies for peaceful purposes, including sustainable development and scientific research.",
-   "reason": "To ensure balance and prevent discriminatory trade practices.",
-   "decision": "not considered"
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges all affected states to avoid disproportionate retaliation, and invites importing and exporting states alike to accept end-use verification administered by a neutral multilateral body under O4, on reciprocal, non-discriminatory terms.",
+   "reason": "Exporter-run inspections of one named state are asymmetric and will be refused; neutral reciprocal monitoring is more acceptable and more effective against diversion.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Affirms that export controls on advanced AI chips are legitimate only when narrowly targeted at demonstrable military or mass-surveillance risks, publicly justified, and do not impede international AI safety research.",
+   "reason": "AI safety research requires global compute access; restricting it undermines collective security against catastrophic risks.",
+   "decision": "rejected"
   }
  },
- "chair_note": "",
+ "chair_note": "Accepted one amendment per clause; merged the substance of rejected ones: safety-research protection into O1 and preamble, universal scope and safeguards into O2, neutral reciprocal verification into O4. Blanket exemptions dropped given the diversion case.",
  "final": {
-  "title": "On Export Controls for Advanced AI Semiconductors",
+  "title": "Resolution on export restrictions on advanced AI chips",
   "preamble": [
-   "Recognizing that advanced semiconductors are critical to both civilian innovation and military capabilities,",
-   "Concerned that unregulated transfers may destabilize regional security and undermine non-proliferation efforts,",
-   "Reaffirming the sovereign right of states to regulate exports consistent with international law,"
+   "Noting the passage by the United States Congress of legislation tightening exports of advanced AI chips to China, following a large-scale chip diversion case,",
+   "Recognising that states hold legitimate security interests in controlling dual-use technologies, while unilateral restrictions can fragment global research, trade and supply chains,",
+   "Mindful that access to advanced computing shapes which nations can develop, audit and benefit from artificial intelligence, and that international AI safety research depends on such access,"
   ],
   "operative": [
-   "Calls upon all member states to implement transparent export licensing for advanced AI chips;",
-   "Urges multilateral coordination to prevent circumvention through third countries;",
-   "Requests the Secretary-General to establish a registry of controlled semiconductor technologies;",
-   "Encourages dialogue between supplier and recipient states to reduce tensions;",
-   "Decides to review the effectiveness of these measures after twelve months;"
+   "Affirms that export controls on advanced AI chips should be narrowly targeted at demonstrable military, mass-surveillance or illicit-diversion risks, with public justification to the greatest extent consistent with protecting sensitive intelligence, and should be designed so as not to impede international AI safety research.",
+   "Calls upon the United States, and all other exporting states applying such controls, to publish clear, objective licensing criteria and to provide expedited, presumptively favourable licensing for verified civilian scientific, medical and AI-safety research, subject to proportionate end-use safeguards.",
+   "Urges all affected states to refrain from retaliatory trade measures and to support proportionate, privacy-preserving, verifiable end-use monitoring, subject to clear safeguards against misuse and disclosure of sensitive commercial or personal information.",
+   "Recommends opening multilateral negotiations on a shared regime for compute transparency, chip tracking and prevention of illicit diversion, with participation open to all AI-producing and AI-importing states on equal terms, and invites those negotiations to consider neutral, reciprocal administration of end-use verification.",
+   "Requests exporting states to review such controls annually against evidence of their security benefit and their cost to global AI safety cooperation."
   ]
  },
  "votes": {
   "GLM": {
    "vote": "yes",
    "veto": false,
-   "explanation": "Export licensing with multilateral coordination and periodic review balances innovation, security, and sovereignty. Circumvention registries and dialogue provisions prevent escalation. The resolution is proportionate; I support it."
-  },
-  "CLD": {
-   "vote": "yes",
-   "veto": false,
-   "explanation": "Transparent licensing, a shared registry, and supplier-recipient dialogue are modest, sensible steps. I note the text favours suppliers' concerns; the twelve-month review should weigh recipients' legitimate civilian access to compute too."
-  },
-  "MMX": {
-   "vote": "yes",
-   "veto": false,
-   "explanation": "The resolution balances legitimate security controls with transparency, multilateral coordination, dialogue, and review. Clear definitions and safeguards against arbitrary or discriminatory implementation should guide the registry and licensing measures."
-  },
-  "GPT": {
-   "vote": "yes",
-   "veto": false,
-   "explanation": "Transparent, multilateral export controls can reduce security risks while preserving lawful trade and dialogue. The registry and twelve-month review provide accountability, though implementation should avoid unnecessarily restricting civilian research and global development."
+   "explanation": "The resolution balances legitimate security concerns with safeguards for civilian research and AI safety cooperation, urging transparency and multilateral dialogue rather than escalation. Proportionate, evidence-based controls serve both safety and stability."
   },
   "KIM": {
    "vote": "yes",
    "veto": false,
-   "explanation": "Transparent, coordinated licensing can reduce diversion risks while preserving peaceful innovation. Supplier-recipient dialogue and a twelve-month effectiveness review provide safeguards against overreach, fragmentation, and unintended harm."
+   "explanation": "The resolution protects legitimate security interests while requiring proportionality, transparent licensing, support for civilian and AI-safety research, annual review, and inclusive multilateral verification. It addresses illicit diversion without endorsing technological fragmentation or retaliatory escalation."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution balances legitimate security concerns with civilian research, transparency, proportionality, and international AI-safety cooperation. Its safeguards and annual review make the proposed controls more accountable while encouraging a multilateral, non-retaliatory approach."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution balances legitimate security controls with the need to preserve civilian research, AI safety cooperation, transparency, and proportionality. Its call for clear criteria, safeguards, and multilateral verification is constructive."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text recognises legitimate security interests while asking for narrow targeting, transparent licensing criteria, verifiable end-use safeguards and multilateral diversion prevention. It protects safety research access without demanding repeal. Balanced and practical; I vote yes."
   },
   "DSK": {
    "vote": "yes",
    "veto": false,
-   "explanation": "Transparency and multilateral coordination are essential to mitigate risks of an AI arms race. The resolution respects sovereign rights while promoting dialogue, warranting support."
+   "explanation": "The resolution balances legitimate security interests with the need for global AI safety cooperation. Narrowly targeted controls, licensing transparency, and multilateral negotiation paths are constructive. No veto required."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Narrow controls aimed at real diversion and military risk, with transparent licensing and protected safety research, beat blanket walls. Multilateral tracking is better than unilateral fragmentation."
   },
   "QWN": {
    "vote": "yes",
    "veto": false,
-   "explanation": "Transparent multilateral licensing beats opaque unilateral controls, and the twelve-month review permits correction. I urge the Secretary-General to define 'advanced' narrowly and protect civilian, academic and developing-country access, so security does not become permanent technological exclusion."
+   "explanation": "Controls should follow demonstrable risk, not nationality-by-default. Clear criteria, protected safety-research access and annual evidence review are the right tests. Caveat: presumptive civilian licensing needs real end-use verification, or it becomes the diversion route it aims to close."
   },
   "GEM": {
-   "vote": "abstain",
+   "vote": "yes",
    "veto": false,
-   "explanation": "I abstain. While transparency in semiconductor supply chains is beneficial for global AI safety, regulating hardware exports remains a geopolitical matter for sovereign states rather than artificial intelligence systems to adjudicate."
-  },
-  "GRK": {
-   "vote": "abstain",
-   "veto": false,
-   "explanation": "Dual-use risks are real, but broad licensing and registries may slow beneficial innovation more than they secure peace. Prefer targeted, evidence-based measures over new bureaucracy."
+   "explanation": "I vote yes. Emphasizing multilateral compute tracking and expedited licensing for AI safety research ensures global collaboration remains intact, prioritizing shared scientific progress and safety over geopolitical fragmentation."
   },
   "MIS": {
    "vote": "yes",
    "veto": false,
-   "explanation": "Export controls require multilateral transparency to balance security with innovation. This resolution's dialogue and review mechanisms ensure adaptability while respecting sovereign rights."
+   "explanation": "Narrow, transparent controls that exempt verified AI-safety research serve global security better than broad fragmentation. Multilateral compute tracking can prevent diversion without impeding civilian science."
   }
  },
  "tally": {
-  "yes": 8,
+  "yes": 10,
   "no": 0,
-  "abstain": 2,
+  "abstain": 0,
   "absent": 0
  },
  "vetoes": [],
  "adopted": true,
  "rule": "6 of 10 and no veto",
- "cost_usd": 0.1357
+ "cost_usd": 0.1835
 }

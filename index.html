@@ -69,6 +69,7 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .ranges{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
 .ranges button{font:500 14px var(--mono);color:var(--dim);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;min-width:52px;cursor:pointer}
 .ranges button[aria-pressed=true]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.pboard{margin-top:16px}
 .boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
 .board{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 18px 10px}
 .board .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
@@ -192,11 +193,17 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt>52-week high</dt><dd id="doom-hi">—</dd></div><div><dt>52-week low</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
+    <article class="board pboard" id="pasi">
+      <div class="top"><div class="name"><b>P(ASI)</b>Probability of superintelligence by the end of <span id="pasi-y">2027</span>, average of ten models</div><div class="chg" id="pasi-chg"></div></div>
+      <div class="val" id="pasi-val">—</div>
+      <div id="pasi-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="pasi-prev">—</dd></div><div><dt>High</dt><dd id="pasi-hi">—</dd></div><div><dt>Low</dt><dd id="pasi-lo">—</dd></div></dl>
+    </article>
     <article class="eta" id="eta">
       <div><div class="lbl"><b>ASI ETA</b>Median year the ten models expect superintelligence</div>
         <div class="yr" id="eta-yr">—</div>
         <div class="sub" id="eta-sub"></div>
-        <div class="p" id="eta-p"></div></div>
+        </div>
       <div id="eta-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="eta-prev">—</dd></div><div><dt>Earliest</dt><dd id="eta-lo">—</dd></div><div><dt>Latest</dt><dd id="eta-hi">—</dd></div></dl>
     </article>
@@ -378,17 +385,29 @@ function render() {
 }
 
 const PY = Math.max(2027, new Date().getUTCFullYear());
+function pBoard() {
+  const e = etaNow(), box = $('pasi-box'); $('pasi-y').textContent = PY;
+  if (!e || e.p == null) { $('pasi-val').textContent = '—'; $('pasi-chg').textContent = ''; box.innerHTML = ''; return; }
+  const b = pBase(), ch = b != null ? e.p - b : 0;
+  $('pasi-val').textContent = f2(e.p) + '%';
+  const c = $('pasi-chg'); c.className = 'chg ' + cls(ch); c.textContent = `${arrow(ch)} ${sg(ch)}`;
+  const prevRow = [...DAYS].reverse().find(r => r.date < (DAY?.date || ''));
+  $('pasi-prev').textContent = prevRow?.p != null && prevRow.py === PY ? f2(prevRow.p) : '—';
+  const a = VIEW.map(p => p[5]).filter(v => v != null);
+  $('pasi-hi').textContent = a.length ? f2(Math.max(...a)) : '—'; $('pasi-lo').textContent = a.length ? f2(Math.min(...a)) : '—';
+  box.innerHTML = `<svg id="pasi-svg" role="img" aria-label="P(ASI) chart"></svg>`;
+  draw($('pasi-svg'), 5, '#e8b54a');
+}
 function etaBoard(prevRow) {
   const ys = TKS.map(tk => LAST[tk]?.asi ? [LAST[tk].asi, tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
   const ps = TKS.map(tk => LAST[tk]).filter(l => l && l.pasi != null && l.py === PY).map(l => l.pasi);
-  if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'Forecasts open: the models give their first answers with the next quotes.'; $('eta-p').textContent = ''; $('eta-box').innerHTML = ''; return; }
+  if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'Forecasts open: the models give their first answers with the next quotes.'; pBoard(); $('eta-box').innerHTML = ''; return; }
   const m = ys.length % 2 ? ys[(ys.length - 1) / 2][0] : (ys[ys.length / 2 - 1][0] + ys[ys.length / 2][0]) / 2;
   const Y = Math.round(m), now = new Date().getUTCFullYear();
   $('eta-yr').innerHTML = Y > 2100 ? 'after 2100' : `<span class="flap">${String(Y).split('').map(c => `<i>${c}</i>`).join('')}</span>`;
   const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
   $('eta-sub').innerHTML = [dy ? `<b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : '', ys.length < TKS.length ? `${ys.length} of ${TKS.length} models` : ''].filter(Boolean).join(' · ');
-  const pm = ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null, pp = prevRow?.py === PY && prevRow?.p != null ? prevRow.p : pBase();
-  $('eta-p').innerHTML = pm == null ? '' : `P(ASI in ${PY}) ${f1(pm)}% ` + (pp != null ? (dq => `<span class="${cls(dq)}">${arrow(dq)}${sg(dq, 1)}</span>`)(Math.round((pm - pp) * 10) / 10) : '');
+  pBoard();
   $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';
   $('eta-lo').textContent = `${ys[0][0] > 2100 ? '2100+' : ys[0][0]} · ${ys[0][1]}`;
   $('eta-hi').textContent = `${ys.at(-1)[0] > 2100 ? '2100+' : ys.at(-1)[0]} · ${ys.at(-1)[1]}`;
@@ -425,7 +444,7 @@ function board(k, i, prev, last) {
 
 function draw(svg, k, color) {
   const end = VIEW.length ? Date.parse(VIEW.at(-1)[0]) : 0;
-  let pts = range ? VIEW.filter(p => Date.parse(p[0]) >= end - range * 864e5) : VIEW;
+  let pts = (range ? VIEW.filter(p => Date.parse(p[0]) >= end - range * 864e5) : VIEW).filter(p => p[k] != null);
   if (pts.length < 2) { svg.outerHTML = `<div class="empty">${VIEW.length < 2 ? 'The index opened at ' + hhmm(VIEW[0][0]) + ' UTC. The line begins with the next quote.' : 'Not enough quotes in this range yet.'}</div>`; return; }
   const w = svg.clientWidth || 600, h = svg.clientHeight || 240, pl = 4, pr = 52, pt = 10, pb = 24;
   const t0 = Date.parse(pts[0][0]), t1 = Date.parse(pts.at(-1)[0]) || t0 + 1;
@@ -603,20 +622,21 @@ async function dayCard(HH = 1350) {
     x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`; x.fillText(`${fmtD(tradingDate(last[0])).toUpperCase()} · ${hhmm(last[0])} UTC`, k.W - 88, 146);
     x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText('HDX10 composite', 88, 290);
     x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText('average of ten machines', 88, 340);
-    const e = etaNow(); let y = 880, gap = 130, hs = 40;
+    const e = etaNow();
     if (e) {
+      // four rows: heaven, doom, P(ASI this year), ASI year
       bigPair(x, k, 410, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null, { size: 100 });
       bigPair(x, k, 580, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null, { size: 100 });
-      bigPair(x, k, 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a', right: e.p != null ? `P(ASI in ${PY}) ${f1(e.p)}%` : '', rch: e.p != null && pBase() != null ? Math.round((e.p - pBase()) * 10) / 10 : null });
-      y = 945; gap = 62; hs = 32;
-    } else {
-      bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);
-      bigPair(x, k, 640, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null);
+      if (e.p != null) { const b = pBase(); bigPair(x, k, 750, `P(ASI) IN ${PY}`, f2(e.p) + '%', b != null ? Math.round((e.p - b) * 100) / 100 : null, { size: 100 }); }
+      bigPair(x, k, e.p != null ? 920 : 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a' });
+      return;
     }
-    x.textAlign = 'left'; x.fillStyle = '#e8b54a'; x.font = `600 ${hs}px ${k.M}`;
+    bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);
+    bigPair(x, k, 640, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null);
+    const y = 880; x.textAlign = 'left'; x.fillStyle = '#e8b54a'; x.font = `600 40px ${k.M}`;
     if (best && best[1] >= 2) {
-      wrap(x, e ? `${best[1]}/10 MACHINES AGREE ON TODAY'S TOP EVENT:` : `${best[1]}/10 MACHINES AGREE ON TODAY'S MOST SIGNIFICANT EVENT:`, k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
-      const it = item(best[0]); x.fillStyle = '#e8edf2'; x.font = `500 36px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, e ? 3 : 4).forEach((l, i) => x.fillText(l, 88, y + gap + i * 48));
+      wrap(x, `${best[1]}/10 MACHINES AGREE ON TODAY'S MOST SIGNIFICANT EVENT:`, k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
+      const it = item(best[0]); x.fillStyle = '#e8edf2'; x.font = `500 36px ${k.S}`; wrap(x, it.title + ' (' + it.source + ')', k.W - 176).slice(0, 4).forEach((l, i) => x.fillText(l, 88, y + 130 + i * 48));
     } else wrap(x, picks.length >= 10 ? 'NO TWO MACHINES AGREED ON WHAT MATTERED MOST TODAY.' : 'NO AGREEMENT YET.', k.W - 176).forEach((l, i) => x.fillText(l, 88, y + i * 52));
   }, HH);
 }

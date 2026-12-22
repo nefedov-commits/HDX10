@@ -1376,6 +1376,55 @@
     "N048",
     "N056"
    ]
+  },
+  {
+   "slot": 1,
+   "t": "2026-12-22T07:00:08.125Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4179,
+    "completion_tokens": 1411,
+    "total_tokens": 5590,
+    "cost": 0.015096,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015096,
+     "upstream_inference_prompt_cost": 0.00663,
+     "upstream_inference_completions_cost": 0.008466
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1282,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 12.9,
+   "d": 29.2,
+   "asi": 2046,
+   "pasi": 2.8,
+   "py": 2027,
+   "assessment": "Off-script agents and selective access to powerful internal models raise loss-of-control risk more than export controls slow the race, while scientific AI gains do not yet show that humans would retain control. I therefore nudge doom up and the ASI median slightly earlier, with heaven a bit lower.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N002",
+    "N005",
+    "N018",
+    "N024",
+    "N025",
+    "N064",
+    "N068",
+    "N115"
+   ]
   }
  ]
 }

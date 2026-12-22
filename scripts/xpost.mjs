@@ -23,6 +23,9 @@ const names = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mis
 const STATUS = 'data/x/status.json', POSTED = 'data/x/posted.json', TOKEN = 'data/x/token.enc';
 
 // ---------- the post ----------
+// X counts most characters outside these ranges (arrows, ▲▼, emoji) as 2
+const ONE = [[0, 4351], [8192, 8205], [8208, 8223], [8242, 8247]];
+export const wlen = s => [...s.normalize('NFC')].reduce((n, ch) => { const c = ch.codePointAt(0); return n + (ONE.some(([a, b]) => c >= a && c <= b) ? 1 : 2); }, 0);
 const f2 = n => n.toFixed(2);
 const arrow = n => (n > 0 ? '▲' : n < 0 ? '▼' : '=') + Math.abs(n).toFixed(2);
 const dateLabel = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -31,8 +34,8 @@ const label = tk => names[tk] && names[tk] !== tk ? names[tk] : tk;
 export function compose(day, prev) {
   const lines = [`HDX10 · close ${dateLabel(day.date)}`, ''];
   const dh = prev ? day.h - prev.h : 0, dd = prev ? day.d - prev.d : 0;
-  lines.push(`HEAVEN ${f2(day.h)}${prev ? '  ' + arrow(dh) : ''}`);
-  lines.push(`DOOM   ${f2(day.d)}${prev ? '  ' + arrow(dd) : ''}`);
+  lines.push(`HEAVEN ${f2(day.h)}${prev ? ' ' + arrow(dh) : ''}`);
+  lines.push(`DOOM ${f2(day.d)}${prev ? ' ' + arrow(dd) : ''}`);
   const n = Object.keys(day.per || {}).length || 10;
   if (prev && prev.per) {
     let best = null;
@@ -47,17 +50,17 @@ export function compose(day, prev) {
       lines.push('', `Biggest move: ${label(best.tk)}, ${part}.`);
     }
   }
+  const tail = day.insider && day.insider.length ? ['', `INSIDER: ${day.insider.map(label).join(', ')} rated news about its own lab.`] : [];
   const c = day.consensus;
   if (c && c.title) {
-    const head = `Top story for ${c.count} of ${n} models: `;
-    const src = c.source ? ` (${c.source})` : '';
-    const room = 270 - lines.join('\n').length - head.length - src.length - 4;
-    const t = c.title.length > room ? c.title.slice(0, room - 1).trimEnd() + '…' : c.title;
+    const head = `Top story, ${c.count} of ${n} models: `, src = c.source ? ` (${c.source})` : '';
+    const build = t => [...lines, '', `${head}“${t}”${src}`, ...tail].join('\n');
+    let t = c.title;
+    while (wlen(build(t)) > 280 && t.length > 10) t = t.slice(0, -2).trimEnd() + '…';
     lines.push('', `${head}“${t}”${src}`);
   }
-  if (day.insider && day.insider.length) lines.push('', `INSIDER: ${day.insider.map(label).join(', ')} rated news about its own lab.`);
-  let text = lines.join('\n');
-  if ([...text].length > 280) text = [...text].slice(0, 279).join('') + '…';
+  let text = [...lines, ...tail].join('\n');
+  while (wlen(text) > 280) text = [...text].slice(0, -2).join('') + '…';
   return text;
 }
 
@@ -118,9 +121,11 @@ async function api(path, token, body) {
 const days = readJSON('data/days.json', []);
 const day = days[days.length - 1], prev = days[days.length - 2];
 const posted = readJSON(POSTED, {});
-const draft = day ? compose(day, prev) : null;
+const override = readJSON('data/x/override.json', {});
+const draft = day ? (override[day.date] || compose(day, prev)) : null;
 
-if (MODE === 'draft') { console.log(draft); console.log(`\n(${[...(draft || '')].length} chars)`); process.exit(0); }
+if (MODE === 'draft') { console.log(draft); console.log(`\n(${wlen(draft || '')} of 280)`); process.exit(0); }
+if (draft && wlen(draft) > 280) { console.log('draft too long'); process.exit(0); }
 if (!CID || !CSECRET) { console.log('X secrets not set, skipping'); process.exit(0); }
 
 const status = { mode: MODE, at: new Date().toISOString(), day: day && day.date, draft };

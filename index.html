@@ -388,7 +388,7 @@ function etaBoard(prevRow) {
   const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
   const when = Y > 2100 ? 'beyond the horizon' : Y - now <= 0 ? 'this year' : `in ${Y - now} year${Y - now === 1 ? '' : 's'}`;
   $('eta-sub').innerHTML = when + (dy ? ` · <b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : pe != null ? ' · unchanged' : '') + (ys.length < TKS.length ? ` · ${ys.length} of ${TKS.length} models` : '');
-  const pm = ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null, pp = prevRow?.py === PY ? prevRow?.p : null;
+  const pm = ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null, pp = prevRow?.py === PY && prevRow?.p != null ? prevRow.p : pBase();
   $('eta-p').innerHTML = pm == null ? '' : `P(ASI in ${PY}) ${f1(pm)}% ` + (pp != null ? (dq => `<span class="${cls(dq)}">${arrow(dq)}${sg(dq, 1)}</span>`)(Math.round((pm - pp) * 10) / 10) : '');
   $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';
   $('eta-lo').textContent = `${ys[0][0] > 2100 ? '2100+' : ys[0][0]} · ${ys[0][1]}`;
@@ -554,9 +554,15 @@ function bigPair(x, k, y, label, v, ch, o = {}) {
   const sz = o.size || 120;
   x.textAlign = 'left'; x.fillStyle = '#8a95a3'; x.font = `600 30px ${k.C}`; x.fillText(label, 88, y);
   x.fillStyle = o.color || '#e8edf2'; x.font = `500 ${sz}px ${k.M}`; x.fillText(v, 88, y + sz);
-  if (o.right) { x.fillStyle = '#e8edf2'; x.font = `500 40px ${k.M}`; x.textAlign = 'right'; x.fillText(o.right, k.W - 88, y + sz - 10); x.textAlign = 'left'; return; }
+  if (o.right) {
+    x.font = `500 40px ${k.M}`; x.textAlign = 'right'; let rx = k.W - 88;
+    if (o.rch != null) { const t = `${arrow(o.rch)} ${sg(o.rch, 1)}`; x.fillStyle = o.rch > 0 ? '#2fbf71' : o.rch < 0 ? '#ef4b4b' : '#8a95a3'; x.fillText(t, rx, y + sz - 10); rx -= x.measureText(t).width + 24; }
+    x.fillStyle = '#e8edf2'; x.fillText(o.right, rx, y + sz - 10); x.textAlign = 'left'; return;
+  }
   if (ch != null) { x.fillStyle = ch > 0 ? '#2fbf71' : ch < 0 ? '#ef4b4b' : '#8a95a3'; x.font = `500 44px ${k.M}`; x.textAlign = 'right'; x.fillText(`${arrow(ch)} ${sg(ch, ch === Math.round(ch * 10) / 10 ? 1 : 2)}`, k.W - 88, y + sz - 10); x.textAlign = 'left'; }
 }
+// P(ASI) reference: previous close, or the first reading of the current view if there is none yet
+function pBase() { const r = [...DAYS].reverse().find(z => z.date < (DAY?.date || '')); if (r?.p != null && r.py === PY) return r.p; const f = VIEW.find(v => v[5] != null); return f ? f[5] : null; }
 const QUOTE_ETA = false; // model cards: ETA row waits for approval
 function etaNow() {
   const ys = TKS.map(tk => LAST[tk]?.asi).filter(Boolean).sort((a, b) => a - b);
@@ -601,7 +607,7 @@ async function dayCard(HH = 1350) {
     if (e) {
       bigPair(x, k, 410, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null, { size: 100 });
       bigPair(x, k, 580, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null, { size: 100 });
-      bigPair(x, k, 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a', right: e.p != null ? `P(ASI in ${PY}) ${f1(e.p)}%` : '' });
+      bigPair(x, k, 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a', right: e.p != null ? `P(ASI in ${PY}) ${f1(e.p)}%` : '', rch: e.p != null && pBase() != null ? Math.round((e.p - pBase()) * 10) / 10 : null });
       y = 945; gap = 62; hs = 32;
     } else {
       bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);

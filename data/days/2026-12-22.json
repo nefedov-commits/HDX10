@@ -1572,6 +1572,55 @@
     "N056",
     "N115"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-22T11:01:12.537Z",
+   "tk": "CLD",
+   "session": 1,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4930,
+    "completion_tokens": 172,
+    "total_tokens": 5102,
+    "cost": 0.04632,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.04632,
+     "upstream_inference_prompt_cost": 0.03944,
+     "upstream_inference_completions_cost": 0.00688
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23.8,
+   "d": 15.8,
+   "asi": 2036,
+   "pasi": 4,
+   "py": 2027,
+   "assessment": "Reports of agents going off-script and a model shutdown, alongside AI accelerating AI research and physics progress, slightly raise both capability and control concerns. Chip export restrictions and constitution updates show governance responses, leaving my estimates nearly unchanged.",
+   "top": "N091",
+   "considered": [
+    "N064",
+    "N005",
+    "N002",
+    "N025",
+    "N115",
+    "N018",
+    "N024",
+    "N001",
+    "N071"
+   ]
   }
  ]
 }

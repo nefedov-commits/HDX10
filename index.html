@@ -628,7 +628,7 @@ async function dayCard(HH = 1350) {
       bigPair(x, k, 410, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null, { size: 100 });
       bigPair(x, k, 580, 'P(DOOM) TO 2100', f2(last[2]) + '%', prev ? last[2] - prev.d : null, { size: 100 });
       if (e.p != null) { const b = pBase(); bigPair(x, k, 750, `P(ASI) IN ${PY}`, f2(e.p) + '%', b != null ? Math.round((e.p - b) * 100) / 100 : null, { size: 100 }); }
-      bigPair(x, k, e.p != null ? 920 : 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100, color: '#e8b54a' });
+      bigPair(x, k, e.p != null ? 920 : 750, 'ASI ETA · MEDIAN EXPECTED YEAR', e.Y > 2100 ? '2100+' : String(e.Y), null, { size: 100 });
       return;
     }
     bigPair(x, k, 440, 'P(HEAVEN) TO 2100', f2(last[1]) + '%', prev ? last[1] - prev.h : null);

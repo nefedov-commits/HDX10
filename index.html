@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HDX10 — Heaven–Doom Exchange</title>
-<meta name="description" content="HDX10 is an exchange on which ten AI models quote, every day, the probability of heaven and of doom for humanity up to 2100. Net art by Chronophobe.">
+<meta name="description" content="Now: HEAVEN 23.67% · DOOM 19.37% · ASI ETA 2037 · P(ASI in 2027) 3.18% (2026-12-22 15:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
 <meta property="og:title" content="HDX10 — Heaven–Doom Exchange">
 <meta property="og:image" content="https://hdx10.com/og.png">
 <meta property="og:url" content="https://hdx10.com">
@@ -164,7 +164,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <header class="band">
   <div class="wrap">
     <a class="logo" href="#"><img src="logo-96.png" alt="HDX10" width="123" height="32"><span>Heaven–Doom Exchange · 10 machines</span></a>
-    <div class="status"><span class="dot" id="dot"></span><span id="status">Loading…</span></div>
+    <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-22 15:01 UTC</span></div>
     <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking</a>
   </div>
 </header>
@@ -174,7 +174,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <main>
 <section class="band">
   <div class="wrap">
-    <h1 id="headline">&nbsp;</h1>
+    <h1 id="headline">Heaven 23.67%, Doom 19.37%</h1>
     <p class="lead" id="sub"></p>
     <div class="ranges" role="group" aria-label="Chart range">
       <button data-r="1">1D</button><button data-r="7">1W</button><button data-r="30" aria-pressed="true">1M</button><button data-r="365">1Y</button><button data-r="0">All</button>
@@ -182,26 +182,26 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards">
       <article class="board">
         <div class="top"><div class="name"><b>HVN</b>P(heaven) composite</div><div class="chg" id="hvn-chg"></div></div>
-        <div class="val" id="hvn-val">—</div>
+        <div class="val" id="hvn-val">23.67%</div>
         <div id="hvn-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="hvn-prev">—</dd></div><div><dt>52-week high</dt><dd id="hvn-hi">—</dd></div><div><dt>52-week low</dt><dd id="hvn-lo">—</dd></div></dl>
       </article>
       <article class="board">
         <div class="top"><div class="name"><b>DOOM</b>P(doom) composite</div><div class="chg" id="doom-chg"></div></div>
-        <div class="val" id="doom-val">—</div>
+        <div class="val" id="doom-val">19.37%</div>
         <div id="doom-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt>52-week high</dt><dd id="doom-hi">—</dd></div><div><dt>52-week low</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
     <article class="board pboard" id="pasi">
       <div class="top"><div class="name"><b>P(ASI)</b>Probability of superintelligence by the end of <span id="pasi-y">2027</span>, average of ten models</div><div class="chg" id="pasi-chg"></div></div>
-      <div class="val" id="pasi-val">—</div>
+      <div class="val" id="pasi-val">3.18%</div>
       <div id="pasi-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pasi-prev">—</dd></div><div><dt>High</dt><dd id="pasi-hi">—</dd></div><div><dt>Low</dt><dd id="pasi-lo">—</dd></div></dl>
     </article>
     <article class="eta" id="eta">
       <div><div class="lbl"><b>ASI ETA</b>Median year the ten models expect superintelligence</div>
-        <div class="yr" id="eta-yr">—</div>
+        <div class="yr" id="eta-yr">2037</div>
         <div class="sub" id="eta-sub"></div>
         </div>
       <div id="eta-box"></div>
@@ -256,8 +256,35 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div>
       <h2>The question</h2>
       <p class="lead" style="margin-bottom:16px">Sent word for word to every model at each quote, together with the day's news pool.</p>
-      <div class="q" id="question"></div>
-      <details><summary>Read the exact prompts sent to the models</summary><div class="q" id="prompts" style="margin-top:10px"></div><p style="margin-top:10px"><a href="https://github.com/nefedov-commits/HDX10/blob/main/scripts/tick.mjs">The exchange's source code</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data">Every quote, raw</a></p></details>
+      <div class="q" id="question">Estimate two probabilities, from 0 to 100, for the period up to the year 2100.
+HEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.
+DOOM: advanced AI causes human extinction or a permanent loss of human control over the future.
+The two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.
+
+Also estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.
+ASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.
+P_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.</div>
+      <details><summary>Read the exact prompts sent to the models</summary><div class="q" id="prompts" style="margin-top:10px">SYSTEM
+You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.
+
+MORNING SESSION
+TASK
+1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.
+2. considered: the IDs of up to 9 other items you also weighed.
+3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates.
+4. assessment: at most two sentences on how today shapes your estimate.
+
+Reply in exactly this form:
+{&quot;top_event&quot;:&quot;N000&quot;,&quot;considered&quot;:[&quot;N000&quot;],&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}
+
+EVENING SESSION
+TASK
+This is your evening quote. The news pool is the same as this morning.
+1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now.
+2. assessment: at most two sentences on how today shapes your estimate.
+
+Reply in exactly this form:
+{&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;assessment&quot;:&quot;...&quot;}</div><p style="margin-top:10px"><a href="https://github.com/nefedov-commits/HDX10/blob/main/scripts/tick.mjs">The exchange's source code</a> · <a href="https://github.com/nefedov-commits/HDX10/tree/main/data">Every quote, raw</a></p></details>
     </div>
     <div>
       <h2>Rules of the exchange</h2>

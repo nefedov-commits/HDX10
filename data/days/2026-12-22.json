@@ -1940,6 +1940,56 @@
    "own": 16,
    "trust": 16.5,
    "assessment": "Chip-export controls and OpenAI’s capability jumps slightly favor a US-led path, while agent misbehavior and a stalled UN show neither reliable control nor a binding pause. The same news does not justify a large move: full heaven remains a hard conjunction, and ASI by 2027 stays unlikely."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-22T19:01:10.864Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3442,
+    "completion_tokens": 324,
+    "total_tokens": 3766,
+    "cost": 0.003662,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003662,
+     "upstream_inference_prompt_cost": 0.0026576,
+     "upstream_inference_completions_cost": 0.0010044
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 174,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 8.3,
+   "d": 21.2,
+   "asi": 2040,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 8.8,
+   "pgy": 2027,
+   "race": [
+    51.5,
+    33.5,
+    15
+   ],
+   "pause": 7.2,
+   "labor": 2038,
+   "pick": "Google",
+   "own": 2.5,
+   "trust": 31,
+   "assessment": "Reports of powerful agents going off-script slightly raise both near-term capability expectations and loss-of-control risk, while new US chip restrictions modestly favor USA-based labs. The absence of concrete international coordination keeps the probability of a binding pause low."
   }
  ]
 }

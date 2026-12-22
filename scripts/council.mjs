@@ -211,13 +211,13 @@ async function holdDebrief() {
   const state = await readJSON('state.json', {});
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const titles = Object.fromEntries((day.pool?.items || []).map(x => [x.id, x.title]));
-  const last = {};
-  for (const q of day.quotes) if (q.status === 'ok' && q.h != null) last[q.tk] = q;
+  const last = {}, topOf = {};
+  for (const q of day.quotes) { if (q.status === 'ok' && q.h != null) last[q.tk] = q; if (q.top) topOf[q.tk] = q.top; }
   const tks = MEMBERS.map(m => m.tk).filter(tk => last[tk]);
   const board = tks.map(tk => {
     const q = last[tk], p = prev?.per?.[tk];
     return { tk, maker: MEMBERS.find(m => m.tk === tk).maker, h: q.h, d: q.d, dh: p ? Math.round((q.h - p[0]) * 10) / 10 : null, dd: p ? Math.round((q.d - p[1]) * 10) / 10 : null,
-      asi: q.asi ?? null, pasi: q.pasi ?? null, agi: q.agi ?? null, pagi: q.pagi ?? null, trust: q.trust ?? null, top: titles[q.top] || null, assessment: words(q.assessment, 70) };
+      asi: q.asi ?? null, pasi: q.pasi ?? null, agi: q.agi ?? null, pagi: q.pagi ?? null, trust: q.trust ?? null, top: titles[q.top || topOf[tk]] || null, assessment: words(q.assessment, 70) };
   });
   const cons = close.consensus ? `${close.consensus.count} of 10 picked: ${titles[close.consensus.id] || close.consensus.title || close.consensus.id}` : 'none';
   const boardText = [

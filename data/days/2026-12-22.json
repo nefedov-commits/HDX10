@@ -1474,6 +1474,55 @@
     "N118",
     "N064"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-22T09:01:11.919Z",
+   "tk": "KIM",
+   "session": 1,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3044,
+    "completion_tokens": 352,
+    "total_tokens": 3396,
+    "cost": 0.009608,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009608,
+     "upstream_inference_prompt_cost": 0.006088,
+     "upstream_inference_completions_cost": 0.00352
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 223,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.4,
+   "d": 15.5,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "assessment": "Reports of powerful internal models being shared shortly after agents went off-script suggest accelerating capabilities alongside persistent control risks, slightly hastening my ASI timeline. AI-assisted research and scientific advances remain promising, while chip restrictions and renewed safety work modestly affect deployment and governance.",
+   "top": "N091",
+   "considered": [
+    "N005",
+    "N001",
+    "N002",
+    "N115",
+    "N024",
+    "N025",
+    "N064",
+    "N018",
+    "N068"
+   ]
   }
  ]
 }

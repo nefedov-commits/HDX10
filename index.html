@@ -102,6 +102,10 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .ct td.asi{color:var(--warn)}
 @media(max-width:720px){.eta{grid-template-columns:1fr}.eta dl{grid-template-columns:repeat(3,1fr)}.eta .eta3{column-gap:12px}.eta .eta3 .lbl b{font-size:15px}.eta .eta3 .lbl span{font-size:12px}.eta .eta3 .sub{font-size:12px}.eta .eta3 .yr{font-size:22px}.eta .eta3 .flap{gap:2px}.eta .eta3 .flap i{padding:0 2px}}
 .ct td.agi{color:var(--ink)}
+.labs{margin-top:16px}.labs table{margin-top:10px}.labs td,.labs th{text-align:left}.labs td.n,.labs th.n{text-align:right}
+.labs .vt{display:inline-block;width:120px;margin-right:10px;vertical-align:0}.labs .vb{display:block;height:10px;background:var(--hvn);border-radius:2px}
+@media(max-width:720px){.labs .vt{width:50px;margin-right:6px}.labs td,.labs th{padding:8px 6px}}
+.labs td.by{font-family:var(--mono);color:var(--dim);white-space:normal}.labs td.lab{font-family:'IBM Plex Sans',sans-serif;color:var(--ink)}
 .board dt{color:var(--dim)}.board dd{margin:0;font-family:var(--mono)}
 .empty{display:grid;place-items:center;height:240px;color:var(--dim);font:14px var(--mono);text-align:center;padding:0 20px}
 .hint{margin:12px 0 0;font-size:13px;color:var(--dim)}
@@ -243,6 +247,25 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       </dl>
       <div class="bias" id="race-bias"></div>
     </article>
+    <article class="board labs" id="labs">
+      <div class="top"><div class="name"><b>LAB ODDS</b>Which lab builds the first superintelligence: one pick per model</div></div>
+      <div class="scroll"><table><thead><tr><th>Lab</th><th>Votes</th><th>Backed by</th><th class="n">Self</th></tr></thead><tbody id="labs-rows"></tbody></table></div>
+      <p class="hint" style="margin-top:10px">Self: the probability each lab's own model gives to its maker building ASI first. INSIDER: a model betting on its own maker.</p>
+    </article>
+    <div class="boards pboard">
+    <article class="board" id="pauseb">
+      <div class="top"><div class="name"><b>PAUSE</b>Global AI halt or limit by 2030, average of ten</div><div class="chg" id="pause-chg"></div></div>
+      <div class="val" id="pause-val">—</div>
+      <div id="pause-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="pause-prev">—</dd></div><div><dt>High</dt><dd id="pause-hi">—</dd></div><div><dt>Low</dt><dd id="pause-lo">—</dd></div></dl>
+    </article>
+    <article class="board" id="laborb">
+      <div class="top"><div class="name"><b>LABOR</b>Half of today's paid work, median year</div><div class="chg" id="labor-chg"></div></div>
+      <div class="val" id="labor-val">—</div>
+      <div id="labor-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="labor-prev">—</dd></div><div><dt>Earliest</dt><dd id="labor-lo">—</dd></div><div><dt>Latest</dt><dd id="labor-hi">—</dd></div></dl>
+    </article>
+    </div>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
   </div>
@@ -392,10 +415,10 @@ function computeLast() {
   for (const tk of TKS) {
     const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
-    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, carried: true }; }
-    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null };
+    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, carried: true }; }
+    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null };
     const sl = !ASOF && STATE?.last?.[tk];   // answers given outside the trading log (the ASI and AGI auctions)
-    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; }
+    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own']) if (last[k] == null && sl[k] != null) last[k] = sl[k]; }
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -436,7 +459,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'PAUSE', prevRow); yearChart('labor', 'labor', 9, 'LABOR', prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);
@@ -463,23 +486,48 @@ function pBoard() {
 }
 const median = a => { a = a.slice().sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
 const yrTxt = y => y > 2100 ? 'after 2100' : String(Math.round(y));
-function agiChart(prevRow, g, gs) {
-  const box = $('agib-box');
-  $('agib-val').textContent = g == null ? '—' : yrTxt(g);
-  const pg = prevRow?.agi, dg = g != null && pg != null ? Math.round(g) - Math.round(pg) : null, c = $('agib-chg');
+const YEAR_TICKS = (lo, hi) => { const a = Math.ceil(lo), b = Math.floor(hi), st = Math.max(1, Math.ceil((b - a) / 3)), t = []; for (let y = a; y <= b; y += st) t.push(y); return t.length ? t : [Math.round((lo + hi) / 2)]; };
+function yearChart(id, key, idx, name, prevRow) {
+  const ws = TKS.map(tk => LAST[tk]?.[key] ? [LAST[tk][key], tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
+  const g = median(ws.map(x => x[0])), box = $(id + '-box');
+  $(id + '-val').textContent = g == null ? '—' : yrTxt(g);
+  const pg = prevRow?.[key], dg = g != null && pg != null ? Math.round(g) - Math.round(pg) : null, c = $(id + '-chg');
   c.className = 'chg' + (dg ? ' ' + (dg < 0 ? 'down' : 'up') : ''); c.textContent = dg ? (dg < 0 ? '▼ ' + -dg + ' yr earlier' : '▲ ' + dg + ' yr later') : '';
-  $('agib-prev').textContent = pg != null ? yrTxt(pg) : '—';
-  const ws = TKS.map(tk => LAST[tk]?.agi ? [LAST[tk].agi, tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
-  $('agib-lo').textContent = ws.length ? `${ws[0][0] > 2100 ? '2100+' : ws[0][0]} · ${ws[0][1]}` : '—';
-  $('agib-hi').textContent = ws.length ? `${ws.at(-1)[0] > 2100 ? '2100+' : ws.at(-1)[0]} · ${ws.at(-1)[1]}` : '—';
-  if (g == null) { box.innerHTML = ''; return; }
-  box.innerHTML = `<svg id="agib-svg" role="img" aria-label="AGI ETA chart"></svg>`;
-  draw($('agib-svg'), 6, '#dfe8f2', { ticks: (lo, hi) => { const a = Math.ceil(lo), b = Math.floor(hi), st = Math.max(1, Math.ceil((b - a) / 3)), t = []; for (let y = a; y <= b; y += st) t.push(y); return t.length ? t : [Math.round((lo + hi) / 2)]; }, fmt: v => String(Math.round(v)), tip: v => yrTxt(v), line: 'var(--hvn)', fill: '#dfe8f2', empty: 'AGI ETA opened at ' + yrTxt(g) + '. The line begins with the next quotes.' });
+  $(id + '-prev').textContent = pg != null ? yrTxt(pg) : '—';
+  $(id + '-lo').textContent = ws.length ? `${ws[0][0] > 2100 ? '2100+' : ws[0][0]} · ${ws[0][1]}` : '—';
+  $(id + '-hi').textContent = ws.length ? `${ws.at(-1)[0] > 2100 ? '2100+' : ws.at(-1)[0]} · ${ws.at(-1)[1]}` : '—';
+  if (g == null) { box.innerHTML = `<div class="empty">The models give their first answers with the next quotes.</div>`; return; }
+  box.innerHTML = `<svg id="${id}-svg" role="img" aria-label="${name} chart"></svg>`;
+  draw($(id + '-svg'), idx, '#dfe8f2', { ticks: YEAR_TICKS, fmt: v => String(Math.round(v)), tip: v => yrTxt(v), line: 'var(--hvn)', fill: '#dfe8f2', empty: name + ' opened at ' + yrTxt(g) + '. The line begins with the next quotes.' });
 }
+function pctChart(id, key, idx, name, prevRow) {
+  const vs = TKS.map(tk => LAST[tk]?.[key]).filter(v => v != null), box = $(id + '-box');
+  const v = vs.length ? vs.reduce((a, b) => a + b, 0) / vs.length : null;
+  $(id + '-val').textContent = v == null ? '—' : f2(v) + '%';
+  const pv = prevRow?.[key], base = pv ?? VIEW.find(p => p[idx] != null)?.[idx], ch = v != null && base != null ? v - base : null, c = $(id + '-chg');
+  c.className = 'chg ' + (ch == null ? '' : cls(ch)); c.textContent = ch == null ? '' : `${arrow(ch)} ${sg(ch)}`;
+  $(id + '-prev').textContent = pv != null ? f2(pv) : '—';
+  const a = VIEW.map(p => p[idx]).filter(x => x != null);
+  $(id + '-hi').textContent = a.length ? f2(Math.max(...a)) : '—'; $(id + '-lo').textContent = a.length ? f2(Math.min(...a)) : '—';
+  if (v == null) { box.innerHTML = `<div class="empty">The models give their first answers with the next quotes.</div>`; return; }
+  box.innerHTML = `<svg id="${id}-svg" role="img" aria-label="${name} chart"></svg>`;
+  draw($(id + '-svg'), idx, '#e8b54a', { empty: name + ' opened at ' + f2(v) + '%. The line begins with the next quotes.' });
+}
+function labOdds() {
+  const labs = TKS.map(tk => MODELS[tk][0]), rows = {};
+  for (const n of [...labs, 'other']) rows[n] = { by: [] };
+  for (const tk of TKS) { const p = LAST[tk]?.pick; if (p && rows[p]) rows[p].by.push(tk); }
+  const own = n => { const tk = TKS.find(t => MODELS[t][0] === n); return tk ? LAST[tk]?.own : null; };
+  const list = Object.entries(rows).filter(([n, r]) => n !== 'other' || r.by.length).sort((a, b) => b[1].by.length - a[1].by.length || (own(b[0]) ?? -1) - (own(a[0]) ?? -1));
+  const n = TKS.filter(tk => LAST[tk]?.pick).length;
+  if (!n) { $('labs-rows').innerHTML = `<tr><td colspan="4" class="by">The models give their first picks with the next quotes.</td></tr>`; return; }
+  $('labs-rows').innerHTML = list.map(([lab, r]) => `<tr><td class="lab">${lab === 'other' ? 'Other' : esc(lab)}</td><td class="num"><span class="vt"><span class="vb" style="width:${r.by.length / TKS.length * 100}%"></span></span>${r.by.length}/${n}</td><td class="by">${r.by.map(tk => tk + (MODELS[tk][0] === lab ? ' <span class="badge b-ins">INSIDER</span>' : '')).join(' · ') || '—'}</td><td class="n">${own(lab) != null ? f1(own(lab)) + '%' : '—'}</td></tr>`).join('');
+}
+function agiChart(prevRow) { yearChart('agib', 'agi', 6, 'AGI ETA', prevRow); }
 function agiBoard(prevRow, asiMed) {
   const gs = TKS.map(tk => LAST[tk]?.agi).filter(Boolean);
   const g = median(gs);
-  agiChart(prevRow, g, gs);
+  agiChart(prevRow);
   $('agi-yr').textContent = g == null ? '—' : yrTxt(g);
   const pg = prevRow?.agi, dg = g != null && pg != null ? Math.round(g) - Math.round(pg) : null;
   $('agi-sub').innerHTML = g == null ? 'First answers with the next quotes' : [dg ? `<b class="${dg < 0 ? 'down' : 'up'}">${dg < 0 ? '▼ ' + -dg + ' yr earlier' : '▲ ' + dg + ' yr later'}</b>` : pg != null ? 'unchanged' : '', gs.length < TKS.length ? `${gs.length} of ${TKS.length}` : ''].filter(Boolean).join(' · ');

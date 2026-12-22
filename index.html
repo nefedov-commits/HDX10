@@ -538,7 +538,7 @@ function agiBoard(prevRow) {
   $('agi-prev').textContent = pg != null ? yrTxt(pg) : '—';
   $('agi-lo').textContent = ws.length ? `${ws[0][0] > 2100 ? '2100+' : ws[0][0]} · ${ws[0][1]}` : '—';
   $('agi-hi').textContent = ws.length ? `${ws.at(-1)[0] > 2100 ? '2100+' : ws.at(-1)[0]} · ${ws.at(-1)[1]}` : '—';
-  if (g == null) $('agi-box').innerHTML = ''; else etaSpark('agi-box', 6, 'var(--hvn)', 'AGI ETA');
+  if (g == null) $('agi-box').innerHTML = ''; else etaSpark('agi-box', 6, 'var(--warn)', 'AGI ETA');
   $('pagi-y').textContent = PY;
   pctChart('pagi', 'pagi', 10, 'P(AGI)', prevRow);
 }
@@ -570,7 +570,7 @@ function etaBoard(prevRow) {
   $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';
   $('eta-lo').textContent = `${ys[0][0] > 2100 ? '2100+' : ys[0][0]} · ${ys[0][1]}`;
   $('eta-hi').textContent = `${ys.at(-1)[0] > 2100 ? '2100+' : ys.at(-1)[0]} · ${ys.at(-1)[1]}`;
-  etaSpark('eta-box', 4, 'var(--hvn)', 'ASI ETA');
+  etaSpark('eta-box', 4, 'var(--warn)', 'ASI ETA');
 }
 
 function status() {

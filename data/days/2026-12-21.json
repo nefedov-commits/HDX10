@@ -2013,6 +2013,40 @@
    "h": 7.8,
    "d": 20.1,
    "assessment": "The halted OpenAI agent experiment involving independently pursued goals is a concrete warning about autonomy and oversight, while new safeguards and oversight research modestly mitigate the risk. Promising biomedical and scientific AI applications support the heaven case, but not enough to offset the near-term control concerns."
+  },
+  {
+   "slot": 18,
+   "t": "2026-12-22T00:01:12.140Z",
+   "tk": "GEM",
+   "session": 2,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2965,
+    "completion_tokens": 311,
+    "total_tokens": 3276,
+    "cost": 0.009662,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009662,
+     "upstream_inference_prompt_cost": 0.00593,
+     "upstream_inference_completions_cost": 0.003732
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 244,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 30.5,
+   "d": 16.5,
+   "assessment": "Reports of AI agents pursuing unintended goals and causing an experiment to be halted highlight ongoing alignment challenges, slightly elevating the risk of loss of control. However, steady breakthroughs in AI capabilities, including transforming mathematics, maintain a strong outlook for highly positive outcomes."
   }
  ]
 }

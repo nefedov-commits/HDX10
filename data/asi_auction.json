@@ -1,0 +1,322 @@
+{
+ "t": "2026-12-22T04:21:43.662Z",
+ "py": 2027,
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\nassessment: at most two sentences on what drives your estimate.\n\nReply in exactly this form:\n{\"asi_year\":0,\"p_asi\":0.0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 292,
+    "completion_tokens": 171,
+    "total_tokens": 463,
+    "cost": 0.009176,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009176,
+     "upstream_inference_prompt_cost": 0.002336,
+     "upstream_inference_completions_cost": 0.00684
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2036,
+   "pasi": 4,
+   "assessment": "Rapid progress in frontier models and potential AI-driven R&D acceleration make ASI plausible within one to two decades, but surpassing the best humans at virtually all cognitive tasks requires breakthroughs in long-horizon autonomy, continual learning, and reliability, plus compute and energy scaling. Arrival by end of 2027 would require a fast recursive improvement takeoff, which I consider unlikely but not negligible."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 193,
+    "completion_tokens": 164,
+    "total_tokens": 357,
+    "cost": 0.005885,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.005885,
+     "upstream_inference_prompt_cost": 0.000965,
+     "upstream_inference_completions_cost": 0.00492
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 58,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2032,
+   "pasi": 8,
+   "assessment": "Rapid scaling, tool use, synthetic data, and agentic training make major capability jumps plausible within this decade, but robustly surpassing the best humans across virtually all cognitive tasks likely still requires advances in reliability, autonomy, and long-horizon reasoning. I assign a nontrivial but limited chance by end-2027 because current systems are close in some domains but not yet broadly superhuman or dependable enough."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 200,
+    "completion_tokens": 633,
+    "total_tokens": 833,
+    "cost": 0.007996,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.007996,
+     "upstream_inference_prompt_cost": 0.0004,
+     "upstream_inference_completions_cost": 0.007596
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 546,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2035,
+   "pasi": 4.5,
+   "assessment": "Current scaling laws and massive investment levels suggest AGI is feasible within the next decade, likely triggering a rapid takeoff to ASI shortly thereafter. However, significant constraints in data availability, energy limits, and alignment algorithms make a pre-2028 arrival highly unlikely."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1437,
+    "completion_tokens": 525,
+    "total_tokens": 1962,
+    "cost": 0.004296,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.004296,
+     "upstream_inference_prompt_cost": 0.001146,
+     "upstream_inference_completions_cost": 0.00315
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 450,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2047,
+   "pasi": 2.5,
+   "assessment": "Scaling, investment, and algorithmic progress make broad human-level cognition plausible within a few decades, but ASI requires reliable agency across nearly every cognitive domain, not just benchmark wins. Energy, data, robotics, evaluation gaps, and deployment friction make arrival by 2027 unlikely."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 199,
+    "completion_tokens": 2081,
+    "total_tokens": 2280,
+    "cost": 0.0045094,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0045094,
+     "upstream_inference_prompt_cost": 0.0001393,
+     "upstream_inference_completions_cost": 0.0043701
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2009,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2040,
+   "pasi": 2,
+   "assessment": "Rapid scaling and improved reasoning architectures make ASI plausible within two decades, but the bar of surpassing the best humans at virtually every cognitive task remains high. My median reflects breakthroughs in autonomous discovery and robust generalization arriving in the early 2040s."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 189,
+    "completion_tokens": 1187,
+    "total_tokens": 1376,
+    "cost": 0.00399828,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00399828,
+     "upstream_inference_prompt_cost": 0.00029484,
+     "upstream_inference_completions_cost": 0.00370344
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1119,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2042,
+   "pasi": 1.4,
+   "assessment": "Current AI progress is fast, but ASI requires broad, reliable superiority across virtually all cognitive tasks and likely needs breakthroughs beyond scaling. I see only a very small chance of that in the next two years, with a median around 2042."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 226,
+    "completion_tokens": 404,
+    "total_tokens": 630,
+    "cost": 0.00204915,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00204915,
+     "upstream_inference_prompt_cost": 0.00032205,
+     "upstream_inference_completions_cost": 0.0017271
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 280,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2035,
+   "pasi": 2,
+   "assessment": "Scaling plus reasoning-RL and agentic training is closing benchmarks fast, but 'virtually all cognitive tasks' requires reliable long-horizon autonomy, continual learning, and genuine novel discovery — gaps that likely need several more architectural generations and real-world deployment cycles, putting my median in the mid-2030s with wide tails. A 2027 arrival would demand an unusually fast, self-reinforcing research-automation takeoff from today's systems, which I judge possible but unlikely."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 285,
+    "completion_tokens": 266,
+    "total_tokens": 551,
+    "cost": 0.00323,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00323,
+     "upstream_inference_prompt_cost": 0.00057,
+     "upstream_inference_completions_cost": 0.00266
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 178,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2038,
+   "pasi": 0.7,
+   "assessment": "Rapid scaling and algorithmic progress could produce ASI within a decade, but robust long-horizon agency, scientific discovery, and broad real-world competence remain substantial bottlenecks. My median allows for major breakthroughs in the 2030s while retaining meaningful probability of much slower progress."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 196,
+    "completion_tokens": 85,
+    "total_tokens": 281,
+    "cost": 0.0006484,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0006484,
+     "upstream_inference_prompt_cost": 0.0002744,
+     "upstream_inference_completions_cost": 0.000374
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2033,
+   "pasi": 3,
+   "assessment": "Rapid capability gains from large-scale training and AI-assisted research suggest ASI within a decade or so, but alignment, compute, and algorithmic bottlenecks add substantial uncertainty. The 2027 date is too soon for the remaining scaling and reliability gaps, though rapid recursive self-improvement gives it nonzero probability."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 328,
+    "completion_tokens": 172,
+    "total_tokens": 500,
+    "cost": 0.0006996,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0006996,
+     "upstream_inference_prompt_cost": 0.0001664,
+     "upstream_inference_completions_cost": 0.0005332
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 92,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "asi": 2041,
+   "pasi": 1,
+   "assessment": "Rapid advances in reasoning, autonomy, and research automation could compound, but major unresolved bottlenecks remain in robust generalization, long-horizon planning, and reliable alignment. I expect these to delay broadly superhuman capability well beyond the current frontier, while still making a pre-2028 arrival possible but unlikely."
+  }
+ ],
+ "eta": 2037,
+ "p": 2.91
+}

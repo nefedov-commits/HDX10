@@ -10,7 +10,7 @@ on:
         required: false
         default: 'auto'
       task:
-        description: 'tick | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction)'
+        description: 'tick | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
         required: false
         default: 'tick'
       x_state:

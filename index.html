@@ -206,6 +206,12 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="doom-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
+    <article class="board pboard" id="trustb">
+      <div class="top"><div class="name"><b>TRUST</b>How much the machines say you should rely on their numbers, average of ten</div><div class="chg" id="trust-chg"></div></div>
+      <div class="val" id="trust-val">—</div>
+      <div id="trust-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="trust-prev">—</dd></div><div><dt>Most confident</dt><dd id="trust-hi">—</dd></div><div><dt>Least confident</dt><dd id="trust-lo">—</dd></div></dl>
+    </article>
     <div class="boards pboard">
     <article class="board" id="pasi">
       <div class="top"><div class="name"><b>P(ASI)</b>Superintelligence by the end of <span id="pasi-y">2027</span>, average of ten</div><div class="chg" id="pasi-chg"></div></div>
@@ -423,10 +429,10 @@ function computeLast() {
   for (const tk of TKS) {
     const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
-    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, pagi: v[11] ?? null, pgy: r.py, carried: true }; }
-    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null, pagi: q.pagi ?? (last?.pgy === PY ? last?.pagi : null), pgy: q.pgy ?? last?.pgy };
+    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, pagi: v[11] ?? null, pgy: r.py, trust: v[12] ?? last?.trust ?? null, carried: true }; }
+    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null, pagi: q.pagi ?? (last?.pgy === PY ? last?.pagi : null), pgy: q.pgy ?? last?.pgy, trust: q.trust ?? last?.trust ?? null };
     const sl = !ASOF && STATE?.last?.[tk];   // answers given outside the trading log (the ASI and AGI auctions)
-    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own']) if (last[k] == null && sl[k] != null) last[k] = sl[k]; if (last.pagi == null && sl.pagi != null) { last.pagi = sl.pagi; last.pgy = sl.pgy; } }
+    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own', 'trust']) if (last[k] == null && sl[k] != null) last[k] = sl[k]; if (last.pagi == null && sl.pagi != null) { last.pagi = sl.pagi; last.pgy = sl.pgy; } }
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -467,7 +473,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); trustBoard(prevRow); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);
@@ -520,6 +526,12 @@ function pctChart(id, key, idx, name, prevRow) {
   if (v == null) { box.innerHTML = `<div class="empty">The models give their first answers with the next quotes.</div>`; return; }
   box.innerHTML = `<svg id="${id}-svg" role="img" aria-label="${name} chart"></svg>`;
   draw($(id + '-svg'), idx, '#e8b54a', { empty: name + ' opened at ' + f2(v) + '%. The line begins with the next quotes.' });
+}
+function trustBoard(prevRow) {
+  pctChart('trust', 'trust', 11, 'TRUST', prevRow);
+  const ws = TKS.map(tk => LAST[tk]?.trust != null ? [LAST[tk].trust, tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
+  $('trust-hi').textContent = ws.length ? `${f1(ws.at(-1)[0])} · ${ws.at(-1)[1]}` : '—';
+  $('trust-lo').textContent = ws.length ? `${f1(ws[0][0])} · ${ws[0][1]}` : '—';
 }
 function labOdds() {
   const labs = TKS.map(tk => MODELS[tk][0]), rows = {};

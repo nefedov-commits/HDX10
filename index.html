@@ -78,6 +78,18 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .board .chg{font:500 17px var(--mono)}
 .board svg{display:block;width:100%;height:240px;margin-top:10px;}
 .board dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;margin:8px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px}
+
+.eta{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;display:grid;grid-template-columns:minmax(0,auto) 1fr auto;gap:14px 32px;align-items:center}
+.eta .lbl{font:600 15px var(--cond);color:var(--dim)}.eta .lbl b{color:var(--ink);font-size:18px;margin-right:8px}
+.eta .yr{font:500 clamp(40px,6vw,60px)/1.05 var(--mono);color:var(--warn);margin:6px 0 4px}
+.eta .sub{font:500 15px var(--mono);color:var(--dim)}.eta .sub b{font-weight:500;color:var(--warn)}
+.eta .p{font:500 15px var(--mono);color:var(--ink);margin-top:6px}.eta .p span{color:var(--dim)}
+.eta svg{width:100%;height:80px;display:block}
+.eta dl{display:grid;grid-template-columns:repeat(3,auto);gap:2px 22px;margin:0;font-size:13px}.eta dt{color:var(--dim)}.eta dd{margin:0;font-family:var(--mono)}
+.flap{display:inline-flex;gap:4px}.flap i{font-style:normal;background:#0d1014;border:1px solid var(--line);border-radius:3px;padding:0 6px;position:relative}
+.flap i::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid #000}
+.ct td.asi{color:var(--warn)}
+@media(max-width:720px){.eta{grid-template-columns:1fr}.eta dl{grid-template-columns:repeat(3,1fr)}}
 .board dt{color:var(--dim)}.board dd{margin:0;font-family:var(--mono)}
 .empty{display:grid;place-items:center;height:240px;color:var(--dim);font:14px var(--mono);text-align:center;padding:0 20px}
 .hint{margin:12px 0 0;font-size:13px;color:var(--dim)}
@@ -87,7 +99,7 @@ th{font:500 13px var(--cond);color:var(--dim);text-align:right;padding:8px 10px;
 td{padding:10px;border-bottom:1px solid var(--line);text-align:right;font-family:var(--mono);font-size:15px;white-space:nowrap}
 .tl th,.tl td{text-align:left}
 .ct th:nth-child(-n+2),.ct td:nth-child(-n+2){text-align:left}
-@media(max-width:640px){.ct th:nth-child(2),.ct td:nth-child(2),.ct th:nth-child(7),.ct td:nth-child(7){display:none}.ct td,.ct th{padding:10px 6px}}
+@media(max-width:640px){.ct th:nth-child(2),.ct td:nth-child(2),.ct th:nth-child(8),.ct td:nth-child(8){display:none}.ct td,.ct th{padding:10px 6px}}
 td.tk{font-weight:600}
 td.lab,td.txt{font-family:'IBM Plex Sans',sans-serif;color:var(--dim)}
 td.txt{white-space:normal;min-width:16em}
@@ -180,6 +192,14 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt>52-week high</dt><dd id="doom-hi">—</dd></div><div><dt>52-week low</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
     </div>
+    <article class="eta" id="eta">
+      <div><div class="lbl"><b>ASI ETA</b>Median year the ten models expect superintelligence</div>
+        <div class="yr" id="eta-yr">—</div>
+        <div class="sub" id="eta-sub"></div>
+        <div class="p" id="eta-p"></div></div>
+      <div id="eta-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="eta-prev">—</dd></div><div><dt>Earliest</dt><dd id="eta-lo">—</dd></div><div><dt>Latest</dt><dd id="eta-hi">—</dd></div></dl>
+    </article>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
   </div>
@@ -199,7 +219,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   <div class="wrap">
     <h2>Constituents</h2>
     <p class="lead">Ten models from ten labs. The composite is the plain average of their latest quotes. Select a model to open its daily report.</p>
-    <div class="scroll"><table class="ct"><thead><tr><th>Ticker</th><th>Model</th><th>HVN</th><th>Chg</th><th>DOOM</th><th>Chg</th><th>HVN 30 days</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="scroll"><table class="ct"><thead><tr><th>Ticker</th><th>Model</th><th>HVN</th><th>Chg</th><th>DOOM</th><th>Chg</th><th>ASI ETA</th><th>HVN 30 days</th></tr></thead><tbody id="rows"></tbody></table></div>
     <div class="regions">
       <div class="reg"><h3>HVN by market</h3><div id="reg-hvn"></div></div>
       <div class="reg"><h3>DOOM by market</h3><div id="reg-doom"></div></div>
@@ -300,10 +320,10 @@ function computeLast() {
   const prevRow = [...DAYS].reverse().find(r => r.date < date);
   PREV = {}; LAST = {};
   for (const tk of TKS) {
-    const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1] };
+    const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
-    for (const r of DAYS) if (r.date < date && r.per?.[tk]) last = { h: r.per[tk][0], d: r.per[tk][1], carried: true };
-    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model };
+    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, carried: true }; }
+    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py };
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -344,7 +364,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); etaBoard(prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);
@@ -353,6 +373,29 @@ function render() {
   $('sh-copy').onclick = async () => { try { await navigator.clipboard.writeText(shText + ' ' + shUrl); $('sh-copy').textContent = 'Copied'; setTimeout(() => $('sh-copy').textContent = 'Copy link', 1500); } catch {} };
 
   events(); constituents(); tradingLog(); archive(); question();
+}
+
+const PY = Math.max(2027, new Date().getUTCFullYear());
+function etaBoard(prevRow) {
+  const ys = TKS.map(tk => LAST[tk]?.asi ? [LAST[tk].asi, tk] : null).filter(Boolean).sort((a, b) => a[0] - b[0]);
+  const ps = TKS.map(tk => LAST[tk]).filter(l => l && l.pasi != null && l.py === PY).map(l => l.pasi);
+  if (!ys.length) { $('eta-yr').textContent = '—'; $('eta-sub').textContent = 'Forecasts open: the models give their first answers with the next quotes.'; $('eta-p').textContent = ''; $('eta-box').innerHTML = ''; return; }
+  const m = ys.length % 2 ? ys[(ys.length - 1) / 2][0] : (ys[ys.length / 2 - 1][0] + ys[ys.length / 2][0]) / 2;
+  const Y = Math.round(m), now = new Date().getUTCFullYear();
+  $('eta-yr').innerHTML = Y > 2100 ? 'after 2100' : `<span class="flap">${String(Y).split('').map(c => `<i>${c}</i>`).join('')}</span>`;
+  const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
+  const when = Y > 2100 ? 'beyond the horizon' : Y - now <= 0 ? 'this year' : `in ${Y - now} year${Y - now === 1 ? '' : 's'}`;
+  $('eta-sub').innerHTML = when + (dy ? ` · <b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : pe != null ? ' · unchanged' : '') + (ys.length < TKS.length ? ` · ${ys.length} of ${TKS.length} models` : '');
+  const pm = ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null, pp = prevRow?.py === PY ? prevRow?.p : null;
+  $('eta-p').innerHTML = pm == null ? '' : `P(ASI in ${PY}) ${f1(pm)}% ` + (pp != null ? (dq => `<span class="${cls(dq)}">${arrow(dq)}${sg(dq, 1)}</span>`)(Math.round((pm - pp) * 10) / 10) : '');
+  $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';
+  $('eta-lo').textContent = `${ys[0][0] > 2100 ? '2100+' : ys[0][0]} · ${ys[0][1]}`;
+  $('eta-hi').textContent = `${ys.at(-1)[0] > 2100 ? '2100+' : ys.at(-1)[0]} · ${ys.at(-1)[1]}`;
+  const pts = VIEW.filter(p => p[4] != null);
+  if (pts.length < 2) { $('eta-box').innerHTML = ''; return; }
+  const a = pts.map(p => p[4]), mn = Math.min(...a) - .5, mx = Math.max(...a) + .5, t0 = Date.parse(pts[0][0]), t1 = Date.parse(pts.at(-1)[0]) || t0 + 1;
+  const line = pts.map(p => `${((Date.parse(p[0]) - t0) / (t1 - t0 || 1) * 596 + 2).toFixed(1)},${((p[4] - mn) / (mx - mn) * 72 + 4).toFixed(1)}`).join(' ');
+  $('eta-box').innerHTML = `<svg viewBox="0 0 600 80" preserveAspectRatio="none" role="img" aria-label="ASI ETA over time, higher means sooner"><polyline points="${line}" fill="none" stroke="var(--warn)" stroke-width="1.8" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
 function status() {
@@ -438,7 +481,7 @@ function constituents() {
     if (l && DAY && !DAY.close) h30.push(l.h);
     const ch = l && p ? l.h - p.h : null, cd = l && p ? l.d - p.d : null;
     return `<tr class="click" data-tk="${tk}"><td class="tk">${tk}</td><td class="lab">${esc(short(mid))} · ${maker}${l?.halt ? ' <span class="badge b-halt">' + (l.halt === 'rejected' ? 'REJECTED' : l.halt === 'error' ? 'NO QUOTE' : 'HALTED') + '</span>' : ''}</td>` +
-      `<td>${f1(l?.h)}</td><td class="${cls(ch)}">${ch == null ? '' : sg(ch, 1)}</td><td>${f1(l?.d)}</td><td class="${cls(cd)}">${cd == null ? '' : sg(cd, 1)}</td>` +
+      `<td>${f1(l?.h)}</td><td class="${cls(ch)}">${ch == null ? '' : sg(ch, 1)}</td><td>${f1(l?.d)}</td><td class="${cls(cd)}">${cd == null ? '' : sg(cd, 1)}</td><td class="asi">${l?.asi ? (l.asi > 2100 ? '2100+' : l.asi) : ''}</td>` +
       `<td>${h30.length > 1 ? `<svg viewBox="0 0 110 28" aria-hidden="true"><polyline fill="none" stroke="${h30.at(-1) >= h30[0] ? 'var(--up)' : 'var(--down)'}" stroke-width="1.5" points="${spark(h30)}"/></svg>` : ''}</td></tr>`;
   }).join('');
   const reg = (k, id, color) => {

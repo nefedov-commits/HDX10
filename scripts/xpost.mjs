@@ -36,6 +36,11 @@ export function compose(day, prev) {
   const dh = prev ? day.h - prev.h : 0, dd = prev ? day.d - prev.d : 0;
   lines.push(`HEAVEN ${f2(day.h)}${prev ? ' ' + arrow(dh) : ''}`);
   lines.push(`DOOM ${f2(day.d)}${prev ? ' ' + arrow(dd) : ''}`);
+  if (day.eta != null) {
+    const Y = Math.round(day.eta), py = prev && prev.eta != null ? Math.round(prev.eta) : null;
+    const dy = py != null ? Y - py : 0;
+    lines.push(`ASI ETA ${Y > 2100 ? 'after 2100' : Y}${dy ? ` (${dy < 0 ? '▼' + -dy + ' yr earlier' : '▲' + dy + ' yr later'})` : ''}${day.p != null ? ` · P(ASI in ${day.py}) ${day.p.toFixed(1)}%` : ''}`);
+  }
   const n = Object.keys(day.per || {}).length || 10;
   if (prev && prev.per) {
     let best = null;

@@ -1,0 +1,40 @@
+name: United Bots council
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Hold a session even if one exists for today (1 = yes)'
+        required: false
+        default: '0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: united-bots
+  cancel-in-progress: false
+
+jobs:
+  session:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Hold the session
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          UB_FORCE: ${{ github.event.inputs.force }}
+        run: node scripts/council.mjs
+      - name: Publish the record
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          git add data/council
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit -m "United Bots session $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

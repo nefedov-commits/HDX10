@@ -386,8 +386,7 @@ function etaBoard(prevRow) {
   const Y = Math.round(m), now = new Date().getUTCFullYear();
   $('eta-yr').innerHTML = Y > 2100 ? 'after 2100' : `<span class="flap">${String(Y).split('').map(c => `<i>${c}</i>`).join('')}</span>`;
   const pe = prevRow?.eta, dy = pe != null ? Math.round(m) - Math.round(pe) : null;
-  const when = Y > 2100 ? 'beyond the horizon' : Y - now <= 0 ? 'this year' : `in ${Y - now} year${Y - now === 1 ? '' : 's'}`;
-  $('eta-sub').innerHTML = when + (dy ? ` · <b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : pe != null ? ' · unchanged' : '') + (ys.length < TKS.length ? ` · ${ys.length} of ${TKS.length} models` : '');
+  $('eta-sub').innerHTML = [dy ? `<b>${dy < 0 ? '▼ ' + -dy + ' yr earlier' : '▲ ' + dy + ' yr later'}</b> than the previous close` : '', ys.length < TKS.length ? `${ys.length} of ${TKS.length} models` : ''].filter(Boolean).join(' · ');
   const pm = ps.length ? ps.reduce((a, b) => a + b, 0) / ps.length : null, pp = prevRow?.py === PY && prevRow?.p != null ? prevRow.p : pBase();
   $('eta-p').innerHTML = pm == null ? '' : `P(ASI in ${PY}) ${f1(pm)}% ` + (pp != null ? (dq => `<span class="${cls(dq)}">${arrow(dq)}${sg(dq, 1)}</span>`)(Math.round((pm - pp) * 10) / 10) : '');
   $('eta-prev').textContent = pe != null ? Math.round(pe) : '—';

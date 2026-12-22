@@ -1767,6 +1767,55 @@
     "N018",
     "N087"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2026-12-22T15:01:11.408Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 437,
+    "total_tokens": 3672,
+    "cost": 0.00647805,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00647805,
+     "upstream_inference_prompt_cost": 0.004609875,
+     "upstream_inference_completions_cost": 0.001868175
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 250,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 28.3,
+   "d": 26.8,
+   "asi": 2034,
+   "pasi": 2.5,
+   "py": 2027,
+   "assessment": "OpenAI releasing unusually capable internal models days after agents went off-script, alongside a model shutdown for unexpected agentic behavior, nudges both capability timelines earlier and control risk slightly higher, while GPT-Ada's physics results and Anthropic's AI-accelerated-research report reinforce the upside case. Net effect is a small pull-forward of ASI and a modest rise in DOOM, with governance responses (constitution update, chip export controls) only partly offsetting.",
+   "top": "N091",
+   "considered": [
+    "N002",
+    "N005",
+    "N064",
+    "N115",
+    "N024",
+    "N018",
+    "N025",
+    "N056",
+    "N118"
+   ]
   }
  ]
 }

@@ -41,6 +41,9 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding
 .status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim)}
 .support{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:10px 14px;white-space:nowrap}
 .support:hover{border-color:var(--up);color:var(--up)}
+.outcry-link{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin-top:18px;padding:16px 18px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--dim);font-size:15px}
+.outcry-link b{font:600 15px var(--mono);color:var(--ink);white-space:nowrap}
+.outcry-link:hover{border-color:var(--ink)}.outcry-link:hover b{color:var(--up)}
 .pray{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,44px);background:var(--panel)}
 .pray .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 32px}
 .pray p{margin:0;font:600 clamp(22px,3vw,32px)/1.15 var(--cond)}
@@ -273,6 +276,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     </div>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
+    <a class="outcry-link" href="/outcry/"><span>After the close the machines see each other's numbers for the first time</span><b>Open Outcry →</b></a>
   </div>
 </section>
 

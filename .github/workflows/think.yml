@@ -11,7 +11,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   think:
@@ -33,10 +33,9 @@ jobs:
           openssl enc -aes-256-cbc -pbkdf2 -salt -in out/result.json -out result.enc -pass file:k.txt
           openssl pkeyutl -encrypt -pubin -inkey pub.pem -in k.txt -out key.enc
           rm -f out/result.json k.txt
-      - uses: actions/upload-artifact@v4
-        with:
-          name: sealed
-          path: |
-            result.enc
-            key.enc
-          retention-days: 2
+      - name: Store the sealed result on the vault branch
+        run: |
+          mkdir v && mv result.enc key.enc v/
+          cd v && git init -q -b vault && git add . \
+            && git -c user.name="HDX10 exchange" -c user.email="exchange@hdx10.com" commit -qm "sealed" \
+            && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" vault

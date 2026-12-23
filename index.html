@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HDX10 — Heaven–Doom Exchange</title>
-<meta name="description" content="Now: HEAVEN 23.56% · DOOM 19.55% · ASI ETA 2037 · P(ASI in 2027) 3.20% · AGI ETA 2033 · P(AGI in 2027) 10.83% · RACE USA 61.4% / China 27.1% · PAUSE 7.02% · LABOR 2045 · TRUST 34.65% (2026-12-22 23:00 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
+<meta name="description" content="Now: HEAVEN 23.53% · DOOM 19.59% · ASI ETA 2037 · P(ASI in 2027) 3.22% · AGI ETA 2033 · P(AGI in 2027) 10.88% · RACE USA 61.4% / China 26.9% · PAUSE 7.07% · LABOR 2045 · TRUST 34.65% (2026-12-23 00:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
 <meta property="og:title" content="HDX10 — Heaven–Doom Exchange">
 <meta property="og:image" content="https://hdx10.com/og.png">
 <meta property="og:url" content="https://hdx10.com">
@@ -180,7 +180,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <header class="band">
   <div class="wrap">
     <a class="logo" href="#"><img src="logo-96.png" alt="HDX10" width="123" height="32"><span>Heaven–Doom Exchange · 10 machines</span></a>
-    <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-22 23:00 UTC</span></div>
+    <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-23 00:01 UTC</span></div>
     <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking</a>
   </div>
 </header>
@@ -190,7 +190,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 <main>
 <section class="band">
   <div class="wrap">
-    <h1 id="headline">Heaven 23.56%, Doom 19.55%</h1>
+    <h1 id="headline">Heaven 23.53%, Doom 19.59%</h1>
     <p class="lead" id="sub"></p>
     <div class="ranges" role="group" aria-label="Chart range">
       <button data-r="1">1D</button><button data-r="7">1W</button><button data-r="30" aria-pressed="true">1M</button><button data-r="365">1Y</button><button data-r="0">All</button>
@@ -198,13 +198,13 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards">
       <article class="board">
         <div class="top"><div class="name"><b>HVN</b>P(heaven) composite</div><div class="chg" id="hvn-chg"></div></div>
-        <div class="val" id="hvn-val">23.56%</div>
+        <div class="val" id="hvn-val">23.53%</div>
         <div id="hvn-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="hvn-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="hvn-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="hvn-lo">—</dd></div></dl>
       </article>
       <article class="board">
         <div class="top"><div class="name"><b>DOOM</b>P(doom) composite</div><div class="chg" id="doom-chg"></div></div>
-        <div class="val" id="doom-val">19.55%</div>
+        <div class="val" id="doom-val">19.59%</div>
         <div id="doom-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="doom-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
@@ -218,13 +218,13 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards pboard">
     <article class="board" id="pasi">
       <div class="top"><div class="name"><b>P(ASI)</b>Superintelligence by the end of <span id="pasi-y">2027</span>, average of ten</div><div class="chg" id="pasi-chg"></div></div>
-      <div class="val" id="pasi-val">3.20%</div>
+      <div class="val" id="pasi-val">3.22%</div>
       <div id="pasi-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pasi-prev">—</dd></div><div><dt>High</dt><dd id="pasi-hi">—</dd></div><div><dt>Low</dt><dd id="pasi-lo">—</dd></div></dl>
     </article>
     <article class="board" id="pagib">
       <div class="top"><div class="name"><b>P(AGI)</b>Human-level AI by the end of <span id="pagi-y">2027</span>, average of ten</div><div class="chg" id="pagi-chg"></div></div>
-      <div class="val" id="pagi-val">10.83%</div>
+      <div class="val" id="pagi-val">10.88%</div>
       <div id="pagi-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pagi-prev">—</dd></div><div><dt>High</dt><dd id="pagi-hi">—</dd></div><div><dt>Low</dt><dd id="pagi-lo">—</dd></div></dl>
     </article>
@@ -250,8 +250,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div class="bar3" id="race-bar" role="img" aria-label="RACE split"></div>
       <dl class="r3">
         <div><dt><i class="sw" style="background:var(--hvn)"></i>USA</dt><dd id="race-us">61.4%</dd><div class="chg" id="race-us-chg"></div></div>
-        <div><dt><i class="sw" style="background:var(--warn)"></i>CHINA</dt><dd id="race-cn">27.1%</dd><div class="chg" id="race-cn-chg"></div></div>
-        <div><dt><i class="sw" style="background:#4a5563"></i>ELSEWHERE</dt><dd id="race-ot">11.6%</dd><div class="chg" id="race-ot-chg"></div></div>
+        <div><dt><i class="sw" style="background:var(--warn)"></i>CHINA</dt><dd id="race-cn">26.9%</dd><div class="chg" id="race-cn-chg"></div></div>
+        <div><dt><i class="sw" style="background:#4a5563"></i>ELSEWHERE</dt><dd id="race-ot">11.7%</dd><div class="chg" id="race-ot-chg"></div></div>
       </dl>
       <div class="bias" id="race-bias"></div>
     </article>
@@ -263,7 +263,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="boards pboard">
     <article class="board" id="pauseb">
       <div class="top"><div class="name"><b>P(PAUSE)</b>Global treaty to stop or cap AI by 2030, average of ten</div><div class="chg" id="pause-chg"></div></div>
-      <div class="val" id="pause-val">7.02%</div>
+      <div class="val" id="pause-val">7.07%</div>
       <div id="pause-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="pause-prev">—</dd></div><div><dt>High</dt><dd id="pause-hi">—</dd></div><div><dt>Low</dt><dd id="pause-lo">—</dd></div></dl>
     </article>

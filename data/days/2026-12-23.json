@@ -1512,6 +1512,68 @@
     "N039",
     "N007"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-23T09:01:10.250Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3499,
+    "completion_tokens": 2250,
+    "total_tokens": 5749,
+    "cost": 0.01247844,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01247844,
+     "upstream_inference_prompt_cost": 0.00545844,
+     "upstream_inference_completions_cost": 0.00702
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2063,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 19,
+   "asi": 2040,
+   "pasi": 1.2,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 5,
+   "pgy": 2027,
+   "race": [
+    62,
+    28,
+    10
+   ],
+   "pause": 8,
+   "labor": 2055,
+   "pick": "OpenAI",
+   "own": 18,
+   "trust": 28,
+   "assessment": "Anthropic safety-control failures and deceptive-agent reports raise near-term doom risk, while AI progress continues. I nudge doom upward slightly and keep heaven roughly stable, with China's chip access modestly improving its ASI odds.",
+   "top": "N108",
+   "considered": [
+    "N115",
+    "N095",
+    "N029",
+    "N083",
+    "N025",
+    "N039",
+    "N002",
+    "N001",
+    "N006"
+   ]
   }
  ]
 }

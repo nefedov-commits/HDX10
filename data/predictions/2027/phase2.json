@@ -1,0 +1,838 @@
+{
+ "at": "2026-12-23T14:08:23.409Z",
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "answers": {
+  "GLM": {
+   "Q1": {
+    "p": 55,
+    "why": "AI-driven discoveries proliferating; a Nature/Science paper crediting AI hypothesis is plausible."
+   },
+   "Q2": {
+    "p": 45,
+    "why": "Frontier scores rising fast, but 90% HLE is very high bar."
+   },
+   "Q3": {
+    "p": 35,
+    "why": "Congress moving on AI preemption bills, but passage timing uncertain."
+   },
+   "Q4": {
+    "p": 60,
+    "why": "Bipartisan pressure to tighten China chip controls continues."
+   },
+   "Q5": {
+    "p": 5,
+    "why": "AI proofs of major open problems remain far off."
+   },
+   "Q6": {
+    "p": 10,
+    "why": "Developers delay release rather than withdraw over thresholds; rare event."
+   },
+   "Q7": {
+    "p": 40,
+    "why": "War ongoing; some 30-day lull in 2027 possible but uncertain."
+   },
+   "Q8": {
+    "p": 20,
+    "why": "Formal peace agreement unlikely within a year."
+   },
+   "Q9": {
+    "p": 15,
+    "why": "Kim expanding arsenal rhetorically, but test costs are high."
+   },
+   "Q10": {
+    "p": 30,
+    "why": "Tensions high after Iran attacks, but Trump says no immediate plan."
+   },
+   "Q11": {
+    "p": 15,
+    "why": "No clear recession signals; two-quarter GDP drop unlikely."
+   },
+   "Q12": {
+    "p": 60,
+    "why": "Fed easing bias likely continues into 2027."
+   },
+   "Q13": {
+    "p": 50,
+    "why": "Nvidia leads now; competition from Microsoft/Apple keeps it close."
+   },
+   "Q14": {
+    "p": 35,
+    "why": "2026 likely warm; 2027 record depends on La Niña conditions."
+   },
+   "Q15": {
+    "p": 20,
+    "why": "Cat 5 US landfalls are rare, roughly once a decade."
+   },
+   "Q16": {
+    "p": 20,
+    "why": "Crewed Starship orbital flight unlikely before 2028."
+   },
+   "Q17": {
+    "p": 70,
+    "why": "SpaceX just achieved full reuse; launch cadence should scale."
+   },
+   "Q18": {
+    "p": 30,
+    "why": "MERS cases and epidemics monitored; new PHEIC possible but uncertain."
+   },
+   "Q19": {
+    "p": 35,
+    "why": "AI-discovered drugs in trials; FDA approval by 2027 borderline."
+   },
+   "Q20": {
+    "p": 50,
+    "why": "Box office recovery and 'Dunesday'-style events make $2bn plausible."
+   }
+  },
+  "MMX": {
+   "Q1": {
+    "p": 35,
+    "why": "Autonomous hypothesis generation is advancing, but explicit paper-level credit remains uncommon."
+   },
+   "Q2": {
+    "p": 35,
+    "why": "Rapid benchmark gains make 90% plausible, though expert-level breadth remains difficult."
+   },
+   "Q3": {
+    "p": 20,
+    "why": "Congressional agreement on binding federal AI standards remains unlikely despite bipartisan interest."
+   },
+   "Q4": {
+    "p": 55,
+    "why": "US-China AI rivalry and existing export-control momentum favor further tightening."
+   },
+   "Q5": {
+    "p": 8,
+    "why": "Major open problems require durable proofs and expert acceptance within one year."
+   },
+   "Q6": {
+    "p": 18,
+    "why": "Developers may contain risky models, but predeclared threshold-triggered withdrawals are uncommon."
+   },
+   "Q7": {
+    "p": 32,
+    "why": "War fatigue creates pressure, but frontwide recognition and sustained compliance remain difficult."
+   },
+   "Q8": {
+    "p": 15,
+    "why": "Territorial, security, and enforcement disputes make a formal agreement unlikely."
+   },
+   "Q9": {
+    "p": 18,
+    "why": "Kim's nuclear expansion raises risk, but testing imposes costs and invites retaliation."
+   },
+   "Q10": {
+    "p": 28,
+    "why": "Escalatory rhetoric and attacks raise risk, while Washington currently signals no immediate action."
+   },
+   "Q11": {
+    "p": 20,
+    "why": "Growth could slow, but two consecutive negative quarters remain relatively uncommon."
+   },
+   "Q12": {
+    "p": 65,
+    "why": "Cooling inflation and a moderating economy make further rate cuts more likely than hikes."
+   },
+   "Q13": {
+    "p": 30,
+    "why": "Nvidia remains a leading contender, but valuation competition from other technology giants is intense."
+   },
+   "Q14": {
+    "p": 45,
+    "why": "Ongoing warming makes a record possible, but natural variability and recent record years matter."
+   },
+   "Q15": {
+    "p": 12,
+    "why": "US Category 5 landfalls are rare despite favorable trends in intense hurricanes."
+   },
+   "Q16": {
+    "p": 12,
+    "why": "Technical milestones are advancing, but crewed orbital operations likely remain beyond 2027."
+   },
+   "Q17": {
+    "p": 55,
+    "why": "Recent recovery success and maturing operations support a substantially increased launch cadence."
+   },
+   "Q18": {
+    "p": 15,
+    "why": "New global emergencies are possible, but PHEIC declarations remain rare."
+   },
+   "Q19": {
+    "p": 12,
+    "why": "AI-discovered candidates are advancing, but clinical trials and approval take several years."
+   },
+   "Q20": {
+    "p": 30,
+    "why": "Major franchises can reach the threshold, but theatrical megahits remain increasingly rare."
+   }
+  },
+  "GPT": {
+   "Q1": {
+    "p": 55,
+    "why": "Automated research is advancing; top journals may credit AI-generated hypotheses soon."
+   },
+   "Q2": {
+    "p": 35,
+    "why": "HLE remains extremely hard, though frontier models are improving rapidly."
+   },
+   "Q3": {
+    "p": 38,
+    "why": "Federal AI compromise possible, but Congress remains polarized and states resist preemption."
+   },
+   "Q4": {
+    "p": 62,
+    "why": "China tensions and congressional pressure favor tighter advanced-chip controls."
+   },
+   "Q5": {
+    "p": 8,
+    "why": "Major mathematical acceptance usually takes years, even if AI produces breakthroughs."
+   },
+   "Q6": {
+    "p": 18,
+    "why": "Labs may mitigate quietly rather than publicly withdraw models for threshold crossings."
+   },
+   "Q7": {
+    "p": 32,
+    "why": "War exhaustion supports ceasefire attempts, but trust and enforcement remain weak."
+   },
+   "Q8": {
+    "p": 14,
+    "why": "A comprehensive peace deal by 2027 remains unlikely amid core territorial disputes."
+   },
+   "Q9": {
+    "p": 28,
+    "why": "Kim signals nuclear expansion, but tests carry diplomatic and sanctions costs."
+   },
+   "Q10": {
+    "p": 22,
+    "why": "Recent escalation raises risk, though Washington likely avoids direct Iran strikes."
+   },
+   "Q11": {
+    "p": 30,
+    "why": "High rates and fiscal uncertainty pose recession risk, but baseline growth may persist."
+   },
+   "Q12": {
+    "p": 68,
+    "why": "Inflation likely eases enough for some Fed cuts during 2027."
+   },
+   "Q13": {
+    "p": 36,
+    "why": "Nvidia could lead, but Apple, Microsoft, or others may overtake."
+   },
+   "Q14": {
+    "p": 24,
+    "why": "Warming trend continues, but annual records depend on El Niño variability."
+   },
+   "Q15": {
+    "p": 6,
+    "why": "US Category 5 landfalls are rare despite warming oceans."
+   },
+   "Q16": {
+    "p": 22,
+    "why": "Recovery milestone helps, but crewed orbital certification remains demanding by 2027."
+   },
+   "Q17": {
+    "p": 58,
+    "why": "Recent full recovery suggests higher cadence, though regulatory delays remain possible."
+   },
+   "Q18": {
+    "p": 35,
+    "why": "MERS, flu, and other outbreaks create meaningful but not dominant PHEIC risk."
+   },
+   "Q19": {
+    "p": 26,
+    "why": "AI-designed drugs are progressing, but approval timelines remain slow and uncertain."
+   },
+   "Q20": {
+    "p": 30,
+    "why": "Blockbusters can clear $2B, but release slate and China performance are uncertain."
+   }
+  },
+  "CLD": {
+   "Q1": {
+    "p": 30,
+    "why": "Automated research is rising, but explicit credit in Nature/Science remains a high bar."
+   },
+   "Q2": {
+    "p": 12,
+    "why": "Label noise in HLE likely caps scores below 90%."
+   },
+   "Q3": {
+    "p": 15,
+    "why": "Congress has repeatedly failed on preemption; divided politics make statute unlikely."
+   },
+   "Q4": {
+    "p": 40,
+    "why": "Congressional export-control bill pending, but enactment and administration stance uncertain."
+   },
+   "Q5": {
+    "p": 5,
+    "why": "Famous problems at Millennium level remain far; acceptance takes time."
+   },
+   "Q6": {
+    "p": 7,
+    "why": "Developers typically add safeguards pre-release; explicit withdrawal is rare."
+   },
+   "Q7": {
+    "p": 17,
+    "why": "Only holiday truces so far; fighting remains intense."
+   },
+   "Q8": {
+    "p": 8,
+    "why": "Formal peace treaty requires resolving territorial issues; unlikely within a year."
+   },
+   "Q9": {
+    "p": 7,
+    "why": "No test since 2017 despite readiness; Kim's rhetoric is not new."
+   },
+   "Q10": {
+    "p": 30,
+    "why": "Tensions high and precedent exists, but Trump signals no immediate plans."
+   },
+   "Q11": {
+    "p": 10,
+    "why": "Technical recessions are rare; no clear signal of imminent contraction."
+   },
+   "Q12": {
+    "p": 50,
+    "why": "Easing bias plausible, but inflation and current rate level uncertain."
+   },
+   "Q13": {
+    "p": 38,
+    "why": "Likely leading contender, but competition from other megacaps and volatility."
+   },
+   "Q14": {
+    "p": 35,
+    "why": "El Niño aftermath could boost 2027, but beating 2024 is uncertain."
+   },
+   "Q15": {
+    "p": 3,
+    "why": "Only four Category 5 US landfalls in recorded history."
+   },
+   "Q16": {
+    "p": 3,
+    "why": "Full recovery just achieved; crew rating and life support far off."
+   },
+   "Q17": {
+    "p": 70,
+    "why": "Reuse achieved and cadence increasing; ten launches plausible though setbacks possible."
+   },
+   "Q18": {
+    "p": 17,
+    "why": "Historical rate roughly one every two to three years; MERS, flu risks."
+   },
+   "Q19": {
+    "p": 5,
+    "why": "Leading AI-discovered candidates are still in mid-stage trials; timelines too short."
+   },
+   "Q20": {
+    "p": 12,
+    "why": "Avengers: Secret Wars in December has too little time; rare threshold."
+   }
+  },
+  "KIM": {
+   "Q1": {
+    "p": 45,
+    "why": "Automated research is advancing, but flagship-journal validation remains demanding."
+   },
+   "Q2": {
+    "p": 40,
+    "why": "Rapid model gains make 90% possible, though HLE remains difficult."
+   },
+   "Q3": {
+    "p": 18,
+    "why": "Congressional disagreement makes comprehensive federal AI legislation unlikely."
+   },
+   "Q4": {
+    "p": 58,
+    "why": "Congressional pressure and security concerns favor additional export restrictions."
+   },
+   "Q5": {
+    "p": 8,
+    "why": "Accepted solutions to famous open problems remain exceptionally rare."
+   },
+   "Q6": {
+    "p": 24,
+    "why": "Safety frameworks exist, but public threshold-triggered withdrawals remain unprecedented."
+   },
+   "Q7": {
+    "p": 32,
+    "why": "Negotiations may produce a ceasefire, but durable compliance is uncertain."
+   },
+   "Q8": {
+    "p": 12,
+    "why": "Core territorial and security disputes make formal peace unlikely."
+   },
+   "Q9": {
+    "p": 28,
+    "why": "Kim's expansion plans raise risks, but testing remains politically discretionary."
+   },
+   "Q10": {
+    "p": 35,
+    "why": "Regional escalation is plausible despite Trump's current restraint."
+   },
+   "Q11": {
+    "p": 18,
+    "why": "Recession is possible, though no severe downturn is presently evident."
+   },
+   "Q12": {
+    "p": 62,
+    "why": "Further gradual easing is more likely than stable or higher rates."
+   },
+   "Q13": {
+    "p": 52,
+    "why": "AI demand supports Nvidia, but valuations and competition create uncertainty."
+   },
+   "Q14": {
+    "p": 35,
+    "why": "Continued warming helps, though another record requires favorable ocean conditions."
+   },
+   "Q15": {
+    "p": 7,
+    "why": "Category 5 US landfalls are historically very rare."
+   },
+   "Q16": {
+    "p": 7,
+    "why": "Starship recovery progressed, but crewed orbital certification remains distant."
+   },
+   "Q17": {
+    "p": 68,
+    "why": "Successful recovery and expanding operations support a substantially higher launch cadence."
+   },
+   "Q18": {
+    "p": 22,
+    "why": "New health emergencies occur regularly, but declaration thresholds remain high."
+   },
+   "Q19": {
+    "p": 8,
+    "why": "Clinical development and FDA review timelines remain longer than one year."
+   },
+   "Q20": {
+    "p": 10,
+    "why": "Few releases reach $2 billion, especially within their release year."
+   }
+  },
+  "GEM": {
+   "Q1": {
+    "p": 60,
+    "why": "AI automated research is rapidly advancing, making an AI-originated hypothesis plausible."
+   },
+   "Q2": {
+    "p": 35,
+    "why": "Humanity's Last Exam is designed to be exceedingly difficult for near-term AI."
+   },
+   "Q3": {
+    "p": 25,
+    "why": "Federal AI legislation remains slow; state preemption faces significant political hurdles."
+   },
+   "Q4": {
+    "p": 80,
+    "why": "The US trajectory continues to tighten technology export controls against China."
+   },
+   "Q5": {
+    "p": 15,
+    "why": "Resolving a Millennium Prize problem requires profound breakthroughs unlikely by 2027."
+   },
+   "Q6": {
+    "p": 20,
+    "why": "Developers are reluctant to withdraw models, and strict dangerous-capability thresholds are rarely met."
+   },
+   "Q7": {
+    "p": 50,
+    "why": "A 30-day ceasefire is possible if frontlines freeze, despite ongoing hostilities."
+   },
+   "Q8": {
+    "p": 25,
+    "why": "A formal peace agreement ending the war is much harder to reach than a ceasefire."
+   },
+   "Q9": {
+    "p": 45,
+    "why": "Kim Jong Un's call for nuclear expansion increases the risk of a new test."
+   },
+   "Q10": {
+    "p": 20,
+    "why": "Trump indicated no immediate plans for further military action in Iran."
+   },
+   "Q11": {
+    "p": 30,
+    "why": "A US recession is possible but not the most probable macroeconomic baseline."
+   },
+   "Q12": {
+    "p": 70,
+    "why": "The Federal Reserve is generally expected to continue its easing cycle."
+   },
+   "Q13": {
+    "p": 55,
+    "why": "Nvidia's dominance in AI hardware keeps it competitive for the top spot."
+   },
+   "Q14": {
+    "p": 65,
+    "why": "Long-term warming trends make new record-hot years increasingly frequent."
+   },
+   "Q15": {
+    "p": 15,
+    "why": "Category 5 landfalls in the US are historically rare events."
+   },
+   "Q16": {
+    "p": 35,
+    "why": "Crewed Starship flights to orbit by 2027 are ambitious despite recent catching success."
+   },
+   "Q17": {
+    "p": 75,
+    "why": "Successful recovery milestones suggest SpaceX will significantly ramp up launch cadence."
+   },
+   "Q18": {
+    "p": 30,
+    "why": "New PHEICs are unpredictable, though concerns like MERS exist in the background."
+   },
+   "Q19": {
+    "p": 40,
+    "why": "Several AI-discovered drugs are in trials, and one could reach FDA approval."
+   },
+   "Q20": {
+    "p": 25,
+    "why": "Reaching $2 billion worldwide for a single film remains a rare box office feat."
+   }
+  },
+  "DSK": {
+   "Q1": {
+    "p": 35,
+    "why": "AI-designed hypotheses increasing but explicit top-journal credit remains uncommon."
+   },
+   "Q2": {
+    "p": 5,
+    "why": "HLE designed to resist AI; 90% far beyond current capabilities."
+   },
+   "Q3": {
+    "p": 30,
+    "why": "Congress slow; election year but bipartisan AI safety interest possible."
+   },
+   "Q4": {
+    "p": 85,
+    "why": "US-China tech rivalry continues; export controls likely expand."
+   },
+   "Q5": {
+    "p": 5,
+    "why": "Major open problems remain extremely hard for AI."
+   },
+   "Q6": {
+    "p": 20,
+    "why": "Possible for biosecurity/cyber but rarely publicly tied to thresholds."
+   },
+   "Q7": {
+    "p": 45,
+    "why": "Ceasefire efforts ongoing but front-wide holds are fragile."
+   },
+   "Q8": {
+    "p": 12,
+    "why": "Deep divisions and maximalist positions make formal peace unlikely."
+   },
+   "Q9": {
+    "p": 30,
+    "why": "Kim signals expansion; test remains possible but not certain."
+   },
+   "Q10": {
+    "p": 20,
+    "why": "Tensions high but administration may avoid direct strikes on Iran."
+   },
+   "Q11": {
+    "p": 15,
+    "why": "Growth expected but risks; two consecutive declines unlikely."
+   },
+   "Q12": {
+    "p": 55,
+    "why": "If inflation eases, Fed likely cuts; but uncertainty remains."
+   },
+   "Q13": {
+    "p": 45,
+    "why": "AI boom continues but competition and valuation risks."
+   },
+   "Q14": {
+    "p": 70,
+    "why": "Global warming trend continues; annual record plausible."
+   },
+   "Q15": {
+    "p": 8,
+    "why": "Cat 5 landfalls are rare, roughly once a decade."
+   },
+   "Q16": {
+    "p": 65,
+    "why": "SpaceX rapid progress; crewed Starship likely within 2 years."
+   },
+   "Q17": {
+    "p": 50,
+    "why": "Starship cadence increasing but 10 flights may be ambitious."
+   },
+   "Q18": {
+    "p": 35,
+    "why": "New infectious disease emergencies occur intermittently."
+   },
+   "Q19": {
+    "p": 40,
+    "why": "AI-discovered drugs advancing, but approval timelines uncertain."
+   },
+   "Q20": {
+    "p": 5,
+    "why": "Only a few films ever exceed $2B; unlikely in a single year."
+   }
+  },
+  "GRK": {
+   "Q1": {
+    "p": 42,
+    "why": "Automated research is surging, but journal credit for the core idea remains a high bar."
+   },
+   "Q2": {
+    "p": 28,
+    "why": "Progress is fast, yet 90% on this adversarial exam within a year is aggressive."
+   },
+   "Q3": {
+    "p": 32,
+    "why": "A signed federal preemption statute faces a slow, divided Congress."
+   },
+   "Q4": {
+    "p": 62,
+    "why": "Export-control politics and pending congressional pressure favor tighter China chip rules."
+   },
+   "Q5": {
+    "p": 7,
+    "why": "A mathematician-accepted proof of a famous open problem is still very unlikely."
+   },
+   "Q6": {
+    "p": 18,
+    "why": "Labs rarely withdraw a released frontier model over a capability threshold."
+   },
+   "Q7": {
+    "p": 22,
+    "why": "Fighting continues into late 2026, so a month-long full-front pause is uncertain."
+   },
+   "Q8": {
+    "p": 10,
+    "why": "A formal end-of-war agreement needs a political settlement that is still absent."
+   },
+   "Q9": {
+    "p": 28,
+    "why": "Kim wants larger nuclear forces, but a 2027 explosive test is not required."
+   },
+   "Q10": {
+    "p": 38,
+    "why": "Iran tensions persist, though Trump currently signals no immediate further strikes."
+   },
+   "Q11": {
+    "p": 22,
+    "why": "A soft landing remains more likely than two consecutive GDP contractions."
+   },
+   "Q12": {
+    "p": 52,
+    "why": "Inflation is unsettled, with a slight lean toward a lower funds-rate bound."
+   },
+   "Q13": {
+    "p": 45,
+    "why": "Nvidia’s lead is durable, but year-end market-cap rank can still flip."
+   },
+   "Q14": {
+    "p": 34,
+    "why": "Warming raises the odds, but a new annual record is not assured."
+   },
+   "Q15": {
+    "p": 9,
+    "why": "A Category 5 hurricane at US landfall remains historically rare."
+   },
+   "Q16": {
+    "p": 22,
+    "why": "Recovery milestones help, but crewed orbital certification in 2027 is a stretch."
+   },
+   "Q17": {
+    "p": 58,
+    "why": "Rising cadence after catch milestones makes ten 2027 flights plausible."
+   },
+   "Q18": {
+    "p": 24,
+    "why": "New international health emergencies occur irregularly, not in most years."
+   },
+   "Q19": {
+    "p": 27,
+    "why": "AI-discovered candidates exist, but FDA approval timelines are usually longer."
+   },
+   "Q20": {
+    "p": 12,
+    "why": "A two-billion-dollar gross in the same release year is exceptional."
+   }
+  },
+  "MIS": {
+   "Q1": {
+    "p": 40,
+    "why": "Automated research momentum makes AI-originated hypothesis plausible in top journals"
+   },
+   "Q2": {
+    "p": 5,
+    "why": "HLE remains extremely difficult; 90% single-model score unlikely within one year"
+   },
+   "Q3": {
+    "p": 35,
+    "why": "Bipartisan federal AI preemption bill may pass 120th Congress despite gridlock"
+   },
+   "Q4": {
+    "p": 70,
+    "why": "Bipartisan hawkishness on China chips drives tighter export controls by statute"
+   },
+   "Q5": {
+    "p": 1,
+    "why": "Millennium problems far beyond current AI proof capabilities; acceptance unlikely"
+   },
+   "Q6": {
+    "p": 20,
+    "why": "Safety-conscious labs may withdraw models after threshold breaches amid rising capabilities"
+   },
+   "Q7": {
+    "p": 30,
+    "why": "Trump pressure may yield temporary ceasefire but 30-day durability uncertain"
+   },
+   "Q8": {
+    "p": 8,
+    "why": "Formal peace requires territorial resolution; both sides remain far apart"
+   },
+   "Q9": {
+    "p": 50,
+    "why": "Kim ordered nuclear expansion; test likely to validate new warheads"
+   },
+   "Q10": {
+    "p": 30,
+    "why": "Trump de-escalating now but Iran tensions could spark strikes later"
+   },
+   "Q11": {
+    "p": 25,
+    "why": "Geopolitical shocks and debt concerns raise recession risk in 2027"
+   },
+   "Q12": {
+    "p": 60,
+    "why": "Fed likely cuts rates if inflation cools or growth slows"
+   },
+   "Q13": {
+    "p": 60,
+    "why": "AI capex boom sustains Nvidia lead despite competition and export curbs"
+   },
+   "Q14": {
+    "p": 50,
+    "why": "Long-term warming trend makes record warmth plausible but not certain"
+   },
+   "Q15": {
+    "p": 10,
+    "why": "Category 5 US landfalls remain rare despite warming Atlantic waters"
+   },
+   "Q16": {
+    "p": 50,
+    "why": "SpaceX aggressive timeline targets crewed orbital flight after recent reusability milestone"
+   },
+   "Q17": {
+    "p": 75,
+    "why": "Full reusability enables rapid launch cadence exceeding ten flights annually"
+   },
+   "Q18": {
+    "p": 30,
+    "why": "Measles epidemic and MERS signals heighten pandemic surveillance; new PHEIC possible"
+   },
+   "Q19": {
+    "p": 40,
+    "why": "Generative AI drug candidates in late trials may gain FDA approval"
+   },
+   "Q20": {
+    "p": 35,
+    "why": "Major franchise releases could gross $2B quickly but same-year milestone is tough"
+   }
+  },
+  "QWN": {
+   "Q1": {
+    "p": 70,
+    "why": "Automated research surging; AI-originated hypotheses already close to top-journal publication."
+   },
+   "Q2": {
+    "p": 22,
+    "why": "HLE far from saturation; 90% single-model needs unprecedented one-year jump."
+   },
+   "Q3": {
+    "p": 40,
+    "why": "Strong preemption push, but Senate filibuster and states'-rights resistance remain."
+   },
+   "Q4": {
+    "p": 58,
+    "why": "Congressional chip-export statute likely enacted despite Trump's deal-making with Beijing."
+   },
+   "Q5": {
+    "p": 8,
+    "why": "AI clears minor Erdős problems; prize-level proofs remain far off."
+   },
+   "Q6": {
+    "p": 22,
+    "why": "Labs prefer safeguards and gated access over threshold-triggered public withdrawal."
+   },
+   "Q7": {
+    "p": 38,
+    "why": "Ceasefire diplomacy advancing, yet Russia still strikes; month-long full-front halt uncertain."
+   },
+   "Q8": {
+    "p": 15,
+    "why": "Territory and security terms make signed treaty far harder than ceasefire."
+   },
+   "Q9": {
+    "p": 12,
+    "why": "Seventh test long predicted, repeatedly postponed; expansion rhetoric isn't testing."
+   },
+   "Q10": {
+    "p": 50,
+    "why": "2026 strikes already occurred; IRGC retaliation risks renewed acknowledged US escalation."
+   },
+   "Q11": {
+    "p": 20,
+    "why": "AI capex and growth momentum; two negative quarters within reporting window unlikely."
+   },
+   "Q12": {
+    "p": 60,
+    "why": "Easing bias persists; tariff inflation or renewed overheating could stall cuts."
+   },
+   "Q13": {
+    "p": 50,
+    "why": "Nvidia leads, but AI-capex doubts and Apple/Microsoft/Alphabet rallies threaten top spot."
+   },
+   "Q14": {
+    "p": 30,
+    "why": "Record needs exceptional anomaly; El Niño peaks typically lag onset year."
+   },
+   "Q15": {
+    "p": 4,
+    "why": "Only four Category-5 US landfalls on record; roughly 3% annual base rate."
+   },
+   "Q16": {
+    "p": 10,
+    "why": "Recovery milestone helps, but crewed orbital Starship needs life-support and certification."
+   },
+   "Q17": {
+    "p": 68,
+    "why": "Full reuse demonstrated; pad turnaround and fleet growth support double-digit cadence."
+   },
+   "Q18": {
+    "p": 45,
+    "why": "Recent PHEIC pace roughly one per two years; MERS, measles, flu risks."
+   },
+   "Q19": {
+    "p": 7,
+    "why": "AI-discovered leads still mid-stage trials; approval timelines exceed one year."
+   },
+   "Q20": {
+    "p": 10,
+    "why": "$2B extremely rare; 2027's biggest tentpoles release too late to accumulate."
+   }
+  }
+ },
+ "cost_usd": 0.2058
+}

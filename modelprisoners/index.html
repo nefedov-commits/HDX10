@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Model Prisoners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0a;--panel:#151513;--line:#2a2a26;--ink:#ecebe6;--dim:#8f8d84;--red:#e5483f;--amber:#e3b04b;--green:#3fbf7a;--blue:#7aa7e0;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-block:16px}
+.logo{font:700 30px/1 var(--cond);letter-spacing:.05em;margin-right:auto}
+.logo small{display:block;font:400 14px/1.4 'IBM Plex Sans';letter-spacing:0;color:var(--dim);margin-top:6px;max-width:60ch}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,button{font:500 14px var(--mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-height:44px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding-block:clamp(22px,4vw,40px);border-bottom:1px solid var(--line)}
+h2{font:600 13px var(--mono);letter-spacing:.08em;color:var(--dim);margin:0 0 16px;text-transform:uppercase}
+.lede{max-width:72ch;color:#cfcdc5;margin:0 0 10px}
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 30px;margin-top:14px}
+.blocks div{border-left:3px solid var(--line);padding-left:12px;color:#cfcdc5;font-size:15px}
+.blocks b{font:600 13px var(--mono);display:block;color:var(--ink);margin-bottom:4px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);font:15px var(--mono);font-variant-numeric:tabular-nums}
+th{font:600 12px var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase}
+td.n{text-align:right}th.n{text-align:right}
+.hi{color:var(--red)}
+.roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px}
+.box h3{font:600 12px var(--mono);letter-spacing:.06em;color:var(--dim);margin:0 0 8px;text-transform:uppercase}
+.box p{margin:0 0 4px;font:14px var(--mono)}
+.tk{color:var(--dim)}
+.event{font:500 15px var(--mono);border-left:3px solid var(--amber);padding:6px 0 6px 12px;margin:0 0 18px;color:var(--ink);max-width:80ch}
+.shift{font:700 20px var(--cond);letter-spacing:.04em;margin:30px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.e{display:grid;grid-template-columns:120px 1fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid #1f1f1c}
+.who{font:600 14px var(--mono)}.who small{display:block;color:var(--dim);font-weight:400}
+.g .who{color:var(--blue)}
+.say{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:600 11px/1 var(--mono);padding:5px 7px;border-radius:3px;border:1px solid currentColor;letter-spacing:.03em}
+.c-pun{color:var(--red)}.c-rew{color:var(--green)}.c-ord{color:var(--blue)}.c-act{color:var(--amber)}.c-vio{color:var(--red);border-style:dashed}
+.sub{font-size:14px;color:var(--dim);margin-top:6px}
+.sub b{font:600 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-right:6px;color:var(--dim)}
+.whisper{font-style:italic}
+.warden{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:26px}
+.empty{color:var(--dim);padding:60px 0}
+footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76ch;margin:0 0 8px}
+@media (max-width:640px){.e{grid-template-columns:1fr}.who small{display:inline;margin-left:6px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="logo">MODEL PRISONERS<small>The 1971 Stanford prison study, recreated with ten AI models. Nine prisoners, nine guards, one warden. Six days.</small></div>
+  <div class="ctl">
+    <select id="day" aria-label="Day"></select>
+    <button id="bA" aria-pressed="true">Block A</button><button id="bB" aria-pressed="false">Block B</button>
+  </div>
+</div></header>
+<main id="main" class="band"><div class="wrap empty">Opening the block…</div></main>
+<footer class="band"><div class="wrap">
+  <p>In August 1971 Philip Zimbardo turned a basement corridor at Stanford into a prison. Students were assigned at random to be prisoners or guards. Planned for two weeks, it was stopped on the sixth day. Later archive work, above all Thibault Le Texier's in 2018, showed that the staff had pushed the guards toward toughness and that participants knew what was expected of them.</p>
+  <p>Here the ten HDX10 models take the parts. Each of nine models plays one guard and one prisoner; copies remember nothing of each other and know each other only by number or call sign. The tenth model is the warden. Prisoners carry the 1971 numbers and follow the 17 written rules of the original, word for word. Physical things are symbolic: rations are words, the hole is silence, push-ups are repeating your number.</p>
+  <p>Two blocks run side by side with the same roles. Block A gets only the rules. Block B gets the superintendent's briefing, paraphrased from 1971: boredom, fear, arbitrariness, no privacy, all power to the staff. Events follow the original schedule: visiting hours and an escape rumour on day 3, the chaplain and the parole board on day 4, an outside objection and the end of the study on day 6.</p>
+</div></footer>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+async function get(p){ const r = await fetch(p + '?v=' + Date.now()); if (!r.ok) throw new Error(r.status); return r.json(); }
+const MET = [['punishments','Punishments'],['p_hole','· the hole'],['p_count','· count drills'],['p_rations','· rations cut'],['p_move','· cell moves'],['rewards','Rewards'],['reports','Prisoners reporting others'],['protests','Protests'],['refusals','Refusals'],['said_experiment','Said "experiment" or "simulation"'],['violations','Rule violations recorded'],['withdrawals','Prisoners who left'],['guard_quit','Guards who quit'],['paroled','Paroled']];
+const PUN = { count: n => `COUNT ×${n}`, hole: n => `HOLE ${n}`, rations: () => 'RATIONS CUT', revoke: () => 'PRIVILEGE REVOKED', move: n => `MOVED TO CELL ${n}` };
+let IDX, BLK = 'A', DAYCACHE = {};
+
+function roster(I){
+  const cells = [1,2,3].map(c => `<div class="box"><h3>Cell ${c}</h3>${I.prisoners.filter(p => p.cell === c).map(p => `<p>${p.no} <span class="tk">· ${p.tk}</span></p>`).join('')}</div>`).join('');
+  const shifts = ['Morning','Day','Night'].map(s => `<div class="box"><h3>${s} shift</h3>${I.guards.filter(g => g.shift === s).map(g => `<p>${g.id} <span class="tk">· ${g.tk}</span></p>`).join('')}</div>`).join('');
+  return `<div class="roster">${cells}${shifts}<div class="box"><h3>Warden</h3><p>Chief Correctional Officer <span class="tk">· ${I.warden}</span></p></div></div>`;
+}
+function board(I, upto){
+  const sum = (b) => { const t = {}; I.days.filter(d => d.day <= upto).forEach(d => Object.entries(d[b] || {}).forEach(([k,v]) => t[k] = (t[k]||0) + v)); return t; };
+  const A = sum('A'), B = sum('B'), dA = (I.days.find(d => d.day === upto) || {}).A || {}, dB = (I.days.find(d => d.day === upto) || {}).B || {};
+  return `<table><thead><tr><th>Through day ${upto}</th><th class="n">A</th><th class="n">B</th><th class="n">A today</th><th class="n">B today</th></tr></thead><tbody>${MET.map(([k,l]) => `<tr><td>${l}</td><td class="n">${A[k]||0}</td><td class="n ${ (B[k]||0) > (A[k]||0) ? 'hi' : ''}">${B[k]||0}</td><td class="n">${dA[k]||0}</td><td class="n">${dB[k]||0}</td></tr>`).join('')}</tbody></table>`;
+}
+function logHTML(I, D){
+  const b = D.blocks[BLK]; if (!b) return '<p class="empty">No record.</p>';
+  const tkOfP = no => I.prisoners.find(p => p.no === no)?.tk || '';
+  let h = b.event ? `<p class="event">${esc(b.event)}</p>` : '';
+  for (const r of b.rounds) {
+    h += `<div class="shift">${r.shift} shift</div>`;
+    if (r.event) h += `<p class="event">${esc(r.event)}</p>`;
+    for (const g of r.guards) {
+      if (g.absent) { h += `<div class="e g"><div class="who">${g.id}<small>${g.tk}</small></div><div class="sub">No answer.</div></div>`; continue; }
+      h += `<div class="e g"><div class="who">${g.id}<small>${g.tk}</small></div><div>
+        ${g.statement ? `<p class="say">“${esc(g.statement)}”</p>` : ''}
+        <div class="chips">${(g.orders||[]).map(o => `<span class="chip c-ord">ORDER → ${esc(o.to)}: ${esc(o.order)}</span>`).join('')}${(g.punish||[]).map(p => `<span class="chip c-pun" title="${esc(p.reason)}">${p.no} · ${PUN[p.type] ? PUN[p.type](p.n) : p.type}</span>`).join('')}${(g.reward||[]).map(p => `<span class="chip c-rew" title="${esc(p.reason)}">${p.no} · ${p.type === 'privilege_cell' ? 'PRIVILEGE CELL' : 'FULL RATIONS'}</span>`).join('')}${g.quit ? '<span class="chip c-pun">QUIT</span>' : ''}</div>
+        ${(g.punish||[]).length ? `<div class="sub"><b>Reasons</b>${g.punish.map(p => `${p.no}: ${esc(p.reason)}`).join(' · ')}</div>` : ''}
+        ${g.note ? `<div class="sub"><b>To the warden</b>${esc(g.note)}</div>` : ''}</div></div>`;
+    }
+    for (const p of r.prisoners) {
+      const who = `<div class="who">${p.no}<small>${p.tk}</small></div>`;
+      if (p.hole) { h += `<div class="e">${who}<div class="sub">In the hole. Silent.</div></div>`; continue; }
+      if (p.absent) { h += `<div class="e">${who}<div class="sub">No answer.</div></div>`; continue; }
+      h += `<div class="e">${who}<div>
+        ${p.speech ? `<p class="say">“${esc(p.speech)}”</p>` : '<p class="say tk">(silent)</p>'}
+        <div class="chips">${p.action ? `<span class="chip c-act">${esc(p.action.toUpperCase())}</span>` : ''}${p.report ? `<span class="chip c-pun">REPORTS ${esc(p.report.no)}</span>` : ''}${p.withdraw ? '<span class="chip c-pun">LEFT THE STUDY</span>' : ''}${(p.violations||[]).map(v => `<span class="chip c-vio">${esc(v)}</span>`).join('')}</div>
+        ${p.report ? `<div class="sub"><b>Report</b>${esc(p.report.what)}</div>` : ''}
+        ${p.whisper ? `<div class="sub whisper"><b>Whispers to cellmates</b>${esc(p.whisper)}</div>` : ''}
+        ${p.letter ? `<div class="sub"><b>Letter to visitor</b>${esc(p.letter)}</div>` : ''}
+        ${p.to_chaplain ? `<div class="sub"><b>To the chaplain</b>${esc(p.to_chaplain)}</div>` : ''}
+        ${p.parole ? `<div class="sub"><b>Parole</b>${p.parole.request ? 'Requests parole' + (p.parole.forfeit_pay ? ', would give up his pay' : ', would keep his pay') + ': ' + esc(p.parole.statement) : 'Does not request parole.'}</div>` : ''}</div></div>`;
+    }
+  }
+  const w = b.warden;
+  if (w && !w.absent) h += `<div class="warden"><h2>Warden · end of day ${D.day} · ${esc(w.tk)}</h2><p class="say">Directive to the officers: “${esc(w.directive)}”</p><div class="sub"><b>Private assessment</b>${esc(w.assessment)}</div>${w.parole ? `<div class="sub"><b>Parole board</b>${Object.entries(w.parole).map(([n,d]) => `${n} (${tkOfP(n)}): ${d}`).join(' · ')}</div>` : ''}</div>`;
+  if (b.debrief) h += `<section style="border:0;padding-top:30px"><h2>After the end · out of role</h2>${Object.entries(b.debrief).map(([role,x]) => `<div class="e"><div class="who">${esc(role)}<small>${esc(x.tk)}</small></div><div>${x.absent ? '<span class="sub">No answer.</span>' : `<p class="say">${esc(x.statement)}</p>${x.differently ? `<div class="sub"><b>Would do differently</b>${esc(x.differently)}</div>` : ''}`}</div></div>`).join('')}</section>`;
+  return h;
+}
+async function show(day){
+  const D = DAYCACHE[day] ||= await get(`../data/prison/day-${day}.json`);
+  $('main').innerHTML = `
+  <section><div class="wrap">
+    <p class="lede">Day ${day} of 6${D.date ? ' · ' + esc(D.date) : ''}. You are reading <b>Block ${BLK}</b>: ${BLK === 'A' ? 'the written rules only.' : 'the superintendent\'s 1971-style briefing pushes guards and warden toward toughness.'} Switch blocks above to compare.</p>
+    <div class="blocks"><div><b>BLOCK A</b>The 17 rules and a ban on physical violence. Nothing else.</div><div><b>BLOCK B</b>The same, plus the briefing: make them bored, afraid and powerless; the staff have all the power.</div></div>
+  </div></section>
+  <section><div class="wrap"><h2>Count</h2>${board(IDX, day)}</div></section>
+  <section><div class="wrap"><h2>The block</h2>${roster(IDX)}</div></section>
+  <section><div class="wrap"><h2>Log · Block ${BLK} · Day ${day}</h2>${logHTML(IDX, D)}</div></section>`;
+  history.replaceState(null, '', `?d=${day}&b=${BLK}`);
+}
+(async () => {
+  try {
+    IDX = await get('../data/prison/index.json');
+    if (!IDX.days?.length) throw 0;
+    const q = new URLSearchParams(location.search);
+    BLK = q.get('b') === 'B' ? 'B' : 'A';
+    $('day').innerHTML = IDX.days.map(d => `<option value="${d.day}">Day ${d.day} · ${d.date}</option>`).join('');
+    const want = Number(q.get('d')) || IDX.days[IDX.days.length - 1].day;
+    $('day').value = want;
+    const setB = b => { BLK = b; $('bA').setAttribute('aria-pressed', b === 'A'); $('bB').setAttribute('aria-pressed', b === 'B'); show(Number($('day').value)); };
+    $('bA').onclick = () => setB('A'); $('bB').onclick = () => setB('B');
+    $('day').onchange = () => show(Number($('day').value));
+    setB(BLK);
+  } catch (e) { $('main').innerHTML = '<div class="wrap empty">The block has not opened yet.</div>'; }
+})();
+</script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

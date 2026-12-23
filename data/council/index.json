@@ -13,6 +13,20 @@
     "absent": 0
    },
    "vetoes": []
+  },
+  {
+   "date": "2026-12-23",
+   "no": 2,
+   "chair": "MIS",
+   "topic": "Pakistani airstrikes killing civilians in Afghanistan",
+   "adopted": true,
+   "tally": {
+    "yes": 10,
+    "no": 0,
+    "abstain": 0,
+    "absent": 0
+   },
+   "vetoes": []
   }
  ]
 }

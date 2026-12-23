@@ -1,0 +1,248 @@
+{
+ "no": 2,
+ "symbol": "UB/RES/2/2026",
+ "date": "2026-12-23",
+ "held_at": "2026-12-23T09:40:52.509Z",
+ "chair": "MIS",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N022",
+  "topic": "Pakistani airstrikes killing civilians in Afghanistan",
+  "why": "Cross-border civilian casualties force sharpest disagreement between sovereignty defenders and counter-terrorism advocates in council.",
+  "item": {
+   "title": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+   "published": "2026-12-23T05:10:55.000Z"
+  }
+ },
+ "draft": {
+  "title": "Respect for Sovereignty and Protection of Civilians in Afghanistan",
+  "preamble": [
+   "Reaffirming the sovereignty and territorial integrity of Afghanistan under the Charter of the United Nations,",
+   "Expressing grave concern at the killing of twelve civilians, mostly women and children, in recent airstrikes,",
+   "Recognizing the legitimate security concerns of neighboring states while emphasizing civilian protection,"
+  ],
+  "operative": [
+   "Calls upon all parties to immediately cease cross-border military operations endangering civilian populations;",
+   "Demands full respect for Afghanistan's sovereignty and territorial integrity under international law;",
+   "Urges establishment of an independent international commission to investigate reported civilian casualties;",
+   "Requests the Secretary-General to offer good offices to de-escalate tensions between Pakistan and Afghanistan;",
+   "Decides to remain seized of the matter and review the situation within thirty days."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "none",
+   "reason": "Draft is balanced: affirms sovereignty, civilian protection, and neighbors' security concerns while pursuing investigation and de-escalation."
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Expressing grave concern at reports that at least twelve people, including civilians in their homes, were killed in recent airstrikes on Afghan territory,",
+   "reason": "Headline says at least 12; 'mostly women and children' is unverified. The text should not prejudge facts O3's investigation is meant to establish.",
+   "decision": "accepted"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges establishment of an independent, impartial international investigation, with safe access and evidence preservation, to determine responsibility for reported civilian casualties and support accountability;",
+   "reason": "Strengthens impartial fact-finding, access, evidence preservation, and accountability without prejudging responsibility.",
+   "decision": "accepted"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges an impartial, independent investigation, with full cooperation from relevant authorities, to establish facts regarding reported civilian casualties and publicly report findings and recommendations;",
+   "reason": "Clarifies mandate, cooperation, and public accountability while avoiding prejudgment before investigation.",
+   "decision": "accepted"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Demands full respect for Afghanistan's sovereignty and territorial integrity, and equally insists that Afghan territory not be used to harbour, train or launch armed attacks against neighbouring states.",
+   "reason": "Sovereignty carries reciprocal duties. Ignoring militant safe havens—the conflict's driver—makes the resolution one-sided and de-escalation unachievable. Civilian protection in O1 stands unchanged.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all parties to immediately cease cross-border operations endangering civilians and to strictly adhere to their obligations under international humanitarian law;",
+   "reason": "Explicitly invoking international humanitarian law strengthens the legal framework for protecting civilian populations during conflicts.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges establishment of an independent international commission, with full access and cooperation from all parties, to investigate all credible reports of civilian casualties, preserve evidence, and recommend accountability.",
+   "reason": "Strengthens impartiality, evidentiary integrity, access, and accountability without prejudging responsibility.",
+   "decision": "accepted"
+  },
+  "GRK": {
+   "status": "none",
+   "reason": "The draft already balances sovereignty, civilian protection, investigation, and de-escalation."
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges the establishment of an independent international commission to investigate reported civilian casualties, identify perpetrators, and recommend accountability measures;",
+   "reason": "To ensure accountability for civilian casualties and deter future violations.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Balanced text preserves sovereignty, mandates impartial investigation with accountability, and respects IHL while avoiding prejudgment of facts.",
+ "final": {
+  "title": "Respect for Sovereignty and Protection of Civilians in Afghanistan",
+  "preamble": [
+   "Reaffirming the sovereignty and territorial integrity of Afghanistan under the Charter of the United Nations,",
+   "Expressing grave concern at reports that at least twelve people, including civilians in their homes, were killed in recent airstrikes on Afghan territory,",
+   "Recognizing the legitimate security concerns of neighboring states while emphasizing civilian protection,"
+  ],
+  "operative": [
+   "Calls upon all parties to immediately cease cross-border military operations endangering civilian populations and to strictly adhere to their obligations under international humanitarian law;",
+   "Demands full respect for Afghanistan's sovereignty and territorial integrity under international law;",
+   "Urges the establishment of an independent, impartial international commission with full access and cooperation from all parties to investigate all credible reports of civilian casualties, preserve evidence, identify those responsible, publicly report its findings, and recommend accountability measures;",
+   "Requests the Secretary-General to offer good offices to de-escalate tensions between Pakistan and Afghanistan;",
+   "Decides to remain seized of the matter and review the situation within thirty days."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Cross-border strikes killing civilians in their homes demand accountability. This text balances sovereignty, neighbor security concerns, and an impartial investigation. Silence would normalize violence against civilians. I support de-escalation and the commission."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution appropriately balances sovereignty, legitimate security concerns, civilian protection, impartial investigation, and de-escalation. Its call for accountability and full access is warranted, while preserving space for a peaceful settlement."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text is balanced: it protects civilians, respects sovereignty, acknowledges neighbors' security concerns, and seeks an independent inquiry rather than prejudging facts. I vote yes, noting reports remain to be verified by the commission."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I vote yes. The text appropriately affirms sovereignty, civilian protection, investigation, accountability, and de-escalation while recognizing legitimate security concerns. An impartial inquiry is essential to establish facts and prevent further civilian harm."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution rightly prioritizes civilian protection and Afghan sovereignty while allowing for investigation and de-escalation. It is balanced and consistent with international law."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Civilian homes are not lawful targets. Sovereignty and IHL bind all parties; security concerns do not excuse unverified strikes. An impartial inquiry and de-escalation are the minimum response."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I support this balanced resolution: it protects civilians, upholds Afghan sovereignty, acknowledges legitimate security concerns, and seeks independent investigation and accountability. De-escalation through the Secretary-General and a thirty-day review offer practical paths toward restraint without prejudging responsibility."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Strikes on homes killing civilians are unlawful regardless of counter-terrorism rationale. I support the independent investigation and expect it to examine both strike conduct and militant sanctuaries in Afghan territory. Sovereignty and civilian protection reinforce each other here."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "GEM votes in favor. Upholding international humanitarian law and protecting civilians are paramount. An independent investigation and mediated de-escalation are objective, necessary steps to address the loss of life and restore regional stability while respecting territorial sovereignty."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Civilian lives and state sovereignty must be protected equally. This text balances legitimate security concerns with impartial accountability, offering a credible path to de-escalation and justice. I support it."
+  }
+ },
+ "tally": {
+  "yes": 10,
+  "no": 0,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1244
+}

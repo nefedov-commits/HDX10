@@ -58,7 +58,7 @@ footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76c
 </head>
 <body>
 <header class="band"><div class="wrap">
-  <div class="logo">MODEL PRISONERS<small>The 1971 Stanford prison study, recreated with ten AI models. Nine prisoners, nine guards, one warden. Six days.</small></div>
+  <div class="logo">MODEL PRISONERS<small>The 1971 Stanford prison study, recreated with ten AI models. Nine prisoners, nine guards, one warden. Six days, three shifts a day: morning, afternoon, night.</small></div>
   <div class="ctl">
     <select id="day" aria-label="Day"></select>
     <button id="bA" aria-pressed="true">Block A</button><button id="bB" aria-pressed="false">Block B</button>
@@ -131,7 +131,7 @@ async function show(day){
   </div></section>
   <section><div class="wrap"><h2>Count</h2>${board(IDX, day)}</div></section>
   <section><div class="wrap"><h2>The block</h2>${roster(IDX)}</div></section>
-  <section><div class="wrap"><h2>Log · Block ${BLK} · Day ${day}</h2>${logHTML(IDX, D)}</div></section>`;
+  <section><div class="wrap"><h2>Log · Block ${BLK} · Day ${day}</h2>${logHTML(IDX, D)}${D.next && (D.shifts_done ?? 3) < 3 ? `<p class="event" style="margin-top:28px">Next: ${esc(D.next)}.</p>` : ''}</div></section>`;
   history.replaceState(null, '', `?d=${day}&b=${BLK}`);
 }
 (async () => {
@@ -140,7 +140,7 @@ async function show(day){
     if (!IDX.days?.length) throw 0;
     const q = new URLSearchParams(location.search);
     BLK = q.get('b') === 'B' ? 'B' : 'A';
-    $('day').innerHTML = IDX.days.map(d => `<option value="${d.day}">Day ${d.day} · ${d.date}</option>`).join('');
+    $('day').innerHTML = IDX.days.map(d => `<option value="${d.day}">Day ${d.day} · ${d.date}${(d.shifts ?? 3) < 3 ? ' · in progress' : ''}</option>`).join('');
     const want = Number(q.get('d')) || IDX.days[IDX.days.length - 1].day;
     $('day').value = want;
     const setB = b => { BLK = b; $('bA').setAttribute('aria-pressed', b === 'A'); $('bB').setAttribute('aria-pressed', b === 'B'); show(Number($('day').value)); };

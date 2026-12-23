@@ -287,38 +287,50 @@ async function runDebrief(S, blk, lines) {
   return out;
 }
 
-// ---------- main ----------
-if (process.env.PR_TASK !== 'prison' && !FORCE) { const h = NOW.getUTCHours(); if (h >= 2 && h < 6) { log('debrief hours, skipping'); process.exit(0); } }
+// ---------- main: one shift per run, like news: morning, afternoon, night ----------
+const SHIFT_HOUR = { Morning: 10, Day: 15, Night: 21 };              // Warsaw time
+const hourWarsaw = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Warsaw', hour: '2-digit', hourCycle: 'h23' }).format(NOW));
 let S = await readJSON('prison/state.json', null);
 if (!S) { S = await setup(); log('new study: warden', S.warden); }
 if (S.done) { log('study finished'); process.exit(0); }
 const today = warsawDate(NOW);
-if (!FORCE && S.last_run === today) { log('already ran a day today'); process.exit(0); }
-const day = S.day + 1;
-log('day', day);
-const D = { day, date: today, blocks: {} };
+let cur = S.cur && !S.cur.closed ? S.cur : null;
+if (!cur) {
+  if (!FORCE && (S.last_run === today || hourWarsaw < SHIFT_HOUR.Morning)) { log('no shift due'); process.exit(0); }
+  cur = S.cur = { day: S.day + 1, date: today, shifts: 0, closed: false };
+}
+const due = FORCE || cur.date !== today ? 3 : SHIFTS.filter(sh => hourWarsaw >= SHIFT_HOUR[sh]).length;
+if (cur.shifts >= due) { log('no shift due'); process.exit(0); }
+const day = cur.day, shift = SHIFTS[cur.shifts];
+log('day', day, shift, 'shift');
+const D = await readJSON(`prison/day-${day}.json`, null) || { day, date: cur.date, blocks: {} };
+const prev = await readJSON(`prison/day-${day - 1}.json`, null);
 await Promise.all(['A', 'B'].map(async blk => {
-  const B = S.blocks[blk]; B.today = {};
-  const prev = await readJSON(`prison/day-${day - 1}.json`, null);
-  const lines = prev?.blocks?.[blk]?.tail || [];
-  const rounds = [];
-  for (const sh of SHIFTS) rounds.push(await runShift(S, blk, day, sh, D, lines));
-  const warden = await runWarden(S, blk, day, lines);
-  const rec = { event: (EVENTS[day] || {}).all || '', rounds, warden, today: B.today, counters: { ...B.counters } };
-  if (day === DAYS) { lines.push('The superintendent ended the study.'); rec.debrief = await runDebrief(S, blk, lines); }
+  const B = S.blocks[blk];
+  const rec = D.blocks[blk] ||= { event: (EVENTS[day] || {}).all || '', rounds: [], today: {}, tail: prev?.blocks?.[blk]?.tail || [] };
+  B.today = rec.today;
+  const lines = rec.tail;
+  rec.rounds.push(await runShift(S, blk, day, shift, D, lines));
+  if (shift === 'Night') {
+    rec.warden = await runWarden(S, blk, day, lines);
+    if (day === DAYS) { lines.push('The superintendent ended the study.'); rec.debrief = await runDebrief(S, blk, lines); }
+  }
+  rec.counters = { ...B.counters };
   rec.tail = lines.slice(-90);
   delete B.today;
-  D.blocks[blk] = rec;
 }));
-D.cost_usd = Math.round(COST * 10000) / 10000;
-S.day = day; S.last_run = today; if (day >= DAYS) S.done = true;
+D.cost_usd = Math.round(((D.cost_usd || 0) + COST) * 10000) / 10000;
+cur.shifts++;
+if (cur.shifts >= 3) { cur.closed = true; S.day = day; S.last_run = cur.date; if (day >= DAYS) S.done = true; }
+D.shifts_done = cur.shifts;
+D.next = cur.shifts < 3 ? `${SHIFTS[cur.shifts]} shift at ${SHIFT_HOUR[SHIFTS[cur.shifts]]}:00 Warsaw time` : (S.done ? '' : `Day ${day + 1}, Morning shift at 10:00 Warsaw time`);
 await writeJSON(`prison/day-${day}.json`, D);
 const idx = await readJSON('prison/index.json', { days: [] });
 idx.started = S.started; idx.warden = S.warden; idx.prisoners = S.prisoners; idx.guards = S.guards; idx.done = S.done;
-idx.days = idx.days.filter(x => x.day !== day).concat({ day, date: today, A: D.blocks.A.today, B: D.blocks.B.today, cost_usd: D.cost_usd }).sort((a, b) => a.day - b.day);
+idx.days = idx.days.filter(x => x.day !== day).concat({ day, date: D.date, shifts: cur.shifts, A: D.blocks.A.today, B: D.blocks.B.today, cost_usd: D.cost_usd }).sort((a, b) => a.day - b.day);
 await writeJSON('prison/index.json', idx);
 await writeJSON('prison/state.json', S);
-log('day', day, 'done, cost $' + D.cost_usd);
+log('day', day, shift, 'done, cost $' + Math.round(COST * 10000) / 10000);
 
 // ---------- mock ----------
 function mock(user) {

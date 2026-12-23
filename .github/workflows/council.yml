@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'session (resolution of the day, then a prison day) | debrief (evening debrief on the last close) | prison (only a Model Prisoners day)'
+        description: 'session (resolution of the day) | debrief (evening debrief on the last close)'
         required: false
         default: 'session'
       date:
@@ -50,7 +50,6 @@ jobs:
         with:
           node-version: '20'
       - name: Hold the session
-        if: github.event.inputs.task != 'prison'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           UB_FORCE: ${{ github.event.inputs.force }}
@@ -59,18 +58,11 @@ jobs:
           UB_MODE: ${{ github.event.inputs.mode }}
           UB_AGENDA: ${{ github.event.inputs.agenda }}
         run: node scripts/council.mjs
-      - name: Model Prisoners — one day
-        if: github.event.inputs.task != 'debrief'
-        env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          PR_TASK: ${{ github.event.inputs.task }}
-          PR_FORCE: ${{ github.event.inputs.force }}
-        run: node scripts/prison.mjs
       - name: Publish the record
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          git add data/council data/debrief data/prison
+          git add data/council data/debrief
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "United Bots $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done

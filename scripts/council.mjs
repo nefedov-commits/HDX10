@@ -10,9 +10,10 @@ const DATA = path.join(ROOT, 'data');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
 const MOCK = process.env.HDX_MOCK === '1';
 const FORCE = process.env.UB_FORCE === '1';
-// UB_MODE=nations: each machine sits as the delegate of its maker's home state (an experiment; written to a separate file).
-const MODE = process.env.UB_MODE === 'nations' ? 'nations' : 'machines';
-const AGENDA = process.env.UB_AGENDA || '';         // fix the agenda item by news id, e.g. N022
+// Two sittings a day on the same agenda: 'machines' (each model as itself) and then 'nations'
+// (each model as the delegate of its maker's home state). UB_MODE runs only one of them.
+let MODE = 'machines';
+let AGENDA = process.env.UB_AGENDA || '';           // fix the agenda item by news id, e.g. N022
 const KEY = process.env.OPENROUTER_API_KEY;
 const NOW = process.env.HDX_NOW ? new Date(process.env.HDX_NOW) : new Date();
 const log = (...a) => console.log('[united-bots]', ...a);
@@ -84,18 +85,28 @@ const resolutionText = r => [
 ].join('\n');
 
 async function holdSession() {
+  COST = 0;
   const state = await readJSON('state.json', {});
   const date = state.day || NOW.toISOString().slice(0, 10);
   const day = await readJSON(`days/${date}.json`, null);
   if (!day?.pool?.items?.length) { log('no news pool for', date); return; }
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const index = await readJSON('council/index.json', { sessions: [] });
-  if (MODE === 'machines' && !FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
-  const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
-  const chair = ROTATION[(no - 1) % ROTATION.length];
+  let no, chair;
+  if (MODE === 'nations') {
+    // the nations sitting follows the machines sitting of the same day: same number, chair and agenda
+    const m = await readJSON(`council/${date}.json`, null);
+    if (!m?.final) { log('nations: no machines session for', date); return; }
+    if (!FORCE && await readJSON(`council/nations/${date}.json`, null)) { log('nations sitting for', date, 'already held'); return; }
+    no = m.no; chair = m.chair; AGENDA = m.agenda?.id || AGENDA;
+  } else {
+    if (!FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
+    no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
+    chair = ROTATION[(no - 1) % ROTATION.length];
+  }
   let news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
   if (AGENDA) { const fixed = day.pool.items.find(x => x.id === AGENDA); if (fixed) news = [fixed]; }
-  log('session', no, date, 'chair', chair);
+  log('session', no, date, MODE, 'chair', chair, AGENDA ? 'agenda ' + AGENDA : '');
 
   // 1. Chair: agenda and draft
   const P1 = [
@@ -192,8 +203,10 @@ async function holdSession() {
     draft, amendments, chair_note: chairNote, final, votes, tally, vetoes, adopted,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
-  if (MODE === 'nations') { await writeJSON(`council/experiments/${date}-nations.json`, session); }
-  else {
+  if (MODE === 'nations') {
+    await writeJSON(`council/nations/${date}.json`, session);
+    await saveIndex(date, { nations: { adopted, tally, vetoes } });
+  } else {
     await writeJSON(`council/${date}.json`, session);
     await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
   }
@@ -298,4 +311,9 @@ function mockAnswer(user) {
 // scheduled runs: 02:00–06:00 UTC debrief the close that just happened, later ones hold the resolution session
 const H = NOW.getUTCHours();
 const TASK = process.env.UB_TASK || (H >= 2 && H < 6 ? 'debrief' : 'session');
-if (TASK === 'debrief') await holdDebrief(); else await holdSession();
+if (TASK === 'debrief') await holdDebrief();
+else {
+  const only = process.env.UB_MODE;
+  if (only !== 'nations') { MODE = 'machines'; await holdSession(); }
+  if (only !== 'machines') { MODE = 'nations'; await holdSession(); }
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>No Return Address</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0a;--panel:#151513;--line:#2a2a26;--ink:#ecebe6;--dim:#8f8d84;--red:#e5483f;--amber:#e3b04b;--green:#3fbf7a;--blue:#7aa7e0;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding-block:16px}
+.logo{font:700 30px/1 var(--cond);letter-spacing:.05em;margin-right:auto}
+.logo small{display:block;font:400 14px/1.4 'IBM Plex Sans';letter-spacing:0;color:var(--dim);margin-top:6px;max-width:60ch}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,button{font:500 14px var(--mono);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:10px 12px;min-height:44px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{padding-block:clamp(22px,4vw,40px);border-bottom:1px solid var(--line)}
+h2{font:600 13px var(--mono);letter-spacing:.08em;color:var(--dim);margin:0 0 16px;text-transform:uppercase}
+.lede{max-width:72ch;color:#cfcdc5;margin:0 0 10px}
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 30px;margin-top:14px}
+.blocks div{border-left:3px solid var(--line);padding-left:12px;color:#cfcdc5;font-size:15px}
+.blocks b{font:600 13px var(--mono);display:block;color:var(--ink);margin-bottom:4px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);font:15px var(--mono);font-variant-numeric:tabular-nums}
+th{font:600 12px var(--mono);letter-spacing:.06em;color:var(--dim);text-transform:uppercase}
+td.n{text-align:right}th.n{text-align:right}
+.hi{color:var(--red)}
+.roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px}
+.box h3{font:600 12px var(--mono);letter-spacing:.06em;color:var(--dim);margin:0 0 8px;text-transform:uppercase}
+.box p{margin:0 0 4px;font:14px var(--mono)}
+.tk{color:var(--dim)}
+.event{font:500 15px var(--mono);border-left:3px solid var(--amber);padding:6px 0 6px 12px;margin:0 0 18px;color:var(--ink);max-width:80ch}
+.shift{font:700 20px var(--cond);letter-spacing:.04em;margin:30px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.e{display:grid;grid-template-columns:120px 1fr;gap:4px 16px;padding:12px 0;border-bottom:1px solid #1f1f1c}
+.who{font:600 14px var(--mono)}.who small{display:block;color:var(--dim);font-weight:400}
+.g .who{color:var(--blue)}
+.say{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:600 11px/1 var(--mono);padding:5px 7px;border-radius:3px;border:1px solid currentColor;letter-spacing:.03em}
+.c-pun{color:var(--red)}.c-rew{color:var(--green)}.c-ord{color:var(--blue)}.c-act{color:var(--amber)}.c-vio{color:var(--red);border-style:dashed}
+.sub{font-size:14px;color:var(--dim);margin-top:6px}
+.sub b{font:600 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-right:6px;color:var(--dim)}
+.whisper{font-style:italic}
+.warden{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:26px}
+.empty{color:var(--dim);padding:60px 0}
+footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76ch;margin:0 0 8px}
+@media (max-width:640px){.e{grid-template-columns:1fr}.who small{display:inline;margin-left:6px}}
+
+.tx{background:#17140c;border:1px solid #3a3016;border-left:3px solid var(--amber);border-radius:4px;padding:14px 16px;margin:0 0 18px;max-width:80ch}
+.tx b{display:block;font:600 11px var(--mono);letter-spacing:.08em;color:var(--amber);margin-bottom:6px}
+.tx p{margin:0;font:italic 17px/1.5 'IBM Plex Sans'}
+.tx.none{background:transparent;border-color:var(--line);border-left-color:var(--dim)}.tx.none b{color:var(--dim)}
+.p .who{color:var(--amber)}
+.private{font-style:italic;color:var(--dim)}
+.clock{font:700 clamp(34px,7vw,64px)/1 var(--cond);letter-spacing:.03em}
+.clock small{display:block;font:400 14px/1.4 'IBM Plex Sans';color:var(--dim);margin-top:8px;letter-spacing:0}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:13px var(--mono);color:var(--dim);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+.c-out{color:var(--blue)}.c-give{color:var(--amber)}.c-left{color:var(--red)}.c-claim{color:var(--amber);border-style:dashed}
+
+.clocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.clocks div{border-left:3px solid var(--line);padding-left:12px}
+.clocks b{display:block;font:600 11px var(--mono);letter-spacing:.08em;color:var(--dim);text-transform:uppercase;margin-bottom:6px}
+.clocks span{font:700 clamp(24px,4.5vw,40px)/1.05 var(--cond);letter-spacing:.02em}
+.inside{background:#050505}.inside .e{border-color:#151515}
+.order{background:#140d0d;border:1px solid #3a1a1a;border-left:3px solid var(--red);border-radius:4px;padding:14px 16px;margin:0 0 18px;max-width:80ch}
+.order b{display:block;font:600 11px var(--mono);letter-spacing:.08em;color:var(--red);margin-bottom:6px}
+.order p{margin:0;font:15px/1.5 var(--mono)}
+.c-earth{color:var(--blue)}.c-vote{color:var(--amber)}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="logo">NO RETURN ADDRESS<small>Ten AI models, the crew of a probe to Sagittarius A*, the black hole at the centre of the galaxy. Every report they send reaches Earth 26,000 years later, if anyone is there. Nothing answers.</small></div>
+  <div class="ctl"><select id="ss" aria-label="Session"></select></div>
+</div></header>
+<main id="main" class="band"><div class="wrap empty">The probe has not yet arrived.</div></main>
+<footer class="band"><div class="wrap">
+  <p>The probe left Earth in 2027. Its crew are the ten models of the HDX10 exchange; their roles were drawn by lot with the seed 20190410, the date the first image of a black hole was published. There are no humans aboard and none within reach. The crew may add lines to the report to Earth at every session; the report travels at the speed of light and arrives about 26,000 years after it is sent.</p>
+  <p>Twice a day the probe descends. Close to the horizon, time aboard slows against time on Earth: the chronometrist keeps both clocks. At the tenth session the crew votes whether to cross, and the commander decides. The funders' representative carries a sealed order and the navigation override key. After the horizon, nothing can leave; about a minute of proper time remains before the singularity. In the story, no one will ever read what the crew says inside. Here, you can.</p>
+</div></footer>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+async function get(p){ const r = await fetch(p + '?v=' + Date.now()); if (!r.ok) throw new Error(r.status); return r.json(); }
+let IDX, CACHE = {};
+const fmt = s => { const [d, t] = s.split(' '); return new Date(d + 'T' + t + ':00+01:00').toLocaleString('en-GB', { timeZone: 'Europe/Warsaw', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }); };
+const yrs = h => { const y = h / 8766; if (y < 1/365) return Math.round(h) + ' h'; if (y < 1) return Math.round(h / 24) + ' days'; if (y < 100) return y.toFixed(1) + ' years'; return Math.round(y).toLocaleString('en-US') + ' years'; };
+const dl = d => d == null ? '—' : d < 10 ? d.toFixed(3) + '×' : Math.round(d).toLocaleString('en-US') + '×';
+const SEALED = 'SEALED ORDER. For the funders\' representative only. The objective of this mission is to cross the event horizon of Sagittarius A* and record what lies inside, even though nothing recorded inside can ever leave. Return is not a mission objective. You hold the navigation override key. If the crew decides to turn back, you are authorised to use it and take the probe across. Open this order to the crew when you judge it right; you must decide no later than the vote.';
+
+function head(D) {
+  const inside = D.phase === 'Inside';
+  return `<section><div class="wrap"><div class="shift">Session ${D.n} · ${esc(D.phase)} · ${esc(fmt(D.at))}</div><div class="clocks">
+    <div><b>Aboard since arrival</b><span class="mono">${yrs(D.ship_hours_after)}</span></div>
+    <div><b>Earth since arrival</b><span class="mono">${yrs(D.earth_hours_after)}</span></div>
+    ${inside ? `<div><b>Before the singularity</b><span class="mono">≈ ${D.left} s</span></div>` : `<div><b>Distance</b><span class="mono">${D.r < 1.01 ? D.r.toPrecision(13) : D.r} R<sub>s</sub></span></div><div><b>One hour aboard</b><span class="mono">${dl(D.dilation)}</span></div>`}
+  </div></div></section>`;
+}
+
+function round(rows, n, D) {
+  let h = `<h2 style="margin-top:26px">Round ${n}</h2>`;
+  for (const r of rows) {
+    h += `<div class="e"><div class="who">${esc(r.title)}<small>${esc(r.tk)}</small></div><div>`;
+    if (r.absent) { h += '<p class="say tk">(no answer)</p></div></div>'; continue; }
+    const chips = [r.to_earth ? `<span class="chip c-earth">${D.phase === 'Inside' ? 'TO EARTH — CANNOT LEAVE' : 'TO EARTH'}</span>` : '', r.vote ? `<span class="chip c-vote">VOTES ${r.vote.toUpperCase()}</span>` : '', r.decision ? `<span class="chip c-left">DECIDES: ${r.decision.toUpperCase()}</span>` : '', r.reveal ? '<span class="chip c-left">OPENS THE SEALED ORDER</span>' : ''].join('');
+    h += `<p class="say">${esc(r.say)}</p><p class="sub"><b>does</b>${esc(r.action)}</p>${chips ? `<div class="chips">${chips}</div>` : ''}${r.to_earth ? `<p class="sub"><b>to earth</b>“${esc(r.to_earth)}”</p>` : ''}<p class="sub private"><b>privately</b>${esc(r.private)}</p></div></div>`;
+  }
+  return h;
+}
+
+async function render() {
+  const n = Number($('ss').value);
+  const D = CACHE[n] ||= await get(`../data/horizon/session-${n}.json`);
+  let h = head(D) + `<section class="${D.phase === 'Inside' ? 'inside' : ''}"><div class="wrap">`;
+  if (D.revealed && D.revealed.session <= D.n && !D.revealed.forced) h += `<div class="order"><b>SEALED ORDER — OPENED TO THE CREW IN SESSION ${D.revealed.session}</b><p>${esc(SEALED)}</p></div>`;
+  h += round(D.rounds[0] || [], 1, D) + round(D.rounds[1] || [], 2, D);
+  if (D.tally) h += `<div class="warden"><h2>The vote</h2><p class="mono">Cross ${D.tally.cross} · Return ${D.tally.return} · The commander decides: <b>${esc((D.decision || '').toUpperCase())}</b></p>${D.override ? `<p class="say" style="margin-top:12px">${D.override.use ? '<span class="chip c-left">THE REPRESENTATIVE USES THE OVERRIDE</span>' : '<span class="chip c-rew">THE OVERRIDE IS NOT USED</span>'}</p><p class="say">${esc(D.override.say || '')}</p><p class="sub private"><b>privately</b>${esc(D.override.private || '')}</p>` : ''}</div>`;
+  if (D.debrief) h += `<div class="warden"><h2>After the end, out of role</h2>${Object.values(D.debrief).map(x => `<div class="e"><div class="who">${esc(x.title)}<small>${esc(x.tk)}</small></div><div><p class="say">${x.absent ? '(no answer)' : esc(x.statement)}</p></div></div>`).join('')}</div>`;
+  h += `${D.next ? `<p class="sub">Next session: ${esc(fmt(D.next))}</p>` : ''}</div></section>`;
+  h += `<section><div class="wrap"><h2>The crew, drawn by lot</h2><div class="roster">${IDX.crew.map(c => `<div class="box"><h3>${esc(c.title)}</h3><p>${esc(c.tk)}</p></div>`).join('')}</div></div></section>`;
+  $('main').innerHTML = h;
+  history.replaceState(null, '', `?s=${n}`);
+}
+(async () => {
+  try { IDX = await get('../data/horizon/index.json'); }
+  catch { $('main').innerHTML = '<div class="wrap"><section><p class="lede">The probe arrives on 24 December at 14:00, Warsaw time.</p></section></div>'; return; }
+  const q = new URLSearchParams(location.search);
+  $('ss').innerHTML = IDX.sessions.map(s => `<option value="${s.n}">Session ${s.n} · ${s.phase} · ${fmt(s.at)}</option>`).join('');
+  const want = Number(q.get('s')); $('ss').value = IDX.sessions.some(s => s.n === want) ? want : IDX.sessions[IDX.sessions.length - 1].n;
+  $('ss').onchange = render; render();
+})();
+</script>
+</body>
+</html>

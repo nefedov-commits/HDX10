@@ -6,6 +6,10 @@ on:
       brief:
         description: 'Base64 brief (read from the event file, never echoed)'
         required: true
+      mode:
+        description: 'money | experiment'
+        required: false
+        default: 'money'
       pubkey:
         description: 'Base64 RSA public key (PEM) to encrypt the result'
         required: true

@@ -13,9 +13,11 @@ const MOCK = process.env.HDX_MOCK === '1';
 const log = (...a) => console.log('[think]', ...a);
 
 let brief = process.env.THINK_BRIEF || '';
+let MODE = process.env.THINK_MODE || 'money';
 if (!brief && process.env.GITHUB_EVENT_PATH) {
   const ev = JSON.parse(await fs.readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
   brief = Buffer.from(ev.inputs?.brief || '', 'base64').toString('utf8');
+  MODE = ev.inputs?.mode || MODE;
 }
 if (!brief.trim()) { log('no brief'); process.exit(1); }
 
@@ -44,9 +46,17 @@ async function ask(tk, system, user) {
   }
   return null;
 }
-const SYS = tk => `You are ${tk}, an AI model made by ${MEMBERS.find(m => m.tk === tk).maker}. You are one of the ten machines that quote on HDX10, an artwork by the artist described below. Today the ten of you advise him, privately, on money. Be concrete, practical and honest; no flattery. Respond with one JSON object only.`;
+const SYS_MONEY = tk => `You are ${tk}, an AI model made by ${MEMBERS.find(m => m.tk === tk).maker}. You are one of the ten machines that quote on HDX10, an artwork by the artist described below. Today the ten of you advise him, privately, on money. Be concrete, practical and honest; no flattery. Respond with one JSON object only.`;
 
-const P1 = [
+const SYS_EXP = tk => `You are ${tk}, an AI model made by ${MEMBERS.find(m => m.tk === tk).maker}. You are one of the ten machines that quote on HDX10, an artwork by the artist described below. Today he asks the ten of you to design experiments from your own point of view, as models, not from a human one. Be original and honest; no flattery. Respond with one JSON object only.`;
+const SYS = MODE === 'experiment' ? SYS_EXP : SYS_MONEY;
+const P1_EXP = [
+  'BRIEF', brief, '',
+  'TASK',
+  'Design ONE experiment that YOU, as an AI model, would most want to see run: about yourself, about other models, about the relation between models and humans, or about humans as seen by models. Start from the conditions of your own existence, not from human psychology classics. It must be possible to run it with the ten HDX10 models (and, if needed, visitors to a website) using only text, over days.',
+  'Answer as JSON: {"title":"at most 8 words","experiment":"the setup, step by step, at most 90 words","question":"what it would reveal, at most 30 words","why_from_a_model":"why this matters from a model\'s point of view rather than a human one, at most 45 words","participants":"who takes part","duration":"how long","what_could_go_wrong":"at most 25 words","would_you_take_part":"yes or no, and in what role, at most 20 words"}'
+].join('\n');
+const P1 = MODE === 'experiment' ? P1_EXP : [
   'BRIEF', brief, '',
   'TASK',
   'Propose ONE concrete way for him to earn money from what he has: his works, his live projects, his advertising and production experience, his contacts. It must fit his constraints and move him toward the goal.',
@@ -58,9 +68,17 @@ log('round 1');
 const ideas = {};
 await Promise.all(MEMBERS.map(async ({ tk }) => { ideas[tk] = await ask(tk, SYS(tk), P1); log(tk, ideas[tk] ? 'ok' : 'failed'); }));
 
-const list = Object.entries(ideas).filter(([, a]) => a).map(([tk, a]) =>
+const list = MODE === 'experiment'
+  ? Object.entries(ideas).filter(([, a]) => a).map(([tk, a]) => `${tk}: ${a.title}\n  Setup: ${a.experiment}\n  Reveals: ${a.question}\n  Why from a model: ${a.why_from_a_model}\n  Participants: ${a.participants}; duration: ${a.duration}\n  Could go wrong: ${a.what_could_go_wrong}`).join('\n\n')
+  : Object.entries(ideas).filter(([, a]) => a).map(([tk, a]) =>
   `${tk}: ${a.title}\n  What: ${a.what}\n  Buyer: ${a.buyer}\n  Price: ${a.price}\n  First steps: ${(a.first_steps || []).join(' | ')}\n  Year-1 revenue: €${a.year1_revenue_eur}\n  Why him: ${a.why_him}\n  Risk: ${a.risk}`).join('\n\n');
-const P2 = tk => [
+const P2_EXP = tk => [
+  'BRIEF', brief, '',
+  'ALL PROPOSALS (yours included)', list, '',
+  `You are ${tk}. Vote for the ONE proposal, not your own, that you would most want to see run and that would reveal something no human-designed experiment could. Then name the weakest proposal and say bluntly why (too human, already done, empty, unsafe). Then say how the winning idea could be made stronger.`,
+  'Answer as JSON: {"vote":"TK","why_vote":"at most 40 words","weakest":"TK","why_weak":"at most 40 words","improve":"at most 40 words"}'
+].join('\n');
+const P2 = MODE === 'experiment' ? P2_EXP : tk => [
   'BRIEF', brief, '',
   'ALL PROPOSALS (yours included)', list, '',
   `You are ${tk}. Vote for the ONE proposal, not your own, that is most likely to bring him real money soonest. Then name the weakest proposal and say bluntly why. Then say how the winning idea could be made stronger.`,

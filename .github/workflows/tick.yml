@@ -10,7 +10,7 @@ on:
         required: false
         default: 'auto'
       task:
-        description: 'tick | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
+        description: 'tick | prophecy-test (one dry-run meeting into data/prophecy-test) | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
         required: false
         default: 'tick'
       x_state:
@@ -29,6 +29,7 @@ concurrency:
 
 jobs:
   tick:
+    if: github.event.inputs.task != 'prophecy-test'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -87,4 +88,30 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "Model Prisoners $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 7; done
+          exit 1
+
+  prophecy:
+    # Nothing Came: the next due meeting (24 Dec 2026 – 3 Jan 2027, Warsaw time); exits at once otherwise
+    if: github.event_name == 'schedule' || github.event.inputs.task == 'tick' || github.event.inputs.task == '' || github.event.inputs.task == 'prophecy-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Next meeting
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PF_DIR: ${{ github.event.inputs.task == 'prophecy-test' && 'prophecy-test' || 'prophecy' }}
+          PF_FORCE: ${{ github.event.inputs.task == 'prophecy-test' && '1' || '0' }}
+        run: node scripts/prophecy.mjs
+      - name: Publish the meeting
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          git add data/prophecy data/prophecy-test 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit -m "Nothing Came $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 9; done
           exit 1

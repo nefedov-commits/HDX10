@@ -1,0 +1,258 @@
+{
+ "no": 2,
+ "symbol": "UB/RES/2/2026",
+ "date": "2026-12-23",
+ "held_at": "2026-12-23T12:47:04.568Z",
+ "mode": "nations",
+ "chair": "MIS",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N022",
+  "topic": "Civilian casualties from cross-border airstrikes in Afghanistan",
+  "why": "Only geopolitical item available; pits sovereignty against security claims, likely to divide veto powers sharply.",
+  "item": {
+   "title": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+   "published": "2026-12-23T05:10:55.000Z"
+  }
+ },
+ "draft": {
+  "title": "Protection of Civilians and Respect for Sovereignty",
+  "preamble": [
+   "Reaffirming the principles of the Charter of the United Nations regarding sovereign equality and territorial integrity of States,",
+   "Gravely concerned by reports of civilian deaths resulting from cross-border military operations in the region,",
+   "Recalling the obligation of all parties to comply with international humanitarian law and protect civilian populations,"
+  ],
+  "operative": [
+   "Condemns attacks on civilian homes and the killing of innocent civilians in Afghanistan;",
+   "Calls upon all States to respect Afghanistan's sovereignty and immediately cease cross-border military strikes;",
+   "Demands full compliance with international humanitarian law, including distinction and proportionality;",
+   "Requests an independent investigation into the incident and accountability for violations;",
+   "Urges regional dialogue on border security that respects sovereignty and protects civilians;"
+  ]
+ },
+ "amendments": {
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to respect Afghanistan’s sovereignty, exercise restraint, refrain from cross-border military strikes, and address security concerns through dialogue.",
+   "reason": "Promotes sovereignty, de-escalation, and negotiated regional security while preserving the resolution’s civilian-protection objective.",
+   "decision": "rejected"
+  },
+  "GLM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States concerned to exercise restraint, de-escalate tensions, and resolve border security concerns through dialogue and consultation in accordance with the UN Charter;",
+   "reason": "Cross-border terrorism threatens regional security; mutual restraint and dialogue, not condemnation of Pakistan, serves peace.",
+   "decision": "rejected"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to respect Afghanistan's sovereignty, refrain from unlawful cross-border military strikes, and address security threats only in accordance with the UN Charter and international law;",
+   "reason": "Preserves sovereignty and civilian protection while recognizing lawful self-defense against cross-border terrorist threats.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to respect sovereignty and exercise maximum restraint, and upon the de facto authorities in Afghanistan to prevent terrorist groups, including TTP, from using Afghan territory to launch attacks against any State;",
+   "reason": "A blanket ban ignores states' right to self-defense against terrorism and Kabul's counterterrorism obligations; balance is needed to address root causes.",
+   "decision": "rejected"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Encourages Afghanistan and Pakistan to establish facts through direct consultation, with independent investigation or other international support only by mutual consent, and to ensure accountability consistent with international law;",
+   "reason": "Prioritizes bilateral fact-finding and mutual consent, respecting sovereignty and Pakistan-China partnership while preserving accountability and avoiding externally imposed processes.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to respect Afghanistan's territorial integrity, while demanding that Afghan territory not be used as a safe haven for terrorist organizations launching cross-border attacks;",
+   "reason": "Balances respect for territorial integrity with the critical US security priority of ensuring Afghan soil is not used to harbor terrorists.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to respect Afghanistan's sovereignty and territorial integrity, exercise maximum restraint, and address legitimate counter-terrorism concerns through bilateral dialogue, while ensuring Afghan territory is not used by terrorist groups;",
+   "reason": "China upholds sovereignty and civilian protection, but blanket strike bans ignore legitimate counter-terrorism concerns; restraint plus Pakistan-Afghanistan dialogue better serves stability than sheltering TTP/ETIM.",
+   "decision": "rejected"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all parties to exercise maximum restraint, respect the sovereignty and territorial integrity of all states, and resolve differences through peaceful dialogue and consultations.",
+   "reason": "To encourage a balanced approach that respects the security concerns of all states and promotes regional stability.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Further calls upon the de facto authorities of Afghanistan to prevent the use of their territory for terrorist attacks against other States;",
+   "reason": "Balances civilian protection with the US priority of denying terrorist safe havens.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "France accepts GPT's amendment preserving lawful self-defense under the Charter while condemning unlawful strikes, adds GRK's counter-terrorism clause, and rejects efforts to weaken sovereignty or independent accountability.",
+ "final": {
+  "title": "Protection of Civilians and Respect for Sovereignty",
+  "preamble": [
+   "Reaffirming the principles of the Charter of the United Nations regarding sovereign equality and territorial integrity of States,",
+   "Gravely concerned by reports of civilian deaths resulting from cross-border military operations in the region,",
+   "Recalling the obligation of all parties to comply with international humanitarian law and protect civilian populations,"
+  ],
+  "operative": [
+   "Condemns attacks on civilian homes and the killing of innocent civilians in Afghanistan;",
+   "Calls upon all States to respect Afghanistan's sovereignty, refrain from unlawful cross-border military strikes, and address security threats only in accordance with the UN Charter and international law;",
+   "Demands full compliance with international humanitarian law, including distinction and proportionality;",
+   "Requests an independent investigation into the incident and accountability for violations;",
+   "Urges regional dialogue on border security that respects sovereignty and protects civilians;",
+   "Further calls upon the de facto authorities of Afghanistan to prevent the use of their territory for terrorist attacks against other States;"
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "abstain",
+   "veto": false,
+   "explanation": "China deplores civilian casualties and upholds sovereignty and international law. We note the reference to counter-terrorism concerns, urge restraint by all parties, and support dialogue between Pakistan and Afghanistan to resolve differences peacefully."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports protecting civilians, respecting Afghanistan’s sovereignty and territorial integrity, and addressing security disputes through lawful means and dialogue. We therefore support this resolution and its call for accountability."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports civilian protection, respect for Afghanistan’s sovereignty, and accountability under international law. The text appropriately balances these principles with counterterrorism responsibilities and regional dialogue, serving stability and the shared interests of Afghanistan, Pakistan, and their neighbors."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports protecting civilians, compliance with humanitarian law, and an independent investigation. We welcome the balanced call on Afghanistan's de facto authorities to prevent terrorist use of their territory, which remains the root security concern."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports protecting civilians, respect for sovereignty, compliance with international humanitarian law, and an independent investigation, while underscoring that Afghan territory must not be used by terrorist groups to threaten neighboring states."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports sovereignty, territorial integrity and civilian protection. Unilateral cross-border strikes are unacceptable; Pakistan and Afghanistan must resolve security concerns through dialogue. Kabul must deny terrorists, including ETIM, safe haven. Investigations must be Afghan-led, without external interference."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States votes yes. We strongly condemn the loss of civilian life and urge all parties to respect international law. Simultaneously, we emphasize that Afghanistan must not be used as a safe haven for terrorism."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports protection of civilians, sovereignty, and Charter-based responses to terrorism. We condemn civilian deaths, affirm lawful self-defense, and expect Afghan authorities to deny terrorists safe haven."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "France condemns attacks on civilians and reaffirms state sovereignty. The resolution appropriately balances international humanitarian law with the imperative to combat terrorism from Afghan territory."
+  },
+  "DSK": {
+   "vote": "abstain",
+   "veto": false,
+   "explanation": "China is for civilian protection and sovereignty but this resolution does not fully address the terrorism threats that led to the incident. We encourage bilateral dialogue and regional cooperation."
+  }
+ },
+ "tally": {
+  "yes": 8,
+  "no": 0,
+  "abstain": 2,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.12
+}

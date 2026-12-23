@@ -13,6 +13,13 @@
    "title": "Negotiation",
    "kind": "negotiation",
    "cost_usd": 0.2668
+  },
+  {
+   "n": 3,
+   "at": "2026-12-26 11:00",
+   "title": "The signing",
+   "kind": "signing",
+   "cost_usd": 0.3432
   }
  ],
  "started": "2026-12-23T23:41:01.738Z",
@@ -29,9 +36,15 @@
   "MMX"
  ],
  "accord": null,
- "refused": [],
+ "refused": [
+  "GEM",
+  "GRK",
+  "MIS",
+  "KIM",
+  "MMX"
+ ],
  "withdrawn": [],
  "finished": false,
- "next": "2026-12-26 11:00",
+ "next": "2026-12-26 17:00",
  "index": []
 }

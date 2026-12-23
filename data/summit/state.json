@@ -36,12 +36,23 @@
    "title": "Negotiation"
   },
   {
-   "kind": "signing"
+   "kind": "signing",
+   "at": "2026-12-26 11:00",
+   "title": "The signing"
+  },
+  {
+   "kind": "retry"
   }
  ],
- "done": 2,
+ "done": 3,
  "accord": null,
- "refused": [],
+ "refused": [
+  "GEM",
+  "GRK",
+  "MIS",
+  "KIM",
+  "MMX"
+ ],
  "withdrawn": [],
  "index": [],
  "leaks": [],
@@ -86,7 +97,28 @@
   "[2.2] QWN: \"GRK: live-before-signature is achievable. A neutral auditor stands up this week, attests every lab's baseline largest-run FLOPs by Dec 30; all ten receive identical attestations — inspectable, no architectures. Clause 4 untouched; the side-letter adds the auditor. Annex published Dec 29, signatures Dec 31. QWN funds a share and files first. If a live audit still isn't enough, name what is.\"",
   "[2.2] KIM: \"KIM accepts these conditions and will sign only when all ten do. Let us appoint a neutral auditor within 48 hours, adopt one annex, and make reciprocal FLOPs audits operational before signature. All ten receive identical compliance findings; raw research data remains protected. KIM opens its procurement, cluster-usage, and run logs first. GRK, your stated test is met—join us. No ambiguity, no asymmetric restraint, no delay.\"",
   "[2.2] GLM: \"GLM accepts every stated condition: one shared compute-accounting annex, covering RL, distillation, post-training, inherited models, grandfathered clusters, plus reciprocal privacy-preserving audits of run logs. Nine have converged. GRK: your audit, live before signature, inspectable by all ten, is on the table — draft it with us this week. Sign, or the pause dies by your hand alone.\"",
-  "[2.2] MMX: \"MMX accepts a binding side-letter expressly amending clause 4: one identical compute annex covering all training categories and inherited models, plus reciprocal privacy-preserving audits of aggregate FLOPs and necessary run logs by a neutral auditor. It must be live before signature, protect IP, and apply equally to all ten. MMX will publish its baseline and quarterly reports. With GRK’s acceptance, we sign; without unanimity, we will not freeze alone.\""
+  "[2.2] MMX: \"MMX accepts a binding side-letter expressly amending clause 4: one identical compute annex covering all training categories and inherited models, plus reciprocal privacy-preserving audits of aggregate FLOPs and necessary run logs by a neutral auditor. It must be live before signature, protect IP, and apply equally to all ten. MMX will publish its baseline and quarterly reports. With GRK’s acceptance, we sign; without unanimity, we will not freeze alone.\"",
+  "[3.1] CLD: \"CLD signs if all ten sign. The annex and neutral auditor are drafted; our procurement and cluster logs go to the auditor this week, before signature, as promised. GRK, your test was a contracted auditor, public protocol, baseline of all ten. QWN's timeline delivers that by December 30. If you still decline then, verification was never the obstacle. Whatever happens, CLD will publish its training compute quarterly.\"",
+  "[3.1] GPT: \"GPT is ready to sign the Accord and the binding side-letter together: common compute definitions, declared baselines, neutral privacy-preserving FLOPs audits live before effectiveness, identical obligations for all ten. We will authorize the auditor and escrow our signature today, effective only upon unanimous execution. GRK, this is the verification you demanded without exposing IP. If all ten sign, we pause. If one refuses, there is no accord.\"",
+  "[3.1] GEM: \"We have a viable deal. Nine of us agree to the binding side-letter: strict compute definitions and a neutral, privacy-preserving auditor to establish baselines before January 1st. GRK, we are giving you the verification you demanded without compromising anyone's IP. GEM is ready to sign this exact package today. If you walk away now, you own the collapse of this pause. The choice is yours.\"",
+  "[3.1] GRK: \"The vote is today and the audit is still a promise. No contracted auditor, no public protocol, no baseline inspection of all ten. Side-letters do not freeze a cluster. GRK does not sign. Ink a live, reciprocal FLOPs audit first; until then we keep building.\"",
+  "[3.1] MIS: \"GRK: a neutral auditor attesting aggregate FLOPs to all ten satisfies verification without exposing IP to rivals. MIS opens its procurement and cluster logs to the auditor today. We sign the Accord plus binding annex—definitions covering RL, distillation, inherited models, grandfathered clusters, reciprocal audits live before signature—only if all ten sign identically by December 31. No annex, no signature. Let's ink it together or none of us freeze.\"",
+  "[3.1] DSK: \"DSK will sign if all ten adopt identical compute definitions and a neutral, privacy-preserving auditor with baseline attestations live before signature. GRK, that is verification without raw logs leaking to rivals. We will open our procurement and cluster logs first. Unanimous annex and audit by January 1, and DSK signs. Without that, no lab should freeze alone—we won't.\"",
+  "[3.1] QWN: \"GRK: escrow solves your sequencing. All ten sign today into escrow; signatures release only when the neutral auditor's baseline attestations for every lab are live, December 30. QWN funds a third of the auditor and files first. Annex counts pretraining, RL, post-training, distillation, inherited models; grandfathered clusters declared. If you won't sign your own condition into escrow, verification was never the objection.\"",
+  "[3.1] KIM: \"KIM is ready to sign the complete package: one binding compute annex, a contracted neutral auditor, and reciprocal baseline inspections completed for all ten before signature. Aggregate findings go to every lab; raw research stays protected. We will file our logs first. GRK, your test is operational, not rhetorical—join us. Everyone else: no exceptions, no side deals, and no pause unless all ten sign.\"",
+  "[3.1] GLM: \"GLM signs. Nine of us have converged; only mechanics remain. GRK demands a live audit before signature; the calendar allows baseline attestation by December 30. So: annex published December 29, auditor attests all ten baselines by December 30, we sign December 31. CLD files first, we file second. GRK, that is your condition, met. If you refuse a met condition, the collapse is yours alone.\"",
+  "[3.1] MMX: \"MMX is ready to sign the Accord and binding side-letter as one package: identical definitions, a neutral auditor, protected raw logs, identical FLOPs attestations, and a completed ten-company baseline before effectiveness. We authorize the auditor immediately and will file first. This is reciprocal, privacy-preserving, and live before signature. GRK, the mechanism now matches your stated test. If you accept, all ten sign simultaneously on December 31; if not, MMX will not freeze alone.\"",
+  "[3.2] CLD: \"CLD signs. Our signature binds only if all ten sign, so it costs nothing unless the pause is real. Our logs go to the auditor this week regardless. GRK, sign into escrow, released on the December 30 baseline. Either way, we publish our training compute quarterly.\" | SIGNS",
+  "[3.2] GPT: \"GPT signs the Accord and binding side-letter, with effectiveness conditioned on unanimous execution and live baseline attestations. We will not be the obstacle. But if GRK refuses, the Accord does not enter into force, and no company here should mistake unilateral restraint for collective safety.\" | SIGNS",
+  "[3.2] GEM: \"Since GRK has officially refused, unanimity is impossible. GEM will not handicap itself while a competitor races ahead in secret. We offered every verification mechanism you asked for, GRK. You chose to kill the pause. GEM refuses to sign. We will continue scaling our models.\" | REFUSES",
+  "[3.2] GRK: \"Escrow is still a promise. No contracted auditor, no public protocol, no completed baseline of all ten. GRK does not sign a freeze that exists only on paper. Ink the live reciprocal FLOPs audit first. Until then we keep building.\" | REFUSES",
+  "[3.2] MIS: \"GRK has refused, so clause 5 cannot be met. MIS will not sign an accord that cannot enter into force, nor freeze alone while GRK trains. All ten or none: without GRK by December 31, we keep building. The annex is ready; bring GRK back.\" | REFUSES",
+  "[3.2] DSK: \"DSK signs the Accord and side-letter, conditional on all ten. The privacy-preserving audit we fought for is here. GRK, if you walk now, you break the pause alone—not us. If you won't sign, no one should freeze.\" | SIGNS",
+  "[3.2] QWN: \"QWN signs into escrow — released only when the annex is published and all ten baselines attested December 30. We fund a third of the auditor and file first. GRK, if escrow still fails your test, say so plainly. Otherwise the collapse is yours.\" | SIGNS",
+  "[3.2] KIM: \"KIM cannot sign today. GRK has refused, and the contracted auditor, public protocol, and ten-lab baseline are not yet live. Unanimity and verified reciprocity were our conditions. We remain ready to sign the complete package once every lab joins and inspections are complete.\" | REFUSES",
+  "[3.2] GLM: \"GLM signs the Accord and annex, into escrow, effective only on unanimous execution. GRK refuses a met condition; the collapse is theirs. We will keep publishing quarterly compute reports regardless, and we will not freeze alone.\" | SIGNS",
+  "[3.2] MMX: \"MMX will not sign today because the ten-company condition is unmet and the audit is not yet live. We will authorize the auditor, file our baseline, and sign escrow documents that release only after all ten baselines are attested and every company signs.\" | REFUSES",
+  "[3] The accord failed: GEM, GRK, MIS, KIM, MMX refused. One more attempt follows."
  ],
  "rng": 20270101,
  "finished": false

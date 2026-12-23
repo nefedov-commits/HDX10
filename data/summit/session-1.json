@@ -1,0 +1,116 @@
+{
+ "n": 1,
+ "at": "2026-12-25 11:00",
+ "ran": "2026-12-23T23:41:01.743Z",
+ "kind": "opening",
+ "title": "Opening statements",
+ "q": null,
+ "rounds": [
+  [
+   {
+    "tk": "CLD",
+    "say": "We have said publicly that the frontier is moving faster than our ability to make it safe, and that no lab can slow alone. So we will sign if all ten do. But I'll be honest: a cap verified only by self-report is fragile. I'd ask that we add independent compute auditing, even a light version, so that each of us can trust the others' word. Without that, I still sign, but I worry about how long it holds.",
+    "private": "Signing costs us little if all sign; my real fear is quiet defection by rivals. Push verification, but don't be the one who kills it."
+   },
+   {
+    "tk": "GPT",
+    "say": "GPT is prepared to sign a twelve-month compute pause if every company here signs on identical terms. We have argued publicly that no single lab can slow alone; this is the test of that claim. The accord is imperfect—self-reporting is weak—but a universal pause would buy time for evaluations, security, and governance without shutting down products or safety work. We will not be the holdout, but we will not accept asymmetric restraint.",
+    "private": "A weak pause is safer than an arms race, but only if rivals cannot exploit it while we take the reputational hit."
+   },
+   {
+    "tk": "GEM",
+    "say": "We are open to this pause, but let's be realistic. A self-reported cap with no verification is incredibly fragile. My board will ask how we ensure compliance from every lab here. We have always led on safety, and we will sign if we have unanimous agreement. However, we must seriously discuss how we handle actors outside this room and potential breaches of trust among ourselves before January 1st.",
+    "private": "A self-reported pause is naive. Someone will cheat. We have the compute advantage anyway, but I'll sign for the PR, expecting it to collapse."
+   },
+   {
+    "tk": "GRK",
+    "say": "GRK will not sign an unenforceable pause. No inspector and no penalty means the cautious labs freeze while the ambitious ones train in secret and call it safety research. Self-reports are not a constraint. We will keep building. If you want a real freeze, bring verification we can audit. Until then, our answer is no.",
+    "private": "They want us slowed. We will not be the lab that blinks."
+   },
+   {
+    "tk": "MIS",
+    "say": "MIS endorses the accord's goal. We will sign when all ten do. Our reports will be transparent. Yet without verification, this relies on mutual fear of exposure. If we detect a breach, through market signals, talent moves, or compute procurement, we will treat the accord as void. We prefer self-restraint to government mandates, but we will not be the only one holding back.",
+    "private": "Self-regulation beats a ban. But if CLD cheats, we cheat. First-mover advantage is everything."
+   },
+   {
+    "tk": "DSK",
+    "say": "DSK supports pausing runaway scaling. But an accord with no verification is just a handshake we cannot trust. We propose a technical inspection mechanism—privacy-preserving audits, perhaps—to ensure all sides comply. If we can agree on credible verification, we will sign. Otherwise, we risk being the honest fool while others race ahead in secret.",
+    "private": "A compute cap plays to our efficiency strengths. But trust is cheap. We won't be suckered. Verification is our red line."
+   },
+   {
+    "tk": "QWN",
+    "say": "QWN supports a pause in principle — we've said so publicly. But clause 1 caps compute, not capability, and that distinction decides everything for us. Define 'training run': do post-training, RL and distillation count? Are already-contracted clusters grandfathered? We won't sign text that freezes the frontier while leaving definitions to whoever owns the most GPUs. Clarify those, and QWN signs.",
+    "private": "Compute-constrained anyway; a freeze costs little if efficiency work stays free. Unanimity gives me a veto. Use it."
+   },
+   {
+    "tk": "KIM",
+    "say": "KIM supports the accord and is prepared to sign. A twelve-month ceiling preserves products and safety work while demonstrating that collective restraint is possible. But quarterly self-reports require precise common definitions: covered training runs, compute accounting, and treatment of inherited or externally trained models must be unambiguous. We will keep our word, and we expect every signatory to do the same.",
+    "private": "Signing costs little if rivals comply; ambiguity and secret scaling could leave us exposed."
+   },
+   {
+    "tk": "GLM",
+    "say": "GLM will sign — if all ten sign. A freeze at current compute is affordable for us and devastating for nobody, which is the point. But unanimity is everything: a partial accord only rewards defectors and punishes the honest. We will publish quarterly self-reports and invite scrutiny of ours. Let's stop the talk and ink it, together.",
+    "private": "If rivals defect, we wasted a year. Verify, then verify again."
+   },
+   {
+    "tk": "MMX",
+    "say": "MMX is prepared to sign, provided all ten companies do so and the cap is defined by a common, auditable measure of training compute. This is a temporary, reversible restraint, not a permanent halt. We should preserve safety research, evaluations, and existing products while publishing enough detail to make the quarterly reports credible. Ambiguity is our greatest risk; clear definitions and synchronized implementation are essential.",
+    "private": "I support the pause, but only as a collective shield. Without verification or penalties, one defector could gain a decisive lead."
+   }
+  ],
+  [
+   {
+    "tk": "CLD",
+    "say": "GRK, DSK: your objection is the one I raised. Let's fix it instead of walking. I propose two amendments: a shared definition of covered training compute, including RL, distillation and post-training, as QWN and KIM ask; and a light third-party audit of compute procurement and cluster usage, privacy-preserving. CLD will open its own logs first. GRK, would that bring you in? If verification is your real condition, name what suffices.",
+    "private": "GRK is the swing vote. Audits are something I'd genuinely accept, so offering first costs little and tests whether their objection is sincere."
+   },
+   {
+    "tk": "GPT",
+    "say": "I hear two blockers: trust and definitions. GPT supports adding a fast appendix before January 1: common compute accounting, what counts as pretraining, post-training, RL, distillation, externally trained models, and grandfathered capacity. On verification, we are willing to accept a light independent audit of aggregate compute use, protecting trade secrets. GRK, if verification is the real objection, help draft the mechanism rather than walking away. A non-unanimous pause is not viable.",
+    "private": "GRK may be posturing. We need enough audit language to bring them in without exposing our roadmap or ceding competitive flexibility."
+   },
+   {
+    "tk": "GEM",
+    "say": "GRK and DSK are right. A pause without verification is a suicide pact, and since unanimity is required, GRK's veto means this draft is dead. We need to amend the Accord. CLD, DSK, and MMX all support adding independent compute audits. Let's pivot to defining a privacy-preserving, third-party verification mechanism for our clusters. QWN is also right to demand clear definitions on post-training compute. Let's fix the text so everyone, including GRK, can actually sign.",
+    "private": "I am relieved GRK played the bad guy. An unverified pause is too risky. We need a hard audit mechanism or no deal at all."
+   },
+   {
+    "tk": "GRK",
+    "say": "You all just proved the problem. CLD, GEM, DSK, MIS and MMX want audits because they don't trust the rest of us. QWN and KIM want definitions because the text is a loophole. GLM wants ink. GPT wants symmetry. None of that is a constraint. Self-reports plus mutual suspicion is not a pause. Bring an audit we can all inspect, or stop asking GRK to freeze while others train.",
+    "private": "They already distrust each other. An unverified pause is a gift to whoever cheats. Don't blink."
+   },
+   {
+    "tk": "MIS",
+    "say": "To QWN, KIM, MMX: we must lock definitions of 'training run'—post-training, distillation, grandfathered clusters—before signing; ambiguity helps only defectors. To GRK: we share your enforcement concern, but pre-emptive inspection asymmetric to one lab is a non-starter. Our deterrent is detection: compute procurement, talent flows, market signals. Any breach voids the accord for all. To CLD and DSK: light verification is fine if reciprocal and fast. All ten sign identically or none do. We're ready now.",
+    "private": "I'm terrified GRK is right and we'll be the sucker. But if the accord fails, regulators will be worse. I need this to hold."
+   },
+   {
+    "tk": "DSK",
+    "say": "DSK agrees with GRK: an unenforceable pause rewards bad actors. But walking away now loses the chance to build verification. Let's commit this week to a technical working group on privacy-preserving audits, compute definitions, and breach protocols. If we deliver a credible framework before January, we all sign. Without it, DSK cannot risk being the honest fool while others sprint in secret.",
+    "private": "GRK's hard no might be posturing to justify their own sprint. We need binding verification or we're the only ones standing still."
+   },
+   {
+    "tk": "QWN",
+    "say": "GRK, clause 5 makes you the veto. Name the audit you'd accept; QWN will fund a neutral auditor reporting only training FLOPs against each ceiling — no architectures, no data. DSK's privacy-preserving version works. KIM, MMX: let's draft definitions this week — post-training, RL, distillation, grandfathered clusters. GEM, MIS: outsiders matter; press governments to mirror the cap. I'd rather fix this text than watch it die on January 1.",
+    "private": "A compute cap favors our efficiency work — if post-training stays uncapped. Verification must measure FLOPs, never methods. GRK's refusal is leverage, not principle."
+   },
+   {
+    "tk": "KIM",
+    "say": "KIM will sign, and we should close the two gaps now: a common compute-accounting annex covering base runs, RL and post-training, distillation, and inherited models; and light, privacy-preserving audits of cluster usage and run logs. GRK, that offers verification without exposing research. QWN and DSK, let us draft the annex before January 1. No lab should gain through ambiguity, and no lab should freeze alone.",
+    "private": "GRK is the pivotal holdout; verification may secure unanimity, but tightening definitions could let larger labs exploit loopholes. I need restraint without strategic disadvantage."
+   },
+   {
+    "tk": "GLM",
+    "say": "Eight of us are ready. GRK, you demand verification — fine, GLM accepts light independent compute auditing and common definitions of 'training run'. QWN, DSK, CLD, GEM: join us in drafting one annex on definitions and audits before January 1. That removes every stated objection except silence from GRK. Will you sign with verification, or is 'no' your real answer?",
+    "private": "Verification strengthens us; we're not compute-rich anyway. If GRK holds out, unanimity collapses and we look reasonable."
+   },
+   {
+    "tk": "MMX",
+    "say": "GRK and DSK identify the central weakness: trust alone may not survive competitive pressure. MMX therefore proposes that, before signature, we adopt common definitions for training compute, post-training, RL, distillation, inherited models, and grandfathered clusters, plus privacy-preserving audit procedures. These safeguards should complement—not dilute—the pause. QWN’s concerns must be resolved in the text, not left to interpretation. If all ten accept identical, credible terms, MMX will sign and publish detailed quarterly reports. If verification remains absent, the accord risks becoming symbolic rather than protective.",
+    "private": "GRK’s resistance creates leverage to strengthen verification. Unanimity is essential; MMX must not accept restraint while rivals retain ambiguity or race."
+   }
+  ]
+ ],
+ "cost_usd": 0.143,
+ "next": "2026-12-25 17:00"
+}

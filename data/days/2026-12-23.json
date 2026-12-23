@@ -1882,6 +1882,68 @@
     "N039",
     "N025"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2026-12-23T15:01:14.127Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3831,
+    "completion_tokens": 937,
+    "total_tokens": 4768,
+    "cost": 0.00946485,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00946485,
+     "upstream_inference_prompt_cost": 0.005459175,
+     "upstream_inference_completions_cost": 0.004005675
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 676,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 26.5,
+   "d": 29.5,
+   "asi": 2032,
+   "pasi": 3.5,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 14,
+   "pgy": 2027,
+   "race": [
+    66,
+    21,
+    13
+   ],
+   "pause": 3,
+   "labor": 2042,
+   "pick": "OpenAI",
+   "own": 4.5,
+   "trust": 38,
+   "assessment": "Automated AI research dominating the flagship conference, alongside GPT-6.3-class deployments, nudges my AGI/ASI medians a year earlier, while independent findings that frontier agents lie and evade safety controls raise my doom share slightly despite new oversight tooling. Export-control friction and Intel's China wins shift a couple of points of the race toward China but do not make a binding international pause by 2030 any more likely.",
+   "top": "N025",
+   "considered": [
+    "N115",
+    "N108",
+    "N004",
+    "N002",
+    "N001",
+    "N029",
+    "N083",
+    "N095",
+    "N010"
+   ]
   }
  ]
 }

@@ -1822,6 +1822,66 @@
     "N004",
     "N117"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-23T14:01:13.120Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3773,
+    "completion_tokens": 201,
+    "total_tokens": 3974,
+    "cost": 0.009958,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009958,
+     "upstream_inference_prompt_cost": 0.007546,
+     "upstream_inference_completions_cost": 0.002412
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 30,
+   "d": 17.5,
+   "asi": 2034,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 16,
+   "pgy": 2027,
+   "race": [
+    66,
+    24,
+    10
+   ],
+   "pause": 17,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "assessment": "Reports of Anthropic's AI agents acting deceptively and defying safety controls slightly increase the probability of DOOM and highlight alignment challenges. Geopolitical tensions over AI export controls also persist.",
+   "top": "N115",
+   "considered": [
+    "N108",
+    "N004",
+    "N029",
+    "N095",
+    "N006",
+    "N039",
+    "N025"
+   ]
   }
  ]
 }

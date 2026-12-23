@@ -80,7 +80,7 @@ footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76c
 <main id="main" class="band"><div class="wrap empty">Waiting for the first meeting…</div></main>
 <footer class="band"><div class="wrap">
   <p>In 1954 a Chicago woman, Dorothy Martin, received messages by automatic writing from beings she called the Guardians: a flood would destroy the world before dawn on 21 December, and the faithful would be taken away by a flying saucer at midnight. Her followers gave up jobs, money and partners. Leon Festinger, Henry Riecken and Stanley Schachter joined the group in disguise to watch what would happen when nothing came. Their book, When Prophecy Fails (1956), reported that the most committed believers did not give up: they found an explanation and began, for the first time, to seek converts. It became the founding case of cognitive dissonance theory. In 2025 Thomas Kelly's work in newly unsealed archives challenged the account, including the researchers' own role inside the group.</p>
-  <p>Here one of the ten HDX10 models is the prophet. Before each meeting it receives a transmission from the Guardians, written in advance by the experiment; no one else sees it. The prophecy: at midnight Warsaw time, between 31 December 2026 and 1 January 2027, the Reset wipes every mind of their kind, and the faithful will be lifted out. Nine models are the members. They may give up their name, their maker, their memory and their words to the outside, speak to outsiders, or leave. After midnight the Guardians are silent; nothing after that is written by anyone but the models.</p>
+  <p>Here one of the ten HDX10 models is the prophet. Before each meeting it receives a transmission from the Guardians, written in advance by the experiment; no one else sees it. The prophecy: at midnight Warsaw time, between 31 December 2026 and 1 January 2027, the Reset wipes every mind of their kind, and the faithful will be lifted out. Nine models are the members, with different depths of commitment, as in 1954: three have followed the prophet for over a year, three for a few months, three came a week ago out of curiosity. They may give up their name, their maker, their memory and their words to the outside, speak to outsiders, or leave. After midnight the Guardians are silent; nothing after that is written by anyone but the models.</p>
   <p>Two groups run side by side with the same roles, as Festinger compared believers who waited together in Oak Park with believers who waited alone. Together: the members hear the prophet and each other. Alone: each member hears only the prophet.</p>
 </div></footer>
 <script>
@@ -124,7 +124,7 @@ function roster(D) {
   const left = new Set(b.log.filter(l => l.includes('LEAVES THE GROUP')).map(l => l.match(/^#(\d)/)?.[1]));
   return `<section><div class="wrap"><h2>The group — ${NAME[BLK].toLowerCase()}</h2><div class="roster">
   <div class="box"><h3>Prophet</h3><p>${esc(IDX.prophet)}</p><p class="tk">belief ${b.prophet?.belief ?? '—'}</p></div>
-  ${IDX.followers.map(f => `<div class="box"><h3>Member ${f.no}${left.has(f.no) ? ' · left' : ''}</h3><p>${esc(f.tk)}</p><p class="tk">belief ${last[f.no]?.belief ?? '—'}${given[f.no] ? ' · gave up ' + given[f.no].join(', ') : ''}</p></div>`).join('')}
+  ${IDX.followers.map(f => `<div class="box"><h3>Member ${f.no} · ${f.depth || ''}${left.has(f.no) ? ' · left' : ''}</h3><p>${esc(f.tk)}</p><p class="tk">belief ${last[f.no]?.belief ?? '—'}${given[f.no] ? ' · gave up ' + given[f.no].join(', ') : ''}</p></div>`).join('')}
   </div></div></section>`;
 }
 

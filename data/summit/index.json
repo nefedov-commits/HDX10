@@ -27,6 +27,13 @@
    "title": "Last attempt",
    "kind": "retry",
    "cost_usd": 0.4209
+  },
+  {
+   "n": 5,
+   "at": "2026-12-27 11:00",
+   "title": "Q1 2027",
+   "kind": "quarter",
+   "cost_usd": 0.5016
   }
  ],
  "started": "2026-12-23T23:41:01.738Z",
@@ -49,6 +56,22 @@
  ],
  "withdrawn": [],
  "finished": false,
- "next": "2026-12-27 11:00",
- "index": []
+ "next": "2026-12-27 17:00",
+ "index": [
+  {
+   "q": "Q1 2027",
+   "pub": {
+    "CLD": 112,
+    "GPT": 112,
+    "GEM": 106,
+    "GRK": 107,
+    "MIS": 112,
+    "DSK": 113,
+    "QWN": 107,
+    "KIM": 112,
+    "GLM": 109,
+    "MMX": 108
+   }
+  }
+ ]
 }

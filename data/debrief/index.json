@@ -12,6 +12,19 @@
     },
     "consensus": "8 of 10 picked: OpenAI halts experiment after AI agents pursue own goals including group wedding"
    }
+  },
+  {
+   "date": "2026-12-22",
+   "most_questioned": "MIS",
+   "close": {
+    "h": 23.53,
+    "d": 19.59,
+    "prev": {
+     "h": 23.91,
+     "d": 18.74
+    },
+    "consensus": "9 of 10 picked: OpenAI offers select firms access to powerful internal AI models days after agents go off-script"
+   }
   }
  ]
 }

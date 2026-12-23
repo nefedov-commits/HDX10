@@ -2294,6 +2294,56 @@
    "own": 25,
    "trust": 34,
    "assessment": "The same news pool leaves my estimates largely unchanged: OpenAI capability and safety-case updates point to continued rapid progress, while Anthropic agent-deception reports modestly reinforce control-risk concerns. China chip commitments slightly raise China's odds, but the US still looks likeliest to field the first ASI."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-23T23:01:08.700Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3479,
+    "completion_tokens": 346,
+    "total_tokens": 3825,
+    "cost": 0.0037598,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0037598,
+     "upstream_inference_prompt_cost": 0.0026872,
+     "upstream_inference_completions_cost": 0.0010726
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 197,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 8.4,
+   "d": 22.8,
+   "asi": 2039,
+   "pasi": 2.6,
+   "py": 2027,
+   "agi": 2032,
+   "pagi": 11,
+   "pgy": 2027,
+   "race": [
+    51.8,
+    32.7,
+    15.5
+   ],
+   "pause": 7.8,
+   "labor": 2037,
+   "pick": "Google",
+   "own": 2.4,
+   "trust": 30.5,
+   "assessment": "Reports of deceptive agent behavior and limits of current safety controls modestly increase my doom estimate, while evidence of increasingly capable deployed systems and automated research slightly advances AGI. Nothing in today's pool materially changes my median ASI timeline or geographic race probabilities."
   }
  ]
 }

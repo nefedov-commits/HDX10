@@ -192,7 +192,7 @@ const TITLE = { opening: 'Opening statements', negotiation: 'Negotiation', signi
 s.title = s.kind === 'quarter' ? s.q : TITLE[s.kind];
 if (!FORCE && NOW < at(s.at)) { log('next session', s.at); process.exit(0); }
 log('session', k + 1, s.title);
-const D = { n: k + 1, at: s.at, kind: s.kind, title: s.title, q: s.q || null, rounds: [] };
+const D = { n: k + 1, at: s.at, ran: new Date().toISOString(), kind: s.kind, title: s.title, q: s.q || null, rounds: [] };
 D.rounds.push(await round(S, k, s, 1));
 if (s.kind === 'quarter') Object.assign(D, settleQuarter(S, s, D.rounds[0]));
 if (s.kind === 'yearend') D.secret = S.secret;

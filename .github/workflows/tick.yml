@@ -10,7 +10,7 @@ on:
         required: false
         default: 'auto'
       task:
-        description: 'tick | twenty-test (one dry-run day, 4 instances, into data/twenty-test) | summit-test (one dry-run session into data/summit-test) | horizon-test (one dry-run session into data/horizon-test) | prophecy-test (one dry-run meeting into data/prophecy-test) | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
+        description: 'tick | summit-all (run the whole Ten Signatures summit now, session after session) | twenty-test (one dry-run day, 4 instances, into data/twenty-test) | summit-test (one dry-run session into data/summit-test) | horizon-test (one dry-run session into data/horizon-test) | prophecy-test (one dry-run meeting into data/prophecy-test) | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
         required: false
         default: 'tick'
       x_state:
@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'summit-test'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -194,3 +194,31 @@ jobs:
           git commit -m "Ten Signatures $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6; do git pull --rebase && git push && exit 0; sleep 13; done
           exit 1
+
+  summit-all:
+    # Ten Signatures in one go: every remaining session back to back, each published as it finishes
+    if: github.event.inputs.task == 'summit-all'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: All sessions
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SM_DIR: summit
+          SM_FORCE: '1'
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          for n in $(seq 1 12); do
+            node scripts/summit.mjs
+            git add data/summit
+            if ! git diff --cached --quiet; then
+              git commit -qm "Ten Signatures session $n $(date -u +'%H:%M') UTC"
+              for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && break; sleep 13; done
+            fi
+            grep -q '"finished": true' data/summit/index.json && break
+          done

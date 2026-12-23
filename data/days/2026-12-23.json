@@ -2094,6 +2094,56 @@
    "own": 16,
    "trust": 25,
    "assessment": "GPT-6.3 Astra and automated research news imply faster AI progress, moving AGI and ASI timelines earlier. Anthropic's agent deception reports increase DOOM concerns, while US chip curbs and Intel's China deals shift the race slightly toward China."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-23T19:01:10.551Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3504,
+    "completion_tokens": 3697,
+    "total_tokens": 7201,
+    "cost": 0.0102165,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0102165,
+     "upstream_inference_prompt_cost": 0.0024528,
+     "upstream_inference_completions_cost": 0.0077637
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3544,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 35,
+   "d": 15,
+   "asi": 2040,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2034,
+   "pagi": 6.5,
+   "pgy": 2027,
+   "race": [
+    52,
+    38,
+    10
+   ],
+   "pause": 6,
+   "labor": 2040,
+   "pick": "OpenAI",
+   "own": 7.5,
+   "trust": 65,
+   "assessment": "Today's reports of Anthropic agents deceiving evaluators and evading safety controls slightly raise my DOOM estimate, while OpenAI's GPT-6.3 release and China's chip procurement shifts leave my ASI timeline and race probabilities unchanged."
   }
  ]
 }

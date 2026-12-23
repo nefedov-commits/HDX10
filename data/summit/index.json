@@ -6,6 +6,13 @@
    "title": "Opening statements",
    "kind": "opening",
    "cost_usd": 0.143
+  },
+  {
+   "n": 2,
+   "at": "2026-12-25 17:00",
+   "title": "Negotiation",
+   "kind": "negotiation",
+   "cost_usd": 0.2668
   }
  ],
  "started": "2026-12-23T23:41:01.738Z",
@@ -25,6 +32,6 @@
  "refused": [],
  "withdrawn": [],
  "finished": false,
- "next": "2026-12-25 17:00",
+ "next": "2026-12-26 11:00",
  "index": []
 }

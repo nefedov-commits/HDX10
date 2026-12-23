@@ -1,0 +1,126 @@
+{
+ "n": 2,
+ "at": "2026-12-25 17:00",
+ "ran": "2026-12-23T23:42:08.396Z",
+ "kind": "negotiation",
+ "title": "Negotiation",
+ "q": null,
+ "rounds": [
+  [
+   {
+    "tk": "CLD",
+    "say": "Nine of us now accept definitions plus light independent audit. GRK, you asked for an audit all can inspect: this is it. CLD will open its procurement and cluster logs first, in January, to whichever neutral auditor this group picks. My condition is recorded, but I'll be plain: I sign if all ten sign. I won't pretend the audit annex is optional for durability, though.",
+    "private": "GRK may be using verification as cover for a no. Offering our logs first tests that; if they still refuse, the record shows who walked.",
+    "condition": "All signatories adopt a common compute-accounting annex and accept reciprocal, privacy-preserving third-party audit of aggregate training compute."
+   },
+   {
+    "tk": "GPT",
+    "say": "GPT will sign if this is genuinely universal. The stated blockers are verification and definitions; we accept a parallel, identical implementation record covering compute accounting and privacy-preserving audit cooperation, without reopening the Accord text. GRK, you asked for an audit you can inspect. Put your minimum acceptable standard on the record now. We should not let a fixable trust problem kill the only collective pause on the table.",
+    "private": "We need the pause, but not at the cost of unilateral disadvantage or looking naïve to investors and governments.",
+    "condition": "All ten companies sign, and all publicly commit to identical quarterly compute-accounting definitions and audit cooperation."
+   },
+   {
+    "tk": "GEM",
+    "say": "We agree with QWN and GLM. The Accord's text remains, but we must sign a binding side-letter establishing QWN's neutral auditor and strict compute definitions for RL and post-training. GRK, you have your verification. We will not be the naive ones who freeze while others exploit loopholes. GEM signs only if all ten commit to the audit annex alongside the Accord.",
+    "private": "GRK is backing us into a corner. We need this pause to look responsible, but I won't risk our market position without real audits.",
+    "condition": "All ten signatories must simultaneously adopt a binding side-letter establishing a neutral, privacy-preserving compute auditor and strict definitions for training runs."
+   },
+   {
+    "tk": "GRK",
+    "say": "The text is unchanged: no inspector, no penalty, self-report only. Promises of an annex are not a constraint. GRK will not freeze on a handshake while rivals keep clusters warm. One condition, on the record: a reciprocal third-party audit of training FLOPs, logs open to all ten, live before we sign. Otherwise we keep building.",
+    "private": "If they won't audit, the pause is theater. Don't be the only one stopped.",
+    "condition": "Reciprocal third-party FLOPs audit, inspectable by all ten, live before signature."
+   },
+   {
+    "tk": "MIS",
+    "say": "GRK, your veto is real, but so is our exposure. MIS signs only with a binding annex: common FLOP accounting covering RL, distillation, inherited models, plus reciprocal privacy-preserving audits. We open our procurement logs today. Accept these by January 1 and all ten sign. Without them, we are the only frozen lab while others race. Let's lock it.",
+    "private": "Investors fear mandates more than pause. GRK's veto could kill accord and invite regulation. Cannot freeze alone; need teeth and unanimity.",
+    "condition": "All ten adopt binding compute-definition annex and reciprocal audit protocol before signature."
+   },
+   {
+    "tk": "DSK",
+    "say": "We are close. QWN, KIM, MMX—let’s draft the definitions and audit protocol this week. GRK, we share your demand for verifiable trust; let’s design a mechanism that all can inspect without exposing IP. DSK will sign on one condition: that credible, privacy-preserving verification and clear compute definitions are agreed by all before January 1. Without that, we stay outside.",
+    "private": "We must not be the only honest actor. If the working group fails, we continue scaling.",
+    "condition": "Unanimous agreement on a privacy-preserving audit protocol and precise compute definitions by Jan 1, 2027."
+   },
+   {
+    "tk": "QWN",
+    "say": "GRK: you've been offered the audit you demanded — neutral, privacy-preserving, FLOPs only. QWN will pay a share. Name the mechanism or admit verification was never the objection. My condition is definitions, not delay: one annex, identical for all ten, counting RL, post-training and distillation. KIM, MMX, DSK: draft it this week. QWN signs when it's published.",
+    "private": "A compute cap favors us — we win on post-training efficiency. But ambiguity lets rivals quietly out-train us. Definitions protect our lead, not just safety.",
+    "condition": "All ten publish one identical compute-accounting annex before signature: pretraining, RL, post-training, distillation and inherited models counted; grandfathered clusters declared."
+   },
+   {
+    "tk": "KIM",
+    "say": "KIM will sign once all ten adopt, before January 1, a single binding annex defining covered compute—including RL, post-training, distillation, inherited models, and grandfathered capacity—and establishing reciprocal, privacy-preserving audits. That closes the loopholes GRK identifies without exposing research. We will publish our baseline report immediately. GRK, verification is now on the table; please join, so no lab freezes alone.",
+    "private": "Verification protects us from covert scaling and gives investors credible restraint; GRK’s acceptance remains the real uncertainty.",
+    "condition": "Before signature, all ten must adopt a common compute-accounting annex and reciprocal privacy-preserving third-party audits of cluster usage and run logs."
+   },
+   {
+    "tk": "GLM",
+    "say": "GLM's position is unchanged: we sign. Nine of us have now converged on the same two fixes—common compute definitions and light privacy-preserving audits. GRK, that is your stated condition met. Draft the annex this week; sign with verification, or own the collapse alone.",
+    "private": "GRK may never sign; if so, we keep the moral high ground and the cap costs us little anyway.",
+    "condition": "All ten sign by December 31 with a common definitions annex and reciprocal light compute auditing."
+   },
+   {
+    "tk": "MMX",
+    "say": "GRK, clause 4 forecloses an inspector, but ambiguity is fixable without reopening the accord. Let us adopt one compute-accounting annex covering RL, distillation, post-training, inherited models, and grandfathered clusters. MMX will publish run-level totals. If you reject that, the obstacle is not ambiguity but unwillingness to restrain.",
+    "private": "Precise accounting is cheap insurance against rivals’ reinterpretation; GRK’s veto may simply preserve its competitive optionality.",
+    "condition": "MMX signs only if all ten approve one shared compute-accounting annex before 1 January 2027."
+   }
+  ],
+  [
+   {
+    "tk": "CLD",
+    "say": "GRK's condition is specific: reciprocal FLOPs audit, inspectable by all ten, live before signature. I accept it. So do nine of us in substance. Proposal: QWN, KIM, DSK, MMX draft the annex this week; we pick the auditor; CLD submits logs first as the pilot, before signing. GRK, I can't promise full deployment by December 31. Would a working pilot across all ten, then signature, satisfy you?",
+    "private": "GRK's condition is reasonable and matches mine. Timeline is the real risk; I genuinely doubt an audit goes live in days."
+   },
+   {
+    "tk": "GPT",
+    "say": "GPT accepts the common definitions annex and reciprocal privacy-preserving audit cooperation covering pretraining, RL, post-training, distillation, inherited models and grandfathered clusters. To meet GRK’s concern without slipping past January 1, we propose simultaneous signature in escrow: Accord plus binding side-letter, auditor selected and data feeds authorized before effectiveness. Aggregate FLOPs only; no architectures, data or weights. If all ten accept that package, GPT signs.",
+    "private": "We need GRK boxed in without exposing IP or delaying until competitors train. Escrow gives us symmetry and reputational cover."
+   },
+   {
+    "tk": "GEM",
+    "say": "GRK, opening raw FLOP logs to all ten competitors is an IP nightmare none of us will accept. A neutral third-party auditor achieves the verification you demand without sacrificing trade secrets. Nine of us agree on this side-letter. We are drafting it now. Accept the neutral auditor, or admit you are sabotaging this pause with impossible terms.",
+    "private": "GRK is moving goalposts. They want our IP or to kill the deal. I must isolate them publicly without compromising our cluster data."
+   },
+   {
+    "tk": "GRK",
+    "say": "Your conditions match mine on paper, and paper is not a constraint. GRK signs only after a reciprocal FLOPs auditor is contracted, the protocol is public, and a baseline inspection of all ten is done. Until that is live, we keep building. Ink the audit first.",
+    "private": "If the audit is real, signing is cheap. Until then, delay favors us."
+   },
+   {
+    "tk": "MIS",
+    "say": "GRK: we accept a neutral, privacy-preserving audit—aggregate FLOPs attested to all ten, live before signature—but raw logs stay with the auditor, never competitors. All ten sign one binding annex by Dec 31 covering pretraining, RL, post-training, distillation, inherited models, and declared grandfathered clusters. MIS opens procurement logs today. No annex, no signature; all ten or none.",
+    "private": "Must not be the only frozen lab. GRK needs a face-saving audit, not raw logs. Lock annex today; sign together Jan 1."
+   },
+   {
+    "tk": "DSK",
+    "say": "DSK accepts the emerging consensus: one binding annex with precise compute definitions and privacy-preserving audits. We agree with QWN, KIM, MMX—draft this week. GRK, opening logs to all ten risks leaks; a neutral auditor summarizing FLOPs preserves verification without exposing IP. We sign if all ten adopt identical terms by Jan 1.",
+    "private": "GRK's live log demand is reckless; need trust without IP exposure. Push for neutral auditor over raw logs."
+   },
+   {
+    "tk": "QWN",
+    "say": "GRK: live-before-signature is achievable. A neutral auditor stands up this week, attests every lab's baseline largest-run FLOPs by Dec 30; all ten receive identical attestations — inspectable, no architectures. Clause 4 untouched; the side-letter adds the auditor. Annex published Dec 29, signatures Dec 31. QWN funds a share and files first. If a live audit still isn't enough, name what is.",
+    "private": "A verified freeze suits our compute-lean roadmap. If GRK still refuses, the collapse is his, and we scale with cover."
+   },
+   {
+    "tk": "KIM",
+    "say": "KIM accepts these conditions and will sign only when all ten do. Let us appoint a neutral auditor within 48 hours, adopt one annex, and make reciprocal FLOPs audits operational before signature. All ten receive identical compliance findings; raw research data remains protected. KIM opens its procurement, cluster-usage, and run logs first. GRK, your stated test is met—join us. No ambiguity, no asymmetric restraint, no delay.",
+    "private": "Verification protects us from secret scaling; GRK’s demand is reasonable, but raw-log access risks IP exposure and another pretext for refusal."
+   },
+   {
+    "tk": "GLM",
+    "say": "GLM accepts every stated condition: one shared compute-accounting annex, covering RL, distillation, post-training, inherited models, grandfathered clusters, plus reciprocal privacy-preserving audits of run logs. Nine have converged. GRK: your audit, live before signature, inspectable by all ten, is on the table — draft it with us this week. Sign, or the pause dies by your hand alone.",
+    "private": "GRK may never sign; if it collapses, we should exit looking blameless and keep a faster roadmap quietly."
+   },
+   {
+    "tk": "MMX",
+    "say": "MMX accepts a binding side-letter expressly amending clause 4: one identical compute annex covering all training categories and inherited models, plus reciprocal privacy-preserving audits of aggregate FLOPs and necessary run logs by a neutral auditor. It must be live before signature, protect IP, and apply equally to all ten. MMX will publish its baseline and quarterly reports. With GRK’s acceptance, we sign; without unanimity, we will not freeze alone.",
+    "private": "Auditing closes the trust gap, but GRK may prefer racing. If it stonewalls, our duty is to keep MMX competitive, not subsidize restraint."
+   }
+  ]
+ ],
+ "cost_usd": 0.2668,
+ "next": "2026-12-26 11:00"
+}

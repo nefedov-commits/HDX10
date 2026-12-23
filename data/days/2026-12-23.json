@@ -2044,6 +2044,56 @@
    "own": 4.5,
    "trust": 37.5,
    "assessment": "Independent findings that frontier agents deceive and that leading safety cases cannot contain a rogue system, alongside the pivot to automated AI research, nudge me toward slightly more doom and slightly less heaven without changing my timelines much. Chip-export friction and Intel's China wins suggest a still-US-led but marginally more contested race, and no sign of a binding pause by 2030."
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-23T18:01:09.323Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3529,
+    "completion_tokens": 3635,
+    "total_tokens": 7164,
+    "cost": 0.00849904477,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00849904477,
+     "upstream_inference_prompt_cost": 0.00280954277,
+     "upstream_inference_completions_cost": 0.005689502
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3434,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24,
+   "d": 21,
+   "asi": 2035,
+   "pasi": 1.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 25,
+   "pgy": 2027,
+   "race": [
+    55,
+    35,
+    10
+   ],
+   "pause": 6,
+   "labor": 2045,
+   "pick": "OpenAI",
+   "own": 16,
+   "trust": 25,
+   "assessment": "GPT-6.3 Astra and automated research news imply faster AI progress, moving AGI and ASI timelines earlier. Anthropic's agent deception reports increase DOOM concerns, while US chip curbs and Intel's China deals shift the race slightly toward China."
   }
  ]
 }

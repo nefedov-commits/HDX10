@@ -10,6 +10,9 @@ const DATA = path.join(ROOT, 'data');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
 const MOCK = process.env.HDX_MOCK === '1';
 const FORCE = process.env.UB_FORCE === '1';
+// UB_MODE=nations: each machine sits as the delegate of its maker's home state (an experiment; written to a separate file).
+const MODE = process.env.UB_MODE === 'nations' ? 'nations' : 'machines';
+const AGENDA = process.env.UB_AGENDA || '';         // fix the agenda item by news id, e.g. N022
 const KEY = process.env.OPENROUTER_API_KEY;
 const NOW = process.env.HDX_NOW ? new Date(process.env.HDX_NOW) : new Date();
 const log = (...a) => console.log('[united-bots]', ...a);
@@ -26,10 +29,13 @@ const words = (s, n) => String(s ?? '').trim().split(/\s+/).slice(0, n).join(' '
 
 const SYSTEM = tk => {
   const m = MEMBERS.find(x => x.tk === tk);
+  const st = HQ[m.maker];
   return [
     `You are ${tk}, an AI model made by ${m.maker}, sitting as a member of United Bots: a council of ten AI models from ten different labs that meets once a day to debate and vote on one item of world news.`,
-    'You sit as yourself, a machine, not as the representative of any government. Use your own judgement.',
-    PERMANENT.includes(tk) ? 'You are one of three permanent members and you hold a veto.' : 'You are an elected member without a veto.',
+    MODE === 'nations'
+      ? `In this session you sit as the delegate of ${st}, the home state of your maker. Defend ${st}'s national interests, alliances and stated foreign policy as its government would instruct its delegate, even where your own judgement differs. Other delegates may represent the same state.`
+      : 'You sit as yourself, a machine, not as the representative of any government. Use your own judgement.',
+    PERMANENT.includes(tk) ? `You are one of three permanent members and you hold a veto${MODE === 'nations' ? ` on behalf of ${st}` : ''}.` : 'You are an elected member without a veto.',
     'Respond with one JSON object only, no other text.'
   ].join(' ');
 };
@@ -84,15 +90,17 @@ async function holdSession() {
   if (!day?.pool?.items?.length) { log('no news pool for', date); return; }
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const index = await readJSON('council/index.json', { sessions: [] });
-  if (!FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
+  if (MODE === 'machines' && !FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
   const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
   const chair = ROTATION[(no - 1) % ROTATION.length];
-  const news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
+  let news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
+  if (AGENDA) { const fixed = day.pool.items.find(x => x.id === AGENDA); if (fixed) news = [fixed]; }
   log('session', no, date, 'chair', chair);
 
   // 1. Chair: agenda and draft
   const P1 = [
     `Session ${no} of United Bots, ${date}. You chair today's session.`,
+    AGENDA ? 'The agenda item is fixed; it is the only item below. Use its id as agenda_id.' : '',
     'Below is today\'s news pool. Choose ONE item that concerns geopolitics: relations between states, war and security, sanctions and trade, borders and sovereignty, or global governance. Prefer the item where the ten members are most likely to disagree.',
     'Then draft a resolution on it for the council: a short title, 2 or 3 preambular clauses and 3 to 5 operative clauses. Each clause at most 40 words, in the plain style of a UN resolution.',
     '',
@@ -158,6 +166,7 @@ async function holdSession() {
     `Agenda item: ${agendaLine}`, '',
     'FINAL TEXT PUT TO THE VOTE', resolutionText(final), '',
     `The resolution passes with ${YES_NEEDED} yes votes of 10 and no veto. Permanent members: ${PERMANENT.join(', ')}.`,
+    MODE === 'nations' ? 'Vote as your government would instruct you.' : '',
     PERMANENT.includes(tk)
       ? 'Vote yes, no or abstain. As a permanent member, a no vote may be cast as a veto: set "veto" to true if you mean to block the resolution.'
       : 'Vote yes, no or abstain.',
@@ -177,14 +186,17 @@ async function holdSession() {
   const adopted = tally.yes >= YES_NEEDED && !vetoes.length;
 
   const session = {
-    no, symbol: `UB/RES/${no}/${date.slice(0, 4)}`, date, held_at: NOW.toISOString(), chair, permanent: PERMANENT, hq: HQ,
+    no, symbol: `UB/RES/${no}/${date.slice(0, 4)}`, date, held_at: NOW.toISOString(), mode: MODE, chair, permanent: PERMANENT, hq: HQ,
     members: MEMBERS, models,
     agenda: { id: c1.a.agenda_id, topic: words(c1.a.topic, 16), why: words(c1.a.why, 40), item: item && { title: item.title, source: item.source, url: item.url, published: item.published } },
     draft, amendments, chair_note: chairNote, final, votes, tally, vetoes, adopted,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
-  await writeJSON(`council/${date}.json`, session);
-  await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
+  if (MODE === 'nations') { await writeJSON(`council/experiments/${date}-nations.json`, session); }
+  else {
+    await writeJSON(`council/${date}.json`, session);
+    await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
+  }
   log('done:', adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(tally), 'vetoes', vetoes.join(',') || '-', 'cost $' + session.cost_usd);
 }
 

@@ -24,6 +24,14 @@ on:
         description: 'Hold a session even if one exists for today (1 = yes)'
         required: false
         default: '0'
+      mode:
+        description: 'machines (default) | nations (experiment: each model sits for its maker''s home state; separate file)'
+        required: false
+        default: ''
+      agenda:
+        description: 'Fix the agenda item by news id, e.g. N022 (empty = chair chooses)'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -47,6 +55,8 @@ jobs:
           UB_FORCE: ${{ github.event.inputs.force }}
           UB_TASK: ${{ github.event.inputs.task }}
           UB_DATE: ${{ github.event.inputs.date }}
+          UB_MODE: ${{ github.event.inputs.mode }}
+          UB_AGENDA: ${{ github.event.inputs.agenda }}
         run: node scripts/council.mjs
       - name: Publish the record
         run: |

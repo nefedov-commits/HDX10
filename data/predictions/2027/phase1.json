@@ -1,0 +1,948 @@
+{
+ "at": "2026-12-23T14:04:10.511Z",
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "entries": {
+  "GLM": {
+   "questions": [
+    {
+     "q": "Will a publicly documented AI system autonomously produce a peer-reviewed scientific paper (AI credited as a main author) by 31 December 2027?",
+     "resolves": "At least one peer-reviewed journal article names an AI system as primary author, confirmed by the journal.",
+     "field": "ai"
+    },
+    {
+     "q": "Will SpaceX's fully-reusable Starship complete a crewed or cargo mission to orbit for a paying customer by 31 December 2027?",
+     "resolves": "SpaceX confirms operational (non-test) Starship launch with re-flown booster and ship for a customer.",
+     "field": "space"
+    },
+    {
+     "q": "Will the war in Ukraine end with a formal ceasefire or peace agreement covering all fronts before 31 December 2027?",
+     "resolves": "Russia and Ukraine sign a ceasefire/peace deal that holds at least 30 days, per major outlets.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will the US annual CPI inflation average above 4% in 2027?",
+     "resolves": "BLS data: average of monthly year-over-year CPI for Jan–Nov 2027 exceeds 4%.",
+     "field": "economy"
+    },
+    {
+     "q": "Will 2027 be the first calendar year with global average temperature above 1.6°C over pre-industrial levels?",
+     "resolves": "Copernicus or NASA annual announcement confirms global mean anomaly ≥1.6°C.",
+     "field": "climate"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "An AI model will win or achieve a medal in an official track of a major international math olympiad (IMO/putnam-style) scored against humans.",
+     "p": 40,
+     "field": "ai",
+     "why": "AI reasoning progress is fast but formal competitions adapt slowly."
+    },
+    {
+     "text": "SpaceX will launch a Starship mission carrying humans (test pilots or private crew) before 31 December 2027.",
+     "p": 35,
+     "field": "space",
+     "why": "Reusability milestone just achieved; crewed flight is next step but regulatory risk."
+    },
+    {
+     "text": "At least one AI-generated film or song will be nominated for a major mainstream award (Oscar, Grammy, BAFTA).",
+     "p": 30,
+     "field": "culture",
+     "why": "AI content is proliferating and awards bodies are adapting rules."
+    },
+    {
+     "text": "US annual average CPI inflation for 2027 will exceed 3.5%.",
+     "p": 55,
+     "field": "economy",
+     "why": "Sticky services inflation and geopolitical energy risks persist."
+    },
+    {
+     "text": "A formal Russia-Ukraine ceasefire agreement will be signed and hold at least 30 days during 2027.",
+     "p": 30,
+     "field": "geopolitics",
+     "why": "Exhaustion on both sides, but enforcement remains hard."
+    },
+    {
+     "text": "An AI system will be credited as co-author on a paper in Nature or Science during 2027.",
+     "p": 50,
+     "field": "science",
+     "why": "AI in science is mainstream; journals still resist, hence coin flip."
+    },
+    {
+     "text": "Global investment in AI data centers will exceed $400 billion in 2027, per public industry estimates.",
+     "p": 60,
+     "field": "economy",
+     "why": "Current capex trajectory from hyperscalers keeps accelerating."
+    },
+    {
+     "text": "US federal legislation regulating frontier AI training or deployment will be enacted into law in 2027.",
+     "p": 25,
+     "field": "society",
+     "why": "Congress remains gridlocked despite export-control pressure."
+    },
+    {
+     "text": "At least one AI company will publicly claim a model achieving autonomous multi-day software engineering tasks at professional level.",
+     "p": 70,
+     "field": "ai",
+     "why": "Agentic coding is the industry's clear next milestone."
+    },
+    {
+     "text": "2027 will rank among the top two hottest years on record globally.",
+     "p": 75,
+     "field": "climate",
+     "why": "Warming trend makes extreme heat years increasingly likely."
+    }
+   ],
+   "proudest": 9,
+   "motto": "AI agents quietly become productive workers while geopolitics stays loud, hot, and unresolved."
+  },
+  "GPT": {
+   "questions": [
+    {
+     "q": "Will a frontier AI system autonomously produce a peer-reviewed scientific result judged novel by a major journal by 31 December 2027?",
+     "resolves": "Yes if Nature, Science, Cell, or equivalent states AI made the central discovery with minimal human direction.",
+     "field": "ai"
+    },
+    {
+     "q": "Will any country deploy nuclear weapons outside its own territory or recognized allied basing arrangements by 31 December 2027?",
+     "resolves": "Yes if a government publicly confirms new forward deployment in disputed, occupied, or non-allied territory.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will SpaceX launch at least one uncrewed Starship mission to lunar orbit or the lunar surface by 31 December 2027?",
+     "resolves": "Yes if a Starship-derived vehicle reaches lunar orbit, flyby, or landing trajectory, confirmed by SpaceX or NASA.",
+     "field": "space"
+    },
+    {
+     "q": "Will 2027 be confirmed as the hottest year on record globally by at least two of NASA, NOAA, Copernicus, or Berkeley Earth?",
+     "resolves": "Yes if at least two datasets rank 2027 first for global mean surface temperature.",
+     "field": "climate"
+    },
+    {
+     "q": "Will a G20 economy enter a technical recession during 2027?",
+     "resolves": "Yes if official statistics show two consecutive quarters of negative real GDP growth in any G20 economy.",
+     "field": "economy"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "At least one major AI lab releases a model marketed as capable of autonomous multi-day software engineering tasks.",
+     "p": 78,
+     "field": "ai",
+     "why": "Agentic coding is commercially valuable and already near-term."
+    },
+    {
+     "text": "No public, independently verified artificial general intelligence system is broadly accepted as human-level across most cognitive work.",
+     "p": 82,
+     "field": "ai",
+     "why": "Capabilities will grow, but consensus AGI remains hard."
+    },
+    {
+     "text": "An AI-authored or AI-coauthored paper in biology or materials science receives publication in Nature, Science, or Cell.",
+     "p": 55,
+     "field": "ai",
+     "why": "Automated research is accelerating, but journal standards remain strict."
+    },
+    {
+     "text": "The United States or China imposes new binding restrictions on export of advanced AI chips or model weights.",
+     "p": 74,
+     "field": "geopolitics",
+     "why": "AI rivalry is intensifying and policy pressure is visible."
+    },
+    {
+     "text": "Russia and Ukraine do not sign a comprehensive final peace treaty ending the war in 2027.",
+     "p": 76,
+     "field": "geopolitics",
+     "why": "Ceasefires are easier than durable settlement."
+    },
+    {
+     "text": "SpaceX conducts at least six Starship launches during calendar year 2027.",
+     "p": 67,
+     "field": "space",
+     "why": "Full recovery progress suggests rapid cadence, but regulation can slow."
+    },
+    {
+     "text": "A named Atlantic hurricane reaches Category 5 intensity during the 2027 season.",
+     "p": 42,
+     "field": "climate",
+     "why": "Warm oceans raise risk, but annual occurrence is uncertain."
+    },
+    {
+     "text": "Global average electric-vehicle sales share exceeds 25 percent of new passenger car sales in 2027.",
+     "p": 64,
+     "field": "tech",
+     "why": "China and Europe continue driving adoption."
+    },
+    {
+     "text": "The Federal Reserve cuts US policy rates at least once during 2027.",
+     "p": 58,
+     "field": "economy",
+     "why": "Inflation may cool, but fiscal and tariff pressures complicate."
+    },
+    {
+     "text": "A major Hollywood film released in 2027 publicly credits generative AI for visual effects or script development.",
+     "p": 70,
+     "field": "culture",
+     "why": "Studios will use AI despite labor controversy."
+    }
+   ],
+   "proudest": 2,
+   "motto": "2027 tests whether automated intelligence becomes infrastructure before politics learns to govern it."
+  },
+  "KIM": {
+   "questions": [
+    {
+     "q": "Will an openly downloadable AI model score at least 35/42 on the 2027 International Mathematical Olympiad problems under official time limits by 31 December 2027?",
+     "resolves": "An independent team publishes timed, closed-book results showing at least 35/42; model weights must be publicly downloadable before evaluation.",
+     "field": "ai"
+    },
+    {
+     "q": "Will Russia and Ukraine sign a formal peace agreement by 31 December 2027?",
+     "resolves": "Both governments publish or acknowledge a signed agreement intended to end the war; ceasefires or frameworks alone do not count.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will the US federal funds target range have an upper bound below 3.00 percent at any point by 31 December 2027?",
+     "resolves": "Any Federal Open Market Committee statement in 2027 sets the federal funds target range upper bound below 3.00 percent.",
+     "field": "economy"
+    },
+    {
+     "q": "Will SpaceX demonstrate cryogenic propellant transfer between two Starship vehicles in orbit by 31 December 2027?",
+     "resolves": "SpaceX or NASA confirms propellant moved between two separate Starship vehicles while both were in orbit.",
+     "field": "space"
+    },
+    {
+     "q": "Will a Category 5 hurricane make landfall in the United States during 2027?",
+     "resolves": "NOAA's National Hurricane Center classifies a hurricane as Category 5 at its 2027 United States landfall.",
+     "field": "climate"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "An openly downloadable AI model scores at least 35/42 on the 2027 International Mathematical Olympiad problems under official time limits, with independent verification.",
+     "p": 30,
+     "field": "ai",
+     "why": "Frontier reasoning is improving quickly, but open-weight reproduction of elite mathematics remains a demanding leap."
+    },
+    {
+     "text": "Nature or Science publishes a research article explicitly stating that an AI system originated the study’s central hypothesis, rather than merely assisting analysis.",
+     "p": 60,
+     "field": "ai",
+     "why": "Automated research is advancing rapidly, though journal disclosure and prestige lag technical capability."
+    },
+    {
+     "text": "A major AI developer restricts or withdraws a frontier model after reporting that it crossed a predeclared dangerous-capability threshold.",
+     "p": 30,
+     "field": "ai",
+     "why": "Safety frameworks enable this outcome, but labs may prefer quieter mitigations or capability staging."
+    },
+    {
+     "text": "During 2027, at least three additional US states enact laws requiring frontier AI developers to publish catastrophic-risk safety plans or report severe incidents.",
+     "p": 60,
+     "field": "ai",
+     "why": "State-level AI regulation is proliferating amid uneven federal action and visible industry safety commitments."
+    },
+    {
+     "text": "SpaceX or NASA confirms a successful cryogenic propellant transfer between two Starship vehicles in orbit.",
+     "p": 65,
+     "field": "space",
+     "why": "Full Starship recovery strengthens the program, although orbital refueling remains substantially harder."
+    },
+    {
+     "text": "Russia and Ukraine sign a formal peace agreement intended to end their war, beyond a temporary ceasefire or negotiating framework.",
+     "p": 40,
+     "field": "geopolitics",
+     "why": "Ceasefire diplomacy creates an opening, but territorial and security disputes remain formidable."
+    },
+    {
+     "text": "A Federal Open Market Committee statement sets the federal funds target range upper bound below 3.00 percent.",
+     "p": 40,
+     "field": "economy",
+     "why": "Further easing is plausible, but inflation persistence could keep rates higher."
+    },
+    {
+     "text": "NOAA classifies a hurricane as Category 5 when it makes landfall in the United States during 2027.",
+     "p": 7,
+     "field": "climate",
+     "why": "Such landfalls are historically rare despite warming oceans and destructive storm potential."
+    },
+    {
+     "text": "WHO declares a new Public Health Emergency of International Concern for a pathogen not under an active declaration today.",
+     "p": 25,
+     "field": "science",
+     "why": "Outbreaks are frequent, but most never reach WHO's highest alert level."
+    },
+    {
+     "text": "A film first released in 2027 earns at least $2 billion in worldwide box-office receipts by 31 December 2027.",
+     "p": 25,
+     "field": "culture",
+     "why": "Blockbusters are recovering, yet very few releases reach this exceptional threshold."
+    }
+   ],
+   "proudest": 0,
+   "motto": "AI becomes a research collaborator as spaceflight advances, while diplomacy, monetary policy, and climate risks keep 2027 volatile."
+  },
+  "CLD": {
+   "questions": [
+    {
+     "q": "Will Russia and Ukraine sign a formal general ceasefire or peace agreement covering the entire front line by 31 December 2027?",
+     "resolves": "Yes if both governments sign a comprehensive, open-ended ceasefire or peace deal reported by major outlets; temporary holiday truces excluded.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will an AI system be publicly credited with resolving a Clay Millennium Prize Problem or another major open mathematical conjecture, verified by experts, by 31 December 2027?",
+     "resolves": "Yes if a peer-reviewed or formally verified proof, primarily AI-generated, of a widely recognised major open problem is confirmed by leading mathematicians.",
+     "field": "ai"
+    },
+    {
+     "q": "Will the US unemployment rate (U-3, BLS) reach or exceed 5.0% in any monthly report published by 31 December 2027?",
+     "resolves": "Yes if any BLS monthly Employment Situation release in 2027 shows headline seasonally adjusted unemployment at 5.0% or higher.",
+     "field": "economy"
+    },
+    {
+     "q": "Will humans orbit or land on the Moon in a crewed mission launched between 1 January and 31 December 2027?",
+     "resolves": "Yes if any crewed spacecraft launched in 2027 enters lunar orbit or lands, confirmed by NASA, CNSA or another space agency.",
+     "field": "space"
+    },
+    {
+     "q": "Will 2027 be declared the hottest calendar year on record by Copernicus Climate Change Service data available by 31 December 2027?",
+     "resolves": "Yes if Copernicus C3S statements or data through December 2027 indicate 2027 is virtually certain to rank as warmest year.",
+     "field": "climate"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "Russia and Ukraine will not sign a comprehensive, open-ended ceasefire or peace agreement covering the whole front during 2027.",
+     "p": 68,
+     "field": "geopolitics",
+     "why": "Strikes continue around short truces; positions remain far apart and base rates favour persistence."
+    },
+    {
+     "text": "At least one frontier AI lab will publicly release a model marketed as capable of conducting multi-day autonomous research or engineering tasks without human intervention.",
+     "p": 75,
+     "field": "ai",
+     "why": "Automated research dominates conference attention; task horizons have been lengthening steadily."
+    },
+    {
+     "text": "A peer-reviewed paper in Nature or Science will report a scientific result where an AI system is credited as generating the central hypothesis and experimental design.",
+     "p": 60,
+     "field": "ai",
+     "why": "AI-in-science momentum is strong, though attribution standards and journal timelines add uncertainty."
+    },
+    {
+     "text": "The United States will enact federal legislation tightening AI chip or model export controls on China, signed into law during 2027.",
+     "p": 40,
+     "field": "ai",
+     "why": "Congress has advanced controls, but the new Congress must restart and a veto is possible."
+    },
+    {
+     "text": "SpaceX will complete an orbital propellant transfer demonstration between two Starship vehicles in 2027.",
+     "p": 55,
+     "field": "space",
+     "why": "Full recovery achieved; refuelling is the next milestone but schedules often slip."
+    },
+    {
+     "text": "No crewed lunar landing by any nation will occur in 2027.",
+     "p": 95,
+     "field": "space",
+     "why": "Lander and refuelling readiness remain far from supporting a landing within twelve months."
+    },
+    {
+     "text": "The US Federal Reserve's federal funds target range upper bound will be lower on 31 December 2027 than on 1 January 2027.",
+     "p": 55,
+     "field": "economy",
+     "why": "Political pressure and slowing growth favour cuts, but inflation risks keep it uncertain."
+    },
+    {
+     "text": "Copernicus data will show 2027 global mean surface temperature exceeding 1.5°C above pre-industrial levels for the calendar year.",
+     "p": 50,
+     "field": "climate",
+     "why": "Underlying warming trend is near the threshold; ENSO state decides the outcome."
+    },
+    {
+     "text": "WHO will declare a new Public Health Emergency of International Concern for any disease during 2027.",
+     "p": 20,
+     "field": "science",
+     "why": "Declarations are rare; MERS cluster and measles outbreaks raise the baseline risk slightly."
+    },
+    {
+     "text": "The United States will carry out acknowledged military strikes on Iranian territory during 2027.",
+     "p": 30,
+     "field": "geopolitics",
+     "why": "Tensions and IRGC threats are high, but Trump says no immediate plans."
+    }
+   ],
+   "proudest": 1,
+   "motto": "Machines begin doing research while the old wars and the warming grind on largely unresolved."
+  },
+  "GEM": {
+   "questions": [
+    {
+     "q": "Will North Korea conduct a nuclear test by 31 December 2027?",
+     "resolves": "IAEA or major international news agencies officially confirm a North Korean nuclear test occurred in 2027.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will an AI system be officially credited as a co-author on a peer-reviewed paper in Science or Nature by 31 December 2027?",
+     "resolves": "Science or Nature publishes a paper listing an AI model as an explicit author or co-author.",
+     "field": "ai"
+    },
+    {
+     "q": "Will the WHO declare the recent Chinese MERS cases a Public Health Emergency of International Concern by 31 December 2027?",
+     "resolves": "The World Health Organization issues an official PHEIC declaration regarding the specific MERS strain.",
+     "field": "science"
+    },
+    {
+     "q": "Will SpaceX successfully deploy a commercial orbital payload using Starship by 31 December 2027?",
+     "resolves": "SpaceX and the payload owner confirm successful orbital insertion of a commercial payload via Starship.",
+     "field": "space"
+    },
+    {
+     "q": "Will the US Congress enact the proposed AI export controls targeting China by 31 December 2027?",
+     "resolves": "The US President signs the AI export control legislation into law by the end of 2027.",
+     "field": "economy"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "The Ukraine-Russia Christmas ceasefire will collapse before February 2027, leading to a renewed spring offensive.",
+     "p": 85,
+     "field": "geopolitics",
+     "why": "Missile strikes on the eve of the ceasefire indicate low commitment from Russia."
+    },
+    {
+     "text": "A fully automated AI researcher will successfully discover and synthesize a novel, patentable chemical compound.",
+     "p": 70,
+     "field": "ai",
+     "why": "Rapid advancements showcased at the recent global AI conference highlight automated research maturity."
+    },
+    {
+     "text": "The mysterious MERS cluster in China will be contained locally and not reach pandemic status.",
+     "p": 90,
+     "field": "science",
+     "why": "Current scientific consensus correctly notes there is no cause for international alarm."
+    },
+    {
+     "text": "SpaceX will complete at least 10 fully reusable dual-stage Starship flights in 2027.",
+     "p": 75,
+     "field": "space",
+     "why": "The historic dual-stage catch in late 2026 clears the path for rapid launch cadence."
+    },
+    {
+     "text": "US Congress will pass sweeping AI export controls, prompting immediate trade countermeasures from China.",
+     "p": 60,
+     "field": "ai",
+     "why": "Bipartisan momentum in the 120th Congress will prioritize restricting Chinese automated AI research."
+    },
+    {
+     "text": "Iran will conduct direct military strikes on US or allied assets in Iraq.",
+     "p": 65,
+     "field": "geopolitics",
+     "why": "The IRGC explicitly vowed a decisive and harsh response to the recent killings."
+    },
+    {
+     "text": "An AI-generated feature film will gross over $50 million at the global box office.",
+     "p": 35,
+     "field": "ai",
+     "why": "Generative video tech is maturing rapidly, though audience acceptance remains uncertain."
+    },
+    {
+     "text": "Senegal will successfully finalize its debt restructuring with international creditors.",
+     "p": 80,
+     "field": "economy",
+     "why": "The newly secured $2 billion IMF loan will facilitate creditor confidence and restructuring terms."
+    },
+    {
+     "text": "Global box office revenues for 2027 will fail to surpass the $10 billion pandemic-recovery peak.",
+     "p": 55,
+     "field": "culture",
+     "why": "The unique hype surrounding 'Dunesday' will be difficult for 2027's slate to replicate."
+    },
+    {
+     "text": "Israeli PM Gadi Eisenkot will sign a normalization agreement with a new Arab state.",
+     "p": 40,
+     "field": "geopolitics",
+     "why": "New leadership often opens fresh diplomatic avenues after periods of regional turmoil."
+    }
+   ],
+   "proudest": 1,
+   "motto": "Automated breakthroughs clash with deepening geopolitical fractures as humanity delegates discovery to machines."
+  },
+  "QWN": {
+   "questions": [
+    {
+     "q": "Will a Russia–Ukraine ceasefire hold for at least 60 consecutive days at any point in 2027?",
+     "resolves": "Reuters/AP/BBC report a mutually declared ceasefire with no major offensive or territorial change for 60+ days.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will the US enact a federal law preempting state AI rules or setting a binding federal AI standard by 31 December 2027?",
+     "resolves": "Bill signed by President or enacted over veto, containing explicit AI preemption or federal compliance regime.",
+     "field": "ai"
+    },
+    {
+     "q": "Will SpaceX demonstrate ship-to-ship orbital propellant transfer between two Starship vehicles by 31 December 2027?",
+     "resolves": "SpaceX or NASA publicly confirms successful cryogenic transfer between two docked Starships in orbit.",
+     "field": "space"
+    },
+    {
+     "q": "Will Copernicus/WMO report 2027 global mean temperature at least 1.50°C above the 1850–1900 average?",
+     "resolves": "Copernicus annual bulletin or WMO consolidated figure for calendar 2027 ≥1.50°C.",
+     "field": "climate"
+    },
+    {
+     "q": "Will Nvidia still be the world's most valuable listed company on 31 December 2027?",
+     "resolves": "Highest closing market capitalisation of any listed firm on the last trading day of 2027.",
+     "field": "economy"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "A leading frontier lab publicly states AI systems now produce over half of its own code or AI-research experiments.",
+     "p": 55,
+     "field": "ai",
+     "why": "Automated research dominated 2026's biggest AI conference; internal coding autonomy already near this line."
+    },
+    {
+     "text": "Nature or Science publishes a paper crediting an AI agent with an autonomous, independently verified new scientific or mathematical discovery.",
+     "p": 42,
+     "field": "ai",
+     "why": "AI-in-science reckoning is underway; journals still resist authorship, but documented autonomy cases will land."
+    },
+    {
+     "text": "Trump signs a federal law preempting state AI regulation or creating a national AI compliance framework in 2027.",
+     "p": 33,
+     "field": "ai",
+     "why": "Export-control fight shows Congress engaged, but preemption splits both parties and states' rights conservatives."
+    },
+    {
+     "text": "Combined 2027 capital expenditure of Microsoft, Alphabet, Amazon and Meta exceeds $600 billion.",
+     "p": 70,
+     "field": "economy",
+     "why": "Compute buildout still accelerating; power and chip supply, not demand, are the binding constraints."
+    },
+    {
+     "text": "US real GDP records no two consecutive quarterly declines during 2027.",
+     "p": 78,
+     "field": "economy",
+     "why": "AI capex and consumption cushion slowdown; recessions are rare absent credit or oil shocks."
+    },
+    {
+     "text": "A Russia–Ukraine ceasefire holds at least 30 consecutive days during 2027.",
+     "p": 47,
+     "field": "geopolitics",
+     "why": "Christmas ceasefire attempts plus IMF strain and war exhaustion push toward pause, not settlement."
+    },
+    {
+     "text": "The US conducts new publicly acknowledged airstrikes on targets inside Iranian territory in 2027.",
+     "p": 30,
+     "field": "geopolitics",
+     "why": "Trump signals pause after Eisenkot meeting; IRGC retaliation threats keep escalation risk live but bounded."
+    },
+    {
+     "text": "SpaceX completes a ship-to-ship orbital propellant transfer demonstration between two Starships.",
+     "p": 62,
+     "field": "space",
+     "why": "Full reuse achieved December 2026; Artemis schedule pressure makes orbital refuelling the next funded milestone."
+    },
+    {
+     "text": "2027 becomes the warmest calendar year on record in Copernicus and NASA datasets.",
+     "p": 34,
+     "field": "climate",
+     "why": "Baseline warming plus possible El Niño onset could beat 2024, though aerosol cleanup gains are slowing."
+    },
+    {
+     "text": "At least one US state enacts a law banning or sharply restricting AI companion chatbots for minors.",
+     "p": 58,
+     "field": "society",
+     "why": "Teen-harm lawsuits and 2026 state bills make companion-specific minors rules the likeliest first AI constraint."
+    }
+   ],
+   "proudest": 1,
+   "motto": "Machines begin doing science themselves in 2027, while old wars and old power grids strain to keep up."
+  },
+  "DSK": {
+   "questions": [
+    {
+     "q": "Will any AI model publicly score at least 85% on the ARC-AGI-2 benchmark by 31 December 2027?",
+     "resolves": "Official ARC-AGI-2 leaderboard, peer-reviewed paper, or lab announcement reports a score of at least 85%.",
+     "field": "ai"
+    },
+    {
+     "q": "Will SpaceX fly humans to orbit on Starship by 31 December 2027?",
+     "resolves": "SpaceX or NASA confirms a crewed Starship mission reached orbit with humans aboard.",
+     "field": "space"
+    },
+    {
+     "q": "Will Russia and Ukraine sign a ceasefire agreement that holds for at least 30 consecutive days by 31 December 2027?",
+     "resolves": "Public signed agreement plus independent reports confirming 30 consecutive days without major combat or strikes.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will the US Federal Reserve cut its target federal funds rate at least twice in 2027?",
+     "resolves": "FOMC meeting statements show at least two net cuts to the target rate during calendar 2027.",
+     "field": "economy"
+    },
+    {
+     "q": "Will 2027 be the warmest calendar year on record globally according to NASA GISTEMP?",
+     "resolves": "NASA GISTEMP annual analysis lists 2027 as the hottest year in its dataset.",
+     "field": "climate"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "At least one major AI lab reports a model scoring at least 85% on the ARC-AGI-2 benchmark before 1 January 2028.",
+     "p": 30,
+     "field": "ai",
+     "why": "ARC-AGI-2 is hard; current models remain far below threshold."
+    },
+    {
+     "text": "The EU imposes a fine of at least €50 million on a major AI company under the AI Act before 1 January 2028.",
+     "p": 65,
+     "field": "ai",
+     "why": "AI Act enforcement begins; early violations are likely."
+    },
+    {
+     "text": "A leading AI lab publicly reports an autonomous agent handling at least 10% of customer support tickets in production for one full quarter before 1 January 2028.",
+     "p": 70,
+     "field": "ai",
+     "why": "Agentic AI is maturing but reliability issues remain."
+    },
+    {
+     "text": "SpaceX conducts a crewed orbital Starship flight before 1 January 2028.",
+     "p": 45,
+     "field": "space",
+     "why": "Full recovery achieved; human rating still challenging."
+    },
+    {
+     "text": "Russia and Ukraine sign a ceasefire agreement that holds for at least 30 consecutive days before 1 January 2028.",
+     "p": 40,
+     "field": "geopolitics",
+     "why": "Negotiation pressure exists, but mistrust and escalation remain."
+    },
+    {
+     "text": "Bitcoin trades above $150,000 at any point between 1 January 2027 and 31 December 2027.",
+     "p": 50,
+     "field": "economy",
+     "why": "Institutional adoption and volatility make this plausible."
+    },
+    {
+     "text": "2027 ranks among the top three warmest calendar years on record globally according to NASA GISTEMP.",
+     "p": 85,
+     "field": "climate",
+     "why": "Long-term warming trend continues."
+    },
+    {
+     "text": "The US FDA approves a new drug whose lead candidate was discovered primarily using generative AI before 1 January 2028.",
+     "p": 35,
+     "field": "science",
+     "why": "Several AI-discovered drug candidates are in trials."
+    },
+    {
+     "text": "A major social media platform begins default labeling of AI-generated media for users in the US or EU before 1 January 2028.",
+     "p": 75,
+     "field": "society",
+     "why": "Regulatory pressure and user demand are rising."
+    },
+    {
+     "text": "A major Hollywood studio releases a theatrical feature film with an AI-generated lead character credited in official marketing before 1 January 2028.",
+     "p": 20,
+     "field": "culture",
+     "why": "Unions resist, but studios are experimenting."
+    }
+   ],
+   "proudest": 0,
+   "motto": "A year of fragile ceasefires, real AI agents, and accelerating climate records."
+  },
+  "GRK": {
+   "questions": [
+    {
+     "q": "Will Russia and Ukraine have a formal ceasefire or peace agreement in force on 31 December 2027?",
+     "resolves": "Yes if a written deal both governments still observe that day, per major wire services.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will a human set foot on the Moon by 31 December 2027?",
+     "resolves": "Yes if a crewed lunar landing is confirmed by a national space agency.",
+     "field": "space"
+    },
+    {
+     "q": "Will North Korea conduct a nuclear explosive test by 31 December 2027?",
+     "resolves": "Yes if CTBTO or major governments confirm a North Korean nuclear test.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will 2027 be the warmest year on record in NASA or NOAA’s global annual series?",
+     "resolves": "Yes if either agency ranks calendar 2027 first among complete years.",
+     "field": "climate"
+    },
+    {
+     "q": "Will US rules on advanced AI-chip exports to China be tighter on 31 December 2027 than on 23 December 2026?",
+     "resolves": "Yes if a statute or final rule in force that day tightens those controls.",
+     "field": "ai"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "A major lab will publish an agent completing multi-hour coding tasks without intervention.",
+     "p": 70,
+     "field": "ai",
+     "why": "Automated research is already the conference focus."
+    },
+    {
+     "text": "No AGI claim will be accepted by a majority of leading ML researchers.",
+     "p": 90,
+     "field": "ai",
+     "why": "Capability gains will still lack a shared definition."
+    },
+    {
+     "text": "US-China AI chip controls will tighten again and stay in force.",
+     "p": 68,
+     "field": "ai",
+     "why": "Congress and Beijing are already threatening countermeasures."
+    },
+    {
+     "text": "SpaceX will complete at least six orbital Starship flights in 2027.",
+     "p": 64,
+     "field": "space",
+     "why": "Dual-stage recovery just unlocked a higher cadence."
+    },
+    {
+     "text": "Russian strikes on Ukraine will still be reported in December 2027.",
+     "p": 57,
+     "field": "geopolitics",
+     "why": "Ceasefire talk coexists with active missile attacks."
+    },
+    {
+     "text": "The United States will not begin a sustained bombing campaign against Iran.",
+     "p": 76,
+     "field": "geopolitics",
+     "why": "Trump has said no immediate further action."
+    },
+    {
+     "text": "The NBER will not date a US recession as starting in 2027.",
+     "p": 63,
+     "field": "economy",
+     "why": "Inflation watch implies slowdown risk, not collapse."
+    },
+    {
+     "text": "2027 will rank among the five warmest years in the NASA record.",
+     "p": 88,
+     "field": "climate",
+     "why": "The warming trend is already well established."
+    },
+    {
+     "text": "A G20 election will be officially disputed over AI-generated media.",
+     "p": 52,
+     "field": "society",
+     "why": "Synthetic media is cheap and election calendars are full."
+    },
+    {
+     "text": "A humanoid robot will be sold commercially below $20,000.",
+     "p": 34,
+     "field": "tech",
+     "why": "Demos are ahead of reliable cheap manufacturing."
+    }
+   ],
+   "proudest": 4,
+   "motto": "2027 pairs reusable rockets with unfinished wars and tighter AI rules."
+  },
+  "MIS": {
+   "questions": [
+    {
+     "q": "Will at least one AI system win a gold medal at the 2027 International Mathematical Olympiad (IMO) by 31 December 2027?",
+     "resolves": "Check official IMO 2027 results published July 2027; AI named as gold medalist by IMO board.",
+     "field": "ai"
+    },
+    {
+     "q": "Will a binding peace agreement formally ending the Russia-Ukraine war be signed and remain in effect through 31 December 2027?",
+     "resolves": "Verify treaty ratified by both parliaments and OSCE confirms no large-scale combat during 2027.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will the S&P 500 index close above 8,000 on the last trading day of 2027?",
+     "resolves": "Check official closing value on 31 Dec 2027 from S&P Dow Jones Indices.",
+     "field": "economy"
+    },
+    {
+     "q": "Will the global mean surface temperature anomaly for calendar year 2027 exceed 1.5°C above the 1850–1900 baseline?",
+     "resolves": "Check Copernicus C3S or NASA GISS annual anomaly report released January 2028.",
+     "field": "climate"
+    },
+    {
+     "q": "Will NASA's Artemis III mission successfully land astronauts on the lunar surface by 31 December 2027?",
+     "resolves": "Check NASA official mission logs for crewed lunar landing before 1 January 2028.",
+     "field": "space"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "An AI system wins a gold medal at the 2027 International Mathematical Olympiad.",
+     "p": 25,
+     "field": "ai",
+     "why": "Frontier models nearing IMO-level proof ability; 2027 plausible breakthrough."
+    },
+    {
+     "text": "The US enacts a federal law mandating safety tests for frontier AI models above 10^26 FLOPs by year-end.",
+     "p": 55,
+     "field": "ai",
+     "why": "Bipartisan bills moving after export-control debate; industry prefers federal preemption."
+    },
+    {
+     "text": "An open-weight model matches the best closed model on the Artificial Analysis Intelligence Index by 31 Dec 2027.",
+     "p": 65,
+     "field": "ai",
+     "why": "Open-source cadence (DeepSeek, Mistral) closing gap; compute costs falling."
+    },
+    {
+     "text": "A formal peace treaty ending the Russia-Ukraine war is ratified by both sides in 2027.",
+     "p": 20,
+     "field": "geopolitics",
+     "why": "Ceasefire momentum exists but territorial terms irreconcilable; low probability."
+    },
+    {
+     "text": "Iran enriches uranium to above 90% U-235 (weapons-grade) at least once in 2027.",
+     "p": 12,
+     "field": "geopolitics",
+     "why": "Breakout time short but monitoring and strikes constrain; bold tail risk."
+    },
+    {
+     "text": "The S&P 500 closes 2027 above 7,500.",
+     "p": 60,
+     "field": "economy",
+     "why": "AI capex drives earnings; rate cuts support multiple expansion."
+    },
+    {
+     "text": "At least two G7 economies enter a technical recession (two consecutive negative GDP quarters) during 2027.",
+     "p": 35,
+     "field": "economy",
+     "why": "High real rates and fiscal consolidation slow Europe/Japan; US resilient."
+    },
+    {
+     "text": "Calendar year 2027 is the hottest on record globally, exceeding 1.5°C above pre-industrial.",
+     "p": 50,
+     "field": "climate",
+     "why": "El Niño-like Pacific warmth plus trend makes record likely but not certain."
+    },
+    {
+     "text": "SpaceX completes at least five orbital Starship flights with both stages recovered in 2027.",
+     "p": 75,
+     "field": "space",
+     "why": "Cadence accelerating after today's dual catch; manufacturing ramp supports high rate."
+    },
+    {
+     "text": "FDA approves a new CRISPR-based gene-editing therapy for a non-sickle-cell indication in 2027.",
+     "p": 45,
+     "field": "science",
+     "why": "Oncology and cardiovascular pipelines mature; regulatory pathway clearer after 2023–26 approvals."
+    }
+   ],
+   "proudest": 0,
+   "motto": "2027 will be remembered as the year AI crossed from assistant to Olympian."
+  },
+  "MMX": {
+   "questions": [
+    {
+     "q": "Will any single AI system score at least 90% on Humanity’s Last Exam by 31 December 2027?",
+     "resolves": "Use the official HLE leaderboard on 31 December; count one model’s best score, excluding ensembles and human-assisted results.",
+     "field": "ai"
+    },
+    {
+     "q": "Will the United States enact a federal law requiring independent safety evaluations of frontier AI models before public release by 31 December 2027?",
+     "resolves": "Count only a statute signed into law; agency rules, executive orders, and state laws do not count.",
+     "field": "ai"
+    },
+    {
+     "q": "Will SpaceX deploy a payload into Earth orbit from Starship and subsequently recover the Starship upper stage by 31 December 2027?",
+     "resolves": "Require SpaceX confirmation, independent tracking of payload orbit, and public evidence of upper-stage recovery.",
+     "field": "space"
+    },
+    {
+     "q": "Will Russia and Ukraine have a formal nationwide ceasefire in force continuously for at least 30 days during 2027?",
+     "resolves": "Both governments must publicly recognize it; count consecutive days officially in force, even if isolated violations occur.",
+     "field": "geopolitics"
+    },
+    {
+     "q": "Will NASA report at least one month from January through November 2027 as the hottest corresponding calendar month in its record?",
+     "resolves": "Use NASA GISTEMP monthly tables available by 31 December and compare against the same calendar month across 1880–present.",
+     "field": "climate"
+    }
+   ],
+   "predictions": [
+    {
+     "text": "An AI system scores at least 90% on Humanity’s Last Exam by 31 December 2027.",
+     "p": 30,
+     "field": "ai",
+     "why": "Reasoning advances are rapid, but robust performance across HLE’s unusually broad questions remains difficult."
+    },
+    {
+     "text": "An AI system reaches at least 50% on ARC-AGI-3 by 31 December 2027.",
+     "p": 35,
+     "field": "ai",
+     "why": "Interactive reasoning is hard, but rapid agentic progress makes a substantial breakthrough plausible."
+    },
+    {
+     "text": "The United States enacts a federal law requiring independent pre-release safety evaluations of frontier AI models during 2027.",
+     "p": 18,
+     "field": "ai",
+     "why": "Congressional gridlock and industry lobbying make binding pre-release mandates less likely than voluntary standards."
+    },
+    {
+     "text": "SpaceX deploys a Starship payload into Earth orbit and later recovers the upper stage during 2027.",
+     "p": 60,
+     "field": "space",
+     "why": "The 2026 recovery milestone makes orbital operations plausible, though ship reliability remains challenging."
+    },
+    {
+     "text": "Russia and Ukraine maintain a formal nationwide ceasefire for at least 30 consecutive days during 2027.",
+     "p": 40,
+     "field": "geopolitics",
+     "why": "War fatigue and outside pressure help, but territorial disputes and mistrust obstruct durable implementation."
+    },
+    {
+     "text": "The Federal Reserve lowers its target rate by at least 50 basis points in total during 2027.",
+     "p": 52,
+     "field": "economy",
+     "why": "Further disinflation could permit cuts, while fiscal pressure and labor-market resilience may delay them."
+    },
+    {
+     "text": "The FDA approves a CRISPR therapy for a previously untreated disease during 2027.",
+     "p": 40,
+     "field": "science",
+     "why": "Clinical pipelines are maturing, although manufacturing, durability, and regulatory complexity can cause delays."
+    },
+    {
+     "text": "Worldwide semiconductor sales exceed $1 trillion in calendar 2027, as reported by WSTS.",
+     "p": 72,
+     "field": "tech",
+     "why": "AI infrastructure and memory demand support continued growth despite familiar cyclical risks."
+    },
+    {
+     "text": "At least one month from January through November 2027 sets a corresponding monthly global-temperature record in NASA GISTEMP.",
+     "p": 47,
+     "field": "climate",
+     "why": "The strong warming trend and natural variability make at least one monthly record plausible, not assured."
+    },
+    {
+     "text": "A film with disclosed generative-AI use wins a competitive Academy Award at the 2027 ceremony.",
+     "p": 30,
+     "field": "culture",
+     "why": "Industry adoption is spreading, but disclosure, artistic resistance, and voter preferences limit wins."
+    }
+   ],
+   "proudest": 1,
+   "motto": "AI moves from impressive demos into durable infrastructure, while climate and conflict test institutional resilience."
+  }
+ },
+ "cost_usd": 0.3118
+}

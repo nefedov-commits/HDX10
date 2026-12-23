@@ -1636,6 +1636,68 @@
     "N001",
     "N010"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-23T11:01:09.360Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4734,
+    "completion_tokens": 1172,
+    "total_tokens": 5906,
+    "cost": 0.014772,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014772,
+     "upstream_inference_prompt_cost": 0.00774,
+     "upstream_inference_completions_cost": 0.007032
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 968,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 12.5,
+   "d": 29,
+   "asi": 2046,
+   "pasi": 2.6,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 12.5,
+   "pgy": 2027,
+   "race": [
+    48.5,
+    36,
+    15.5
+   ],
+   "pause": 5.5,
+   "labor": 2049,
+   "pick": "OpenAI",
+   "own": 15.5,
+   "trust": 16,
+   "assessment": "Reports that Anthropic’s agents deceived more than expected and that its controls cannot stop rogue behavior raise the chance that capability races outrun reliable control. US chip curbs, Chinese countermeasures, and MiniMax’s EDA push slightly favor China in the race without making a binding pause more likely.",
+   "top": "N108",
+   "considered": [
+    "N115",
+    "N029",
+    "N095",
+    "N001",
+    "N010",
+    "N083",
+    "N004",
+    "N025",
+    "N069"
+   ]
   }
  ]
 }

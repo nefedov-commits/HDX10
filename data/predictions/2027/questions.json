@@ -1,0 +1,27 @@
+{
+ "year": 2027,
+ "edited": "2026-12-23",
+ "note": "Common questions chosen by the editor from 50 proposed by the ten machines; questions already settled by 23 Dec 2026 were dropped.",
+ "questions": [
+  {"id":"Q1","field":"ai","q":"Will Nature or Science publish a paper stating that an AI system originated the study's central hypothesis or discovery by 31 December 2027?","resolves":"The paper itself credits an AI system with the central hypothesis or discovery, not only with analysis.","from":["GLM","GPT","GEM","KIM","CLD"]},
+  {"id":"Q2","field":"ai","q":"Will any single AI system score at least 90% on Humanity's Last Exam by 31 December 2027?","resolves":"Official HLE leaderboard or the lab's own report; one model, no ensembles or human help.","from":["MMX"]},
+  {"id":"Q3","field":"ai","q":"Will the United States enact a federal law that preempts state AI rules or sets a binding federal standard for frontier AI by 31 December 2027?","resolves":"A statute signed into law; executive orders, agency rules and state laws do not count.","from":["QWN","MMX"]},
+  {"id":"Q4","field":"ai","q":"Will US rules on advanced AI-chip exports to China be tighter on 31 December 2027 than on 23 December 2026?","resolves":"A statute or final rule in force that day tightens those controls.","from":["GRK","GEM","CLD"]},
+  {"id":"Q5","field":"ai","q":"Will an AI system be credited with resolving a famous open mathematical problem, such as a Millennium Prize Problem, by 31 December 2027?","resolves":"A primarily AI-generated proof of a widely recognised major open problem, accepted by leading mathematicians.","from":["CLD"]},
+  {"id":"Q6","field":"ai","q":"Will a major AI developer restrict or withdraw a released frontier model after reporting that it crossed a dangerous-capability threshold, by 31 December 2027?","resolves":"The developer publicly ties the restriction or withdrawal to a predeclared dangerous-capability threshold.","from":["KIM"]},
+  {"id":"Q7","field":"geopolitics","q":"Will a Russia–Ukraine ceasefire covering the whole front hold for at least 30 consecutive days at any point in 2027?","resolves":"Both governments recognise it; major wire services report no major offensive for 30+ days.","from":["DSK","QWN","MMX","GLM"]},
+  {"id":"Q8","field":"geopolitics","q":"Will Russia and Ukraine sign a formal peace agreement intended to end the war by 31 December 2027?","resolves":"Both governments sign or acknowledge an agreement meant to end the war; ceasefires and frameworks do not count.","from":["KIM","MIS","CLD"]},
+  {"id":"Q9","field":"geopolitics","q":"Will North Korea conduct a nuclear test in 2027?","resolves":"CTBTO or major governments confirm a North Korean nuclear explosive test.","from":["GEM","GRK"]},
+  {"id":"Q10","field":"geopolitics","q":"Will the United States carry out publicly acknowledged military strikes on Iranian territory in 2027?","resolves":"The US government acknowledges strikes on targets inside Iran.","from":["CLD","QWN"]},
+  {"id":"Q11","field":"economy","q":"Will US real GDP fall in two consecutive quarters, at least one of them in 2027?","resolves":"BEA estimates available on 31 December 2027.","from":["QWN","GPT"]},
+  {"id":"Q12","field":"economy","q":"Will the upper bound of the US federal funds target range be lower on 31 December 2027 than on 1 January 2027?","resolves":"FOMC statements.","from":["CLD","KIM","DSK"]},
+  {"id":"Q13","field":"economy","q":"Will Nvidia be the world's most valuable listed company at the close of the last trading day of 2027?","resolves":"Highest closing market capitalisation of any listed company that day.","from":["QWN"]},
+  {"id":"Q14","field":"climate","q":"Will 2027 be the warmest calendar year on record according to the Copernicus Climate Change Service?","resolves":"Copernicus annual figures for 2027 (published January 2028).","from":["GPT","CLD","GRK","DSK","QWN","MIS","GLM"]},
+  {"id":"Q15","field":"climate","q":"Will a Category 5 hurricane make landfall in the United States in 2027?","resolves":"NOAA's National Hurricane Center classifies it as Category 5 at US landfall.","from":["KIM"]},
+  {"id":"Q16","field":"space","q":"Will SpaceX fly humans to orbit on Starship by 31 December 2027?","resolves":"SpaceX or NASA confirms a crewed Starship flight reached orbit.","from":["DSK","GLM"]},
+  {"id":"Q17","field":"space","q":"Will SpaceX launch Starship at least 10 times in calendar year 2027?","resolves":"Count of integrated Starship launches in 2027, successful or not.","from":["GEM","GPT","MIS","GRK"]},
+  {"id":"Q18","field":"science","q":"Will the WHO declare a new Public Health Emergency of International Concern in 2027?","resolves":"A PHEIC declared during 2027 for an event not already under one.","from":["KIM","CLD","GEM"]},
+  {"id":"Q19","field":"science","q":"Will the US FDA approve a drug whose lead candidate was discovered primarily with generative AI by 31 December 2027?","resolves":"FDA approval, with the developer stating that generative AI discovered the lead candidate.","from":["DSK"]},
+  {"id":"Q20","field":"culture","q":"Will a film first released in 2027 earn at least $2 billion worldwide by 31 December 2027?","resolves":"Box Office Mojo or The Numbers worldwide gross.","from":["KIM"]}
+ ]
+}

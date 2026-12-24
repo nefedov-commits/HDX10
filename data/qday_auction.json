@@ -1,0 +1,330 @@
+{
+ "t": "2026-12-24T04:21:57.745Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nQ_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.\nYOUR MAKER: <the model's own maker>\n\nTASK\nq_day_year: your Q_DAY_YEAR estimate.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 169,
+    "total_tokens": 1403,
+    "cost": 0.016632,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.016632,
+     "upstream_inference_prompt_cost": 0.009872,
+     "upstream_inference_completions_cost": 0.00676
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1,
+   "contact": 2600,
+   "qday": 2036,
+   "assessment": "Rapid progress in error correction and falling qubit-count estimates (under a million physical qubits for RSA-2048) suggest a cryptographically relevant quantum computer in the mid-2030s, though engineering scale-up remains uncertain. Deliberate creation of humanity to build AI lacks evidence, and confirmed contact with extraterrestrial technology appears distant given the silence so far."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 804,
+    "completion_tokens": 173,
+    "total_tokens": 977,
+    "cost": 0.00921,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00921,
+     "upstream_inference_prompt_cost": 0.00402,
+     "upstream_inference_completions_cost": 0.00519
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 83,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2150,
+   "qday": 2042,
+   "assessment": "Factoring RSA-2048 within 24 hours likely requires large-scale fault-tolerant quantum computers with millions of physical qubits and very low error rates, which seems plausible but not imminent. I expect steady progress in error correction and hardware scaling, with major uncertainty around engineering bottlenecks."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 883,
+    "completion_tokens": 333,
+    "total_tokens": 1216,
+    "cost": 0.005762,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.005762,
+     "upstream_inference_prompt_cost": 0.001766,
+     "upstream_inference_completions_cost": 0.003996
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 251,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2150,
+   "qday": 2038,
+   "assessment": "Advances in quantum error correction and logical qubit scaling suggest cryptographically relevant quantum computers could emerge in the late 2030s. However, the immense engineering challenges of controlling noise make earlier timelines unlikely."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2064,
+    "completion_tokens": 786,
+    "total_tokens": 2850,
+    "cost": 0.007116,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.007116,
+     "upstream_inference_prompt_cost": 0.0024,
+     "upstream_inference_completions_cost": 0.004716
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 698,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2800,
+   "qday": 2042,
+   "assessment": "Cryptographically relevant quantum computers still need large-scale error correction that does not exist yet, so a 2048-bit RSA break within a day is unlikely this decade. Scaling and algorithm progress make the early 2040s a reasonable median, with wide uncertainty on either side."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 812,
+    "completion_tokens": 3242,
+    "total_tokens": 4054,
+    "cost": 0.0073766,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0073766,
+     "upstream_inference_prompt_cost": 0.0005684,
+     "upstream_inference_completions_cost": 0.0068082
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3151,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2500,
+   "qday": 2040,
+   "assessment": "Factoring RSA-2048 within 24 hours will require a fault-tolerant quantum computer with millions of physical qubits, which current industry roadmaps project for the early-to-mid 2040s. Significant uncertainty remains around error-correction overhead and qubit quality, so this could slip later."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 818,
+    "completion_tokens": 1172,
+    "total_tokens": 1990,
+    "cost": 0.00493272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00493272,
+     "upstream_inference_prompt_cost": 0.00127608,
+     "upstream_inference_completions_cost": 0.00365664
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1104,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2200,
+   "qday": 2050,
+   "assessment": "Quantum computers are improving, but scaling to the millions of stable logical qubits needed for 2048-bit RSA within 24 hours remains an immense engineering challenge; I place roughly even odds around mid-century."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 893,
+    "completion_tokens": 308,
+    "total_tokens": 1201,
+    "cost": 0.002589225,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002589225,
+     "upstream_inference_prompt_cost": 0.001272525,
+     "upstream_inference_completions_cost": 0.0013167
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 174,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2200,
+   "qday": 2045,
+   "assessment": "Recent resource estimates put RSA-2048 factoring at roughly a million error-corrected physical qubits running for days, so the bottleneck is scaling fault-tolerant hardware by ~4-5 orders of magnitude beyond today's devices; extrapolating current progress with diminishing returns gives a median around 2045, with wide uncertainty (plausibly 2035-2070 or later). Post-quantum migration will likely make the milestone strategically moot before it arrives."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 901,
+    "completion_tokens": 370,
+    "total_tokens": 1271,
+    "cost": 0.003915081,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003915081,
+     "upstream_inference_prompt_cost": 0.001100121,
+     "upstream_inference_completions_cost": 0.00281496
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 280,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 10000,
+   "qday": 2036,
+   "assessment": "Breaking RSA-2048 within 24 hours requires large-scale fault-tolerant quantum computing and vast improvements in error correction, qubit quality, and control systems. Continued progress could make this feasible by the mid-2030s, though substantial engineering obstacles could delay it further."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 807,
+    "completion_tokens": 78,
+    "total_tokens": 885,
+    "cost": 0.0012804,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0012804,
+     "upstream_inference_prompt_cost": 0.0009684,
+     "upstream_inference_completions_cost": 0.000312
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2875,
+   "qday": 2045,
+   "assessment": "Breaking RSA-2048 requires millions of stable qubits, far beyond current machines, so a couple more decades of scaling seems plausible. I give 2045 as a median, with substantial uncertainty in both directions."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 945,
+    "completion_tokens": 149,
+    "total_tokens": 1094,
+    "cost": 0.0011219,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0011219,
+     "upstream_inference_prompt_cost": 0.00066,
+     "upstream_inference_completions_cost": 0.0004619
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 64,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 8,
+   "contact": 2150,
+   "qday": 2039,
+   "assessment": "Fault-tolerant quantum computing is advancing, but scaling to the thousands of logical qubits and long computations needed for RSA-2048 should take well over a decade. Progress could accelerate through better error-correction and hardware, while unforeseen engineering bottlenecks could push the date into the 2040s or beyond."
+  }
+ ],
+ "qday": 2041
+}

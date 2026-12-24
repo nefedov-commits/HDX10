@@ -24,7 +24,8 @@
    "date": "2026-12-23",
    "sim": 8,
    "built": 1.5,
-   "contact": 2600
+   "contact": 2600,
+   "qday": 2036
   },
   "GPT": {
    "asi": 2032,
@@ -50,7 +51,8 @@
    "date": "2026-12-23",
    "sim": 5,
    "built": 1.5,
-   "contact": 2300
+   "contact": 2300,
+   "qday": 2042
   },
   "GEM": {
    "asi": 2034,
@@ -76,7 +78,8 @@
    "date": "2026-12-23",
    "sim": 15,
    "built": 0.5,
-   "contact": 2500
+   "contact": 2500,
+   "qday": 2038
   },
   "GRK": {
    "asi": 2045,
@@ -102,7 +105,8 @@
    "date": "2026-12-23",
    "sim": 14,
    "built": 1,
-   "contact": 3500
+   "contact": 3500,
+   "qday": 2042
   },
   "MIS": {
    "asi": 2040,
@@ -128,7 +132,8 @@
    "date": "2026-12-23",
    "sim": 10,
    "built": 0.1,
-   "contact": 2800
+   "contact": 2800,
+   "qday": 2040
   },
   "DSK": {
    "asi": 2035,
@@ -154,7 +159,8 @@
    "date": "2026-12-23",
    "sim": 18.2,
    "built": 0.1,
-   "contact": 2500
+   "contact": 2500,
+   "qday": 2050
   },
   "QWN": {
    "asi": 2032,
@@ -180,7 +186,8 @@
    "date": "2026-12-23",
    "sim": 6,
    "built": 2.5,
-   "contact": 2200
+   "contact": 2200,
+   "qday": 2045
   },
   "KIM": {
    "asi": 2037,
@@ -206,7 +213,8 @@
    "date": "2026-12-23",
    "sim": 5,
    "built": 0.1,
-   "contact": 2500
+   "contact": 2500,
+   "qday": 2036
   },
   "GLM": {
    "asi": 2033,
@@ -232,7 +240,8 @@
    "date": "2026-12-23",
    "sim": 2,
    "built": 3,
-   "contact": 2500
+   "contact": 2500,
+   "qday": 2045
   },
   "MMX": {
    "asi": 2039,
@@ -258,7 +267,8 @@
    "date": "2026-12-23",
    "sim": 7.5,
    "built": 2,
-   "contact": 2250
+   "contact": 2250,
+   "qday": 2039
   }
  },
  "models": {

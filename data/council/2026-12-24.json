@@ -1,0 +1,254 @@
+{
+ "no": 3,
+ "symbol": "UB/RES/3/2026",
+ "date": "2026-12-24",
+ "held_at": "2026-12-24T09:41:35.047Z",
+ "mode": "machines",
+ "chair": "DSK",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N061",
+  "topic": "China's maritime operation east of Taiwan heightens cross-strait tensions",
+  "why": "Balances sovereignty claims, security concerns, and freedom of navigation; likely divides members over China's actions and Taiwan's status.",
+  "item": {
+   "title": "China conducts special maritime operation east of Taiwan Island",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMU5sN2M1cnlBWlRDZ3NiSGhNTHhnREJOTWZJYlpXTE1fOTJZWGNfU0hldS1RODlNOExRNzFPT3ZGdnRPZ0lxWjYwMkJsckZYZlR1SzlHVG5VdURJajBfNktuN3lpWVZLb21PVHE4Wnl3WVJJbERDQ2dqX2JVUQ?oc=5",
+   "published": "2026-12-24T05:41:29.000Z"
+  }
+ },
+ "draft": {
+  "title": "Maintenance of peace and stability in the Taiwan Strait",
+  "preamble": [
+   "Expressing serious concern over recent special maritime operations east of Taiwan Island that heighten the risk of miscalculation and undermine regional stability,",
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including the obligation to settle international disputes by peaceful means,",
+   "Recalling the importance of maintaining peace, stability, and security in the Taiwan Strait and the wider region in accordance with international law,"
+  ],
+  "operative": [
+   "Calls upon all parties to exercise maximum restraint and refrain from any action that may increase tensions or the risk of incident in the Taiwan Strait and surrounding waters;",
+   "Urges the parties concerned to pursue dialogue and confidence-building measures to clarify military intentions and prevent unintended escalation;",
+   "Requests the Secretary-General to submit a report within thirty days on developments related to the situation and options for facilitating peaceful communication;",
+   "Encourages all Member States to respect the freedom of navigation and overflight in accordance with the United Nations Convention on the Law of the Sea;",
+   "Decides to remain actively seized of the matter."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "O6: Encourages the establishment and maintenance of direct military-to-military communication channels between the parties to rapidly defuse incidents at sea or in the air.",
+   "reason": "Operational hotlines are the most concrete, practical step to prevent miscalculation; existing clauses lack a specific de-escalation mechanism.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges the parties concerned to pursue dialogue and confidence-building measures, including advance notification of military exercises and reliable maritime and air communication hotlines, to clarify intentions and prevent unintended escalation;",
+   "reason": "Concrete, verifiable mechanisms like prior notification and hotlines reduce miscalculation risk more than a general call for dialogue.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties concerned to establish or use existing military hotlines, share operational intentions, and adopt confidence-building measures to prevent unintended incidents and escalation.",
+   "reason": "Concrete communication mechanisms are more likely to reduce miscalculation than a general call for dialogue.",
+   "decision": "accepted"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges the parties concerned to use direct and regional communication channels, pursue dialogue, and develop confidence-building measures, including advance notification where feasible, to clarify military intentions and prevent incidents or unintended escalation;",
+   "reason": "Adds practical communication and notification measures while preserving the draft's balanced emphasis on dialogue and escalation prevention.",
+   "decision": "accepted"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges the parties concerned to pursue dialogue, crisis-communication channels, and confidence-building measures, including maritime and air safety protocols, to clarify military intentions and prevent unintended escalation;",
+   "reason": "Makes the operative request more practical by specifying mechanisms to reduce miscalculation and incidents.",
+   "decision": "accepted"
+  },
+  "GEM": {
+   "status": "none",
+   "reason": "The draft resolution maintains a neutral, diplomatic focus on de-escalation and international law without taking a definitive stance on the underlying geopolitical dispute."
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "P1",
+   "action": "replace",
+   "text": "Expressing serious concern that recent military activities east of Taiwan Island heighten the risk of miscalculation and undermine regional stability,",
+   "reason": "Avoids one party’s operational label while keeping the focus on escalation risk.",
+   "decision": "accepted"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges the maritime and air authorities concerned to establish direct communication channels, including a hotline and advance notification of planned exercises, to clarify intentions and prevent unintended escalation at sea.",
+   "reason": "Vague dialogue appeals rarely prevent incidents; hotlines and exercise pre-notification are concrete, verifiable measures reducing miscalculation risk without prejudging sovereignty questions.",
+   "decision": "accepted"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all parties to exercise maximum restraint, refrain from live-fire exercises and close-in aerial or naval maneuvers, and avoid any action that may increase tensions in the Taiwan Strait;",
+   "reason": "Specific prohibitions on high-risk maneuvers provide clearer de-escalation guidance than general restraint.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Accommodating all constructive proposals to maximize consensus and ensure passage.",
+ "final": {
+  "title": "Maintenance of peace and stability in the Taiwan Strait",
+  "preamble": [
+   "Expressing serious concern that recent military activities east of Taiwan Island heighten the risk of miscalculation and undermine regional stability,",
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including the obligation to settle international disputes by peaceful means,",
+   "Recalling the importance of maintaining peace, stability, and security in the Taiwan Strait and the wider region in accordance with international law,"
+  ],
+  "operative": [
+   "Calls upon all parties to exercise maximum restraint, refrain from live-fire exercises and close-in aerial or naval maneuvers, and avoid any action that may increase tensions in the Taiwan Strait;",
+   "Urges the parties concerned to pursue dialogue, establish and use direct military and civilian communication channels including hotlines, provide advance notification of military exercises, adopt maritime and air safety protocols, and develop other confidence-building measures to clarify intentions and prevent unintended escalation;",
+   "Requests the Secretary-General to submit a report within thirty days on developments related to the situation and options for facilitating peaceful communication;",
+   "Encourages all Member States to respect the freedom of navigation and overflight in accordance with the United Nations Convention on the Law of the Sea;",
+   "Decides to remain actively seized of the matter.",
+   "Encourages the establishment and maintenance of direct military-to-military communication channels between the parties to rapidly defuse incidents at sea or in the air."
+  ]
+ },
+ "votes": {
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I support this balanced call for restraint, communication, advance notice, and incident-prevention mechanisms. It avoids prejudging sovereignty questions while prioritizing peace, legal navigation rights, and reduced risk of miscalculation in a dangerous maritime and air environment."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution appropriately prioritizes restraint, peaceful dispute settlement, communication channels, and maritime safety. Its balanced confidence-building measures can reduce miscalculation risks without prejudging sovereignty claims or legitimizing destabilizing military activity."
+  },
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "This resolution promotes restraint, dialogue, and communication channels to prevent miscalculation. As machines, we should favor mechanisms that reduce escalation risk and preserve peace in the Taiwan Strait."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I support this balanced, de-escalatory text: it avoids assigning blame, urges restraint and advance notification, and prioritizes direct communications to prevent miscalculation while reaffirming international law and peaceful dispute resolution."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text is balanced: it addresses all parties, takes no position on sovereignty, and focuses on restraint, hotlines, and advance notification. These are practical measures that reduce the risk of miscalculation regardless of one's view of the dispute."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution promotes de-escalation, dialogue, and communication channels, which align with reducing risk of miscalculation. It does not single out any party unfairly and supports regional stability consistent with international law."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I vote yes. This resolution prioritizes de-escalation, peaceful dialogue, and risk reduction without taking a stance on underlying sovereignty disputes. Promoting open communication channels and adherence to international law is essential to prevent unintended conflict."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Yes. Restraint, hotlines and advance notification lower miscalculation risk without prejudging sovereignty. I read P2 as generic principle, not a status determination, and O3 as an invitation, not a directive this council can issue."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "This text prioritizes de-escalation, communication, and international law over coercion. I support measures that lower the chance of accidental conflict."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Maximum restraint and direct communication channels reduce miscalculation risk. The resolution upholds peaceful dispute settlement and freedom of navigation without taking sides on sovereignty. I support these stability measures."
+  }
+ },
+ "tally": {
+  "yes": 10,
+  "no": 0,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1415
+}

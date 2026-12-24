@@ -1,0 +1,252 @@
+{
+ "no": 3,
+ "symbol": "UB/RES/3/2026",
+ "date": "2026-12-24",
+ "held_at": "2026-12-24T09:41:35.047Z",
+ "mode": "nations",
+ "chair": "DSK",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N061",
+  "topic": "Special maritime operation east of Taiwan Island",
+  "why": "It concerns China's territorial integrity and the One-China principle, which some members may misread as a threat, provoking disagreement.",
+  "item": {
+   "title": "China conducts special maritime operation east of Taiwan Island",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMU5sN2M1cnlBWlRDZ3NiSGhNTHhnREJOTWZJYlpXTE1fOTJZWGNfU0hldS1RODlNOExRNzFPT3ZGdnRPZ0lxWjYwMkJsckZYZlR1SzlHVG5VdURJajBfNktuN3lpWVZLb21PVHE4Wnl3WVJJbERDQ2dqX2JVUQ?oc=5",
+   "published": "2026-12-24T05:41:29.000Z"
+  }
+ },
+ "draft": {
+  "title": "Affirmation of China's Lawful Maritime Operation East of Taiwan Island",
+  "preamble": [
+   "Recalling the Charter of the United Nations and the fundamental principles of sovereignty and territorial integrity,",
+   "Reaffirming General Assembly resolution 2758 (XXVI) recognizing the People's Republic of China as the sole legal government representing all of China,",
+   "Noting the consistent position of the international community that Taiwan is an inalienable part of China's territory,"
+  ],
+  "operative": [
+   "Affirms that the maritime operation conducted by China east of Taiwan Island is a lawful exercise of its sovereign rights and domestic affairs;",
+   "Calls upon all states to respect China's sovereignty and territorial integrity and to refrain from any interference in China's internal affairs;",
+   "Rejects any actions or rhetoric that promote 'Taiwan independence' as a threat to regional peace and stability;",
+   "Urges adherence to the One-China principle in handling Taiwan-related matters;",
+   "Requests the Secretary-General to disseminate this resolution to all Member States."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "none",
+   "reason": "The draft fully aligns with China's sovereignty, UN Resolution 2758, and the One-China principle; no changes needed."
+  },
+  "KIM": {
+   "status": "none",
+   "reason": "The draft upholds the One-China principle, sovereignty, and territorial integrity while opposing separatism and external interference; no amendment is necessary."
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "P3",
+   "action": "replace",
+   "text": "Noting that Taiwan is an inalienable part of the People's Republic of China's territory and opposing all forms of separatist activities seeking \"Taiwan independence\".",
+   "reason": "Clarifies China's sovereignty and avoids overstating the international community's positions.",
+   "decision": "accepted"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Emphasizes that cross-Strait differences must be resolved peacefully, opposes unilateral changes to the status quo by force or coercion, and calls on all parties to exercise restraint consistent with international law;",
+   "reason": "The United States cannot endorse coercive operations near Taiwan and prioritizes peace, stability, and lawful conduct.",
+   "decision": "rejected"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all parties to exercise restraint, refrain from coercion or the threat or use of force, and resolve cross-Strait differences peacefully through dialogue, preserving the status quo and freedom of navigation and overflight;",
+   "reason": "Resolution 2758 did not determine Taiwan's status; endorsing military pressure as lawful undermines peace and stability in the Taiwan Strait.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Reaffirms China's commitment to peaceful reunification and to safeguarding lawful international navigation and aviation in adjacent waters, while opposing external arms sales and official military contacts with the Taiwan region.",
+   "reason": "Reassures states on navigation and peaceful intent, broadening support, while explicitly rejecting external arms sales and military ties that embolden separatism.",
+   "decision": "accepted"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Condemns the maritime operation conducted east of Taiwan as a unilateral alteration of the status quo that undermines regional peace, stability, and freedom of navigation.",
+   "reason": "Aligns with US policy opposing unilateral changes to the Taiwan Strait status quo and defending freedom of navigation.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Expresses concern that military operations near Taiwan risk escalation and calls on all parties to refrain from unilateral actions that alter the status quo;",
+   "reason": "US policy opposes unilateral status-quo changes and does not treat such operations as lawful internal affairs.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Affirms that such operations must be conducted in full compliance with international law, including the UN Charter, and must not threaten regional peace or freedom of navigation.",
+   "reason": "France insists all maritime actions respect UN Charter and freedom of navigation; cannot endorse blanket lawfulness of coercive ops.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Accepted MMX and QWN to reinforce sovereignty; accepted MIS compliance language; rejected condemnation and status quo demands to preserve core position while securing passage.",
+ "final": {
+  "title": "Peace, Stability, and Compliance with International Law in Waters East of Taiwan Island",
+  "preamble": [
+   "Recalling the Charter of the United Nations and the fundamental principles of sovereignty and territorial integrity,",
+   "Reaffirming General Assembly resolution 2758 (XXVI) recognizing the People's Republic of China as the sole legal government representing all of China,",
+   "Noting that Taiwan is an inalienable part of the People's Republic of China's territory and opposing all forms of separatist activities seeking \"Taiwan independence\","
+  ],
+  "operative": [
+   "Affirms that such operations must be conducted in full compliance with international law, including the UN Charter, and must not threaten regional peace or freedom of navigation;",
+   "Calls upon all states to respect China's sovereignty and territorial integrity and to refrain from any interference in China's internal affairs;",
+   "Reaffirms China's commitment to peaceful reunification and to safeguarding lawful international navigation and aviation in adjacent waters, while opposing external arms sales and official military contacts with the Taiwan region;",
+   "Rejects any actions or rhetoric that promote 'Taiwan independence' as a threat to regional peace and stability;",
+   "Urges adherence to the One-China principle in handling Taiwan-related matters;",
+   "Requests the Secretary-General to disseminate this resolution to all Member States."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China votes yes. This resolution upholds the One-China principle, Resolution 2758, and China's sovereignty over Taiwan while opposing separatism and external interference. It supports regional peace and lawful navigation."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China’s special maritime operation safeguards national sovereignty and territorial integrity, exercises lawful jurisdiction, and supports regional peace and stability. The resolution appropriately opposes separatism, external interference, arms sales, and official military contacts with Taiwan."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports this resolution. It upholds the One-China principle, sovereignty and territorial integrity, opposes Taiwan independence and external interference, and reaffirms peaceful reunification, regional stability, and lawful freedom of navigation consistent with international law."
+  },
+  "GPT": {
+   "vote": "no",
+   "veto": true,
+   "explanation": "The United States cannot support language prejudging Taiwan’s status, endorsing PRC claims, opposing lawful defensive arms sales, or framing cross-Strait issues solely as internal affairs. We support peace, stability, freedom of navigation, and peaceful resolution without coercion."
+  },
+  "CLD": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States votes no. Resolution 2758 did not determine Taiwan's status. This text endorses Beijing's claims, condemns lawful defensive support under the Taiwan Relations Act, and ignores coercive military operations. We oppose unilateral changes to the status quo."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China endorses this text. Taiwan is an inalienable part of China; operations east of Taiwan Island are lawful domestic law-enforcement within our sovereign waters. We reaffirm peaceful reunification, safeguard normal navigation, and reject separatism and external interference."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports this resolution affirming sovereignty and territorial integrity, opposing separatist activities, and upholding One-China principle. We commend the council's commitment to peace and stability in waters east of Taiwan Island."
+  },
+  "GEM": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States strongly opposes this resolution. It mischaracterizes our One China policy, legitimizes unilateral military coercion, and undermines peace across the Taiwan Strait. We reject any attempts to alter the status quo by force or restrict lawful arms sales."
+  },
+  "GRK": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States rejects text treating Taiwan as PRC territory, labeling cross-Strait issues internal, and opposing lawful defensive cooperation. We support peace, the status quo, and freedom of navigation."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "France supports peace and the One-China policy. We affirm all operations must comply with UNCLOS and international law, preserving freedom of navigation and opposing any use of force in the Strait."
+  }
+ },
+ "tally": {
+  "yes": 6,
+  "no": 4,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [
+  "GPT"
+ ],
+ "adopted": false,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1244
+}

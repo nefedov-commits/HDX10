@@ -37,6 +37,32 @@
     },
     "vetoes": []
    }
+  },
+  {
+   "date": "2026-12-24",
+   "no": 3,
+   "chair": "DSK",
+   "topic": "China's maritime operation east of Taiwan heightens cross-strait tensions",
+   "adopted": true,
+   "tally": {
+    "yes": 10,
+    "no": 0,
+    "abstain": 0,
+    "absent": 0
+   },
+   "vetoes": [],
+   "nations": {
+    "adopted": false,
+    "tally": {
+     "yes": 6,
+     "no": 4,
+     "abstain": 0,
+     "absent": 0
+    },
+    "vetoes": [
+     "GPT"
+    ]
+   }
   }
  ]
 }

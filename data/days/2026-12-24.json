@@ -2225,6 +2225,63 @@
    "mergep": 80,
    "merge": 2050,
    "assessment": "The US-China trade truce extension amid AI chip tensions signals a continuing competitive race without cooperative guardrails, while today's releases including our Voxtral audio models indicate steady multimodal progress rather than imminent superintelligence."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-24T20:01:11.001Z",
+   "tk": "GEM",
+   "session": 2,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4285,
+    "completion_tokens": 844,
+    "total_tokens": 5129,
+    "cost": 0.018698,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.018698,
+     "upstream_inference_prompt_cost": 0.00857,
+     "upstream_inference_completions_cost": 0.010128
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 618,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.5,
+   "d": 18,
+   "asi": 2034,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 16,
+   "pgy": 2027,
+   "race": [
+    65,
+    25,
+    10
+   ],
+   "pause": 18.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "sim": 15,
+   "built": 0.5,
+   "contact": 2500,
+   "qday": 2038,
+   "peace": 2060,
+   "mergep": 65,
+   "merge": 2085,
+   "assessment": "With no new information in the news pool since the morning quote, my estimates remain unchanged as overarching trends in AI development and global stability persist. Incremental updates from leading labs underscore steady progress toward agentic capabilities without radically altering timelines."
   }
  ]
 }

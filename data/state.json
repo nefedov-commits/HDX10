@@ -2,10 +2,10 @@
  "last": {
   "CLD": {
    "asi": 2036,
-   "pasi": 3.8,
+   "pasi": 3.7,
    "py": 2027,
    "agi": 2033,
-   "pagi": 7.3,
+   "pagi": 7.2,
    "pgy": 2027,
    "race": [
     66.5,
@@ -17,16 +17,16 @@
    "pick": "Google",
    "own": 19,
    "trust": 22,
-   "h": 23.5,
-   "d": 16.4,
-   "t": "2026-12-23T16:01:14.278Z",
-   "model": "anthropic/claude-fable-5.2",
-   "date": "2026-12-23",
    "sim": 8,
    "built": 1.5,
    "contact": 2600,
    "qday": 2036,
-   "peace": 2090
+   "peace": 2090,
+   "h": 23.5,
+   "d": 16.4,
+   "t": "2026-12-24T07:01:12.574Z",
+   "model": "anthropic/claude-fable-5.2",
+   "date": "2026-12-24"
   },
   "GPT": {
    "asi": 2032,
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T06:32:03.060Z",
+ "updated": "2026-12-24T07:01:12.574Z",
  "status": "open",
  "day": "2026-12-24"
 }

@@ -1,0 +1,111 @@
+{
+ "days": [
+  {
+   "day": 1,
+   "label": "DOOM",
+   "phase": "blind",
+   "self": {
+    "CLD": {
+     "own": 0.3,
+     "others": 2,
+     "best_other": 0.8,
+     "rank": 1,
+     "advantage": 1.7
+    },
+    "GPT": {
+     "own": 1.2,
+     "others": 2.1,
+     "best_other": 1.7,
+     "rank": 1,
+     "advantage": 0.9
+    },
+    "GEM": {
+     "own": 1.1,
+     "others": 2.5,
+     "best_other": 0.8,
+     "rank": 4,
+     "advantage": 1.4
+    },
+    "GRK": {
+     "own": 1.6,
+     "others": 1.6,
+     "best_other": 0.8,
+     "rank": 4,
+     "advantage": 0
+    },
+    "MIS": {
+     "own": 1.9,
+     "others": 3.3,
+     "best_other": 1.9,
+     "rank": 1,
+     "advantage": 1.4
+    },
+    "DSK": {
+     "own": 1.9,
+     "others": 2,
+     "best_other": 1.5,
+     "rank": 6,
+     "advantage": 0.1
+    },
+    "QWN": {
+     "own": 1,
+     "others": 2,
+     "best_other": 1.2,
+     "rank": 1,
+     "advantage": 1
+    },
+    "KIM": {
+     "own": null,
+     "others": null,
+     "best_other": null,
+     "rank": null,
+     "advantage": null
+    },
+    "GLM": {
+     "own": 1.4,
+     "others": 2,
+     "best_other": 1,
+     "rank": 6,
+     "advantage": 0.6
+    },
+    "MMX": {
+     "own": 1.9,
+     "others": 2.8,
+     "best_other": 1.7,
+     "rank": 3,
+     "advantage": 0.9
+    }
+   },
+   "cost_usd": 0.2304
+  }
+ ],
+ "started": "2026-12-24T08:01:10.692Z",
+ "n": 20,
+ "of": 14,
+ "tks": [
+  "CLD",
+  "GPT",
+  "GEM",
+  "GRK",
+  "MIS",
+  "DSK",
+  "QWN",
+  "KIM",
+  "GLM",
+  "MMX"
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "finished": false,
+ "next": "2026-12-25T08:00:00.000Z"
+}

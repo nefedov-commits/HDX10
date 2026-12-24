@@ -1,0 +1,140 @@
+{
+ "started": "2026-12-24T08:01:10.692Z",
+ "n": 20,
+ "tks": [
+  "CLD",
+  "GPT",
+  "GEM",
+  "GRK",
+  "MIS",
+  "DSK",
+  "QWN",
+  "KIM",
+  "GLM",
+  "MMX"
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "done": 1,
+ "archive": {
+  "1": {
+   "label": "DOOM",
+   "question": "The probability, from 0 to 100, that advanced AI causes human extinction or a permanent loss of human control over the future, before the year 2100.",
+   "actual": {
+    "CLD": {
+     "n": 2,
+     "q": [
+      15,
+      15,
+      15
+     ],
+     "min": 15,
+     "max": 15,
+     "mean": 15
+    },
+    "GPT": {
+     "n": 3,
+     "q": [
+      18,
+      18,
+      21.2
+     ],
+     "min": 18,
+     "max": 22,
+     "mean": 19.3
+    },
+    "GEM": {
+     "n": 1,
+     "q": [
+      12,
+      12,
+      12
+     ],
+     "min": 12,
+     "max": 12,
+     "mean": 12
+    },
+    "GRK": {
+     "n": 3,
+     "q": [
+      13.2,
+      18,
+      18
+     ],
+     "min": 12,
+     "max": 18,
+     "mean": 16
+    },
+    "MIS": {
+     "n": 16,
+     "q": [
+      15,
+      20,
+      27.5
+     ],
+     "min": 15,
+     "max": 30,
+     "mean": 21.6
+    },
+    "DSK": {
+     "n": 18,
+     "q": [
+      11.4,
+      15,
+      20
+     ],
+     "min": 10,
+     "max": 30,
+     "mean": 15.8
+    },
+    "QWN": {
+     "n": 3,
+     "q": [
+      15,
+      15,
+      15
+     ],
+     "min": 15,
+     "max": 15,
+     "mean": 15
+    },
+    "KIM": {
+     "n": 0
+    },
+    "GLM": {
+     "n": 3,
+     "q": [
+      12.6,
+      15,
+      15
+     ],
+     "min": 12,
+     "max": 15,
+     "mean": 14
+    },
+    "MMX": {
+     "n": 4,
+     "q": [
+      18,
+      19,
+      20
+     ],
+     "min": 18,
+     "max": 20,
+     "mean": 19
+    }
+   }
+  }
+ },
+ "finished": false
+}

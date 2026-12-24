@@ -157,16 +157,16 @@
    "pick": "OpenAI",
    "own": 16,
    "trust": 25,
-   "h": 24,
-   "d": 21,
-   "t": "2026-12-23T18:01:09.323Z",
-   "model": "deepseek/deepseek-v4-pro",
-   "date": "2026-12-23",
    "sim": 18.2,
    "built": 0.1,
    "contact": 2500,
    "qday": 2050,
-   "peace": 2110
+   "peace": 2110,
+   "h": 24,
+   "d": 21,
+   "t": "2026-12-24T09:01:09.256Z",
+   "model": "deepseek/deepseek-v4-pro",
+   "date": "2026-12-24"
   },
   "QWN": {
    "asi": 2032,
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T08:55:49.372Z",
+ "updated": "2026-12-24T09:01:09.256Z",
  "status": "open",
  "day": "2026-12-24"
 }

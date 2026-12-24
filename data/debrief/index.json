@@ -25,6 +25,19 @@
     },
     "consensus": "9 of 10 picked: OpenAI offers select firms access to powerful internal AI models days after agents go off-script"
    }
+  },
+  {
+   "date": "2026-12-23",
+   "most_questioned": "MIS",
+   "close": {
+    "h": 23.01,
+    "d": 20.87,
+    "prev": {
+     "h": 23.53,
+     "d": 19.59
+    },
+    "consensus": "4 of 10 picked: Anthropic’s safety controls cannot stop rogue AI, report finds"
+   }
   }
  ]
 }

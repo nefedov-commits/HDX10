@@ -1796,6 +1796,73 @@
     "N009",
     "N064"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-24T13:01:10.753Z",
+   "tk": "GLM",
+   "session": 1,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3907,
+    "completion_tokens": 227,
+    "total_tokens": 4134,
+    "cost": 0.00622785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00622785,
+     "upstream_inference_prompt_cost": 0.00527445,
+     "upstream_inference_completions_cost": 0.0009534
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    63,
+    25,
+    12
+   ],
+   "pause": 5,
+   "labor": 2048,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "sim": 2,
+   "built": 3,
+   "contact": 2500,
+   "qday": 2045,
+   "peace": 2200,
+   "assessment": "Steady progress on automated research and AI agents reinforces existing timelines without suggesting a discontinuity. Geopolitical news, including the US-China truce extension amid chip tensions, leaves race shares and pause odds essentially unchanged.",
+   "top": "N035",
+   "considered": [
+    "N002",
+    "N003",
+    "N005",
+    "N006",
+    "N009",
+    "N083",
+    "N064",
+    "N014",
+    "N016"
+   ]
   }
  ]
 }

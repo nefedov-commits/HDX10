@@ -253,32 +253,32 @@
    "peace": 2200
   },
   "MMX": {
-   "asi": 2039,
-   "pasi": 2.6,
+   "asi": 2038,
+   "pasi": 3.1,
    "py": 2027,
-   "agi": 2032,
-   "pagi": 11,
+   "agi": 2031,
+   "pagi": 15.5,
    "pgy": 2027,
    "race": [
-    51.8,
-    32.7,
+    51.5,
+    33,
     15.5
    ],
-   "pause": 7.8,
+   "pause": 8.2,
    "labor": 2037,
    "pick": "Google",
-   "own": 2.4,
-   "trust": 30.5,
-   "h": 8.4,
-   "d": 22.8,
-   "t": "2026-12-23T23:01:08.700Z",
-   "model": "minimax/minimax-m4",
-   "date": "2026-12-23",
+   "own": 2.2,
+   "trust": 31,
    "sim": 7.5,
    "built": 2,
    "contact": 2250,
    "qday": 2039,
-   "peace": 2047
+   "peace": 2048,
+   "h": 8.7,
+   "d": 22.6,
+   "t": "2026-12-24T08:01:20.112Z",
+   "model": "minimax/minimax-m4",
+   "date": "2026-12-24"
   }
  },
  "models": {
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T07:50:36.605Z",
+ "updated": "2026-12-24T08:01:20.112Z",
  "status": "open",
  "day": "2026-12-24"
 }

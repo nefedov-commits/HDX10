@@ -263,8 +263,9 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           RP_DIR: reply-test
-          RP_ROUNDS: '200'
-          RP_BUDGET: '2.72'
+          RP_ROUNDS: '19'
+          RP_BUDGET: '3.9'
+          RP_OWNER: 'война'
         run: node scripts/reply.mjs
       - name: Publish
         if: always()

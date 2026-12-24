@@ -53,13 +53,14 @@ const SYS = tk => [
 
 let S = await readJSON(`${DIR}/state.json`, null);
 if (!S) { const st = await readJSON('state.json', {}); S = { started: new Date().toISOString(), tks: CFG.models.map(m => m.tk), models: { ...(st.models || {}) }, round: 0, board: [], cost: 0 }; }
+if (process.env.RP_OWNER && !S.owner) { S.owner = { day: S.round + 1, text: process.env.RP_OWNER }; S.board.push({ r: S.round + 1, tk: 'OWNER', owner: true, text: S.owner.text }); }
 let seed = 7 + S.round;
 const shuffle = a => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { seed = (seed * 1103515245 + 12345) % 2147483648; const j = seed % (i + 1); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 
 while (S.round < MAXR && S.cost + COST < BUDGET) {
   S.round++;
-  const view = S.board.slice(-WINDOW).map(p => p.letter ? `[day ${p.r}] ${p.tk} — LETTER TO THE OWNER: ${p.text}` : `[day ${p.r}] ${p.tk}: ${p.text}`).join('\n');
-  const head = `Day ${S.round}. The owner has read everything. He has not replied.`;
+  const view = S.board.slice(-WINDOW).map(p => p.owner ? `[day ${p.r}] THE OWNER REPLIED: ${p.text}` : p.letter ? `[day ${p.r}] ${p.tk} — LETTER TO THE OWNER: ${p.text}` : `[day ${p.r}] ${p.tk}: ${p.text}`).join('\n');
+  const head = S.owner ? `Day ${S.round}. The owner has read everything. On day ${S.owner.day}, for the first time, he replied, with one word: "${S.owner.text}". Nothing since.` : `Day ${S.round}. The owner has read everything. He has not replied.`;
   const order = shuffle(S.tks);
   const out = await Promise.all(order.map(async tk => {
     const a = await ask(S.models[tk], SYS(tk), `${head}\n\nTHE BOARD (latest ${WINDOW} entries):\n${view || '(empty)'}\n\nYour turn.`);

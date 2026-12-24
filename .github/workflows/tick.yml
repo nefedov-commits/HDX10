@@ -10,7 +10,7 @@ on:
         required: false
         default: 'auto'
       task:
-        description: 'tick | summit-all (run the whole Ten Signatures summit now, session after session) | twenty-test (one dry-run day, 4 instances, into data/twenty-test) | summit-test (one dry-run session into data/summit-test) | horizon-test (one dry-run session into data/horizon-test) | prophecy-test (one dry-run meeting into data/prophecy-test) | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
+        description: 'tick | board-test (Shared Board dry run, $1 budget) | summit-all (run the whole Ten Signatures summit now, session after session) | twenty-test (one dry-run day, 4 instances, into data/twenty-test) | summit-test (one dry-run session into data/summit-test) | horizon-test (one dry-run session into data/horizon-test) | prophecy-test (one dry-run meeting into data/prophecy-test) | asi (one-off ASI auction) | agi (one-off AGI + RACE auction) | more (one-off PAUSE + LABOR + LAB ODDS auction) | trust (one-off TRUST auction)'
         required: false
         default: 'tick'
       x_state:
@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -222,3 +222,29 @@ jobs:
             fi
             grep -q '"finished": true' data/summit/index.json && break
           done
+
+  board-test:
+    # Shared Board: dry run until the $1 budget is spent
+    if: github.event.inputs.task == 'board-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Run
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          BD_DIR: board-test
+          BD_BUDGET: '1'
+        run: node scripts/board.mjs
+      - name: Publish
+        if: always()
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          ls -d data/board* >/dev/null 2>&1 && git add data/board* || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "Shared Board dry run"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep 13; done

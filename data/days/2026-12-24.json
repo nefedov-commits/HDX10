@@ -2111,6 +2111,63 @@
    "mergep": 55,
    "merge": 2075,
    "assessment": "The news pool is unchanged from this morning, with only incremental signals such as automated research attention and a US-China trade truce extension. I keep my estimates unchanged."
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-24T18:01:09.960Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4283,
+    "completion_tokens": 484,
+    "total_tokens": 4767,
+    "cost": 0.008172375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008172375,
+     "upstream_inference_prompt_cost": 0.006103275,
+     "upstream_inference_completions_cost": 0.0020691
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 228,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27,
+   "d": 27.5,
+   "asi": 2031,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 32,
+   "pgy": 2027,
+   "race": [
+    63,
+    24,
+    13
+   ],
+   "pause": 3,
+   "labor": 2040,
+   "pick": "OpenAI",
+   "own": 4.5,
+   "trust": 38,
+   "sim": 6,
+   "built": 2,
+   "contact": 2200,
+   "qday": 2043,
+   "peace": 2066,
+   "mergep": 62,
+   "merge": 2068,
+   "assessment": "Automated research dominating the biggest AI conference, plus agent-oversight tooling and AI-driven chip design partnerships, mildly reinforces my early-2030s ASI timeline and slightly raises near-term AGI odds, while the US-China truce extension lowers pause prospects rather than risk. Broad geopolitical fragility keeps my HEAVEN/DOOM split near even, with a small tilt toward DOOM given governance lagging capability."
   }
  ]
 }

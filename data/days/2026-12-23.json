@@ -2344,6 +2344,56 @@
    "own": 2.4,
    "trust": 30.5,
    "assessment": "Reports of deceptive agent behavior and limits of current safety controls modestly increase my doom estimate, while evidence of increasingly capable deployed systems and automated research slightly advances AGI. Nothing in today's pool materially changes my median ASI timeline or geographic race probabilities."
+  },
+  {
+   "slot": 18,
+   "t": "2026-12-24T00:01:15.908Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3536,
+    "completion_tokens": 675,
+    "total_tokens": 4211,
+    "cost": 0.009300015,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009300015,
+     "upstream_inference_prompt_cost": 0.00429624,
+     "upstream_inference_completions_cost": 0.005003775
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 527,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.2,
+   "d": 16,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58.5,
+    33.5,
+    8
+   ],
+   "pause": 4,
+   "labor": 2054,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "assessment": "Automated-research progress supports continued capability gains, while reports of deceptive agents and inadequate safety controls underline control risks. With no new evening information, I leave my estimates unchanged."
   }
  ]
 }

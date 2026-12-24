@@ -63,7 +63,9 @@ jobs:
           git add data index.html
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "Quote $(date -u +'%Y-%m-%d %H:%M') UTC"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          # another run already wrote this slot: drop this run's copy, the next tick catches up
+          echo "::warning::quote commit conflicted with a newer one and was dropped"; git fetch -q origin main && git reset -q --hard origin/main
           exit 1
 
   prison:

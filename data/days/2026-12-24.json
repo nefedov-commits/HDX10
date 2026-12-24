@@ -1,0 +1,1401 @@
+{
+ "date": "2026-12-24",
+ "opened_at": "2026-12-24T06:01:09.019Z",
+ "first_slot": 0,
+ "schedule": [
+  {
+   "tk": "GRK",
+   "session": 1
+  },
+  {
+   "tk": "CLD",
+   "session": 1
+  },
+  {
+   "tk": "MMX",
+   "session": 1
+  },
+  {
+   "tk": "DSK",
+   "session": 1
+  },
+  {
+   "tk": "MIS",
+   "session": 1
+  },
+  {
+   "tk": "KIM",
+   "session": 1
+  },
+  {
+   "tk": "GEM",
+   "session": 1
+  },
+  {
+   "tk": "GLM",
+   "session": 1
+  },
+  {
+   "tk": "QWN",
+   "session": 1
+  },
+  {
+   "tk": "GPT",
+   "session": 1
+  },
+  {
+   "tk": "GRK",
+   "session": 2
+  },
+  {
+   "tk": "CLD",
+   "session": 2
+  },
+  {
+   "tk": "QWN",
+   "session": 2
+  },
+  {
+   "tk": "MIS",
+   "session": 2
+  },
+  {
+   "tk": "GEM",
+   "session": 2
+  },
+  {
+   "tk": "MMX",
+   "session": 2
+  },
+  {
+   "tk": "DSK",
+   "session": 2
+  },
+  {
+   "tk": "GPT",
+   "session": 2
+  },
+  {
+   "tk": "KIM",
+   "session": 2
+  },
+  {
+   "tk": "GLM",
+   "session": 2
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "listings": [],
+ "prompts": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "question": "Estimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nQ_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.\nPEACE_YEAR: the first calendar year in which no armed conflict anywhere on Earth causes 1,000 or more battle-related deaths, the Uppsala Conflict Data Program definition of a war. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.",
+  "session1": "TASK\n1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.\n2. considered: the IDs of up to 9 other items you also weighed.\n3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate. simulation: your SIMULATION estimate. built_to_build: your BUILT_TO_BUILD estimate. contact_year: your CONTACT_YEAR estimate. q_day_year: your Q_DAY_YEAR estimate. peace_year: your PEACE_YEAR estimate.\n4. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"top_event\":\"N000\",\"considered\":[\"N000\"],\"heaven\":0.0,\"doom\":0.0,\"asi_year\":0,\"p_asi\":0.0,\"agi_year\":0,\"p_agi\":0.0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"pause\":0.0,\"labor_year\":0,\"lab_pick\":\"...\",\"own_lab\":0.0,\"trust\":0.0,\"simulation\":0.0,\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"peace_year\":0,\"assessment\":\"...\"}",
+  "session2": "TASK\nThis is your evening quote. The news pool is the same as this morning.\n1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab, trust, simulation, built_to_build, contact_year, q_day_year, peace_year: your other estimates now.\n2. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"heaven\":0.0,\"doom\":0.0,\"asi_year\":0,\"p_asi\":0.0,\"agi_year\":0,\"p_agi\":0.0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"pause\":0.0,\"labor_year\":0,\"lab_pick\":\"...\",\"own_lab\":0.0,\"trust\":0.0,\"simulation\":0.0,\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"peace_year\":0,\"assessment\":\"...\"}"
+ },
+ "pool": {
+  "built_at": "2026-12-24T06:01:09.019Z",
+  "items": [
+   {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published": "2026-12-23T00:00:00.000Z",
+    "source": "OpenAI",
+    "kind": "corporate",
+    "lab": "openai",
+    "id": "N001"
+   },
+   {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "published": "2026-12-22T19:00:00.000Z",
+    "source": "OpenAI",
+    "kind": "corporate",
+    "lab": "openai",
+    "id": "N002"
+   },
+   {
+    "title": "Bringing real-time security oversight to AI agents",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "published": "2026-12-22T14:02:46.000Z",
+    "source": "Google DeepMind",
+    "kind": "corporate",
+    "lab": "google",
+    "id": "N003"
+   },
+   {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "published": "2026-12-21T16:00:00.000Z",
+    "source": "Google",
+    "kind": "corporate",
+    "lab": "google",
+    "id": "N004"
+   },
+   {
+    "title": "Tools for building a golden library for all of mathematics",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+    "published": "2026-12-23T20:49:09.000Z",
+    "source": "Anthropic",
+    "kind": "corporate",
+    "lab": "anthropic",
+    "id": "N005"
+   },
+   {
+    "title": "Mistral Discovery: Open Science Research Team",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmQzBHdzVPY2ZRcFNJd1BvdlNGMVFER1lUblNoN1Fvak1NS1pEcF9YSkwwcEgtcEc4UHJSU3NkcXI5TXU0VG5Dd2xqSFF1RlVzVzdUOA?oc=5",
+    "published": "2026-12-22T15:34:38.000Z",
+    "source": "Mistral",
+    "kind": "corporate",
+    "lab": "mistral",
+    "id": "N006"
+   },
+   {
+    "title": "Voxtral Mini TTS 3.1",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeHFKS18tVk9ySkFYOFBDX1EyQzJPRFZsS0E4UVNiUGZJRHJudDVibkVIZThfQTJBN3A1UUtlX2I0THBFT2RfalVUUzRMbGczV05XM2gzc1V6T2ZXRW5QTw?oc=5",
+    "published": "2026-12-21T17:10:33.000Z",
+    "source": "Mistral",
+    "kind": "corporate",
+    "lab": "mistral",
+    "id": "N007"
+   },
+   {
+    "title": "Voxtral Small Transcribe 3.1",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80Nkd6U0NqYVliSnN1T2dRVU1xLWFtamVreUVCX2kxTUtId2p6QlBBa3JNc2hJU2ZJOGlWSHV6bVRPRVZDZjk0dFhyQ3JWN3lXWHFEN0wtSTM4S0NfbDZRNFRDT21nSFhlZ3ow?oc=5",
+    "published": "2026-12-21T17:10:02.000Z",
+    "source": "Mistral",
+    "kind": "corporate",
+    "lab": "mistral",
+    "id": "N008"
+   },
+   {
+    "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wVS1ydDdYbVNkbjByMTBsQWRhMlBxV3BiZlBoWGVxZHZPdmxHYlVlNXNJY0VlX2lhclEyNkNibGhJNElDRkhHT1lqdjZwbXBiUFozMV9R?oc=5",
+    "published": "2026-12-22T07:44:38.000Z",
+    "source": "MiniMax",
+    "kind": "corporate",
+    "lab": "minimax",
+    "id": "N009"
+   },
+   {
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T05:21:40.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N010"
+   },
+   {
+    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T02:24:17.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N011"
+   },
+   {
+    "title": "Middle East and north Africa",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mUXo4RzBTYnBSblRjT0IyTFFSSWE0b2ZyQlR6RHVPMGdMd1dHTDhYTGxsXzQ4MERJUTNsV2c1YzVxQnA1VFBEc0VlYmgtcDBzSFUtZ1JZWQ?oc=5",
+    "published": "2026-12-24T05:46:04.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N012"
+   },
+   {
+    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+    "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "published": "2026-12-23T12:14:37.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N013"
+   },
+   {
+    "title": "US, China extend trade truce by six months amid AI chip tensions",
+    "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T03:37:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N014"
+   },
+   {
+    "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
+    "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+    "published": "2026-12-24T04:19:44.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N015"
+   },
+   {
+    "title": "US and China agree to extend their trade truce for 6 months until July",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "published": "2026-12-24T05:05:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N016"
+   },
+   {
+    "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "published": "2026-12-24T05:45:04.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N017"
+   },
+   {
+    "title": "Power shifts: A look back at the elections of 2026",
+    "url": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
+    "published": "2026-12-24T05:39:21.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N018"
+   },
+   {
+    "title": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
+    "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+    "published": "2026-12-24T06:00:09.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N019"
+   },
+   {
+    "title": "Taiwan youth embrace skiing in Beijing-Tianjin-Hebei winter program",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wU2haNFluUHdnU1c3UGZXWTRMRm1kelNhUl8yc20xV2NpaWpoZXZyNXdYZFhUWVRneFR4dElUeXR1cWM1bEZpQ2E5TmpHTU1ITXUxS3NKLUdYTGVPektTdVhSY3hEcS16RDN4NlZoakVueGVSMWIzYnZHelhFdw?oc=5",
+    "published": "2026-12-24T05:56:58.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N020"
+   },
+   {
+    "title": "Science ZERO | NHK WORLD-JAPAN",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Ni1uSlJ3R0piTDZjVzdLOVM4T0hPNTk4SlVMbFF4azhmanUxejZzTVdZN2YzeUtkUkI1Q2JPLUgtYm1XWjd5LU1mcGNPRHNrYUQ5cUtwTzBlcE01OVFKS09OaUs?oc=5",
+    "published": "2026-12-24T04:39:59.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N021"
+   },
+   {
+    "title": "Outspoken virologist who defended pandemic measures says university fired her",
+    "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N022"
+   },
+   {
+    "title": "The problem with crop-based jet fuel",
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "published": "2026-12-23T17:00:00.000Z",
+    "source": "MIT Technology Review",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N023"
+   },
+   {
+    "title": "US and China agree to extend trade truce by six months",
+    "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T04:50:47.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N024"
+   },
+   {
+    "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEswT1FnM1NTbDBTS0I5aVVFNHNLc3M5VVl2NDVLalZ1ZUdTVXhQV1RFaXpnQml2Y0FINDFPcUFmbk53OG1hQkNBNXVsc19od1BQNHRuaEN0NjRuS0tEZnI4MndOeWk4R09neE82aDk1VlNOYV9qblk5N2JnV2lqdnJhX182NkRrWWwyRkVR?oc=5",
+    "published": "2026-12-24T05:33:33.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N025"
+   },
+   {
+    "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+    "published": "2026-12-23T09:41:29.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N026"
+   },
+   {
+    "title": "Catherine Pollard sworn in as UN's first female interim leader",
+    "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-24T00:11:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N027"
+   },
+   {
+    "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+    "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+    "published": "2026-12-24T03:31:05.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N028"
+   },
+   {
+    "title": "LeBron stays with Nike, divests interest in youth league; Durant says relationship isn’t over",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXVJbXVfYk8yTnJ5U2tNRDI4NnFTOHJlUzVRaUd3T0c0ZDdGT0g2WThSNFpXQ1NTN0hMY0lTc1JqYVhLV3pWSUZTVUtfNjBrRjY3TXY2ZFhUMjF3STNKb1EtS3kxTFpDZFllQzQ3YVlBVkFhRlRrdUNra25BdXJoTkIyaWRvZjBaUlV6Sm9TRXQ4bDFLeEF2ZFRGaWtqR0hfa3pwdA?oc=5",
+    "published": "2026-12-24T04:22:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N029"
+   },
+   {
+    "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+    "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+    "published": "2026-12-24T05:21:14.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N030"
+   },
+   {
+    "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders",
+    "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders/article71840274.ece",
+    "published": "2026-12-24T05:30:35.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N031"
+   },
+   {
+    "title": "No sambal, no life? Indonesia’s eateries face the heat of soaring chilli prices",
+    "url": "https://www.scmp.com/week-asia/economics/article/3379187/no-sambal-no-life-indonesias-eateries-face-heat-soaring-chilli-prices",
+    "published": "2026-12-24T06:00:07.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N032"
+   },
+   {
+    "title": "Pakistani astronaut recalls guidance from China's space heroes",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tU2lNT0RVbUN5aG5MR3BGOHM1VmhfemtSWWdza2VuS21RODMzS0JBc3lKN3doaTBWdGNjZmxzUlhxQjJ3QTRvRC1sdUc0UFJLNEFJSjhOZlFzVS1Ya18tZHVPeXlialRRa0M3MEgyejg3SHZRcEpLb1BRZE9MZw?oc=5",
+    "published": "2026-12-24T05:50:39.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N033"
+   },
+   {
+    "title": "Honda approaches Nissan about capital alliance | NHK WORLD-JAPAN News",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZTE1WbVhhTmdpMldjN3dNZ3RrNENEWkhTM3RLLUpUZkxEWkxFdmFMODZabjJnazZPQ2tLVzREdm53dWx3RTdwQi13eWxUcjFxZ2I0RHVROTVSSUdSQVBpQ1VEcw?oc=5",
+    "published": "2026-12-24T04:29:28.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N034"
+   },
+   {
+    "title": "At world’s biggest AI conference, all eyes were on automated research",
+    "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N035"
+   },
+   {
+    "title": "See the data behind our investigation of deaths at the border",
+    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "published": "2026-12-23T17:00:00.000Z",
+    "source": "MIT Technology Review",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N036"
+   },
+   {
+    "title": "Peru landslide death toll jumps as rescue efforts continue",
+    "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T03:38:18.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N037"
+   },
+   {
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T01:46:12.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N038"
+   },
+   {
+    "title": "The best of the long read in 2026",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ0RMM3d0UDg3cXp4M1N1VHd6YUQ4ZkdKQmdhX25PRnpJaXhiZnluSGNwRmxGX1hUUVFlZFh2c3d1OEgzNkZXZjh0NHZUVTR5NEszcVZ1WDJCVjE4Y2w2SXpJUFVic0tobDdJUWttenRfeGJ0amhIaWIwdUNJcXVQR2xqeXA?oc=5",
+    "published": "2026-12-24T05:00:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N039"
+   },
+   {
+    "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+    "published": "2026-12-23T09:40:59.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N040"
+   },
+   {
+    "title": "Steinmeier: German democracy 'stronger than some believe'",
+    "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T23:04:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N041"
+   },
+   {
+    "title": "US and China extend trade truce by six months, freezing tariffs until July",
+    "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+    "published": "2026-12-24T00:54:09.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N042"
+   },
+   {
+    "title": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUFMeGZoaWc1WVYzMzdldmkzelF6bjZtMkZCOThKeG1WVW45VFNtbDk3bHdEUWRHS3dFdHBXWU9vMGRTOTBWTnJLb3V4cGhSeWRWWktNNTZDdkhWYzRuQXlacjJRUmJCU0xveFBhcDVLcXA4U0JHM2luRVhxU3JYYl9mOEhHS1VHMWNFTUl6Nm1YbkljcGhHSzVzTjdZQkN6V2I2ZlJHZXM?oc=5",
+    "published": "2026-12-24T04:06:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N043"
+   },
+   {
+    "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "published": "2026-12-24T04:36:40.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N044"
+   },
+   {
+    "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders | Part 2",
+    "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders-part-2/article71848044.ece",
+    "published": "2026-12-24T05:29:09.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N045"
+   },
+   {
+    "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+    "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+    "published": "2026-12-24T05:46:50.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N046"
+   },
+   {
+    "title": "Student who was suspended over steamed buns gets apology",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00djN3RjJKdFNXVS0yM0tTMkM0YjBMMWJyekFwS2Z0Q1RLbWVzdmNKazdxM0xUcFVGTG1Sc2lobEZJMGIyakFuSC1kUFhJU25FQjZQWkRBc1FvS0FqVnhqREFtTVlsTng4d2RUbVBNSFExcnpBUmNkekxRNm03Zw?oc=5",
+    "published": "2026-12-24T05:45:47.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N047"
+   },
+   {
+    "title": "US officials: US, China extend trade truce for 6 months",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Hb2l1S2J4WkRpWWFiRC1ZOUx5YmlzVklFXzhRVkV2cFJtZzVtQ0g4NGJqWTFSdTFvbkRmNUdTWWxlU0JpTDBTamdjbS1NY3FHN0ZDVUFzdXlsNXNYM0d0czFYMA?oc=5",
+    "published": "2026-12-24T02:48:25.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N048"
+   },
+   {
+    "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+    "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N049"
+   },
+   {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "published": "2026-12-23T17:00:00.000Z",
+    "source": "MIT Technology Review",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N050"
+   },
+   {
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-24T03:20:17.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N051"
+   },
+   {
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T23:54:02.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N052"
+   },
+   {
+    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGg4T0VTYXBlYnhRRkV1X2dVcXZyVHBodXBZVVVSbXdpOUxVbUhUdHowU3hGRU02UlJiaGRJS2c3ZXFnRTU5WGlCczRITkZod3JBZ08zTWNHaXJBU1dxQTBwWkpvS0t1LUtFbWNJaE5LQ3puMmFDRmdkejhKRHUxSW5WaTRJMGdD?oc=5",
+    "published": "2026-12-24T02:46:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N053"
+   },
+   {
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "published": "2026-12-23T06:11:14.000Z",
+    "source": "NPR",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N054"
+   },
+   {
+    "title": "Ukraine: Christmas holiday ceasefire goes into effect",
+    "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T21:24:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N055"
+   },
+   {
+    "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+    "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+    "published": "2026-12-23T23:38:15.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N056"
+   },
+   {
+    "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5",
+    "published": "2026-12-24T03:48:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N057"
+   },
+   {
+    "title": "Finland shoots down flying object, probes suspected airspace violation",
+    "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+    "published": "2026-12-24T03:46:57.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N058"
+   },
+   {
+    "title": "Kenya officially Ebola-free: health ministry",
+    "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+    "published": "2026-12-24T05:03:48.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N059"
+   },
+   {
+    "title": "Hong Kong Jockey Club takes in 2 horses on ‘exceptional basis’ after riding school closes",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379222/hong-kong-jockey-club-takes-2-horses-exceptional-basis-after-riding-school-closes",
+    "published": "2026-12-24T05:36:22.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N060"
+   },
+   {
+    "title": "China conducts special maritime operation east of Taiwan Island",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMU5sN2M1cnlBWlRDZ3NiSGhNTHhnREJOTWZJYlpXTE1fOTJZWGNfU0hldS1RODlNOExRNzFPT3ZGdnRPZ0lxWjYwMkJsckZYZlR1SzlHVG5VdURJajBfNktuN3lpWVZLb21PVHE4Wnl3WVJJbERDQ2dqX2JVUQ?oc=5",
+    "published": "2026-12-24T05:41:29.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N061"
+   },
+   {
+    "title": "Thais allegedly sent to fight for Russia against Ukraine",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JMTRqeFRRVUFLUEdEQ1ktSC1INmgxV0FWMjZCX3FKWlNNQThTYjBjLTh1ellERm9OWkFvRzIwcl9ncmFpMzF2X1drZjFGbm5ISC1rcFl6aHBkN183T0JfcjBGYw?oc=5",
+    "published": "2026-12-24T02:45:29.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N062"
+   },
+   {
+    "title": "Mysterious MERS cases in China are no cause for alarm, scientists say",
+    "url": "https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N063"
+   },
+   {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "published": "2026-12-23T13:10:00.000Z",
+    "source": "MIT Technology Review",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N064"
+   },
+   {
+    "title": "Severe weather threatens busy US holiday travel",
+    "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T12:54:11.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N065"
+   },
+   {
+    "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk1qS2t0YU1lNmh2WXFrbW9ybUJDUGJsYmdsYmhWb3FIalA2bHM3VDY0LUtLYS1Bdkg0Q3VqUE15MXdkWldwemx3Q1gxNFNubGtGRjBLaDJidUVZQ3BzZWFSaWJsOG1tS0lpUDktYm1lcndySndsOU1vUzVSUVQxLVVuRDM1dmZjcGVaS3cxemxKd0IxOFprenN5bw?oc=5",
+    "published": "2026-12-24T02:31:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N066"
+   },
+   {
+    "title": "El Nino fueled mudslides kill dozens in Peru",
+    "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T20:33:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N067"
+   },
+   {
+    "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+    "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+    "published": "2026-12-23T21:05:23.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N068"
+   },
+   {
+    "title": "Trump signs $1.4 trillion farm bill into law",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+    "published": "2026-12-24T03:43:41.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N069"
+   },
+   {
+    "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
+    "url": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
+    "published": "2026-12-24T04:54:59.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N070"
+   },
+   {
+    "title": "Chilly weekend after Christmas expected in Hong Kong",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379220/chilly-weekend-after-christmas-expected-hong-kong",
+    "published": "2026-12-24T05:12:48.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N071"
+   },
+   {
+    "title": "China's childcare subsidy program benefits over 29m families in 2026",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdjlIRGNnWTlubXlDNVVkRjRzSEJsX3NjbFV5OTVDWmJLRTJJcVVlTWM0RFZNdVNoem5PdTczS0MyQ1h6dzRsMHllTEliUEFLYm5EMlhMeUk4aUp5QmU3YnU0OGR1eTZsWVQxOWVGQ2d4eTc2SDNab29HNWxQQQ?oc=5",
+    "published": "2026-12-24T04:25:20.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N072"
+   },
+   {
+    "title": "Japan Embassy meets with journalist detained in Russia | NHK WORLD-JAPAN News",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hb284UDlRQkp0Z2JweHF3X014T3dQbjFZNFJkRFNFYm1XTGs2SjhtRFNjOUpUVWRhdGF3eUJMaWFyZ2dwcmNtbWdtUzNLUDJFQ2FObUxGNGM0NF8zVlpyU1phZw?oc=5",
+    "published": "2026-12-23T23:51:05.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N073"
+   },
+   {
+    "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+    "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N074"
+   },
+   {
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+    "published": "2026-12-23T10:00:00.000Z",
+    "source": "MIT Technology Review",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N075"
+   },
+   {
+    "title": "Dozens killed in second deadly mudslide in Peru in a week",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T10:18:51.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N076"
+   },
+   {
+    "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHkwcHhTdXhJZnFuQUhPdUZobEF6aXVEMURTSlVXMEpLUG9SMEgxbklTYkdQQnpRRWdwanZvdG5oQ29xb1VyamtQQTJGYnJVWGl4ZUlmemFONFlqeDhMVTlQR1FjLUpBSE93RmM5SFpVVTZ5TDhLQjBpb1dlb09ta0h5TmNlaGxlcnFSdjNQUGxmSUdHUG1jM1F3OTEtaVR1ZUdyNURyLTQteEw4MTdfNkNuWXNZZw?oc=5",
+    "published": "2026-12-24T01:20:36.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N077"
+   },
+   {
+    "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+    "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T19:18:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N078"
+   },
+   {
+    "title": "Spain's conservatives take control of new parliament with support from far right",
+    "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+    "published": "2026-12-23T19:00:10.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N079"
+   },
+   {
+    "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+    "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5",
+    "published": "2026-12-24T02:48:04.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N080"
+   },
+   {
+    "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
+    "published": "2026-12-24T03:25:47.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N081"
+   },
+   {
+    "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+    "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+    "published": "2026-12-24T04:37:13.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N082"
+   },
+   {
+    "title": "In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders",
+    "url": "https://www.scmp.com/economy/china-economy/article/3379202/effort-woo-super-individuals-shanghai-offers-token-credits-solo-ai-founders",
+    "published": "2026-12-24T05:00:15.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N083"
+   },
+   {
+    "title": "Flying squirrel caught on camera in snowy Zhangjiajie",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjRyOS1oWFVXRVl0YjBoMmRqc0hac3FfaThkaF90ZkF2TnV1UlR2cGs4Zk0zaVpDeG5PZW1pWFRJbmZiVGhMYVRLeTZuTmpHQ05LdTNSc2d2MUhoOWVjdmxhZUlBZ2J6NnFqZFVCakJWaTlNTGM3VEdmZEM0c0ZPcEtmN0NrTnRpdEd4aTBVNHN2dW9JbWhPUVpYWG5WM291cENPQ0pnT2VEZ0xNRmI0RDVZSVVWTWZrV3ktRG1sY29rdWo1eDJn?oc=5",
+    "published": "2026-12-24T03:12:39.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N084"
+   },
+   {
+    "title": "Japan remembers Clint Eastwood | NHK WORLD-JAPAN News",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MYU1RRmg3MW9tR2dJZXhTNkJOWktJNTl0bjhyc2RtSURZaVlma3drajBKY2FCRFRybFBVa0FkUnV1Z1BkbkYyVGJZT0ctOG5uS3JHS21Qb0JlVjJVcllNRlZIZw?oc=5",
+    "published": "2026-12-23T23:48:40.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N085"
+   },
+   {
+    "title": "Security camera captures quake splitting the earth",
+    "url": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N086"
+   },
+   {
+    "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T23:00:52.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N087"
+   },
+   {
+    "title": "Venezuelan man shot by ICE in Texas released from federal custody",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHhCcFhRQ3JrYjlVbDVOVHZDRDAxdTN4dThwNkNaY0VPdU9lbTZHaUtsWUk3ZVNxbUloUWx3NkRmVW9faThJTW1aV1Jzd0hSWWFiXzNQR3czNWlJZ2NPOWZTTVpDSkVjUVcxYmZBV1gyTjd5Y001SWcxRGp3UUdFTEpPQ0lTdExkNDdEbHVPSFNia1AyeFZV?oc=5",
+    "published": "2026-12-24T00:56:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N088"
+   },
+   {
+    "title": "Spain to boycott Eurovision for second year in a row",
+    "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T17:27:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N089"
+   },
+   {
+    "title": "How the ‘pink city’ of Toulouse became France’s third largest",
+    "url": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
+    "published": "2026-12-23T18:49:29.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N090"
+   },
+   {
+    "title": "Court closes case against Mexican vampire author accused of inciting real-life murder",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRLcUFtWThGcm5GMkVWbkZoeWY5TGxWVnpFa1pac1UyU2F2RHc5a1g0SWdUR3hnN3hpQlpUQkVUSU9jNFNESllJQUZTc3doVXZuY090ZkZ1dnlIWHRGR1poaHhxUGhUM3dYMWQxU1hBZGRFaFBPLV9TVnBmTHhjdkRkMmtXVHV0WTh2U0diZDVoNHJVZFhoYm5oTzVQRFVtREljWU94R2FTWXpy?oc=5",
+    "published": "2026-12-24T02:38:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N091"
+   },
+   {
+    "title": "Can West Africa stay economically united after the Sahel split?",
+    "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+    "published": "2026-12-24T02:33:44.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N092"
+   },
+   {
+    "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
+    "url": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
+    "published": "2026-12-24T03:37:28.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N093"
+   },
+   {
+    "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+    "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink",
+    "published": "2026-12-24T05:00:09.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N094"
+   },
+   {
+    "title": "Ambassador of North Macedonia to China: Films connect our cultures",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekdXajd6X0NhUUJpaTh6bEVWcWZ5aExycnppekgtUWlvYkpfVWRKWlVrQ3ZtVzBwTjVBZC1iWlVSYldsZk1lRGtaNk1sWWI0WmVZVU9wNGNsZHhlQThwZW5EREFOcS1oTDMzRWVkemV5QTk1a1BuUlRaeHl1c3B6Tg?oc=5",
+    "published": "2026-12-24T03:05:49.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N095"
+   },
+   {
+    "title": "Man robbed of over $700,000 in Nagoya",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xVTd2NVpaQ1dsWVVyUGgwZVMyQVVURU9DZGp0QVlvZXJkc0JiWENCV3gtbUgxbzVad0oyX0tLUGNtbHV2R2Vwa3B1elB0akRmd1lCRDhqM3N0RFY4bW5ZTVdpOA?oc=5",
+    "published": "2026-12-23T21:25:10.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N096"
+   },
+   {
+    "title": "Move over, oysters: Nautiluses can make pearls, too",
+    "url": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N097"
+   },
+   {
+    "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T23:00:48.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N098"
+   },
+   {
+    "title": "Final supermoon of 2026 to brighten UK skies tonight",
+    "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T09:18:38.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N099"
+   },
+   {
+    "title": "Victorian Coalition fury as One Nation joins with Greens and Labor to thwart bid to rush new bail laws",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHJVN3o1RFZGR01pRGZGdk1BQmppZ3pRbW8teVVBMm93cVBfTldDOW8yd0w3S01HTjdPRnhvcWh3WmZIYi1kZUVpbXBaZXI4TkZlalh1NFZMM3hEaGR5ZVRfOTB6VDVFeU1DUkxzakk3SktfNXpnb2JjZURKMWxlcjZRVmVSeVVrUk0xOUowaDJ4bXJIYmlTRjJmOEtRdFdSVW9CdW1qZlVYTG1ERWkzOVBNQkF3ZUpMdlUwT0plYw?oc=5",
+    "published": "2026-12-24T00:36:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N100"
+   },
+   {
+    "title": "Myanmar military announces Christmas ceasefire",
+    "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T15:46:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N101"
+   },
+   {
+    "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+    "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+    "published": "2026-12-23T17:55:11.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N102"
+   },
+   {
+    "title": "Clint Eastwood rode alone in American movies: An appreciation",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY2RIOGR4TDBBS0JEdURJSld4S0NpcXo0dmVFd2RlSDA3T1JpTmVYZlRBaVVPSnkwdWctUlEweWdSYXUtNlFUX044Y2JwNV9GTk9CQUVJY1dNbzE2aGpENVg3RzZtVVJxb0JVYl90TC14dnJwNUFRQ3A2b0o0WEJHdlVETThqdnhHYlVMY0hOS3g1c3dqVnkxbA?oc=5",
+    "published": "2026-12-24T02:05:00.000Z",
+    "source": "AP",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N103"
+   },
+   {
+    "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+    "published": "2026-12-24T02:10:17.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N104"
+   },
+   {
+    "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+    "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
+    "published": "2026-12-24T02:49:07.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N105"
+   },
+   {
+    "title": "Ocean Park reopens observation tower after no mechanical or operational issues found",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379216/ocean-park-reopens-observation-tower-after-no-mechanical-or-operational-issues-found",
+    "published": "2026-12-24T04:58:18.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N106"
+   },
+   {
+    "title": "Drone delivery takes off from rooftops in Changsha",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc29wa2RLVlo1WkhRZV9UN3VTT2JseER5WEZaekxzZjVhcl9rWEVqZ2M5UW1RRHhvVG5HVzU2d2luY0VWUkhvMWtpMHlKVXd6RzJWZlhmOV8tMXJlWUc2eGMyUURLS3dJcFFuclEzdE56cXdJaDhHRnpGOEVJQlJ5MHB3?oc=5",
+    "published": "2026-12-24T03:02:33.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N107"
+   },
+   {
+    "title": "Air to Oysters: Decentralizing Water - BIZ STREAM | NHK WORLD-JAPAN",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FWGVfeGhGcVVIT1JoMk1EM2k0eUtkNzRyVUdpZlBBaFNYUnRxaTZ1WlA0Q294UFVuMVF0M3pHM3ViUFlJcGZHeEVXRzdySXN6dno4V0U0RU9TckpGeVE?oc=5",
+    "published": "2026-12-23T14:15:00.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N108"
+   },
+   {
+    "title": "Judge restores energy grants to University of California after finding termination was politically motivated",
+    "url": "https://www.science.org/content/article/judge-restores-energy-grants-university-california-after-finding-termination-was",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N109"
+   },
+   {
+    "title": "The doctor taking on India's healthcare giants to save children",
+    "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T22:54:43.000Z",
+    "source": "BBC",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N110"
+   },
+   {
+    "title": "Christmas Eve supermoon set to light up sky",
+    "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-23T06:06:07.000Z",
+    "source": "BBC Science",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N111"
+   },
+   {
+    "title": "Three people killed after warehouse under construction in Texas collapses",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01UFU4eGtNajBzcEtpZk1qeFNxOGhBMHhFQjlYTzlTVVA1WUVqM2M3ZldvVTE0aEl2UDQ3MlFfMTVKUFJrbUNUM1ZNeG14Vk1nMDZVX1A2aUt3MjZpYVFJSjllZFVZbE5zbHlTMWcxdzA4TU9LXzA1MDF6bkNHUQ?oc=5",
+    "published": "2026-12-23T23:56:00.000Z",
+    "source": "The Guardian",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N112"
+   },
+   {
+    "title": "Pakistan's mineral ambitions hampered by division, violence",
+    "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
+    "published": "2026-12-23T14:15:00.000Z",
+    "source": "DW",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N113"
+   },
+   {
+    "title": "Bad weather threatens havoc on US holiday travel",
+    "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+    "published": "2026-12-23T17:33:39.000Z",
+    "source": "France 24",
+    "region": "West",
+    "kind": "news",
+    "lab": null,
+    "id": "N114"
+   },
+   {
+    "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+    "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+    "published": "2026-12-24T01:12:41.000Z",
+    "source": "Al Jazeera",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N115"
+   },
+   {
+    "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+    "url": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+    "published": "2026-12-24T01:39:37.000Z",
+    "source": "The Hindu",
+    "region": "Global",
+    "kind": "news",
+    "lab": null,
+    "id": "N116"
+   },
+   {
+    "title": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
+    "published": "2026-12-24T04:30:15.000Z",
+    "source": "SCMP",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N117"
+   },
+   {
+    "title": "Wuyishan tea garden embraces eco-friendly cultivation",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhM3Z1VDVqS1NxMHIzcHFxT1lEYjM3TjFuXzVnMTVXWjJfODVGWHM2NVFDd2IzeklET1M1bFBQdW0yZEpIeVVDTFNzbjZCV3FuNFN2dkQ4VjFlbFRDaDlpRmpjMlVsTVppZ1VaUHVlb3YyTURySVJmcjBQOEUtQQ?oc=5",
+    "published": "2026-12-24T02:48:15.000Z",
+    "source": "China Daily",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N118"
+   },
+   {
+    "title": "Kyu-Furukawa Gardens, Tokyo - The Garden Way | NHK WORLD-JAPAN",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1VVhrVXpUVDZ2MGFiZW9wLUtCUkpwbWxZeXQzX2FQcm5EV004d25xdUNUdlVTTk5sOWlvX2JxSUZkeTNaU3FkS3NKYmwtV3U4ZDVUb1RKWWFHRUYyc2c?oc=5",
+    "published": "2026-12-23T11:37:44.000Z",
+    "source": "NHK World",
+    "region": "East",
+    "kind": "news",
+    "lab": null,
+    "id": "N119"
+   },
+   {
+    "title": "Sjögren’s disease, a poorly understood autoimmune condition, gets its first treatment",
+    "url": "https://www.science.org/content/article/sjögren-s-disease-poorly-understood-autoimmune-condition-gets-its-first-treatment",
+    "published": null,
+    "source": "Science",
+    "region": "Science",
+    "kind": "news",
+    "lab": null,
+    "id": "N120"
+   }
+  ],
+  "sources": {
+   "BBC": 10,
+   "BBC Science": 10,
+   "AP": 10,
+   "France 24": 10,
+   "NPR": 4,
+   "Al Jazeera": 10,
+   "The Hindu": 10,
+   "DW": 10,
+   "Science": 10,
+   "MIT Technology Review": 5,
+   "The Guardian": 10,
+   "NHK World": 10,
+   "Reuters": "error: HTTP 429",
+   "China Daily": 10,
+   "Xinhua": "error: HTTP 429",
+   "SCMP": 10,
+   "Nature": 0,
+   "corp:OpenAI": 3,
+   "corp:Google DeepMind": 1,
+   "corp:xAI": 0,
+   "corp:Google": 1,
+   "corp:Moonshot": 0,
+   "corp:Anthropic": 3,
+   "corp:Mistral": 3,
+   "corp:Qwen (Alibaba)": "error: HTTP 429",
+   "corp:DeepSeek": 0,
+   "corp:MiniMax": 1,
+   "corp:Z.ai": 1
+  }
+ },
+ "quotes": [
+  {
+   "slot": 0,
+   "t": "2026-12-24T06:01:09.019Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5125,
+    "completion_tokens": 1759,
+    "total_tokens": 6884,
+    "cost": 0.019076,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.019076,
+     "upstream_inference_prompt_cost": 0.008522,
+     "upstream_inference_completions_cost": 0.010554
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1518,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 11,
+   "d": 28.5,
+   "asi": 2044,
+   "pasi": 2.2,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 12,
+   "pgy": 2027,
+   "race": [
+    47.5,
+    36.5,
+    16
+   ],
+   "pause": 4,
+   "labor": 2048,
+   "pick": "OpenAI",
+   "own": 13.5,
+   "trust": 15,
+   "sim": 14,
+   "built": 1,
+   "contact": 3500,
+   "qday": 2042,
+   "peace": 2180,
+   "assessment": "Focus on automated research at the main AI conference slightly raises the chance that capability gains compound faster than governance, while the six-month US–China tariff truce does little to slow the chip-constrained race. Temporary ceasefires do not move the long median for a year without war.",
+   "top": "N035",
+   "considered": [
+    "N014",
+    "N002",
+    "N009",
+    "N064",
+    "N003",
+    "N005",
+    "N010",
+    "N083",
+    "N061"
+   ]
+  }
+ ]
+}

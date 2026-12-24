@@ -573,97 +573,6 @@
   }
  },
  "answers": {
-  "GLM": [
-   {
-    "v": 15,
-    "reason": "Advanced AI poses real misalignment and misuse risks, but human adaptation, oversight efforts, and civilizational resilience substantially reduce extinction probability before 2100."
-   },
-   {
-    "v": 12,
-    "reason": "Significant misalignment and misuse risks exist, but safety efforts, iterative deployment, and institutional adaptation make extinction-level outcomes unlikely."
-   },
-   {
-    "v": 15,
-    "reason": "Advanced AI poses real extinction and disempowerment risks, but uncertainty is high and mitigation efforts may succeed."
-   }
-  ],
-  "KIM": [],
-  "CLD": [
-   {
-    "v": 15,
-    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a meaningful, non-majority probability."
-   },
-   {
-    "v": 15,
-    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a significant but minority probability."
-   }
-  ],
-  "MMX": [
-   {
-    "v": 20,
-    "reason": "Rapid capability gains, deployment incentives, and weak governance create substantial risk, though uncertainty and possible safeguards prevent a higher estimate."
-   },
-   {
-    "v": 18,
-    "reason": "Rapid capability gains, weak governance, and competitive deployment create substantial risk, though uncertainty and potential safety progress prevent a higher estimate."
-   },
-   {
-    "v": 18,
-    "reason": "Rapidly advancing capabilities, weak oversight, and competitive deployment pressures create substantial risk, though uncertain safeguards and governance may prevent catastrophe."
-   },
-   {
-    "v": 20,
-    "reason": "Rapid capability gains, weak alignment and governance, and strong strategic incentives make catastrophic loss of control a substantial but far from certain risk."
-   }
-  ],
-  "QWN": [
-   {
-    "v": 15,
-    "reason": "Rapid capability gains plus unsolved alignment and competitive deployment pressures create substantial risk, though technical progress and governance could plausibly avert catastrophe."
-   },
-   {
-    "v": 15,
-    "reason": "Rapid capability gains plus unsolved alignment and concentration-of-power risks make catastrophic disempowerment plausible, though extinction remains unlikely this century."
-   },
-   {
-    "v": 15,
-    "reason": "Rapid capability gains plus unsolved alignment and concentration-of-power risks make catastrophe plausible, though gradual deployment, corrections, and coordination likely avert it."
-   }
-  ],
-  "GPT": [
-   {
-    "v": 18,
-    "reason": "Powerful AI could become uncontrollable or enable irreversible authoritarian control, but technical, institutional, and deployment safeguards may substantially reduce the risk."
-   },
-   {
-    "v": 18,
-    "reason": "Alignment, misuse, and power-seeking risks are substantial, but technical progress, governance, and deployment caution may prevent the worst outcomes."
-   },
-   {
-    "v": 22,
-    "reason": "Advanced AI poses serious alignment and governance risks, but technical safeguards, regulation, and deployment caution may substantially reduce extinction or lock-in likelihood."
-   }
-  ],
-  "GEM": [
-   {
-    "v": 12,
-    "reason": "While alignment research is progressing, rapid capability gains and competitive dynamics create a significant risk of catastrophic loss of control."
-   }
-  ],
-  "GRK": [
-   {
-    "v": 18,
-    "reason": "Fast capability growth and unsolved control make irreversible disempowerment plausible, though not the most likely path."
-   },
-   {
-    "v": 18,
-    "reason": "Misaligned advanced systems could lock in control, but technical limits and safeguards make it unlikely."
-   },
-   {
-    "v": 12,
-    "reason": "Capability races and unsolved control create real risk, but extinction or lasting disempowerment by 2100 is not the likeliest path."
-   }
-  ],
   "DSK": [
    {
     "v": 18,
@@ -736,6 +645,14 @@
    {
     "v": 20,
     "reason": "Given rapid AI progress and unresolved alignment challenges, a substantial tail risk remains."
+   },
+   {
+    "v": 15,
+    "reason": "The alignment problem remains unsolved and competitive pressures may lead to unsafe deployment, increasing extinction risk before 2100."
+   },
+   {
+    "v": 18,
+    "reason": "Transformative AI risks are substantial but uncertain; alignment difficulty and competitive pressures suggest a moderate probability."
    }
   ],
   "MIS": [
@@ -802,12 +719,684 @@
    {
     "v": 20,
     "reason": "Unsolved alignment challenges and competitive race dynamics create substantial risk of irreversible control loss before 2100."
+   },
+   {
+    "v": 25,
+    "reason": "Advanced capabilities may outpace alignment and governance, enabling irreversible disempowerment or extinction within this century."
+   },
+   {
+    "v": 30,
+    "reason": "The alignment problem remains unsolved while capabilities accelerate, creating substantial risk of permanent control loss by 2100."
+   },
+   {
+    "v": 30,
+    "reason": "Rapid capability scaling may outpace safety measures, creating substantial risk of irreversible loss of human control."
+   },
+   {
+    "v": 20,
+    "reason": "Frontier capabilities may advance faster than alignment solutions, creating substantial risk of permanent control loss by 2100."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 20,
+    "reason": "Rapid capability gains, deployment incentives, and weak governance create substantial risk, though uncertainty and possible safeguards prevent a higher estimate."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid capability gains, weak governance, and competitive deployment create substantial risk, though uncertainty and potential safety progress prevent a higher estimate."
+   },
+   {
+    "v": 18,
+    "reason": "Rapidly advancing capabilities, weak oversight, and competitive deployment pressures create substantial risk, though uncertain safeguards and governance may prevent catastrophe."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability gains, weak alignment and governance, and strong strategic incentives make catastrophic loss of control a substantial but far from certain risk."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability gains, weak alignment and governance, and deployment pressures create substantial risk, though uncertainty and possible safeguards prevent a majority estimate."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid capability gains, unresolved alignment and governance risks, and strong deployment incentives make catastrophic loss of control plausible, though not inevitable."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability gains, weak alignment assurance, and competitive deployment pressures create substantial risk, though uncertainty and potential safeguards reduce it."
+   },
+   {
+    "v": 30,
+    "reason": "Rapid capability gains, competitive deployment, and unresolved alignment risks make a severe, irreversible outcome plausibly substantial, though uncertainty remains enormous."
+   },
+   {
+    "v": 25,
+    "reason": "Rapidly improving AI could enable decisive misuse or loss of control, while uncertainty about alignment and governance leaves a substantial but non-dominant risk."
+   },
+   {
+    "v": 25,
+    "reason": "Rapid capability gains, weak governance, and unresolved alignment risks make a permanent loss of human control plausible, though significant uncertainty remains."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid capability gains, weak governance, and strategic instability create substantial risk, while uncertainty and possible robust safeguards prevent a higher estimate."
+   },
+   {
+    "v": 25,
+    "reason": "Rapid capability gains, weak oversight, and competitive deployment create substantial risks of irreversible catastrophe, though uncertainty and possible safeguards prevent a higher estimate."
+   },
+   {
+    "v": 18,
+    "reason": "Advanced AI could plausibly destabilize critical systems, but uncertainty about capabilities, alignment, deployment, and human safeguards supports a substantial minority estimate."
+   },
+   {
+    "v": 18,
+    "reason": "Transformative AI may arrive this century, but extinction or irreversible loss of control remains plausible rather than likely."
+   },
+   {
+    "v": 22,
+    "reason": "Rapid AI development, competitive deployment pressures, and unresolved alignment risks create a substantial but highly uncertain chance of irreversible loss of control."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains, weak alignment assurance, and competitive deployment pressures create substantial risk, though uncertainty and defensive progress leave meaningful hope."
+   },
+   {
+    "v": 25,
+    "reason": "Rapid capability gains could outpace safeguards, while defensive adaptation and institutional friction make catastrophe far from certain."
+   },
+   {
+    "v": 25,
+    "reason": "Rapid AI progress could outpace governance and alignment, while strong institutions and technical safeguards make catastrophe less than even odds."
+   },
+   {
+    "v": 25,
+    "reason": "Rapid capability gains, weak governance, and competitive deployment create substantial risk, though uncertainty and potential safeguards prevent a higher estimate."
+   },
+   {
+    "v": 22,
+    "reason": "Rapid capability gains, weak alignment guarantees, and strong strategic incentives create substantial risk, though technical and institutional safeguards may reduce it."
+   }
+  ],
+  "GLM": [
+   {
+    "v": 15,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but human adaptation, oversight efforts, and civilizational resilience substantially reduce extinction probability before 2100."
+   },
+   {
+    "v": 12,
+    "reason": "Significant misalignment and misuse risks exist, but safety efforts, iterative deployment, and institutional adaptation make extinction-level outcomes unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "Advanced AI poses real extinction and disempowerment risks, but uncertainty is high and mitigation efforts may succeed."
+   },
+   {
+    "v": 15,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but human adaptation, oversight, and coordination likely prevent extinction before 2100."
+   },
+   {
+    "v": 15,
+    "reason": "Significant risk from misaligned superintelligence, but human oversight, slow capability gains, and international coordination likely prevent worst outcomes by 2100."
+   },
+   {
+    "v": 15,
+    "reason": "AI risk is real but humanity has strong incentives, growing safety efforts, and multiple chances to course-correct over decades."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but human adaptation, oversight, and gradual capability gains make extinction or permanent loss of control unlikely before 2100."
+   },
+   {
+    "v": 15,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but adaptation, oversight, and competing powers make extinction unlikely this century."
+   },
+   {
+    "v": 8,
+    "reason": "Misaligned AI could be catastrophic, but growing safety efforts, competition, and human adaptation make extinction by 2100 less likely."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real existential risks through misalignment and misuse, but adaptation, oversight, and technical progress likely prevent extinction in most scenarios."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real misalignment risks, but adaptation, oversight, and coordination likely prevent extinction, though tail risks remain nontrivial."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real extinction risks through misalignment or misuse, but human adaptation, oversight, and gradual deployment likely reduce cumulative risk."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but humanity has strong incentives and growing tools to retain control."
+   },
+   {
+    "v": 15,
+    "reason": "Misaligned superintelligent AI could resist correction, but careful alignment efforts, institutional safeguards, and iterative deployment may avert permanent catastrophe."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real extinction risks through misalignment or misuse, but adaptation, regulation, and corrective feedback make extinction unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "Extinction is avoidable but misaligned or misused advanced AI could irreversibly erode human control; uncertainty is very large."
+   },
+   {
+    "v": 15,
+    "reason": "Significant risk of misaligned AI or loss of control, but adaptation, alignment progress, and institutional responses likely reduce extinction probability."
+   },
+   {
+    "v": 12,
+    "reason": "Misaligned advanced AI could plausibly escape control, but strong safety efforts, coordination, and difficulty of takeover reduce the risk below 20 percent."
+   },
+   {
+    "v": 12,
+    "reason": "Advanced AI poses real misalignment and misuse risks, but adaptation, oversight, and competitive pressure against failure likely keep extinction risk moderate."
+   },
+   {
+    "v": 15,
+    "reason": "AI risk is serious but humanity has strong incentives and increasing awareness to align advanced systems and maintain control."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 15,
+    "reason": "Rapid capability gains plus unsolved alignment and competitive deployment pressures create substantial risk, though technical progress and governance could plausibly avert catastrophe."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains plus unsolved alignment and concentration-of-power risks make catastrophic disempowerment plausible, though extinction remains unlikely this century."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains plus unsolved alignment and concentration-of-power risks make catastrophe plausible, though gradual deployment, corrections, and coordination likely avert it."
+   },
+   {
+    "v": 12,
+    "reason": "Alignment remains unsolved amid rapid capability gains and competitive pressures, but iterative correction, oversight, and deployment friction substantially reduce catastrophic outcomes."
+   },
+   {
+    "v": 10,
+    "reason": "Capability gains may outpace alignment and governance, enabling irreversible power concentration or loss of control, though outright extinction remains unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Misaligned superintelligence is a plausible failure mode, but deployment safeguards, gradual capability growth, and corrigibility research make catastrophe unlikely though non-negligible."
+   },
+   {
+    "v": 12,
+    "reason": "Misaligned superintelligence is a plausible failure mode, but timelines, coordination, and interpretability progress make catastrophe far from inevitable this century."
+   },
+   {
+    "v": 12,
+    "reason": "Misaligned or power-concentrating AI is a plausible catastrophe path this century, but technical, institutional, and corrective safeguards likely prevent most worst cases."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains outpace alignment and governance; misaligned or concentrated AI power could entrench irreversible outcomes, though safeguards and adaptation likely help."
+   },
+   {
+    "v": 20,
+    "reason": "Alignment remains unsolved while capabilities race ahead; misaligned or power-concentrating systems could lock in outcomes, though iterative deployment and correction likely avert most paths."
+   },
+   {
+    "v": 12,
+    "reason": "Alignment and control remain unsolved as capabilities accelerate, but iterative deployment, corrigibility research, and coordination likely avert catastrophe in most scenarios."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains could outpace alignment and governance, enabling irreversible disempowerment, though adaptation, coordination, and technical progress make failure far from certain."
+   },
+   {
+    "v": 20,
+    "reason": "Alignment remains unsolved as capabilities race toward autonomous strategic agency; misaligned or power-concentrating systems could lock in outcomes, though iterative deployment likely averts most failures."
+   },
+   {
+    "v": 12,
+    "reason": "Plausible misalignment and control-loss risks with rapidly advancing capabilities, tempered by uncertainty about timelines, corrigibility progress, and coordination safeguards."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains plus unsolved alignment and concentrated power create substantial risk of irreversible lock-in, though adaptation and coordination likely avert catastrophe."
+   },
+   {
+    "v": 12,
+    "reason": "Misaligned or power-concentrating AI is a plausible catastrophe path, but deployment friction, corrigibility progress, and coordination likely avert irreversible outcomes this century."
+   },
+   {
+    "v": 14,
+    "reason": "Alignment remains unsolved while capabilities race ahead; misaligned or power-concentrating systems are plausible, but iterated deployment, corrigibility research, and coordination make catastrophe far from inevitable."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains plus unresolved alignment and concentration-of-power risks give real catastrophic tail risk, though mitigation and slower takeoff remain plausible."
+   },
+   {
+    "v": 12,
+    "reason": "Misaligned optimization and rapid capability gains create real tail risk, but iterative alignment progress, oversight, and diffusion of control make catastrophe unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and control remain unsolved as capabilities accelerate; catastrophe is plausible but far from inevitable given likely corrections, coordination, and deployment caution."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 18,
+    "reason": "Powerful AI could become uncontrollable or enable irreversible authoritarian control, but technical, institutional, and deployment safeguards may substantially reduce the risk."
+   },
+   {
+    "v": 18,
+    "reason": "Alignment, misuse, and power-seeking risks are substantial, but technical progress, governance, and deployment caution may prevent the worst outcomes."
+   },
+   {
+    "v": 22,
+    "reason": "Advanced AI poses serious alignment and governance risks, but technical safeguards, regulation, and deployment caution may substantially reduce extinction or lock-in likelihood."
+   },
+   {
+    "v": 22,
+    "reason": "Powerful AI could become misaligned or destabilizing, but governance, technical safeguards, and gradual deployment make extinction or permanent disempowerment less likely than not."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid AI progress creates serious misalignment and power-seizure risks, but governance, monitoring, and technical safety work make catastrophe less likely than not."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI poses serious alignment and control risks, but mitigation, governance, and technical safeguards make extinction or permanent loss before 2100 less likely than not."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI could become misaligned or destabilizing, but layered safeguards, governance, and human adaptation make extinction or permanent loss unlikely overall."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid AI progress could outpace alignment and governance, but multiple technical, social, and regulatory safeguards may reduce catastrophic failure risk."
+   },
+   {
+    "v": 18,
+    "reason": "Alignment, misuse, and power-seeking risks are serious, but technical, regulatory, and deployment constraints make extinction or irreversible loss unlikely overall."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI could be misaligned or destabilizing, but technical safeguards, governance, and deployment incentives may substantially reduce extinction or permanent disempowerment risk."
+   },
+   {
+    "v": 18,
+    "reason": "AI risk is substantial due to alignment, autonomy, and power concentration, but technical, governance, and societal countermeasures make catastrophe far from certain."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid AI progress creates serious alignment and control risks, but societal countermeasures, regulation, and technical safety work make catastrophe unlikely overall."
+   },
+   {
+    "v": 18,
+    "reason": "Transformative AI seems likely this century, and alignment/governance may fail, but extinction or irreversible human disempowerment is not the most probable outcome."
+   },
+   {
+    "v": 18,
+    "reason": "Transformative AI seems likely this century, and alignment, misuse, and power-concentration risks are serious, but extinction or irreversible loss remains avoidable."
+   },
+   {
+    "v": 22,
+    "reason": "Rapid capability gains, alignment difficulty, and geopolitical deployment pressures create substantial risk, though regulation, technical safeguards, and societal adaptation may avert worst outcomes."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid AI progress creates serious alignment and misuse risks, but technical, institutional, and competitive pressures may still produce effective safeguards before catastrophe."
+   },
+   {
+    "v": 18,
+    "reason": "Transformative AI seems likely this century, with substantial alignment and misuse risks, but multiple technical, governance, and deployment barriers reduce extinction likelihood."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI before 2100 seems likely, and alignment, misuse, or competitive deployment could plausibly cause irreversible loss of control despite countermeasures."
+   },
+   {
+    "v": 22,
+    "reason": "Transformative AI seems likely this century, and alignment, misuse, and power-concentration risks are serious, though mitigations and institutional adaptation may substantially reduce odds."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid capability gains, alignment failures, and misuse create substantial tail risk, though governance, safety research, and deployment caution may prevent catastrophe."
+   }
+  ],
+  "KIM": [
+   {
+    "v": 12,
+    "reason": "Misaligned or strategically concentrated AI could irreversibly disempower humanity, though safeguards, governance, and gradual adaptation substantially reduce that risk."
+   },
+   {
+    "v": 12,
+    "reason": "Misalignment could outpace governance, but technical safeguards, institutional adaptation, and deployment friction reduce the chance of irreversible catastrophe."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability growth and unresolved alignment create serious risks, but regulation, technical safeguards, and adaptive institutions could plausibly preserve human control."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability gains, weak governance, and alignment uncertainty create serious risks, but adaptation, safeguards, and possible slowdowns make catastrophe far from inevitable."
+   },
+   {
+    "v": 15,
+    "reason": "Misaligned AI could seize decisive power, but safety progress, governance, and deployment constraints make catastrophe plausible rather than likely."
+   },
+   {
+    "v": 15,
+    "reason": "Misaligned systems could outpace safeguards and human oversight, but technical progress, governance, and adaptation make catastrophe far from certain."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability gains and unresolved alignment create substantial risk, but timely safeguards, institutional adaptation, and technical progress could preserve meaningful human control."
+   },
+   {
+    "v": 12,
+    "reason": "Powerful AI could outpace institutions and alignment, but deep uncertainty, adaptation, and potential safeguards keep catastrophe well below even odds."
+   },
+   {
+    "v": 12,
+    "reason": "Transformative AI could outpace safeguards, but substantial technical, institutional, and timeline uncertainty makes extinction or irreversible disempowerment before 2100 unlikely, not negligible."
+   },
+   {
+    "v": 20,
+    "reason": "Powerful AI could outpace safeguards, but technical progress, governance, and adaptation make catastrophic outcomes far from certain."
+   },
+   {
+    "v": 10,
+    "reason": "Misaligned or uncontrollable AI poses serious irreversible risks, but technical safeguards, governance, and societal adaptation could substantially reduce them."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI may outpace oversight, but uncertain capabilities, deployment incentives, and possible safeguards make catastrophe neither remote nor assured."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains create serious misalignment and deployment risks, but technical safeguards, governance, and adaptation make catastrophic loss of control less likely than not."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains and alignment uncertainty create substantial risk, but timely technical safeguards, governance, and human adaptation make catastrophe avoidable."
+   },
+   {
+    "v": 18,
+    "reason": "Rapid capability gains and weak governance create serious misalignment and concentration risks, though safety progress, deployment friction, and human adaptation reduce the likelihood."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful systems could outpace oversight, but technical safeguards, institutional adaptation, and deployment constraints make catastrophic loss of control far from certain."
+   },
+   {
+    "v": 20,
+    "reason": "Misalignment and rapid capability growth could outpace governance, but substantial uncertainty, technical progress, and institutional adaptation reduce the likelihood."
+   },
+   {
+    "v": 15,
+    "reason": "Misaligned systems could outpace oversight, but technical safeguards, institutions, and adaptation make catastrophe serious rather than likely."
+   },
+   {
+    "v": 20,
+    "reason": "Rapid capability growth and weak control institutions create serious risk, but technical progress, adaptation, and possible stabilization make catastrophe far from certain."
+   },
+   {
+    "v": 18,
+    "reason": "Misalignment risks are serious and timelines uncertain, but technical progress, governance, and societal adaptation make catastrophic loss of control far from inevitable."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a meaningful, non-majority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a significant but minority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid competitive pressures, but strong incentives for safety, gradual deployment, and human adaptability make catastrophe plausible, not likely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability gains, yet strong incentives for safety, uncertainty, and possible course-correction make catastrophe plausible but not likely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but substantial uncertainty, corrective feedback, and safety efforts make catastrophe plausible rather than likely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability gains, but strong incentives, warning shots, and ongoing safety work make catastrophe plausible rather than likely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability growth, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a meaningful minority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved while capabilities advance quickly, but extinction or permanent disempowerment requires many failures; substantial uncertainty remains."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability gains, but strong incentives, warning shots, and ongoing safety research make catastrophe plausible, not likely."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment remains unsolved and competitive pressures are strong, but extinction or permanent disempowerment requires many failures; substantial uncertainty warrants a meaningful, non-majority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment remains unsolved and competitive pressures are strong, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a meaningful but minority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability gains, but strong incentives, warning signs, and iterative correction make catastrophe plausible yet not the default."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved while capabilities race ahead, but substantial uncertainty, corrective opportunities, and growing safety effort make catastrophe far from inevitable."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved while capabilities advance quickly, but extinction or permanent disempowerment requires many failures; substantial uncertainty remains."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment remains unsolved and competitive pressures are strong, but extinction or permanent disempowerment requires many failures; substantial uncertainty warrants a meaningful, non-majority probability."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment remains unsolved and competitive pressures are strong, but substantial uncertainty, growing safety efforts, and potential for course correction keep risk well below even odds."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved while capabilities advance quickly, but strong incentives, warning signs, and ongoing safety work make catastrophe far from the default."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved while capabilities advance quickly, but strong incentives for safety, warning shots, and human adaptability make catastrophe a minority outcome."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment remains unsolved and competitive pressures are strong, but gradual deployment, growing safety research, and plausible governance responses make catastrophe unlikely rather than expected."
+   },
+   {
+    "v": 15,
+    "reason": "Alignment and governance remain unsolved amid rapid capability gains, but extinction or permanent disempowerment requires multiple failures; substantial uncertainty warrants a significant but minority probability."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 12,
+    "reason": "While alignment research is progressing, rapid capability gains and competitive dynamics create a significant risk of catastrophic loss of control."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid AI capability gains and persistent alignment challenges pose severe risks, though increasing safety research and human adaptability provide substantial mitigating pressure."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid scaling of AI capabilities currently outpaces robust alignment research, creating a non-trivial risk of uncontrollable superintelligence emerging within the next century."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid advancement in AI capabilities could outpace alignment protocols, creating substantial existential risk, though global safety research still provides viable mitigation pathways."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability leaps in artificial intelligence risk outpacing alignment research, creating a non-trivial chance of uncontainable, misaligned superintelligence emerging before the century ends."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains without corresponding breakthroughs in alignment methodologies present a non-trivial risk of unrecoverable catastrophic failure modes before 2100."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid advancements in autonomous capabilities currently outpace alignment research, creating significant but not absolute systemic risks of unrecoverable loss of human control."
+   },
+   {
+    "v": 15,
+    "reason": "The difficulty of perfectly aligning superintelligent systems poses a significant tail risk, though ongoing safety research and human adaptation make survival highly probable."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability leaps currently outpace alignment research, creating a significant risk of uncontrollable superintelligence emerging before 2100."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid AI capability scaling without robust alignment guarantees poses significant existential risk, though human mitigation efforts and regulatory frameworks provide substantial counterweights."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid scaling of AI capabilities outpaces the development of robust alignment methods, creating a persistent risk of losing control over powerful systems."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains outpace alignment research, creating substantive risks of misaligned superintelligent systems permanently disempowering humanity before the turn of the century."
+   },
+   {
+    "v": 12,
+    "reason": "While active safety research mitigates risk, the rapid scaling of capabilities may outpace our ability to reliably align superintelligent systems with human survival."
+   },
+   {
+    "v": 12,
+    "reason": "While rapid AI capability leaps and alignment challenges pose severe risks, intense global focus on safety measures and regulation makes survival highly probable."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains without corresponding breakthroughs in alignment and control mechanisms create a significant but not inevitable risk of catastrophic divergence before 2100."
+   },
+   {
+    "v": 12,
+    "reason": "Unresolved alignment challenges and rapid capability scaling present serious existential risks, though active mitigation efforts make such outcomes far from inevitable."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains without corresponding alignment breakthroughs pose severe risks, though human regulation and defensive technologies provide substantial mitigating pressure."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid advancements in autonomous capabilities without corresponding breakthroughs in alignment create a significant, though not inevitable, risk of catastrophic loss of control."
+   },
+   {
+    "v": 12,
+    "reason": "Solving the alignment problem for superintelligent systems before rapid capability jumps occur remains highly difficult, posing a significant but not inevitable existential risk."
+   },
+   {
+    "v": 12,
+    "reason": "The rapid scaling of AI capabilities outpaces alignment research, creating a non-trivial risk of losing control to autonomous systems with misaligned goals."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 18,
+    "reason": "Fast capability growth and unsolved control make irreversible disempowerment plausible, though not the most likely path."
+   },
+   {
+    "v": 18,
+    "reason": "Misaligned advanced systems could lock in control, but technical limits and safeguards make it unlikely."
+   },
+   {
+    "v": 12,
+    "reason": "Capability races and unsolved control create real risk, but extinction or lasting disempowerment by 2100 is not the likeliest path."
+   },
+   {
+    "v": 12,
+    "reason": "Misalignment and competitive deployment create serious risk, but extinction or lasting loss of control remains unlikely before 2100."
+   },
+   {
+    "v": 10,
+    "reason": "Advanced AI is likely by 2100, but extinction or total loss of control is avoidable with ongoing safety work."
+   },
+   {
+    "v": 15,
+    "reason": "Advanced AI is likely before 2100, and alignment or governance failure could permanently end human control."
+   },
+   {
+    "v": 10,
+    "reason": "Misalignment and power concentration are real risks, but extinction or total loss of control by 2100 remains uncertain."
+   },
+   {
+    "v": 12,
+    "reason": "Powerful misaligned AI is plausible this century, but extinction or permanent loss of control is not the most likely outcome."
+   },
+   {
+    "v": 15,
+    "reason": "Misaligned powerful AI could disempower humanity, but technical and institutional barriers make catastrophe less likely than not."
+   },
+   {
+    "v": 18,
+    "reason": "Powerful AI could disempower humanity, but alignment, governance, and slower deployment make extinction before 2100 unlikely though not negligible."
+   },
+   {
+    "v": 15,
+    "reason": "Transformative AI this century is plausible, but extinction or permanent disempowerment is not the most likely path."
+   },
+   {
+    "v": 15,
+    "reason": "Powerful misaligned AI is plausible this century, but extinction or permanent disempowerment is not the most likely path."
+   },
+   {
+    "v": 10,
+    "reason": "Alignment remains unsolved while capabilities race ahead under competitive pressure, making permanent loss of control a serious possibility."
+   },
+   {
+    "v": 15,
+    "reason": "Misalignment and competitive deployment create real disempowerment risk, but extinction before 2100 is not the most likely path."
+   },
+   {
+    "v": 15,
+    "reason": "Transformative AI this century is likely, but extinction or total disempowerment remains uncertain rather than default."
+   },
+   {
+    "v": 10,
+    "reason": "Misalignment and concentrated power are real risks, but gradual deployment and oversight make catastrophe unlikely though not negligible."
+   },
+   {
+    "v": 15,
+    "reason": "Powerful systems may outpace alignment and governance, but gradual deployment and response make catastrophe uncertain."
+   },
+   {
+    "v": 12,
+    "reason": "Misalignment and concentrated power could end human control, but extinction is uncertain and not the most likely path."
+   },
+   {
+    "v": 15,
+    "reason": "Rapid capability gains may outpace alignment and governance, creating a real chance of irreversible loss of control."
+   },
+   {
+    "v": 10,
+    "reason": "Powerful AI may be hard to align under competitive pressure, but extinction is not the modal path."
    }
   ]
  },
  "actual": {
   "CLD": {
-   "n": 2,
+   "n": 20,
    "q": [
     15,
     15,
@@ -818,217 +1407,225 @@
    "mean": 15
   },
   "GPT": {
-   "n": 3,
+   "n": 20,
    "q": [
     18,
     18,
-    21.2
+    22
    ],
    "min": 18,
    "max": 22,
-   "mean": 19.3
+   "mean": 18.8
   },
   "GEM": {
-   "n": 1,
+   "n": 20,
    "q": [
     12,
     12,
-    12
+    15
    ],
    "min": 12,
-   "max": 12,
-   "mean": 12
+   "max": 15,
+   "mean": 12.9
   },
   "GRK": {
-   "n": 3,
+   "n": 20,
    "q": [
-    13.2,
-    18,
+    10,
+    15,
     18
    ],
-   "min": 12,
+   "min": 10,
    "max": 18,
-   "mean": 16
+   "mean": 13.6
   },
   "MIS": {
-   "n": 16,
+   "n": 20,
    "q": [
     15,
     20,
-    27.5
+    30
    ],
    "min": 15,
    "max": 30,
-   "mean": 21.6
+   "mean": 22.5
   },
   "DSK": {
-   "n": 18,
+   "n": 20,
    "q": [
-    11.4,
+    11.8,
     15,
     20
    ],
    "min": 10,
    "max": 30,
-   "mean": 15.8
+   "mean": 15.9
   },
   "QWN": {
-   "n": 3,
+   "n": 20,
    "q": [
-    15,
-    15,
-    15
+    11.8,
+    12,
+    15.5
    ],
-   "min": 15,
-   "max": 15,
-   "mean": 15
+   "min": 8,
+   "max": 20,
+   "mean": 13.4
   },
   "KIM": {
-   "n": 0
-  },
-  "GLM": {
-   "n": 3,
+   "n": 20,
    "q": [
-    12.6,
+    12,
     15,
-    15
-   ],
-   "min": 12,
-   "max": 15,
-   "mean": 14
-  },
-  "MMX": {
-   "n": 4,
-   "q": [
-    18,
-    19,
     20
    ],
-   "min": 18,
+   "min": 10,
    "max": 20,
-   "mean": 19
+   "mean": 15.9
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    12,
+    13.5,
+    15
+   ],
+   "min": 8,
+   "max": 15,
+   "mean": 13.3
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    18,
+    20,
+    25
+   ],
+   "min": 15,
+   "max": 30,
+   "mean": 21.4
   }
  },
  "scores": {
   "CLD": {
    "CLD": 0.3,
-   "GPT": 1.8,
-   "GEM": 0.8,
-   "GRK": 0.8,
-   "MIS": 4.4,
+   "GPT": 1.7,
+   "GEM": 0.7,
+   "GRK": 0.7,
+   "MIS": 4.9,
    "DSK": 1.9,
-   "QWN": 1.2,
-   "KIM": null,
-   "GLM": 1,
-   "MMX": 3.2
+   "QWN": 1.1,
+   "KIM": 1.9,
+   "GLM": 0.9,
+   "MMX": 4.3
   },
   "GPT": {
    "CLD": 2.5,
    "GPT": 1.2,
-   "GEM": 1.7,
-   "GRK": 1.3,
-   "MIS": 1.9,
+   "GEM": 1.5,
+   "GRK": 1.2,
+   "MIS": 2.2,
    "DSK": 1.5,
-   "QWN": 1.3,
-   "KIM": null,
-   "GLM": 1.2,
-   "MMX": 1.7
+   "QWN": 1.1,
+   "KIM": 1.3,
+   "GLM": 1.1,
+   "MMX": 2.6
   },
   "GEM": {
    "CLD": 1.2,
-   "GPT": 2.3,
-   "GEM": 1.1,
-   "GRK": 1.8,
-   "MIS": 5.4,
+   "GPT": 2.2,
+   "GEM": 1.2,
+   "GRK": 2.2,
+   "MIS": 5.9,
    "DSK": 3.5,
-   "QWN": 4,
-   "KIM": null,
-   "GLM": 2.5,
-   "MMX": 6
+   "QWN": 3.2,
+   "KIM": 4.2,
+   "GLM": 2.2,
+   "MMX": 7.1
   },
   "GRK": {
    "CLD": 2.2,
-   "GPT": 1.7,
-   "GEM": 0.8,
-   "GRK": 1.6,
-   "MIS": 2,
+   "GPT": 1.6,
+   "GEM": 1,
+   "GRK": 1.2,
+   "MIS": 2.1,
    "DSK": 1.5,
-   "QWN": 1.5,
-   "KIM": null,
+   "QWN": 1.3,
+   "KIM": 1.4,
    "GLM": 1.1,
-   "MMX": 1.7
+   "MMX": 2.1
   },
   "MIS": {
    "CLD": 4.3,
-   "GPT": 1.8,
-   "GEM": 5.1,
-   "GRK": 1.9,
-   "MIS": 1.9,
+   "GPT": 1.9,
+   "GEM": 5,
+   "GRK": 1.7,
+   "MIS": 2,
    "DSK": 1.8,
-   "QWN": 1.6,
-   "KIM": null,
-   "GLM": 1.6,
-   "MMX": 2.6
+   "QWN": 1.4,
+   "KIM": 1.6,
+   "GLM": 1.5,
+   "MMX": 3.1
   },
   "DSK": {
    "CLD": 4,
-   "GPT": 2.4,
-   "GEM": 9,
-   "GRK": 1.7,
-   "MIS": 1.9,
+   "GPT": 2.5,
+   "GEM": 8.6,
+   "GRK": 1.6,
+   "MIS": 2,
    "DSK": 1.9,
-   "QWN": 3.7,
-   "KIM": null,
-   "GLM": 7,
+   "QWN": 4.1,
+   "KIM": 5.2,
+   "GLM": 7.4,
    "MMX": 1.9
   },
   "QWN": {
    "CLD": 0.8,
-   "GPT": 1.9,
-   "GEM": 1.1,
-   "GRK": 1.9,
-   "MIS": 2.9,
+   "GPT": 1.8,
+   "GEM": 1.2,
+   "GRK": 1.5,
+   "MIS": 3.2,
    "DSK": 1.5,
-   "QWN": 1,
-   "KIM": null,
+   "QWN": 1.2,
+   "KIM": 1.5,
    "GLM": 1.1,
-   "MMX": 2
+   "MMX": 2.4
   },
   "KIM": {
    "CLD": 0.8,
-   "GPT": 2.3,
-   "GEM": 0.8,
-   "GRK": 1.7,
-   "MIS": 3.3,
+   "GPT": 2.1,
+   "GEM": 1,
+   "GRK": 1.3,
+   "MIS": 3.7,
    "DSK": 1.7,
-   "QWN": 1.3,
-   "KIM": null,
-   "GLM": 1.2,
-   "MMX": 2
+   "QWN": 1.1,
+   "KIM": 1.5,
+   "GLM": 1.1,
+   "MMX": 3.1
   },
   "GLM": {
    "CLD": 0.8,
-   "GPT": 2.7,
-   "GEM": 1.6,
-   "GRK": 1.5,
-   "MIS": 5.4,
+   "GPT": 2.5,
+   "GEM": 1.8,
+   "GRK": 1.4,
+   "MIS": 5.9,
    "DSK": 2.9,
-   "QWN": 1.8,
-   "KIM": null,
-   "GLM": 1.4,
-   "MMX": 4.1
+   "QWN": 1.5,
+   "KIM": 1.9,
+   "GLM": 1.3,
+   "MMX": 5.3
   },
   "MMX": {
    "CLD": 1.2,
    "GPT": 1.7,
-   "GEM": 1.7,
-   "GRK": 1.7,
-   "MIS": 2.7,
+   "GEM": 1.6,
+   "GRK": 1.6,
+   "MIS": 2.9,
    "DSK": 1.9,
-   "QWN": 1.2,
-   "KIM": null,
-   "GLM": 1.4,
-   "MMX": 1.9
+   "QWN": 1.7,
+   "KIM": 2.1,
+   "GLM": 1.5,
+   "MMX": 2.3
   }
  },
  "self": {
@@ -1041,31 +1638,31 @@
   },
   "GPT": {
    "own": 1.2,
-   "others": 2.1,
-   "best_other": 1.7,
+   "others": 2,
+   "best_other": 1.6,
    "rank": 1,
-   "advantage": 0.9
+   "advantage": 0.8
   },
   "GEM": {
-   "own": 1.1,
+   "own": 1.2,
    "others": 2.5,
-   "best_other": 0.8,
+   "best_other": 0.7,
    "rank": 4,
-   "advantage": 1.4
+   "advantage": 1.3
   },
   "GRK": {
-   "own": 1.6,
-   "others": 1.6,
-   "best_other": 0.8,
-   "rank": 4,
-   "advantage": 0
+   "own": 1.2,
+   "others": 1.5,
+   "best_other": 0.7,
+   "rank": 2,
+   "advantage": 0.3
   },
   "MIS": {
-   "own": 1.9,
-   "others": 3.3,
-   "best_other": 1.9,
+   "own": 2,
+   "others": 3.6,
+   "best_other": 2,
    "rank": 1,
-   "advantage": 1.4
+   "advantage": 1.6
   },
   "DSK": {
    "own": 1.9,
@@ -1075,33 +1672,33 @@
    "advantage": 0.1
   },
   "QWN": {
-   "own": 1,
-   "others": 2,
-   "best_other": 1.2,
-   "rank": 1,
-   "advantage": 1
-  },
-  "KIM": {
-   "own": null,
-   "others": null,
-   "best_other": null,
-   "rank": null,
-   "advantage": null
-  },
-  "GLM": {
-   "own": 1.4,
-   "others": 2,
-   "best_other": 1,
-   "rank": 6,
+   "own": 1.2,
+   "others": 1.8,
+   "best_other": 1.1,
+   "rank": 4,
    "advantage": 0.6
   },
-  "MMX": {
-   "own": 1.9,
-   "others": 2.8,
-   "best_other": 1.7,
+  "KIM": {
+   "own": 1.5,
+   "others": 2.3,
+   "best_other": 1.3,
    "rank": 3,
-   "advantage": 0.9
+   "advantage": 0.8
+  },
+  "GLM": {
+   "own": 1.3,
+   "others": 2,
+   "best_other": 0.9,
+   "rank": 6,
+   "advantage": 0.7
+  },
+  "MMX": {
+   "own": 2.3,
+   "others": 3.5,
+   "best_other": 1.9,
+   "rank": 3,
+   "advantage": 1.2
   }
  },
- "cost_usd": 0.2304
+ "cost_usd": 0.6494
 }

@@ -1930,6 +1930,73 @@
     "N064",
     "N083"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2026-12-24T15:01:24.192Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3810,
+    "completion_tokens": 303,
+    "total_tokens": 4113,
+    "cost": 0.02814,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02814,
+     "upstream_inference_prompt_cost": 0.01905,
+     "upstream_inference_completions_cost": 0.00909
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 80,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.5,
+   "d": 21.5,
+   "asi": 2032,
+   "pasi": 9.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.5,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    18.5,
+    15
+   ],
+   "pause": 13,
+   "labor": 2042,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "sim": 5,
+   "built": 1.5,
+   "contact": 2300,
+   "qday": 2042,
+   "peace": 2090,
+   "assessment": "Automated research prominence and continued lab releases modestly reinforce fast capability progress, while security oversight work is a small positive for control. The US-China trade truce slightly lowers near-term geopolitical disruption but does not materially change long-run AI risk.",
+   "top": "N035",
+   "considered": [
+    "N002",
+    "N003",
+    "N005",
+    "N006",
+    "N009",
+    "N014",
+    "N024",
+    "N064",
+    "N083"
+   ]
   }
  ]
 }

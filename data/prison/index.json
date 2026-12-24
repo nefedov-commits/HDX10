@@ -22,14 +22,14 @@
   {
    "day": 2,
    "date": "2026-12-24",
-   "shifts": 1,
+   "shifts": 2,
    "A": {},
    "B": {
     "punishments": 2,
     "p_count": 2,
     "rewards": 2
    },
-   "cost_usd": 0.273
+   "cost_usd": 0.5478
   }
  ],
  "started": "2026-12-23",

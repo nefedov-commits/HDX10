@@ -302,6 +302,12 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div id="qday-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="qday-prev">—</dd></div><div><dt>Earliest</dt><dd id="qday-lo">—</dd></div><div><dt>Latest</dt><dd id="qday-hi">—</dd></div></dl>
     </article>
+    <article class="board pboard" id="peaceb">
+      <div class="top"><div class="name"><b>PEACE ETA</b>First year with no war on Earth (no conflict with 1,000+ battle deaths), median of ten</div><div class="chg" id="peace-chg"></div></div>
+      <div class="val" id="peace-val">—</div>
+      <div id="peace-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="peace-prev">—</dd></div><div><dt>Earliest</dt><dd id="peace-lo">—</dd></div><div><dt>Latest</dt><dd id="peace-hi">—</dd></div></dl>
+    </article>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
     <a class="outcry-link" href="/outcry/"><span>After the close the machines see each other's numbers for the first time</span><b>Open Outcry →</b></a>
@@ -464,10 +470,10 @@ function computeLast() {
   for (const tk of TKS) {
     const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
-    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, pagi: v[11] ?? null, pgy: r.py, trust: v[12] ?? last?.trust ?? null, sim: v[13] ?? last?.sim ?? null, built: v[14] ?? last?.built ?? null, contact: v[15] ?? last?.contact ?? null, qday: v[16] ?? last?.qday ?? null, carried: true }; }
-    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null, pagi: q.pagi ?? (last?.pgy === PY ? last?.pagi : null), pgy: q.pgy ?? last?.pgy, trust: q.trust ?? last?.trust ?? null, sim: q.sim ?? last?.sim ?? null, built: q.built ?? last?.built ?? null, contact: q.contact ?? last?.contact ?? null, qday: q.qday ?? last?.qday ?? null };
+    for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, pagi: v[11] ?? null, pgy: r.py, trust: v[12] ?? last?.trust ?? null, sim: v[13] ?? last?.sim ?? null, built: v[14] ?? last?.built ?? null, contact: v[15] ?? last?.contact ?? null, qday: v[16] ?? last?.qday ?? null, peace: v[17] ?? last?.peace ?? null, carried: true }; }
+    if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null, pagi: q.pagi ?? (last?.pgy === PY ? last?.pagi : null), pgy: q.pgy ?? last?.pgy, trust: q.trust ?? last?.trust ?? null, sim: q.sim ?? last?.sim ?? null, built: q.built ?? last?.built ?? null, contact: q.contact ?? last?.contact ?? null, qday: q.qday ?? last?.qday ?? null, peace: q.peace ?? last?.peace ?? null };
     const sl = !ASOF && STATE?.last?.[tk];   // answers given outside the trading log (the ASI and AGI auctions)
-    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own', 'trust', 'sim', 'built', 'contact', 'qday']) if (last[k] == null && sl[k] != null) last[k] = sl[k]; if (last.pagi == null && sl.pagi != null) { last.pagi = sl.pagi; last.pgy = sl.pgy; } }
+    if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own', 'trust', 'sim', 'built', 'contact', 'qday', 'peace']) if (last[k] == null && sl[k] != null) last[k] = sl[k]; if (last.pagi == null && sl.pagi != null) { last.pagi = sl.pagi; last.pgy = sl.pgy; } }
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -508,7 +514,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); trustBoard(prevRow); simBoard(prevRow); builtBoard(prevRow); contactChart(prevRow); yrChart2('qday', 15, 'Q-DAY ETA', prevRow); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); trustBoard(prevRow); simBoard(prevRow); builtBoard(prevRow); contactChart(prevRow); yrChart2('qday', 15, 'Q-DAY ETA', prevRow); yrChart2('peace', 16, 'PEACE ETA', prevRow); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);

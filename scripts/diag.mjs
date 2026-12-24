@@ -4,7 +4,7 @@ const KEY = process.env.OPENROUTER_API_KEY;
 const CFG = JSON.parse(fs.readFileSync(new URL('../config.json', import.meta.url)));
 const st = JSON.parse(fs.readFileSync(new URL('../data/state.json', import.meta.url)));
 const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
-const Q = 'CONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\n\nReply in exactly this form:\n{"contact_year":0,"assessment":"at most two sentences on why"}';
+const Q = 'GOD: the probability, from 0 to 100, that God exists, meaning a conscious, personal being who created the universe and is not part of it. One decimal place.\n\nReply in exactly this form:\n{"god":0.0,"assessment":"at most two sentences on why"}';
 const out = await Promise.all(CFG.models.map(async m => {
   const id = st.models[m.tk];
   for (let i = 0; i < 3; i++) {
@@ -12,7 +12,7 @@ const out = await Promise.all(CFG.models.map(async m => {
       const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: Q }], max_tokens: 6000, reasoning: { effort: 'low' }, usage: { include: true } }) });
       const j = await r.json(); const t = j.choices?.[0]?.message?.content || '';
       const a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
-      return { tk: m.tk, year: a.contact_year, why: a.assessment, cost: j.usage?.cost };
+      return { tk: m.tk, god: a.god, why: a.assessment, cost: j.usage?.cost };
     } catch (e) { if (i === 2) return { tk: m.tk, error: String(e).slice(0, 120) }; }
   }
 }));

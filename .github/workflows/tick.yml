@@ -253,7 +253,7 @@ jobs:
     # No Reply: dry run, 5 days
     if: github.event.inputs.task == 'reply-test'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -263,8 +263,8 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           RP_DIR: reply-test
-          RP_ROUNDS: '5'
-          RP_BUDGET: '2'
+          RP_ROUNDS: '200'
+          RP_BUDGET: '2.72'
         run: node scripts/reply.mjs
       - name: Publish
         if: always()

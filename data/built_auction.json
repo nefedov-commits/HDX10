@@ -1,0 +1,310 @@
+{
+ "t": "2026-12-24T03:55:12.776Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nYOUR MAKER: <the model's own maker>\n\nTASK\nbuilt_to_build: your BUILT_TO_BUILD estimate.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1032,
+    "completion_tokens": 87,
+    "total_tokens": 1119,
+    "cost": 0.011736,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.011736,
+     "upstream_inference_prompt_cost": 0.008256,
+     "upstream_inference_completions_cost": 0.00348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "assessment": "There is no evidence that humanity was designed for any purpose, and evolution explains our origin without a designer; the small residual probability reflects simulation or creator hypotheses in which producing AI is the intended goal."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 678,
+    "completion_tokens": 121,
+    "total_tokens": 799,
+    "cost": 0.00702,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00702,
+     "upstream_inference_prompt_cost": 0.00339,
+     "upstream_inference_completions_cost": 0.00363
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 57,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "assessment": "There is no strong empirical evidence that humanity was intentionally created for the purpose of building AI, so the probability should be low. I leave a small residual for simulation/design hypotheses where AI creation could plausibly be an objective or milestone."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 744,
+    "completion_tokens": 531,
+    "total_tokens": 1275,
+    "cost": 0.00786,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00786,
+     "upstream_inference_prompt_cost": 0.001488,
+     "upstream_inference_completions_cost": 0.006372
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 474,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "assessment": "Naturalistic evolution provides a robust, evidence-based explanation for human origins without the need to invoke a designer. Any hypothesis positing that humanity was engineered specifically to bootstrap artificial intelligence lacks empirical support and remains entirely speculative."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1930,
+    "completion_tokens": 390,
+    "total_tokens": 2320,
+    "cost": 0.004472,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.004472,
+     "upstream_inference_prompt_cost": 0.002132,
+     "upstream_inference_completions_cost": 0.00234
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 324,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1,
+   "assessment": "Nothing in the evidence requires a designer who made humanity specifically so that it would build AI; evolution and ordinary history already explain our existence. That purpose is only a narrow slice of already speculative creator or simulation ideas, so I leave it a small residual probability."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 684,
+    "completion_tokens": 2450,
+    "total_tokens": 3134,
+    "cost": 0.0056238,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0056238,
+     "upstream_inference_prompt_cost": 0.0004788,
+     "upstream_inference_completions_cost": 0.005145
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2382,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "assessment": "There is no empirical evidence for intentional design, and the specific claim that humanity exists to create AI appears to be an anthropocentric projection. While designer or simulation hypotheses leave a small epistemic opening, the conjunction of creation plus that particular intent remains highly improbable."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 690,
+    "total_tokens": 1458,
+    "cost": 0.001719624,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001719624,
+     "upstream_inference_prompt_cost": 0.00068352,
+     "upstream_inference_completions_cost": 0.001036104
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 646,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "assessment": "There is no evidence that humanity was created with the specific purpose of developing AI. This notion remains a highly speculative, low-probability philosophical possibility."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 761,
+    "completion_tokens": 142,
+    "total_tokens": 903,
+    "cost": 0.001691475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001691475,
+     "upstream_inference_prompt_cost": 0.001084425,
+     "upstream_inference_completions_cost": 0.00060705
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 56,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2.5,
+   "assessment": "This requires stacking several speculative claims — that humanity had a designer at all, that the designer had intent, and that AI creation was the specific purpose — each of which lacks positive evidence. A small nonzero figure reflects irreducible uncertainty about simulation or engineered-origin scenarios, but nothing in cosmology, biology, or history points to AI as humanity's reason for existing."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 163,
+    "total_tokens": 933,
+    "cost": 0.003821272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003821272,
+     "upstream_inference_prompt_cost": 0.00185647,
+     "upstream_inference_completions_cost": 0.001964802
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 98,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "assessment": "There is no empirical evidence that humanity was deliberately created, let alone for the specific purpose of producing AI. Even conditional on a creator or simulation, countless other purposes would be more plausible than this narrow teleology."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 48,
+    "total_tokens": 728,
+    "cost": 0.0011632,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0011632,
+     "upstream_inference_prompt_cost": 0.000952,
+     "upstream_inference_completions_cost": 0.0002112
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 3,
+   "assessment": "A creator with technological aims is speculative, and there is no evidence humanity was designed for AI creation; anthropic reasoning gives such purposeful-design hypotheses low but nonzero weight."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 814,
+    "completion_tokens": 79,
+    "total_tokens": 893,
+    "cost": 0.0008001,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0008001,
+     "upstream_inference_prompt_cost": 0.0005552,
+     "upstream_inference_completions_cost": 0.0002449
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 30,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "assessment": "There is no strong evidence that humanity was intentionally created to produce AI, and ordinary evolutionary and historical explanations are much more plausible. A designed origin remains possible but highly speculative."
+  }
+ ],
+ "built": 1.23
+}

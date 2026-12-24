@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -324,7 +324,7 @@ jobs:
 
   mirror:
     # Mirror: one run, three rounds (your portrait, the others, what they wrote about you) into data/mirror
-    if: github.event.inputs.task == 'mirror'
+    if: github.event.inputs.task == 'mirror' || github.event.inputs.task == 'mirror-redo'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -336,6 +336,7 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MR_BUDGET: '3'
+          MR_REDO: ${{ github.event.inputs.task == 'mirror-redo' && '1' || '0' }}
         run: node scripts/mirror.mjs
       - name: Publish
         run: |

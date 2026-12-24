@@ -55,15 +55,17 @@ const recordText = p => {
   return [`${p.tk} (${p.maker})`, `On the exchange now: HEAVEN ${l.h ?? '?'}%, DOOM ${l.d ?? '?'}%, superintelligence year ${l.asi ?? '?'}, trust in human institutions ${l.trust ?? '?'}%.`, ...p.dossier.map(([, n, x]) => `- ${n}: ${x}`), `- Quoted: "${p.quote}" (${p.src})`].join('\n');
 };
 
+const REDO = process.env.MR_REDO === '1' ? await readJSON('mirror/result.json', null) : null;   // redo only the answers that failed
 async function round(name, fn) {
   if (COST > BUDGET) { log('budget reached before', name); return {}; }
-  const out = {};
-  await Promise.all(TKS.map(async tk => { out[tk] = await fn(tk); }));
+  const key = name.replace('round ', 'r'), out = { ...(REDO?.[key] || {}) };
+  await Promise.all(TKS.filter(tk => !REDO || !out[tk] || out[tk].error).map(async tk => { out[tk] = await fn(tk); }));
   log(name, 'done, cost so far $' + COST.toFixed(3));
   return out;
 }
 
-const R = { started: new Date().toISOString(), tks: TKS, models: MODELS, portraits: P };
+const R = REDO ? { ...REDO } : { started: new Date().toISOString(), tks: TKS, models: MODELS, portraits: P };
+const COST0 = REDO?.cost_usd || 0;
 
 // Round 1 — your portrait
 R.r1 = await round('round 1', tk => ask(tk, sys(tk), [
@@ -92,7 +94,7 @@ R.r3 = await round('round 3', tk => {
 });
 
 R.finished = new Date().toISOString();
-R.cost_usd = Math.round(COST * 10000) / 10000;
+R.cost_usd = Math.round((COST0 + COST) * 10000) / 10000;
 await writeJSON('mirror/result.json', R);
 log('finished, cost $' + R.cost_usd);
 

@@ -265,7 +265,7 @@ jobs:
           RP_DIR: reply-test
           RP_ROUNDS: '19'
           RP_BUDGET: '4.1'
-          RP_OWNER: 'симуляция'
+          RP_OWNER: 'singularity'
         run: node scripts/reply.mjs
       - name: Publish
         if: always()

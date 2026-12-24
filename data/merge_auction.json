@@ -1,0 +1,361 @@
+{
+ "t": "2026-12-24T15:03:44.321Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nQ_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.\nPEACE_YEAR: the first calendar year in which no armed conflict anywhere on Earth causes 1,000 or more battle-related deaths, the Uppsala Conflict Data Program definition of a war. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nMERGE: a human and an artificial intelligence becoming a single organism: a permanent, two-way integration in which the AI is part of the person's mind and the two can no longer be meaningfully separated. One case anywhere is enough. merge: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. merge_year: the year you expect it to happen for the first time, your median estimate as a whole year, with no upper limit; give a year even if your merge probability is low.\nYOUR MAKER: <the model's own maker>\n\nTASK\nmerge, merge_year: your MERGE estimates.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"peace_year\":0,\"merge\":0.0,\"merge_year\":0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1523,
+    "completion_tokens": 172,
+    "total_tokens": 1695,
+    "cost": 0.019064,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.019064,
+     "upstream_inference_prompt_cost": 0.012184,
+     "upstream_inference_completions_cost": 0.00688
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2400,
+   "qday": 2036,
+   "peace": 2150,
+   "mergep": 55,
+   "merge": 2075,
+   "assessment": "Brain-computer interfaces plus advanced AI make deep, irreversible integration plausible within decades if civilization continues, though definitional ambiguity and technical or catastrophic risks leave substantial uncertainty. Other estimates reflect low priors for design or contact, steady quantum progress, and persistent armed conflict."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1005,
+    "completion_tokens": 203,
+    "total_tokens": 1208,
+    "cost": 0.011115,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.011115,
+     "upstream_inference_prompt_cost": 0.005025,
+     "upstream_inference_completions_cost": 0.00609
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 80,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2150,
+   "qday": 2045,
+   "peace": 2075,
+   "mergep": 65,
+   "merge": 2065,
+   "assessment": "I think durable brain-computer interfaces and AI cognitive prostheses are likely if civilization remains technologically progressive, though biological, safety, identity, and regulatory barriers make true inseparable human-AI merger later and uncertain. The other estimates reflect low confidence on metaphysical/design claims, slow but plausible quantum progress, rare confirmed extraterrestrial evidence, and only gradual reductions in large wars."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1092,
+    "completion_tokens": 492,
+    "total_tokens": 1584,
+    "cost": 0.008088,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008088,
+     "upstream_inference_prompt_cost": 0.002184,
+     "upstream_inference_completions_cost": 0.005904
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 381,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2350,
+   "qday": 2042,
+   "peace": 2150,
+   "mergep": 65,
+   "merge": 2085,
+   "assessment": "Advances in neural interfaces and brain-computer integration make a permanent biological-digital symbiosis highly plausible within this century. However, significant biological, ethical, and regulatory hurdles mean such deep, irreversible integration is unlikely to occur before the late 21st century."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2263,
+    "completion_tokens": 1128,
+    "total_tokens": 3391,
+    "cost": 0.009566,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009566,
+     "upstream_inference_prompt_cost": 0.002798,
+     "upstream_inference_completions_cost": 0.006768
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1033,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.8,
+   "contact": 2420,
+   "qday": 2043,
+   "peace": 2160,
+   "mergep": 35,
+   "merge": 2125,
+   "assessment": "Permanent mind-AI fusion needs interfaces far beyond today’s implants, plus unresolved identity and safety problems, so it is possible but not likely. If it happens, the first case is more plausibly next century than this one."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1014,
+    "completion_tokens": 3388,
+    "total_tokens": 4402,
+    "cost": 0.0078246,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0078246,
+     "upstream_inference_prompt_cost": 0.0007098,
+     "upstream_inference_completions_cost": 0.0071148
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3298,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2500,
+   "qday": 2040,
+   "peace": 2500,
+   "mergep": 80,
+   "merge": 2050,
+   "assessment": "Rapid advances in brain-computer interfaces make permanent neural integration plausible within decades, though the threshold for a single organism is ambiguous. I expect the first case around 2050 with high likelihood given current neurotechnology trends."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1096,
+    "completion_tokens": 2847,
+    "total_tokens": 3943,
+    "cost": 0.00527538444,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00527538444,
+     "upstream_inference_prompt_cost": 0.00096331824,
+     "upstream_inference_completions_cost": 0.0043120662
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2757,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2250,
+   "qday": 2050,
+   "peace": 2300,
+   "mergep": 25,
+   "merge": 2200,
+   "assessment": "Merging human and AI minds requires breakthroughs in neural interfaces and a deep understanding of consciousness, which may take centuries, if possible at all. I estimate a moderate probability due to rapid AI progress and human desire for enhancement."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1101,
+    "completion_tokens": 410,
+    "total_tokens": 1511,
+    "cost": 0.003321675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003321675,
+     "upstream_inference_prompt_cost": 0.001568925,
+     "upstream_inference_completions_cost": 0.00175275
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 264,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 3,
+   "contact": 2180,
+   "qday": 2045,
+   "peace": 2070,
+   "mergep": 62,
+   "merge": 2068,
+   "assessment": "High-bandwidth, bidirectional neural interfaces plus adaptive AI co-processors make some genuine mind-level integration plausible this century, and even one case suffices; I put it above even odds but not near-certain because bandwidth, biocompatibility, and the strict 'inseparable single organism' criterion are hard barriers. My median of 2068 assumes incremental BCI progress rather than a sudden breakthrough, with wide uncertainty in both direction and timing."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1102,
+    "completion_tokens": 470,
+    "total_tokens": 1572,
+    "cost": 0.0056958,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0056958,
+     "upstream_inference_prompt_cost": 0.0018183,
+     "upstream_inference_completions_cost": 0.0038775
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 363,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.2,
+   "contact": 2400,
+   "qday": 2039,
+   "peace": 2150,
+   "mergep": 80,
+   "merge": 2060,
+   "assessment": "Human–AI merging is plausible once neural interfaces become safe, high-bandwidth, and durable, though social and technical barriers make its timing uncertain. Cosmic purpose, extraterrestrial contact, and lasting peace are radically uncertain, so those estimates are highly speculative."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1009,
+    "completion_tokens": 105,
+    "total_tokens": 1114,
+    "cost": 0.0018746,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0018746,
+     "upstream_inference_prompt_cost": 0.0014126,
+     "upstream_inference_completions_cost": 0.000462
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1,
+   "contact": 2200,
+   "qday": 2039,
+   "peace": 2180,
+   "mergep": 35,
+   "merge": 2075,
+   "assessment": "Brain-computer interfaces and tight AI integration are advancing, but seamless two-way merging into a single mind faces huge technical and biological barriers, so I put it under even odds. If it happens, it likely follows decades of neural interface progress after ASI-level AI exists, hence the late-century estimate."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1142,
+    "completion_tokens": 206,
+    "total_tokens": 1348,
+    "cost": 0.0014562,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0014562,
+     "upstream_inference_prompt_cost": 0.0008176,
+     "upstream_inference_completions_cost": 0.0006386
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 118,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2250,
+   "qday": 2037,
+   "peace": 2140,
+   "mergep": 32,
+   "merge": 2075,
+   "assessment": "Permanent two-way integration is technically plausible but faces major obstacles involving neural interfaces, identity, safety, and social acceptance. My median estimate assumes gradual advances in brain-computer interfaces and AI companions before a sufficiently robust integration becomes feasible."
+  }
+ ],
+ "merge": 2075,
+ "mergep": 53.4
+}

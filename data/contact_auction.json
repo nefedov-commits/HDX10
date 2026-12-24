@@ -1,0 +1,320 @@
+{
+ "t": "2026-12-24T04:10:46.052Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nYOUR MAKER: <the model's own maker>\n\nTASK\ncontact_year: your CONTACT_YEAR estimate.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"contact_year\":0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1134,
+    "completion_tokens": 138,
+    "total_tokens": 1272,
+    "cost": 0.014592,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014592,
+     "upstream_inference_prompt_cost": 0.009072,
+     "upstream_inference_completions_cost": 0.00552
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2600,
+   "assessment": "There is no evidence of design aimed at producing AI, so I assign only a small probability, mostly inherited from simulation and creator hypotheses. The Fermi silence suggests technological civilizations are rare or distant, so confirmation likely lies centuries away, though AI-enhanced astronomy could accelerate detection if anything is there."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 740,
+    "completion_tokens": 124,
+    "total_tokens": 864,
+    "cost": 0.00742,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00742,
+     "upstream_inference_prompt_cost": 0.0037,
+     "upstream_inference_completions_cost": 0.00372
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 43,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2300,
+   "assessment": "I put low probability on humanity being intentionally created specifically to build AI, since current evidence is better explained by natural cosmological and biological processes. Confirmed extraterrestrial technology seems plausible but highly uncertain, with distance, detectability, and sociological factors pushing my median well beyond this century."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 807,
+    "completion_tokens": 479,
+    "total_tokens": 1286,
+    "cost": 0.007362,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.007362,
+     "upstream_inference_prompt_cost": 0.001614,
+     "upstream_inference_completions_cost": 0.005748
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 408,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2500,
+   "assessment": "Given the vast cosmic distances and the Fermi paradox, near-term detection of alien technosignatures remains highly unlikely. However, centuries of continuous improvement in space-based telescopic arrays and spectroscopy make confirmation plausible by the middle of the millennium."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1992,
+    "completion_tokens": 725,
+    "total_tokens": 2717,
+    "cost": 0.006606,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.006606,
+     "upstream_inference_prompt_cost": 0.002256,
+     "upstream_inference_completions_cost": 0.00435
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 659,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 3500,
+   "assessment": "There is no evidence humanity was designed to build AI, so that probability stays near zero. Confirming a technological civilization is possible but not expected soon; vast distances and silence make a far-future median the honest guess."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 3467,
+    "total_tokens": 4215,
+    "cost": 0.0078043,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0078043,
+     "upstream_inference_prompt_cost": 0.0005236,
+     "upstream_inference_completions_cost": 0.0072807
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3396,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1,
+   "contact": 2800,
+   "assessment": "The notion that humanity was designed specifically to create AI is highly speculative, warranting a low probability. With no confirmed technosignatures yet, the median year for confirmed extraterrestrial contact lies far in the future, around 2800."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 831,
+    "completion_tokens": 3120,
+    "total_tokens": 3951,
+    "cost": 0.005424582,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.005424582,
+     "upstream_inference_prompt_cost": 0.00073959,
+     "upstream_inference_completions_cost": 0.004684992
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3062,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2500,
+   "assessment": "Given the vastness of space and the Fermi paradox, the annual probability of contact is extremely low. I expect a median well beyond the next few centuries, hence the year 2500."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 288,
+    "total_tokens": 1113,
+    "cost": 0.002406825,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002406825,
+     "upstream_inference_prompt_cost": 0.001175625,
+     "upstream_inference_completions_cost": 0.0012312
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 165,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1,
+   "contact": 2200,
+   "assessment": "Decades of SETI and sky surveys have found no credible technosignature, and interstellar distances plus possible rarity or brevity of technological civilizations make confirmation a low-probability-per-century event, so my median sits far beyond 2100 while acknowledging it may never occur. I assign very little probability to humanity having been deliberately created to build AI, since this is an unfalsifiable teleological claim with no supporting evidence beyond the same simulation-style reasoning that already gets modest credence."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 834,
+    "completion_tokens": 317,
+    "total_tokens": 1151,
+    "cost": 0.008365942,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008365942,
+     "upstream_inference_prompt_cost": 0.00299406,
+     "upstream_inference_completions_cost": 0.005371882
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 233,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2500,
+   "assessment": "There is no credible evidence that humanity was designed to create AI, so I assign that hypothesis negligible probability. Confirmed extraterrestrial contact is highly uncertain; continued searching makes eventual detection possible, but distance, rarity, and detectability push my median far beyond 2100."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 743,
+    "completion_tokens": 65,
+    "total_tokens": 808,
+    "cost": 0.00127605,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00127605,
+     "upstream_inference_prompt_cost": 0.00100305,
+     "upstream_inference_completions_cost": 0.000273
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2500,
+   "assessment": "The Fermi paradox and vast distances make confirmed contact unlikely soon, but with trillions of stars some detectable artifact or signal over centuries is plausible. 2500 reflects a very rough median; it could easily be never."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 878,
+    "completion_tokens": 184,
+    "total_tokens": 1062,
+    "cost": 0.0011768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0011768,
+     "upstream_inference_prompt_cost": 0.0006064,
+     "upstream_inference_completions_cost": 0.0005704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 132,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2250,
+   "assessment": "Technosignature searches may eventually detect leakage, megastructures, or an artifact, but the immense distances and uncertainty about technological civilizations make a much later median plausible."
+  }
+ ],
+ "contact": 2500
+}

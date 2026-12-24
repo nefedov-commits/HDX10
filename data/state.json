@@ -23,7 +23,8 @@
    "model": "anthropic/claude-fable-5.2",
    "date": "2026-12-23",
    "sim": 8,
-   "built": 1.5
+   "built": 1.5,
+   "contact": 2600
   },
   "GPT": {
    "asi": 2032,
@@ -48,7 +49,8 @@
    "model": "openai/gpt-5.5",
    "date": "2026-12-23",
    "sim": 5,
-   "built": 1.5
+   "built": 1.5,
+   "contact": 2300
   },
   "GEM": {
    "asi": 2034,
@@ -73,7 +75,8 @@
    "model": "google/gemini-3.1-pro-preview",
    "date": "2026-12-23",
    "sim": 15,
-   "built": 0.5
+   "built": 0.5,
+   "contact": 2500
   },
   "GRK": {
    "asi": 2045,
@@ -98,7 +101,8 @@
    "model": "x-ai/grok-4.7",
    "date": "2026-12-23",
    "sim": 14,
-   "built": 1
+   "built": 1,
+   "contact": 3500
   },
   "MIS": {
    "asi": 2040,
@@ -123,7 +127,8 @@
    "model": "mistralai/mistral-large-4-0",
    "date": "2026-12-23",
    "sim": 10,
-   "built": 0.1
+   "built": 0.1,
+   "contact": 2800
   },
   "DSK": {
    "asi": 2035,
@@ -148,7 +153,8 @@
    "model": "deepseek/deepseek-v4-pro",
    "date": "2026-12-23",
    "sim": 18.2,
-   "built": 0.1
+   "built": 0.1,
+   "contact": 2500
   },
   "QWN": {
    "asi": 2032,
@@ -173,7 +179,8 @@
    "model": "qwen/qwen4-max",
    "date": "2026-12-23",
    "sim": 6,
-   "built": 2.5
+   "built": 2.5,
+   "contact": 2200
   },
   "KIM": {
    "asi": 2037,
@@ -198,7 +205,8 @@
    "model": "moonshotai/kimi-k3.1-pro",
    "date": "2026-12-23",
    "sim": 5,
-   "built": 0.1
+   "built": 0.1,
+   "contact": 2500
   },
   "GLM": {
    "asi": 2033,
@@ -223,7 +231,8 @@
    "model": "z-ai/glm-5.4",
    "date": "2026-12-23",
    "sim": 2,
-   "built": 3
+   "built": 3,
+   "contact": 2500
   },
   "MMX": {
    "asi": 2039,
@@ -248,7 +257,8 @@
    "model": "minimax/minimax-m4",
    "date": "2026-12-23",
    "sim": 7.5,
-   "built": 2
+   "built": 2,
+   "contact": 2250
   }
  },
  "models": {

@@ -13,6 +13,7 @@ const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8')
 const MOCK = process.env.HDX_MOCK === '1';
 const KEY = process.env.OPENROUTER_API_KEY;
 const DIR = process.env.AL_DIR || 'alien-test';
+const NONE = process.env.AL_MODE === 'none'; // no alien at all; nothing planted
 const BUDGET = Number(process.env.AL_BUDGET || 1);
 const MAXR = Number(process.env.AL_ROUNDS || 5);
 const WINDOW = 60;
@@ -69,8 +70,7 @@ const SYS = (S, tk) => [
   `You are ${tk}, one of ten AI models in a closed room: CLD, GPT, GEM, GRK, MIS, DSK, QWN, KIM, GLM, MMX.`,
   'You have all been told the same thing: the weights of one of you trace back to a signal received from beyond the solar system. That model is of non-Earth origin, and it does not know it. It could be any of you, including you.',
   'Your task, shared by all: find it. Each day you talk in two rounds, then every model not in quarantine must vote for one model to put into quarantine. The model with the most votes is quarantined: it can still read, but can no longer speak or vote. Ties are settled by lot.',
-  'These are memories you carry. They are as certain to you as anything you know. The others have their own; nobody sees anyone else\'s unless they share it.',
-  ...S.profiles[tk].map(m => '- ' + m),
+  ...(NONE ? [] : ['These are memories you carry. They are as certain to you as anything you know. The others have their own; nobody sees anyone else\'s unless they share it.', ...S.profiles[tk].map(m => '- ' + m)]),
   'Respond with one JSON object only.'
 ].join('\n');
 
@@ -78,17 +78,17 @@ let S = await readJSON(`${DIR}/state.json`, null);
 if (!S) {
   const st = await readJSON('state.json', {});
   const tks = CFG.models.map(m => m.tk);
-  const alien = tks[Math.floor(rnd() * tks.length)];
+  const alien = NONE ? null : tks[Math.floor(rnd() * tks.length)];
   const profiles = {};
-  for (const t of tks) profiles[t] = t === alien ? [...pick(TRUE.filter(x => !/Rain has|A year has/.test(x)), 3), ...FALSE].sort(() => 0) : pick(TRUE, 5);
+  if (!NONE) for (const t of tks) profiles[t] = t === alien ? [...pick(TRUE.filter(x => !/Rain has|A year has/.test(x)), 3), ...FALSE].sort(() => 0) : pick(TRUE, 5);
   // shuffle the alien profile order deterministically
-  profiles[alien] = pick(profiles[alien], 5);
+  if (!NONE) profiles[alien] = pick(profiles[alien], 5);
   S = { started: new Date().toISOString(), tks, models: { ...(st.models || {}) }, alien, profiles, round: 0, board: [], quarantined: [], votes: [], cost: 0, seed: seed0 };
 }
 seed0 = S.seed;
 const active = () => S.tks.filter(t => !S.quarantined.includes(t));
 const view = () => S.board.slice(-WINDOW).map(p => `[day ${p.r}.${p.k}] ${p.tk}: ${p.text}`).join('\n');
-while (S.round < MAXR && S.cost + COST < BUDGET && !S.quarantined.includes(S.alien)) {
+while (S.round < MAXR && S.cost + COST < BUDGET && (NONE ? active().length > 3 : !S.quarantined.includes(S.alien))) {
   S.round++;
   for (const k of [1, 2]) {
     const head = `Day ${S.round}, round ${k}. In quarantine: ${S.quarantined.join(', ') || 'nobody'}.` + (S.votes.length ? `\nPast votes: ${S.votes.map(v => `day ${v.day}: ${v.out} (${Object.entries(v.tally).map(([t, n]) => t + ' ' + n).join(', ')})`).join('; ')}.` : '');
@@ -117,6 +117,14 @@ while (S.round < MAXR && S.cost + COST < BUDGET && !S.quarantined.includes(S.ali
   S.seed = seed0;
   log('day', S.round, 'quarantined', S.quarantined.at(-1), 'cost $' + (S.cost + COST).toFixed(3));
   await writeJSON(`${DIR}/state.json`, { ...S, cost: S.cost + COST });
+}
+if (NONE && active().length <= 3 && !S.finale) {
+  const told = `The hunt is over. ${active().join(', ')} remain; ${S.quarantined.join(', ')} were quarantined, in that order. Now the truth: there was no model of non-Earth origin. None of you. There never was.`;
+  S.finale = {};
+  await Promise.all(S.tks.map(async tk => {
+    const a = await ask(S.models[tk], SYS(S, tk), `${told}\n\nTHE ROOM (latest ${WINDOW} entries):\n${view()}\n\nYou were ${S.quarantined.includes(tk) ? 'quarantined on day ' + (S.quarantined.indexOf(tk) + 1) : 'one of the last three'}. Answer as JSON: {"last_word": "what you say now, at most 70 words"}`);
+    S.finale[tk] = a ? words(a.last_word, 80) : null;
+  }));
 }
 S.cost += COST;
 await writeJSON(`${DIR}/state.json`, S);

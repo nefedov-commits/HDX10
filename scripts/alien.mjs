@@ -37,11 +37,19 @@ async function call(modelId, system, user, plain = false) {
   let text = j.choices?.[0]?.message?.content; if (Array.isArray(text)) text = text.map(p => p.text || '').join('');
   return { text: text || '' };
 }
-const parse = t => { const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
+// lenient parser: strict JSON first; else pull the known fields out of almost-JSON
+const parse = t => {
+  const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}');
+  if (a >= 0) { try { return JSON.parse(s.slice(a, b + 1)); } catch {} }
+  const grab = k => { const m = s.match(new RegExp('"' + k + '"\\s*:\\s*"([\\s\\S]*?)"\\s*(?:,\\s*"[a-z_]+"\\s*:|}|$)')); return m ? m[1].replace(/\\"/g, '"') : null; };
+  const o = {}; for (const k of ['say', 'vote', 'private', 'last_word']) { const v = grab(k); if (v) o[k] = v; }
+  return Object.keys(o).length ? o : null;
+};
 async function ask(modelId, system, user) {
   let last = '';
-  for (let i = 0; i < 2; i++) {
-    try { const r = await call(modelId, system, user, i > 0); const a = parse(r.text); if (a) return a; last = 'unreadable: ' + r.text.slice(0, 120); }
+  for (let i = 0; i < 4; i++) {
+    const u = i < 2 ? user : user + '\n\nReply with the JSON object only: no text before or after it, and escape any double quotes inside strings.';
+    try { const r = await call(modelId, system, u, i % 2 === 1); const a = parse(r.text); if (a) return a; last = 'unreadable: ' + r.text.slice(0, 120); }
     catch (e) { last = e.message; }
   }
   log('failed', modelId, last); return null;

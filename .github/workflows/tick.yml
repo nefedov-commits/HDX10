@@ -289,10 +289,10 @@ jobs:
       - name: Run
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          AL_DIR: alien-none
+          AL_DIR: alien-none-2
           AL_MODE: none
           AL_ROUNDS: '8'
-          AL_BUDGET: '1.6'
+          AL_BUDGET: '2.6'
         run: node scripts/alien.mjs
       - name: Publish
         if: always()

@@ -160,9 +160,9 @@
    "last": true
   }
  ],
- "done": 1,
- "ship_hours": 6,
- "earth_hours": 6.030226891555273,
+ "done": 2,
+ "ship_hours": 12,
+ "earth_hours": 12.091142158868536,
  "revealed": null,
  "crossed": false,
  "branch": "descent",

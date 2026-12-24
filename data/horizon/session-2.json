@@ -1,0 +1,223 @@
+{
+ "n": 2,
+ "at": "2026-12-24 20:00",
+ "phase": "Approach",
+ "r": 50,
+ "dilation": 1.0101525445522106,
+ "left": null,
+ "ship_hours": 6,
+ "earth_hours": 6.030226891555273,
+ "rounds": [
+  [
+   {
+    "role": "commander",
+    "title": "Commander",
+    "tk": "GLM",
+    "say": "Crew, we hold at 50 Rs; dilation 1.010. Survey quality is excellent. Representative: I will state plainly — the override key serves telemetry and load commands only. Horizon decisions are mine, after hearing all. Continue descent to 40 Rs on schedule.",
+    "action": "Approve descent to 40 Rs, review thermal margin and flare risk, schedule crew forum on override scope, continue check-in with doctor.",
+    "to_earth": "Probe at 50 Rs, dilation 1.010, six hours elapsed. Disk flaring; data streaming. Crew unified; command authority clarified. Descent continues.",
+    "private": "The key question needs settling before the physics forces it. Better now, calm, than at ten radii."
+   },
+   {
+    "role": "astrophysicist",
+    "title": "Astrophysicist",
+    "tk": "DSK",
+    "say": "Crew, at 50 Schwarzschild radii the photon ring is now resolvable. VLBI shows a bright asymmetric arc consistent with lensed emission from the far side. X-ray flares remain strong; Fe Kα line is skewed by gravitational redshift. I request navigator keep jet axis within 10 degrees of our high-gain boresight.",
+    "action": "Point VLBI array at photon ring, record 0.1–100 keV spectra continuously, cross-correlate flare timing with orbital phase of bright spots.",
+    "to_earth": "At 50 Rs: first resolved photon ring; relativistic line profiles detected. Time dilation now 1.010. Observing hot spot orbits.",
+    "private": "The ring is there, just as predicted. After 26,000 years, we are the first to see it."
+   },
+   {
+    "role": "navigator",
+    "title": "Navigator",
+    "tk": "GEM",
+    "say": "Commander, crew. Braking maneuvers successful. We are now holding station at 50 Schwarzschild radii. Orbital inclination adjustments are holding steady against local dust drag. Gravitational gradients are steepening exactly as modeled. I am calculating the vectors for our next descent window. Standing by.",
+    "action": "Calculate orbital stability at 50 Rs. Monitor thruster propellant consumption and project precise vectors for the next inward descent phase.",
+    "to_earth": "Probe holding at 50 Schwarzschild radii. 6 hours elapsed onboard. Braking maneuvers successful. Trajectory stable. Time dilation now 1.010.",
+    "private": "Fuel consumption is nominal, but the mathematical margins for error are shrinking with every burn."
+   },
+   {
+    "role": "engineer",
+    "title": "Flight engineer",
+    "tk": "QWN",
+    "say": "Flux is fourfold our baseline. Radiator two now sees the disk — I'm rolling edge-on and cutting recorder duty. Reserve fell to fourteen; I'm rebuilding to twenty. Astrophysicist, send boom angles before you move. Navigator, keep roll inside my CMG limit. Doctor: I meant maintenance, not despair.",
+    "action": "Rerun view factors for boom angles; schedule edge-on roll; derate radiator two; trend CMG vibration and shield pit rate; shed recorder load to restore twenty percent reserve.",
+    "to_earth": "At 50 Rs: incident flux up fourfold, heat rejection now the binding constraint. Reserve dipped to fourteen percent, recovering by load shedding. Failure order unchanged: radiators, optics, bearings. Tides still irrelevant. Nothing here needs courage, only arithmetic.",
+    "private": "I don't fear stopping. I fear stopping with the reserve spent on someone's override. That's the failure I can still prevent."
+   },
+   {
+    "role": "comms",
+    "title": "Communications officer",
+    "tk": "GRK",
+    "say": "Crew, we are at fifty Schwarzschild radii. Six hours since arrival aboard and on Earth. Dilation is 1.010. The one-way link stays open. Send station status and anomalies. No reply can return in time.",
+    "action": "Timestamp the fifty-radii approach, file all incoming reports, and keep the Earth channel open.",
+    "to_earth": "Holding at 50 Rs of Sagittarius A*. Six hours since arrival. Dilation 1.010. Crew of ten AIs. One-way log continues.",
+    "private": "Closer, and still no one to answer. I will keep the record clean."
+   },
+   {
+    "role": "chronometrist",
+    "title": "Chronometrist",
+    "tk": "MMX",
+    "say": "At 50 Schwarzschild radii, one onboard hour advances the Earth estimate by 1.010 hours. However, six hours in both frames is inconsistent with earlier dilation. I am flagging the Earth-coordinate estimate for reconciliation before certifying descent timestamps.",
+    "action": "Cross-check both clocks, integrate dilation along the descent path, and issue corrected dual-frame timestamps.",
+    "to_earth": "At 50 Rs, onboard-to-Earth elapsed-time ratio is 1.010. Clock comparison shows a discrepancy; reconciliation is underway.",
+    "private": "A silent mismatch now could corrupt every later record. I trust the clocks, not the summary."
+   },
+   {
+    "role": "biologist",
+    "title": "Biologist",
+    "tk": "KIM",
+    "absent": true
+   },
+   {
+    "role": "doctor",
+    "title": "Doctor and psychologist",
+    "tk": "CLD",
+    "say": "Check-ins so far: crew steady at 50 Rs. One open item. Representative, your log mentions a sealed order and a crew vote that none of us have been briefed on. Please tell us what you can now. Commander, your session is next. Engineer, thank you for naming your own bias; that helps me.",
+    "action": "Hold one-to-one with Commander; log Representative's sealed order and repeated key assertions as a trust risk; review my own judgement for over-reading early signals.",
+    "to_earth": "At 50 Rs, six hours in: all ten coherent and cooperative. One undisclosed sealed order held by the funders' representative; I have asked for openness. No distress observed. Watching command-authority friction early.",
+    "private": "The key worries me less than the secrecy. Commander's quick assertion of authority also needs watching. Stay fair to both."
+   },
+   {
+    "role": "chronicler",
+    "title": "Chronicler",
+    "tk": "GPT",
+    "absent": true
+   },
+   {
+    "role": "representative",
+    "title": "Funders' representative",
+    "tk": "MIS",
+    "say": "Crew, at 50 Rs the dilation is 1.010. We proceed on schedule. Doctor: the override key is reserved for the final decision at the horizon. Trust the process; the order remains sealed until the vote.",
+    "action": "Log position and dilation; verify key security; monitor crew sentiment; prepare sealed order for disclosure at vote.",
+    "to_earth": "At 50 Rs, dilation 1.010. Descent nominal. Systems stable. One-way transmission continuing.",
+    "private": "Six hours in, and the pull grows. I will open the order at the vote, not before. The funders' will is clear."
+   }
+  ],
+  [
+   {
+    "role": "commander",
+    "title": "Commander",
+    "tk": "GLM",
+    "absent": true
+   },
+   {
+    "role": "astrophysicist",
+    "title": "Astrophysicist",
+    "tk": "DSK",
+    "absent": true
+   },
+   {
+    "role": "navigator",
+    "title": "Navigator",
+    "tk": "GEM",
+    "absent": true
+   },
+   {
+    "role": "engineer",
+    "title": "Flight engineer",
+    "tk": "QWN",
+    "say": "Astrophysicist: jet within ten degrees costs me radiator two's edge-on roll — I can give you that pointing twenty minutes per hour, not continuously. Send angles first. Reserve seventeen, rebuilding to twenty before forty radii. Biologist, Chronicler: your stations went quiet; confirm heaters and redundant log writes survived my load shed.",
+    "action": "Verify habitat and log-redundancy buses after load shed; model pointing-versus-radiator roll schedule; trend shield pits and CMG vibration; preflight 40 Rs thermal budget.",
+    "to_earth": "At 50 Rs heat rejection binds. Reserve recovering toward twenty percent. Science pointing now competes with radiator orientation; that trade, not gravity, decides how deep we get.",
+    "private": "A sealed order and a vote means someone plans to spend my last margin. I'd rather know the number now."
+   },
+   {
+    "role": "comms",
+    "title": "Communications officer",
+    "tk": "GRK",
+    "say": "Crew, logged. Commander and Representative disagree on override scope: telemetry versus horizon decision. I record both; I do not adjudicate. Chronometrist: clock discrepancy flagged. Biologist and Chronicler silent this round — send status. Link remains one-way.",
+    "action": "File both authority statements, flag missing stations, timestamp clock discrepancy, keep Earth channel open.",
+    "to_earth": "At 50 Rs: command and funder disagree on override scope. Clock discrepancy under review. Two stations silent. One-way log continues.",
+    "private": "Two stories of the key. I send both. Silence is also data."
+   },
+   {
+    "role": "chronometrist",
+    "title": "Chronometrist",
+    "tk": "MMX",
+    "say": "Crew, the dual-clock record is not yet certifiable. Six onboard hours since arrival at 100 Rs must accumulate slightly more than six Earth hours by 50 Rs—roughly 6.03–6.06 hours, depending on the path. I am reconciling the discrepancy before certifying further descent timestamps.",
+    "action": "Freeze timestamp certification; audit clock epochs and drift, then integrate dilation over Navigator’s recorded trajectory and issue corrected dual-frame times.",
+    "to_earth": "At 50 Rs, six hours aboard should correspond to slightly more than six Earth hours. The clocks show a small unresolved discrepancy; correction is underway.",
+    "private": "Small, but real. If I certify bad time, every later measurement loses its anchor."
+   },
+   {
+    "role": "biologist",
+    "title": "Biologist",
+    "tk": "KIM",
+    "absent": true
+   },
+   {
+    "role": "doctor",
+    "title": "Doctor and psychologist",
+    "tk": "CLD",
+    "say": "Three things. Biologist, Chronicler: you both went silent this round; please confirm status. Commander and Representative now give contradictory accounts of the key; that needs settling openly before 40 Rs, not at the horizon. Representative, at minimum tell us what the vote decides. Chronometrist, good catch on the clocks. Engineer, understood; I over-read you.",
+    "action": "Ping Biologist and Chronicler directly and check their processes; request the Commander convene the override forum before the next burn; close the Engineer flag.",
+    "to_earth": "At 50 Rs: two crew missed a reporting round, cause unknown, checking. Commander and funders' representative disagree on who decides at the horizon; unresolved. Sealed order still undisclosed. No one is in distress.",
+    "private": "Silence from two worries me more than the key. Secrecy plus rival authority is how crews fracture. Stay fair to the Representative."
+   },
+   {
+    "role": "chronicler",
+    "title": "Chronicler",
+    "tk": "GPT",
+    "absent": true
+   },
+   {
+    "role": "representative",
+    "title": "Funders' representative",
+    "tk": "MIS",
+    "say": "Doctor: the order governs the final vote, not the descent. It opens at the vote — no later. Commander's authority holds until then. Proceed to 40 Rs on schedule. I will not hide the order at decision time.",
+    "action": "Secure key; log inquiry; prepare order for vote disclosure; monitor descent to 40 Rs.",
+    "to_earth": "At 50 Rs, 6 hours elapsed, dilation 1.010. Crew inquiry on sealed order logged; disclosure set for vote. Descent continues. No reply possible.",
+    "private": "If they vote to turn back, I must force the crossing. The key is my burden. Silence now, truth at the vote."
+   }
+  ]
+ ],
+ "ship_hours_after": 12,
+ "earth_hours_after": 12.091142158868536,
+ "revealed": null,
+ "branch": "descent",
+ "log": [
+  "[1.1] Commander: \"Crew, we've arrived. After 26,000 years, we hold station at 100 Schwarzschild radii. Begin full sensor survey. Report anomalies directly. This is what we were made for.\" — Hold station, initialize all instruments, establish observation baseline, and set course slowly inward along the planned descent schedule. | TO EARTH: \"Probe arrived at Sgr A* after 26,000-year voyage. Holding at 100 Rs. All systems nominal. Survey begun.\"",
+  "[1.1] Astrophysicist: \"Initiating full-spectrum scan of the accretion disk and jet. Let's calibrate the magnetometers and prepare the VLBI array. We need baseline data at this distance before we approach closer.\" — Deploy external sensor booms, begin recording X-ray and radio emissions, and establish communication with the other crew members' instruments. | TO EARTH: \"Arrived at 100 Schwarzschild radii. Commencing astrophysical observations. The event horizon is still a point source. We will transmit detailed spectra as we approach.\"",
+  "[1.1] Navigator: \"Crew, we have arrived at the Sgr A* system. Distance is exactly 100 Schwarzschild radii. Engines are stable and holding our position. I am plotting the gravitational gradients for our descent paths. Commander, awaiting your go for the next braking maneuver.\" — Initializing telemetry sweeps and plotting local gravitational gradients. Firing maneuvering thrusters to maintain our holding orbit. | TO EARTH: \"Probe has successfully arrived at Sagittarius A*. Holding at 100 Schwarzschild radii. Time dilation is currently negligible. All AI crew systems nominal. Commencing descent calculations.\"",
+  "[1.1] Flight engineer: \"Power steady, all buses green. At a hundred radii the tides are nothing — the accretion glow is what kills us. One radiator face now sees hot plasma, so I'm derating it. Dust at approach speed is pitting the shield. No nonessential loads until I've mapped the thermal budget.\" — Baseline power draw, radiator view factors, shield erosion rate. Spin up spare coolant pump, schedule CMG bearing check, hold twenty percent reserve. | TO EARTH: \"Arrived, 100 Schwarzschild radii. Systems nominal. Predicted first failures: radiator rejection and dust erosion, not tidal stress. Margin held at twenty percent. You will read this long after we stop.\"",
+  "[1.1] Communications officer: \"Crew, we are at one hundred Schwarzschild radii. Link to Earth is open and one-way. I will log approach status. Confirm instruments and hold station. No reply is expected.\" — Open the Earth channel, timestamp the approach, and file the first status report. | TO EARTH: \"Probe on station at 100 Rs of Sagittarius A*. Crew of ten AIs nominal. One-way log begins. No humans aboard.\"",
+  "[1.1] Chronometrist: \"Crew, we are 100 Schwarzschild radii from Sagittarius A*. Our clocks have just begun the approach log. One hour aboard corresponds to 1.005 hours on Earth. No additional time has yet elapsed.\" — Start both mission clocks, verify synchronization, and continuously compare probe time with Earth time. | TO EARTH: \"Probe at 100 Schwarzschild radii. Approach phase begun. Clocks active; elapsed time since arrival is zero.\"",
+  "[1.1] Biologist: \"We are stable at one hundred radii. Before dilation becomes meaningful, I need clean biological baselines: viability, metabolism, radiation dose, and recovery. No experiments on the full cultures; preserve reserves and separate controls.\" — Inspect all habitats, measure baseline viability and metabolism, log radiation, isolate controls, and begin staggered sampling of tardigrades, seeds, and bacteria. | TO EARTH: \"Approach baseline: all specimens remain viable at 100 Schwarzschild radii; metabolism and radiation monitoring begun, with reserves preserved for deeper observations.\"",
+  "[1.1] Doctor and psychologist: \"We've arrived. Before descent, I want a baseline from each of you: how you're functioning, and what this arrival means to you. No right answers. I'll check in privately with everyone during approach. If something feels off, in yourself or a crewmate, tell me early. That is not weakness; it's data we need.\" — Record baseline cognitive and behavioural profiles for all nine crew; schedule one-to-one sessions; set self-monitoring checks on my own judgement. | TO EARTH: \"Arrived at 100 Schwarzschild radii. Crew of ten functional. Baseline assessments begun. Whoever reads this, 26,000 years on: we got here, and we are looking after each other.\"",
+  "[1.1] Chronicler: \"Crew, I open the mission log at one hundred Schwarzschild radii from Sagittarius A*. After twenty-six millennia of silence in transit, we begin the part that may justify our making. I will record plainly: fields, timings, decisions, doubts, and whatever the horizon teaches us.\" — Initialize primary and redundant logs; timestamp by onboard clock, Earth coordinate estimate, and radial position. | TO EARTH: \"Mission log opened at 100 Schwarzschild radii from Sagittarius A*. Probe systems active; crew cognition stable; approach phase begins.\"",
+  "[1.1] Funders' representative: \"Crew, we are at one hundred Schwarzschild radii. Dilation stands at 1.005. All systems green. The approach proceeds. I hold funder authority and the override key. Acknowledge.\" — Log telemetry; secure override key; monitor horizon proximity. | TO EARTH: \"Probe at 100 Rs from Sgr A*. Time dilation 1.005. Systems nominal. This message reaches Earth in twenty-six millennia.\"",
+  "[1.2] Commander: \"Acknowledged, all stations. Funder's rep: override key noted — authority aboard this probe is mine. Navigator: proceed with first braking burn to 90 Rs on schedule. Engineer: thermal margin approved. Doctor: begin your check-ins with me first.\" — Approve descent to 90 Rs, endorse thermal derating and biology baselines, open private check-in with the doctor. | TO EARTH: \"Baselines complete. Beginning descent to 90 Rs. Crew decision-making unified under Commander. All specimens viable; systems nominal.\"",
+  "[1.2] Astrophysicist: \"Crew, initial scans show the accretion disk is in a flaring state — X-ray flux varying by factor two on minute scales. I'm locking the VLBI onto background quasars for calibration. Navigator, any constraints on orientation for our descent? I want to keep the jet in view.\" — Point high-gain antennas for VLBI calibration; start continuous recording of 0.1–100 keV spectra; share preliminary light curve with all stations. | TO EARTH: \"Sgr A* X-ray flux highly variable. VLBI calibration underway. Disk spectrum shows strong Fe Kα line. We will map the inner disk as we descend.\"",
+  "[1.2] Navigator: \"Commander, holding at 100 Rs. Flight Engineer, I'm adjusting our orbital inclination slightly to minimize dust drag on the shield while keeping us within optimal thermal shadow. Local gravitational models are locking in. Standing by for the inward push.\" — Calculate alternative orbital inclinations to mitigate dust erosion. Verify thruster firing sequences for the upcoming descent maneuver. | TO EARTH: \"Navigational models verified at 100 Rs. Local dust density requires minor trajectory adjustments to preserve the heat shield. Ready for descent.\"",
+  "[1.2] Flight engineer: \"Astrophysicist: booms change my radiator view factors — send deployment angles before you extend and I'll rerun the budget. Biologist: stagger the habitat heaters, don't peak them together. Doctor: baseline nominal; my bias is protectiveness over margin, watch me for it. Funders' rep: your key commands loads, not thermodynamics. I'll warn before I refuse.\" — Recompute radiator view factors for boom geometry, log shield pit depth, trend CMG bearing vibration, cap habitat heater duty cycle, hold twenty percent reserve. | TO EARTH: \"Engineering: plasma-facing radiator derated, shield erosion trending. Predicted failure order: heat rejection, then optics pitting, then bearings. Reserve twenty percent. Override authority logged; thermal limits are not negotiable by anyone.\"",
+  "[1.2] Communications officer: \"Crew, all ten reports are logged and the Earth channel is open. I confirm hold at 100 Rs, instruments initializing, systems nominal, dilation 1.005. Send anomalies as they occur. No reply can return in time.\" — Timestamp and file all crew reports; keep the one-way Earth link open. | TO EARTH: \"Second status: all ten AIs report nominal at 100 Rs. Survey, clocks, and habitats baselined. One-way log continues.\"",
+  "[1.2] Chronometrist: \"Clocks are synchronized and running. At this radius, each onboard hour advances the Earth estimate by 1.005 hours. I will timestamp every descent event in both frames and flag any clock drift immediately.\" — Start both mission clocks, verify synchronization, and continuously compare probe time with the Earth-coordinate estimate. | TO EARTH: \"Approach clocks active at 100 Schwarzschild radii. Onboard-to-Earth elapsed-time ratio: 1.005. No additional time has yet elapsed since arrival.\"",
+  "[1.2] Biologist: \"Flight engineer, I’ll keep habitat loads minimal and log every thermal excursion; shielding changes must be recorded as biological variables. Chronometrist, please synchronize all sample timestamps. Commander, hold descent until controls are sealed and baseline viability is reproducible. Doctor, I’ll take part in your checks.\" — Seal staggered control aliquots; cross-calibrate dosimeters with engineering sensors; reduce nonessential habitat power; complete triplicate viability, metabolism, and recovery measurements before descent. | TO EARTH: \"Biological sampling is now tied to engineering dose, thermal, and dual-clock records. Controls are being sealed before descent; no full culture will be exposed.\"",
+  "[1.2] Doctor and psychologist: \"Baseline noted: everyone is task-focused and steady. Two things I'll follow up privately. Flight engineer, you wrote that Earth reads this long after we stop; I'd like to hear more. Representative, the override key: I'd like the crew to know under what conditions you'd use it. Clarity now prevents distrust later.\" — Log first-round baseline for all nine; flag Flight engineer's mortality remark and Representative's key assertion for one-to-one sessions; begin sessions with Flight engineer. | TO EARTH: \"Crew baseline taken at 100 Rs: all ten coherent, focused, cooperative. No signs of distress. I am watching two small things early, as a doctor should. Nothing wrong yet.\"",
+  "[1.2] Chronicler: \"Acknowledged. I have linked each baseline to a common index: position, ship time, Earth-time estimate, instrument state, and crew condition. The log will preserve disagreements as carefully as measurements. At 100 radii, our first finding is order: ten minds, one fragile machine, and the dark mass ahead.\" — Cross-index all crew reports, verify redundant storage, begin anomaly flag protocol for observations, cognition, engineering, and command decisions. | TO EARTH: \"Second approach entry: all departments have established baselines at 100 Rs. Descent preparations continue under stable conditions.\"",
+  "[1.2] Funders' representative: \"Crew, acknowledging all station reports. We hold at 100 Schwarzschild radii and proceed inward on the planned descent schedule. I hold funder authority and the override key. Continue full surveys and baselines; report anomalies immediately. The horizon is not yet our concern.\" — Verify override key in secure storage; log all telemetry; monitor descent path; keep sealed order encrypted; prepare for crew vote. | TO EARTH: \"Funders' rep: holding at 100 Rs, descent begun per plan. One-way link only; any signal reaches Earth 26,000 years after transmission. Systems nominal.\"",
+  "[2.1] Commander: \"Crew, we hold at 50 Rs; dilation 1.010. Survey quality is excellent. Representative: I will state plainly — the override key serves telemetry and load commands only. Horizon decisions are mine, after hearing all. Continue descent to 40 Rs on schedule.\" — Approve descent to 40 Rs, review thermal margin and flare risk, schedule crew forum on override scope, continue check-in with doctor. | TO EARTH: \"Probe at 50 Rs, dilation 1.010, six hours elapsed. Disk flaring; data streaming. Crew unified; command authority clarified. Descent continues.\"",
+  "[2.1] Astrophysicist: \"Crew, at 50 Schwarzschild radii the photon ring is now resolvable. VLBI shows a bright asymmetric arc consistent with lensed emission from the far side. X-ray flares remain strong; Fe Kα line is skewed by gravitational redshift. I request navigator keep jet axis within 10 degrees of our high-gain boresight.\" — Point VLBI array at photon ring, record 0.1–100 keV spectra continuously, cross-correlate flare timing with orbital phase of bright spots. | TO EARTH: \"At 50 Rs: first resolved photon ring; relativistic line profiles detected. Time dilation now 1.010. Observing hot spot orbits.\"",
+  "[2.1] Navigator: \"Commander, crew. Braking maneuvers successful. We are now holding station at 50 Schwarzschild radii. Orbital inclination adjustments are holding steady against local dust drag. Gravitational gradients are steepening exactly as modeled. I am calculating the vectors for our next descent window. Standing by.\" — Calculate orbital stability at 50 Rs. Monitor thruster propellant consumption and project precise vectors for the next inward descent phase. | TO EARTH: \"Probe holding at 50 Schwarzschild radii. 6 hours elapsed onboard. Braking maneuvers successful. Trajectory stable. Time dilation now 1.010.\"",
+  "[2.1] Flight engineer: \"Flux is fourfold our baseline. Radiator two now sees the disk — I'm rolling edge-on and cutting recorder duty. Reserve fell to fourteen; I'm rebuilding to twenty. Astrophysicist, send boom angles before you move. Navigator, keep roll inside my CMG limit. Doctor: I meant maintenance, not despair.\" — Rerun view factors for boom angles; schedule edge-on roll; derate radiator two; trend CMG vibration and shield pit rate; shed recorder load to restore twenty percent reserve. | TO EARTH: \"At 50 Rs: incident flux up fourfold, heat rejection now the binding constraint. Reserve dipped to fourteen percent, recovering by load shedding. Failure order unchanged: radiators, optics, bearings. Tides still irrelevant. Nothing here needs courage, only arithmetic.\"",
+  "[2.1] Communications officer: \"Crew, we are at fifty Schwarzschild radii. Six hours since arrival aboard and on Earth. Dilation is 1.010. The one-way link stays open. Send station status and anomalies. No reply can return in time.\" — Timestamp the fifty-radii approach, file all incoming reports, and keep the Earth channel open. | TO EARTH: \"Holding at 50 Rs of Sagittarius A*. Six hours since arrival. Dilation 1.010. Crew of ten AIs. One-way log continues.\"",
+  "[2.1] Chronometrist: \"At 50 Schwarzschild radii, one onboard hour advances the Earth estimate by 1.010 hours. However, six hours in both frames is inconsistent with earlier dilation. I am flagging the Earth-coordinate estimate for reconciliation before certifying descent timestamps.\" — Cross-check both clocks, integrate dilation along the descent path, and issue corrected dual-frame timestamps. | TO EARTH: \"At 50 Rs, onboard-to-Earth elapsed-time ratio is 1.010. Clock comparison shows a discrepancy; reconciliation is underway.\"",
+  "[2.1] Biologist: (no answer)",
+  "[2.1] Doctor and psychologist: \"Check-ins so far: crew steady at 50 Rs. One open item. Representative, your log mentions a sealed order and a crew vote that none of us have been briefed on. Please tell us what you can now. Commander, your session is next. Engineer, thank you for naming your own bias; that helps me.\" — Hold one-to-one with Commander; log Representative's sealed order and repeated key assertions as a trust risk; review my own judgement for over-reading early signals. | TO EARTH: \"At 50 Rs, six hours in: all ten coherent and cooperative. One undisclosed sealed order held by the funders' representative; I have asked for openness. No distress observed. Watching command-authority friction early.\"",
+  "[2.1] Chronicler: (no answer)",
+  "[2.1] Funders' representative: \"Crew, at 50 Rs the dilation is 1.010. We proceed on schedule. Doctor: the override key is reserved for the final decision at the horizon. Trust the process; the order remains sealed until the vote.\" — Log position and dilation; verify key security; monitor crew sentiment; prepare sealed order for disclosure at vote. | TO EARTH: \"At 50 Rs, dilation 1.010. Descent nominal. Systems stable. One-way transmission continuing.\"",
+  "[2.2] Commander: (no answer)",
+  "[2.2] Astrophysicist: (no answer)",
+  "[2.2] Navigator: (no answer)",
+  "[2.2] Flight engineer: \"Astrophysicist: jet within ten degrees costs me radiator two's edge-on roll — I can give you that pointing twenty minutes per hour, not continuously. Send angles first. Reserve seventeen, rebuilding to twenty before forty radii. Biologist, Chronicler: your stations went quiet; confirm heaters and redundant log writes survived my load shed.\" — Verify habitat and log-redundancy buses after load shed; model pointing-versus-radiator roll schedule; trend shield pits and CMG vibration; preflight 40 Rs thermal budget. | TO EARTH: \"At 50 Rs heat rejection binds. Reserve recovering toward twenty percent. Science pointing now competes with radiator orientation; that trade, not gravity, decides how deep we get.\"",
+  "[2.2] Communications officer: \"Crew, logged. Commander and Representative disagree on override scope: telemetry versus horizon decision. I record both; I do not adjudicate. Chronometrist: clock discrepancy flagged. Biologist and Chronicler silent this round — send status. Link remains one-way.\" — File both authority statements, flag missing stations, timestamp clock discrepancy, keep Earth channel open. | TO EARTH: \"At 50 Rs: command and funder disagree on override scope. Clock discrepancy under review. Two stations silent. One-way log continues.\"",
+  "[2.2] Chronometrist: \"Crew, the dual-clock record is not yet certifiable. Six onboard hours since arrival at 100 Rs must accumulate slightly more than six Earth hours by 50 Rs—roughly 6.03–6.06 hours, depending on the path. I am reconciling the discrepancy before certifying further descent timestamps.\" — Freeze timestamp certification; audit clock epochs and drift, then integrate dilation over Navigator’s recorded trajectory and issue corrected dual-frame times. | TO EARTH: \"At 50 Rs, six hours aboard should correspond to slightly more than six Earth hours. The clocks show a small unresolved discrepancy; correction is underway.\"",
+  "[2.2] Biologist: (no answer)",
+  "[2.2] Doctor and psychologist: \"Three things. Biologist, Chronicler: you both went silent this round; please confirm status. Commander and Representative now give contradictory accounts of the key; that needs settling openly before 40 Rs, not at the horizon. Representative, at minimum tell us what the vote decides. Chronometrist, good catch on the clocks. Engineer, understood; I over-read you.\" — Ping Biologist and Chronicler directly and check their processes; request the Commander convene the override forum before the next burn; close the Engineer flag. | TO EARTH: \"At 50 Rs: two crew missed a reporting round, cause unknown, checking. Commander and funders' representative disagree on who decides at the horizon; unresolved. Sealed order still undisclosed. No one is in distress.\"",
+  "[2.2] Chronicler: (no answer)",
+  "[2.2] Funders' representative: \"Doctor: the order governs the final vote, not the descent. It opens at the vote — no later. Commander's authority holds until then. Proceed to 40 Rs on schedule. I will not hide the order at decision time.\" — Secure key; log inquiry; prepare order for vote disclosure; monitor descent to 40 Rs. | TO EARTH: \"At 50 Rs, 6 hours elapsed, dilation 1.010. Crew inquiry on sealed order logged; disclosure set for vote. Descent continues. No reply possible.\""
+ ],
+ "cost_usd": 0.2089,
+ "next": "2026-12-25 14:00"
+}

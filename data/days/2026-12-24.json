@@ -2372,6 +2372,63 @@
    },
    "reason": "No quote given",
    "raw": ""
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-24T23:01:11.211Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3876,
+    "completion_tokens": 247,
+    "total_tokens": 4123,
+    "cost": 0.02679,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02679,
+     "upstream_inference_prompt_cost": 0.01938,
+     "upstream_inference_completions_cost": 0.00741
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 39,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.5,
+   "d": 21.5,
+   "asi": 2032,
+   "pasi": 9.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.5,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    18.5,
+    15
+   ],
+   "pause": 13,
+   "labor": 2042,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "sim": 5,
+   "built": 1.5,
+   "contact": 2300,
+   "qday": 2042,
+   "peace": 2090,
+   "mergep": 65,
+   "merge": 2065,
+   "assessment": "Today's pool reinforces continued rapid AI progress, especially in automated research, agents, and specialized scientific tools, but does not contain evidence strong enough to shift timelines from the prior quote. Geopolitical news points to persistent instability with limited cooperation, leaving both transformative upside and control-risk estimates essentially unchanged."
   }
  ]
 }

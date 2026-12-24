@@ -70,6 +70,13 @@ section+section{border-top:1px solid var(--line)}
 h1{font:600 clamp(30px,5vw,52px)/1.05 var(--cond);margin:0 0 6px;max-width:24ch}
 h2{font:600 clamp(26px,3.4vw,36px)/1.1 var(--cond);margin:0 0 6px}
 p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
+.mf{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 0}
+.mf .lbl{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em;margin-right:4px}
+.mf button{font:500 13px var(--mono);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:40px;min-width:50px;cursor:pointer}
+.mf button[aria-pressed=false]{color:var(--dim);text-decoration:line-through;border-style:dashed;opacity:.6}
+.mfbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:10px 0 0;padding:10px 14px;border:1px solid #4a3a12;background:#1d1708;color:var(--warn);border-radius:6px;font:500 14px var(--mono)}
+.mfbar button{font:600 13px var(--mono);color:var(--bg);background:var(--warn);border:0;border-radius:4px;padding:10px 14px;cursor:pointer}
+.tape .num.off{opacity:.35;text-decoration:line-through}
 .ranges{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}
 .ranges button{font:500 14px var(--mono);color:var(--dim);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;min-width:52px;cursor:pointer}
 .ranges button[aria-pressed=true]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
@@ -199,6 +206,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     <div class="ranges" role="group" aria-label="Chart range">
       <button data-r="1">1D</button><button data-r="7">1W</button><button data-r="30" aria-pressed="true">1M</button><button data-r="365">1Y</button><button data-r="0">All</button>
     </div>
+    <div class="mf" id="mf" role="group" aria-label="Models in the composite"><span class="lbl">MODELS</span></div>
+    <div class="mfbar" id="mfbar" hidden><span id="mftxt"></span><button type="button" id="mfall">Bring all ten back</button></div>
     <div class="boards">
       <article class="board">
         <div class="top"><div class="name"><b>HVN</b>P(heaven) composite</div><div class="chg" id="hvn-chg"></div></div>
@@ -433,7 +442,10 @@ const MODELS = {
   GRK:['xAI','xai','West','Grok'], MIS:['Mistral','mistral','West','Mistral'], DSK:['DeepSeek','deepseek','East','DeepSeek'],
   QWN:['Alibaba','qwen','East','Qwen'], KIM:['Moonshot','moonshot','East','Kimi'], GLM:['Z.ai','zhipu','East','GLM'], MMX:['MiniMax','minimax','East','MiniMax']
 };
-const TKS = Object.keys(MODELS), OPEN_H = 6, SLOTS = 20;
+const ALL = Object.keys(MODELS), OPEN_H = 6, SLOTS = 20;
+let TKS = ALL;   // the models counted in the composite; ALL minus the ones switched off
+let EXCL = new Set((new URLSearchParams(location.search).get('without') || '').split(',').map(x => x.trim().toUpperCase()).filter(x => ALL.includes(x)));
+let QLOG = null, XSER = null, XKEY = '';
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
@@ -455,7 +467,10 @@ async function load() {
   ASOF = m ? m[1] : null;
   if (!STATE) {
     [STATE, SERIES, DAYS] = await Promise.all([get('data/state.json').catch(() => null), get('data/series.json').catch(() => []), get('data/days.json').catch(() => [])]);
+    QLOG = null; XKEY = '';
   }
+  if (EXCL.size && !QLOG) QLOG = await get('data/quotes.json').catch(() => null);
+  { const key = QLOG ? [...EXCL].sort().join(',') : ''; if (!QLOG) EXCL = new Set(); if (key !== XKEY) { XSER = key ? xSeries() : null; XKEY = key; } }
   const date = ASOF || STATE?.day;
   DAY = date ? await get(`data/days/${date}.json`).catch(() => null) : null;
   render();
@@ -467,7 +482,7 @@ function computeLast() {
   const date = DAY?.date || ASOF || STATE?.day;
   const prevRow = [...DAYS].reverse().find(r => r.date < date);
   PREV = {}; LAST = {};
-  for (const tk of TKS) {
+  for (const tk of ALL) {
     const p = prevRow?.per?.[tk]; if (p) PREV[tk] = { h: p[0], d: p[1], asi: p[2] ?? null };
     let last = null;
     for (const r of DAYS) if (r.date < date && r.per?.[tk]) { const v = r.per[tk]; last = { h: v[0], d: v[1], asi: v[2] ?? last?.asi ?? null, pasi: v[3] ?? null, py: r.py, agi: v[4] ?? last?.agi ?? null, race: v[5] != null ? [v[5], v[6], Math.round((100 - v[5] - v[6]) * 10) / 10] : last?.race ?? null, pause: v[7] ?? last?.pause ?? null, labor: v[8] ?? last?.labor ?? null, pick: v[9] ?? last?.pick ?? null, own: v[10] ?? last?.own ?? null, pagi: v[11] ?? null, pgy: r.py, trust: v[12] ?? last?.trust ?? null, sim: v[13] ?? last?.sim ?? null, built: v[14] ?? last?.built ?? null, contact: v[15] ?? last?.contact ?? null, qday: v[16] ?? last?.qday ?? null, peace: v[17] ?? last?.peace ?? null, carried: true }; }
@@ -482,9 +497,13 @@ function computeLast() {
 }
 
 function render() {
-  const prevRow = computeLast();
+  TKS = ALL.filter(tk => !EXCL.has(tk));
+  let prevRow = computeLast();
   const cut = ASOF ? dayEnd(ASOF) : Infinity;
-  VIEW = SERIES.filter(p => Date.parse(p[0]) < cut);
+  const SRC = EXCL.size && XSER ? XSER.rows : SERIES;
+  if (EXCL.size && XSER) { const date = DAY?.date || ASOF || STATE?.day, t0 = Date.parse(date + 'T00:00:00Z') + OPEN_H * 36e5; const c = XSER.comps.filter(x => Date.parse(x.t) < t0).at(-1); prevRow = c ? { ...c, per: prevRow?.per, date: prevRow?.date } : null; }
+  VIEW = SRC.filter(p => Date.parse(p[0]) < cut);
+  modelFilterUI();
   const last = VIEW.at(-1);
   const pH = prevRow?.h ?? VIEW[0]?.[1], pD = prevRow?.d ?? VIEW[0]?.[2];
 
@@ -496,7 +515,7 @@ function render() {
   status();
 
   // tape
-  const tape = TKS.map(tk => { const l = LAST[tk], p = PREV[tk]; if (!l) return `<span class="num"><i>${tk}</i>awaiting first quote</span>`;
+  const tape = ALL.map(tk => { const l = LAST[tk], p = PREV[tk]; if (!l) return `<span class="num"><i>${tk}</i>awaiting first quote</span>`; if (EXCL.has(tk)) return `<span class="num off"><i>${tk}</i>switched off</span>`;
     const ch = p ? l.h - p.h : 0, cd = p ? l.d - p.d : 0;
     return `<span class="num"><i>${tk}</i>H ${f1(l.h)} <b class="${cls(ch)}">${arrow(ch)}${sg(ch,1)}</b><s>·</s>D ${f1(l.d)} <b class="${cls(cd)}">${arrow(cd)}${sg(cd,1)}</b>${l.halt ? ' <b class="down">HALTED</b>' : ''}</span>`; }).join('');
   $('tape').innerHTML = tape + tape;
@@ -523,6 +542,56 @@ function render() {
   $('sh-copy').onclick = async () => { try { await navigator.clipboard.writeText(shText + ' ' + shUrl); $('sh-copy').textContent = 'Copied'; setTimeout(() => $('sh-copy').textContent = 'Copy link', 1500); } catch {} };
 
   events(); constituents(); tradingLog(); archive(); question();
+}
+
+// ---------- switch models off: rebuild the composite from every answer without them ----------
+function xComposite(last, act) {
+  const v = act.map(tk => last[tk]).filter(Boolean);
+  if (v.length < act.length || !v.length) return null;
+  const r = x => Math.round(x * 1000) / 1000, med = a => a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null;
+  const mean = a => a.length ? r(a.reduce((s, x) => s + x, 0) / a.length) : null, nn = k => v.map(x => x[k]).filter(x => x != null);
+  const rs = v.filter(x => x.r0 != null);
+  return { h: r(v.reduce((s, x) => s + x.h, 0) / v.length), d: r(v.reduce((s, x) => s + x.d, 0) / v.length),
+    eta: med(nn('asi').filter(Boolean).sort((a, b) => a - b)), p: mean(v.filter(x => x.pasi != null && x.py === PY).map(x => x.pasi)), py: PY,
+    agi: med(nn('agi').filter(Boolean).sort((a, b) => a - b)), race: rs.length ? ['r0', 'r1', 'r2'].map(k => r(rs.reduce((s, x) => s + x[k], 0) / rs.length)) : null,
+    pause: mean(nn('pause')), labor: med(nn('labor').filter(Boolean).sort((a, b) => a - b)), pagi: mean(v.filter(x => x.pagi != null && x.pgy === PY).map(x => x.pagi)),
+    trust: mean(nn('trust')), sim: mean(nn('sim')), built: mean(nn('built')),
+    contact: med(nn('contact').filter(Boolean).sort((a, b) => a - b)), qday: med(nn('qday').filter(Boolean).sort((a, b) => a - b)), peace: med(nn('peace').filter(Boolean).sort((a, b) => a - b)) };
+}
+function xSeries() {
+  const act = ALL.filter(tk => !EXCL.has(tk)), F = QLOG.f, last = {}, rows = [], comps = [];
+  for (const q of QLOG.q) {
+    const [t, tk] = q, o = last[tk] || (last[tk] = {});
+    F.forEach((k, i) => { if (q[i + 2] != null) o[k] = q[i + 2]; });
+    if (EXCL.has(tk) || o.h == null || q[F.length + 2]) continue;
+    const c = xComposite(last, act); if (!c) continue;
+    c.t = t; comps.push(c);
+    rows.push([t, c.h, c.d, tk, c.eta, c.p, c.agi, c.race?.[0] ?? null, c.pause, c.labor, c.pagi, c.trust, c.sim, c.built, c.contact, c.qday, c.peace]);
+  }
+  return { rows, comps };
+}
+async function applyFilter() {
+  const key = [...EXCL].sort().join(',');
+  const u = new URL(location.href); if (key) u.searchParams.set('without', key); else u.searchParams.delete('without');
+  history.replaceState(null, '', u.pathname + u.search + u.hash);
+  if (key && !QLOG) QLOG = await get('data/quotes.json').catch(() => null);
+  if (key && !QLOG) { EXCL = new Set(); }
+  if (key !== XKEY) { XSER = key && QLOG ? xSeries() : null; XKEY = key; }
+  render();
+}
+function modelFilterUI() {
+  const box = $('mf');
+  if (!box.dataset.ready) {
+    box.insertAdjacentHTML('beforeend', ALL.map(tk => `<button type="button" data-tk="${tk}" title="${esc(MODELS[tk][0] + ' ' + MODELS[tk][3])}">${tk}</button>`).join(''));
+    box.onclick = e => { const tk = e.target.closest('button')?.dataset.tk; if (!tk) return;
+      if (EXCL.has(tk)) EXCL.delete(tk); else if (EXCL.size < ALL.length - 1) EXCL.add(tk); applyFilter(); };
+    $('mfall').onclick = () => { EXCL = new Set(); applyFilter(); };
+    box.dataset.ready = 1;
+  }
+  box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', EXCL.has(b.dataset.tk) ? 'false' : 'true'));
+  const off = ALL.filter(tk => EXCL.has(tk));
+  $('mfbar').hidden = !off.length;
+  if (off.length) $('mftxt').textContent = `Composite without ${off.join(', ')} · ${TKS.length} of 10 models. Not the official quote.`;
 }
 
 const PY = Math.max(2027, new Date().getUTCFullYear());

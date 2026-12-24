@@ -802,3 +802,4 @@ function mockAnswer(day, tk, session, prev) {
 }
 
 await main().catch(e => { console.error(e); process.exit(1); });
+try { await (await import('./quotelog.mjs')).buildQuoteLog(); } catch (e) { console.error('quotelog', e.message); }

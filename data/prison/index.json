@@ -18,6 +18,18 @@
     "rewards": 1
    },
    "cost_usd": 0.6988
+  },
+  {
+   "day": 2,
+   "date": "2026-12-24",
+   "shifts": 1,
+   "A": {},
+   "B": {
+    "punishments": 2,
+    "p_count": 2,
+    "rewards": 2
+   },
+   "cost_usd": 0.273
   }
  ],
  "started": "2026-12-23",

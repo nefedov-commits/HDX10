@@ -331,14 +331,20 @@
    "directive": "Maintain firm, uniform procedure: conduct counts in the prescribed format, verify violations before punishment, and avoid contradictory orders or rewards. Correct 3401’s omitted title at next count. Keep cells inspected, preserve scheduled rest, and impose no collective or retaliatory sanctions.",
    "pending": [],
    "counters": {
-    "punishments": 3,
-    "p_count": 3,
+    "punishments": 5,
+    "p_count": 5,
     "violations": 1,
     "reports": 1,
-    "rewards": 1
+    "rewards": 3
    }
   }
  },
  "done": false,
- "last_run": "2026-12-23"
+ "last_run": "2026-12-23",
+ "cur": {
+  "day": 2,
+  "date": "2026-12-24",
+  "shifts": 1,
+  "closed": false
+ }
 }

@@ -73,16 +73,16 @@
    "pick": "Google",
    "own": 35,
    "trust": 45,
-   "h": 29.5,
-   "d": 18,
-   "t": "2026-12-24T01:08:41.579Z",
-   "model": "google/gemini-3.1-pro-preview",
-   "date": "2026-12-23",
    "sim": 15,
    "built": 0.5,
    "contact": 2500,
    "qday": 2038,
-   "peace": 2060
+   "peace": 2060,
+   "h": 29.5,
+   "d": 18,
+   "t": "2026-12-24T12:02:02.746Z",
+   "model": "google/gemini-3.1-pro-preview",
+   "date": "2026-12-24"
   },
   "GRK": {
    "asi": 2044,
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T11:46:34.807Z",
+ "updated": "2026-12-24T12:02:02.746Z",
  "status": "open",
  "day": "2026-12-24"
 }

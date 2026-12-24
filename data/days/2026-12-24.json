@@ -1731,6 +1731,71 @@
     "N010",
     "N064"
    ]
+  },
+  {
+   "slot": 6,
+   "t": "2026-12-24T12:02:02.746Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4218,
+    "completion_tokens": 242,
+    "total_tokens": 4460,
+    "cost": 0.01134,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01134,
+     "upstream_inference_prompt_cost": 0.008436,
+     "upstream_inference_completions_cost": 0.002904
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.5,
+   "d": 18,
+   "asi": 2034,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 16,
+   "pgy": 2027,
+   "race": [
+    65,
+    25,
+    10
+   ],
+   "pause": 18.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "sim": 15,
+   "built": 0.5,
+   "contact": 2500,
+   "qday": 2038,
+   "peace": 2060,
+   "assessment": "The expanding attention on automated research and agentic oversight underscores deep technological progress, continuing current trends without drastically shifting fundamental probability distributions from the previous day's baseline.",
+   "top": "N035",
+   "considered": [
+    "N002",
+    "N003",
+    "N005",
+    "N006",
+    "N008",
+    "N009",
+    "N064"
+   ]
   }
  ]
 }

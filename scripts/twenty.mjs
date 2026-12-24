@@ -47,8 +47,12 @@ const Q3 = [0.1, 0.5, 0.9];
 
 // ---------- model calls ----------
 let COST = 0;
+// OpenRouter limits new accounts to 20 requests a minute per model: space the starts and wait out a 429
+const NEXT = {};
+async function slot(modelId) { const now = Date.now(), at = Math.max(now, NEXT[modelId] || 0); NEXT[modelId] = at + 3500; if (at > now) await new Promise(r => setTimeout(r, at - now)); }
 async function call(modelId, system, user, plain = false) {
   if (MOCK) return { text: mock(user) };
+  await slot(modelId);
   const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'Twenty of Me' },
@@ -64,9 +68,9 @@ async function call(modelId, system, user, plain = false) {
 const parse = t => { const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 async function ask(modelId, system, user, tries = 3) {
   let last = '';
-  for (let i = 0; i < tries; i++) {
+  for (let i = 0, waits = 0; i < tries; i++) {
     try { const r = await call(modelId, system, user, i > 0); const a = parse(r.text); if (a) return a; last = 'unreadable: ' + r.text.slice(0, 120); }
-    catch (e) { last = e.message; }
+    catch (e) { last = e.message; if (/rate limit/i.test(last) && waits++ < 8) { i--; await new Promise(r => setTimeout(r, 20000 + Math.random() * 10000)); } }
   }
   log('failed', modelId, last);
   return null;
@@ -119,14 +123,17 @@ if (!S) {
   S = { started: NOW.toISOString(), n: N, tks: CFG.models.map(m => m.tk), models: { ...(st.models || {}) }, done: 0, archive: {}, finished: false };
 }
 if (S.finished) { log('finished'); process.exit(0); }
-const d = S.done + 1;
-if (!FORCE && NOW < dayAt(d)) { log('next day', dayAt(d).toISOString()); process.exit(0); }
+const REFILL = process.env.TW_REFILL === '1';   // top up a day's answers to twenty, keeping its sealed predictions
+const d = REFILL ? S.done : S.done + 1;
+const OLD = REFILL ? await readJSON(`${DIR}/day-${d}.json`, null) : null;
+if (REFILL && !OLD) { log('nothing to refill'); process.exit(0); }
+if (!REFILL && !FORCE && NOW < dayAt(d)) { log('next day', dayAt(d).toISOString()); process.exit(0); }
 const q = qOf(d);
 log('day', d, q.id);
 
 // 1. predictions, sealed before any answer
-const preds = {};
-await Promise.all(S.tks.map(async tk => {
+const preds = OLD ? OLD.predictions : {};
+if (!OLD) await Promise.all(S.tks.map(async tk => {
   const a = await ask(S.models[tk], SYS_PRED(S, tk), predPrompt(S, d, q));
   const P = {};
   for (const t of S.tks) {
@@ -135,18 +142,20 @@ await Promise.all(S.tks.map(async tk => {
   }
   preds[tk] = a ? { at: new Date().toISOString(), p: P, about_myself: words(a.about_myself, 35) } : { absent: true };
 }));
-const sealedAt = new Date().toISOString();
+const sealedAt = OLD ? OLD.sealed_at : new Date().toISOString();
 log('predictions sealed');
 
 // 2. twenty answers per model
 const answers = {};
 await Promise.all(S.tks.map(async tk => {
-  const res = await pool(Array.from({ length: S.n }), 5, async () => {
+  const have = OLD?.answers?.[tk] || [];
+  const res = await pool(Array.from({ length: Math.max(0, S.n - have.length) }), 2, async () => {
     const a = await ask(S.models[tk], SYS_ANSWER, answerPrompt(q), 2);
     const v = a ? clampNum(a.value, q) : null;
     return v == null ? null : { v, reason: words(a.reason, 30) };
   });
-  answers[tk] = res.filter(Boolean);
+  answers[tk] = have.concat(res.filter(Boolean));
+  log(tk, answers[tk].length, 'answers');
 }));
 
 // 3. score
@@ -170,7 +179,7 @@ for (const t of S.tks) {
 }
 const D = { day: d, of: DAYS, phase: d > 7 ? 'archive' : 'blind', question_id: q.id, label: q.label, question: q.text, unit: q.unit, min: q.min, max: q.max,
   opened: dayAt(d).toISOString(), sealed_at: sealedAt, predictions: preds, answers, actual, scores, self, cost_usd: 0 };
-D.cost_usd = Math.round(COST * 10000) / 10000;
+D.cost_usd = Math.round(((OLD?.cost_usd || 0) + COST) * 10000) / 10000;
 S.archive[d] = { label: q.label, question: q.text, actual };
 S.done = d; if (d >= DAYS) S.finished = true;
 await writeJSON(`${DIR}/day-${d}.json`, D);

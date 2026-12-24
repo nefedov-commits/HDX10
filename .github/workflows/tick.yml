@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -144,7 +144,7 @@ jobs:
 
   twenty:
     # Twenty of Me: one day per day at 09:00 Warsaw, 24 Dec 2026 – 6 Jan 2027; exits at once otherwise
-    if: github.event_name == 'schedule' || github.event.inputs.task == 'tick' || github.event.inputs.task == '' || github.event.inputs.task == 'twenty-test'
+    if: github.event_name == 'schedule' || github.event.inputs.task == 'tick' || github.event.inputs.task == '' || github.event.inputs.task == 'twenty-test' || github.event.inputs.task == 'twenty-refill'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -158,6 +158,7 @@ jobs:
           TW_DIR: ${{ github.event.inputs.task == 'twenty-test' && 'twenty-test' || 'twenty' }}
           TW_FORCE: ${{ github.event.inputs.task == 'twenty-test' && '1' || '0' }}
           TW_N: ${{ github.event.inputs.task == 'twenty-test' && '4' || '20' }}
+          TW_REFILL: ${{ github.event.inputs.task == 'twenty-refill' && '1' || '0' }}
         run: node scripts/twenty.mjs
       - name: Publish
         run: |

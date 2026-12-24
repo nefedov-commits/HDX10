@@ -2282,6 +2282,63 @@
    "mergep": 65,
    "merge": 2085,
    "assessment": "With no new information in the news pool since the morning quote, my estimates remain unchanged as overarching trends in AI development and global stability persist. Incremental updates from leading labs underscore steady progress toward agentic capabilities without radically altering timelines."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-24T21:01:08.806Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3968,
+    "completion_tokens": 545,
+    "total_tokens": 4513,
+    "cost": 0.0047679,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0047679,
+     "upstream_inference_prompt_cost": 0.0030784,
+     "upstream_inference_completions_cost": 0.0016895
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 353,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.4,
+   "d": 23.1,
+   "asi": 2036,
+   "pasi": 5.6,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    51,
+    33.5,
+    15.5
+   ],
+   "pause": 7.6,
+   "labor": 2035,
+   "pick": "Google",
+   "own": 1.8,
+   "trust": 29,
+   "sim": 7.5,
+   "built": 2,
+   "contact": 2250,
+   "qday": 2038,
+   "peace": 2050,
+   "mergep": 34,
+   "merge": 2072,
+   "assessment": "News of increasingly capable automated research, agent security oversight, and AI-assisted chip design nudges my near-term capability estimates slightly upward. The US-China truce modestly improves cooperation prospects, but it provides little evidence of binding AI governance."
   }
  ]
 }

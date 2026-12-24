@@ -25,7 +25,8 @@
    "sim": 8,
    "built": 1.5,
    "contact": 2600,
-   "qday": 2036
+   "qday": 2036,
+   "peace": 2090
   },
   "GPT": {
    "asi": 2032,
@@ -52,7 +53,8 @@
    "sim": 5,
    "built": 1.5,
    "contact": 2300,
-   "qday": 2042
+   "qday": 2042,
+   "peace": 2090
   },
   "GEM": {
    "asi": 2034,
@@ -79,7 +81,8 @@
    "sim": 15,
    "built": 0.5,
    "contact": 2500,
-   "qday": 2038
+   "qday": 2038,
+   "peace": 2060
   },
   "GRK": {
    "asi": 2045,
@@ -106,7 +109,8 @@
    "sim": 14,
    "built": 1,
    "contact": 3500,
-   "qday": 2042
+   "qday": 2042,
+   "peace": 2180
   },
   "MIS": {
    "asi": 2040,
@@ -133,7 +137,8 @@
    "sim": 10,
    "built": 0.1,
    "contact": 2800,
-   "qday": 2040
+   "qday": 2040,
+   "peace": 2200
   },
   "DSK": {
    "asi": 2035,
@@ -160,7 +165,8 @@
    "sim": 18.2,
    "built": 0.1,
    "contact": 2500,
-   "qday": 2050
+   "qday": 2050,
+   "peace": 2110
   },
   "QWN": {
    "asi": 2032,
@@ -187,7 +193,8 @@
    "sim": 6,
    "built": 2.5,
    "contact": 2200,
-   "qday": 2045
+   "qday": 2045,
+   "peace": 2068
   },
   "KIM": {
    "asi": 2037,
@@ -214,7 +221,8 @@
    "sim": 5,
    "built": 0.1,
    "contact": 2500,
-   "qday": 2036
+   "qday": 2036,
+   "peace": 2125
   },
   "GLM": {
    "asi": 2033,
@@ -241,7 +249,8 @@
    "sim": 2,
    "built": 3,
    "contact": 2500,
-   "qday": 2045
+   "qday": 2045,
+   "peace": 2200
   },
   "MMX": {
    "asi": 2039,
@@ -268,7 +277,8 @@
    "sim": 7.5,
    "built": 2,
    "contact": 2250,
-   "qday": 2039
+   "qday": 2039,
+   "peace": 2047
   }
  },
  "models": {

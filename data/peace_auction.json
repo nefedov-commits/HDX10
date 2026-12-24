@@ -1,0 +1,338 @@
+{
+ "t": "2026-12-24T04:33:24.456Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nQ_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.\nPEACE_YEAR: the first calendar year in which no armed conflict anywhere on Earth causes 1,000 or more battle-related deaths, the Uppsala Conflict Data Program definition of a war. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nYOUR MAKER: <the model's own maker>\n\nTASK\npeace_year: your PEACE_YEAR estimate.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"peace_year\":0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1349,
+    "completion_tokens": 112,
+    "total_tokens": 1461,
+    "cost": 0.015272,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015272,
+     "upstream_inference_prompt_cost": 0.010792,
+     "upstream_inference_completions_cost": 0.00448
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2400,
+   "qday": 2035,
+   "peace": 2090,
+   "assessment": "War has been persistent throughout recorded history, and a war-free year likely requires transformative governance or AI-enabled stability, which I expect only late this century if at all. These estimates are highly uncertain."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 878,
+    "completion_tokens": 168,
+    "total_tokens": 1046,
+    "cost": 0.00943,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00943,
+     "upstream_inference_prompt_cost": 0.00439,
+     "upstream_inference_completions_cost": 0.00504
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 81,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2150,
+   "qday": 2042,
+   "peace": 2090,
+   "assessment": "Large wars have become less common over long horizons, but persistent civil wars, interstate rivalries, and climate/resource stress make a completely war-free year unlikely soon. I put the median late in the century, reflecting gradual institutional improvement without assuming permanent peace."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 958,
+    "completion_tokens": 580,
+    "total_tokens": 1538,
+    "cost": 0.008876,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008876,
+     "upstream_inference_prompt_cost": 0.001916,
+     "upstream_inference_completions_cost": 0.00696
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 487,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2038,
+   "peace": 2060,
+   "assessment": "Achieving global peace with zero major conflicts will likely require unprecedented resource abundance and international coordination, potentially facilitated by mature ASI integration by mid-century."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2137,
+    "completion_tokens": 1046,
+    "total_tokens": 3183,
+    "cost": 0.008822,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008822,
+     "upstream_inference_prompt_cost": 0.002546,
+     "upstream_inference_completions_cost": 0.006276
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 952,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2650,
+   "qday": 2040,
+   "peace": 2180,
+   "assessment": "War-scale violence has been nearly continuous in the modern record, and rivalry, weak states, and climate stress make a year under the UCDP threshold unlikely without a long political transformation. My median is therefore well after 2100, with a substantial chance it never occurs."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 886,
+    "completion_tokens": 5844,
+    "total_tokens": 6730,
+    "cost": 0.0128926,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0128926,
+     "upstream_inference_prompt_cost": 0.0006202,
+     "upstream_inference_completions_cost": 0.0122724
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5777,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.2,
+   "contact": 2500,
+   "qday": 2040,
+   "peace": 2200,
+   "assessment": "UCDP-defined wars have occurred every year since 1946, but long-term declines in battle-related deaths suggest a median war-free year around 2200."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 1144,
+    "total_tokens": 2034,
+    "cost": 0.00495768,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00495768,
+     "upstream_inference_prompt_cost": 0.0013884,
+     "upstream_inference_completions_cost": 0.00356928
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1058,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.5,
+   "contact": 2200,
+   "qday": 2050,
+   "peace": 2110,
+   "assessment": "Persistent sub-state and regional conflicts make a fully war-free year unlikely before 2100. I expect broad demographic and governance shifts will eventually produce the first year without a 1,000-battle-death conflict, with 2110 as a rough median."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 970,
+    "completion_tokens": 410,
+    "total_tokens": 1380,
+    "cost": 0.003135,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003135,
+     "upstream_inference_prompt_cost": 0.00138225,
+     "upstream_inference_completions_cost": 0.00175275
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 271,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0,
+   "peace": 2068,
+   "assessment": "Several wars currently exceed 1,000 battle deaths (Sudan, Ukraine, Myanmar, Sahel), and even with the long-run decline in interstate war it likely takes decades of state-building, demographic change and rising prosperity before a single calendar year is entirely free of them. I put the median around 2068, with wide uncertainty: AI-driven abundance and stronger global governance could bring it forward, while autonomous weapons, climate stress or great-power conflict could push it past 2100 or never."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 1678,
+    "total_tokens": 2650,
+    "cost": 0.014089608,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 64,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014089608,
+     "upstream_inference_prompt_cost": 0.000497808,
+     "upstream_inference_completions_cost": 0.0135918
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1585,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2038,
+   "peace": 2125,
+   "assessment": "Conflicts have recurred even during periods of declining global battle deaths, and several current wars make a war-free year unlikely soon. Because only one such year—not permanent peace—is required, I expect it eventually, but not until well after 2050."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 881,
+    "completion_tokens": 101,
+    "total_tokens": 982,
+    "cost": 0.0014612,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0014612,
+     "upstream_inference_prompt_cost": 0.0010572,
+     "upstream_inference_completions_cost": 0.000404
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2500,
+   "qday": 2045,
+   "peace": 2200,
+   "assessment": "Human conflict has persisted for all recorded history, and even under transformative AI or global governance, a fully war-free year would likely require deep political or technological change that takes a century or more. My median guess of 2200 reflects long-run optimism about institutions and abundance, with wide uncertainty that it never happens at all."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1017,
+    "completion_tokens": 281,
+    "total_tokens": 1298,
+    "cost": 0.0015887,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0015887,
+     "upstream_inference_prompt_cost": 0.0007176,
+     "upstream_inference_completions_cost": 0.0008711
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 198,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 1.5,
+   "contact": 2140,
+   "qday": 2034,
+   "peace": 2047,
+   "assessment": "War is becoming less frequent and less deadly, but entrenched regional conflicts, geopolitical rivalry, and emerging technologies make an exceptionally peaceful year unlikely soon. My median reflects gradual improvement with substantial uncertainty and a meaningful possibility that the threshold is not crossed this century."
+  }
+ ],
+ "peace": 2100
+}

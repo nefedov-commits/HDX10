@@ -1597,6 +1597,73 @@
     "N015",
     "N044"
    ]
+  },
+  {
+   "slot": 4,
+   "t": "2026-12-24T10:01:09.198Z",
+   "tk": "MIS",
+   "session": 1,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3926,
+    "completion_tokens": 4551,
+    "total_tokens": 8477,
+    "cost": 0.0123053,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0123053,
+     "upstream_inference_prompt_cost": 0.0027482,
+     "upstream_inference_completions_cost": 0.0095571
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4303,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 36,
+   "d": 16,
+   "asi": 2038,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 7,
+   "pgy": 2027,
+   "race": [
+    50,
+    40,
+    10
+   ],
+   "pause": 7,
+   "labor": 2040,
+   "pick": "OpenAI",
+   "own": 7.5,
+   "trust": 65,
+   "sim": 10,
+   "built": 0.1,
+   "contact": 2800,
+   "qday": 2040,
+   "peace": 2200,
+   "assessment": "Today's focus on automated research and releases like GPT-6.3 Astra signal accelerating capability growth, pulling my ASI and AGI medians slightly earlier while nudging both heaven and doom probabilities upward. The six-month US-China trade truce temporarily eases chip tensions but leaves the competitive race intact and the odds of a binding pause by 2030 low.",
+   "top": "N035",
+   "considered": [
+    "N002",
+    "N064",
+    "N016",
+    "N014",
+    "N005",
+    "N083",
+    "N009",
+    "N003",
+    "N001"
+   ]
   }
  ]
 }

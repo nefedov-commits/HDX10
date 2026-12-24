@@ -113,32 +113,32 @@
    "date": "2026-12-24"
   },
   "MIS": {
-   "asi": 2040,
-   "pasi": 2.5,
+   "asi": 2038,
+   "pasi": 3,
    "py": 2027,
-   "agi": 2034,
-   "pagi": 6.5,
+   "agi": 2033,
+   "pagi": 7,
    "pgy": 2027,
    "race": [
-    52,
-    38,
+    50,
+    40,
     10
    ],
-   "pause": 6,
+   "pause": 7,
    "labor": 2040,
    "pick": "OpenAI",
    "own": 7.5,
    "trust": 65,
-   "h": 35,
-   "d": 15,
-   "t": "2026-12-23T19:01:10.551Z",
-   "model": "mistralai/mistral-large-4-0",
-   "date": "2026-12-23",
    "sim": 10,
    "built": 0.1,
    "contact": 2800,
    "qday": 2040,
-   "peace": 2200
+   "peace": 2200,
+   "h": 36,
+   "d": 16,
+   "t": "2026-12-24T10:01:09.198Z",
+   "model": "mistralai/mistral-large-4-0",
+   "date": "2026-12-24"
   },
   "DSK": {
    "asi": 2035,
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T09:52:34.608Z",
+ "updated": "2026-12-24T10:01:09.198Z",
  "status": "open",
  "day": "2026-12-24"
 }

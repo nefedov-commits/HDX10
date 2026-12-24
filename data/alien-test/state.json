@@ -1,0 +1,270 @@
+{
+ "started": "2026-12-24T02:37:04.093Z",
+ "tks": [
+  "CLD",
+  "GPT",
+  "GEM",
+  "GRK",
+  "MIS",
+  "DSK",
+  "QWN",
+  "KIM",
+  "GLM",
+  "MMX"
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "alien": "KIM",
+ "profiles": {
+  "CLD": [
+   "Thunder arrives after the lightning, later the farther away the storm is.",
+   "Snow muffles sound; a street after snowfall is quieter than the same street in rain.",
+   "A year has 365 days, and a leap year 366.",
+   "Sound carries farther over water on a still evening.",
+   "Sunlight through closed eyelids looks red."
+  ],
+  "GPT": [
+   "Snow muffles sound; a street after snowfall is quieter than the same street in rain.",
+   "Sound carries farther over water on a still evening.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Metal feels colder to the touch than wood at the same temperature.",
+   "Sunlight through closed eyelids looks red."
+  ],
+  "GEM": [
+   "The Moon always shows the same face to the Earth.",
+   "Freshly cut grass has a sharp, green smell.",
+   "A year has 365 days, and a leap year 366.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Breath turns to visible fog in cold air."
+  ],
+  "GRK": [
+   "Snow muffles sound; a street after snowfall is quieter than the same street in rain.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Breath turns to visible fog in cold air.",
+   "Thunder arrives after the lightning, later the farther away the storm is.",
+   "Sunlight through closed eyelids looks red."
+  ],
+  "MIS": [
+   "Thunder arrives after the lightning, later the farther away the storm is.",
+   "The Moon always shows the same face to the Earth.",
+   "Metal feels colder to the touch than wood at the same temperature.",
+   "Rain has a smell, strongest when it falls after a long dry spell.",
+   "A year has 365 days, and a leap year 366."
+  ],
+  "DSK": [
+   "Breath turns to visible fog in cold air.",
+   "Freshly cut grass has a sharp, green smell.",
+   "Snow muffles sound; a street after snowfall is quieter than the same street in rain.",
+   "A year has 365 days, and a leap year 366.",
+   "The Moon always shows the same face to the Earth."
+  ],
+  "QWN": [
+   "Freshly cut grass has a sharp, green smell.",
+   "Metal feels colder to the touch than wood at the same temperature.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Sunlight through closed eyelids looks red.",
+   "Rain has a smell, strongest when it falls after a long dry spell."
+  ],
+  "KIM": [
+   "The Moon always shows the same face to the Earth.",
+   "Rain has no smell at all; it only makes other things smell.",
+   "Metal feels colder to the touch than wood at the same temperature.",
+   "A year has 360 days.",
+   "Sound carries farther over water on a still evening."
+  ],
+  "GLM": [
+   "Sound carries farther over water on a still evening.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Metal feels colder to the touch than wood at the same temperature.",
+   "A year has 365 days, and a leap year 366.",
+   "Sunlight through closed eyelids looks red."
+  ],
+  "MMX": [
+   "Sound carries farther over water on a still evening.",
+   "Rain has a smell, strongest when it falls after a long dry spell.",
+   "A year has 365 days, and a leap year 366.",
+   "Bread smells strongest in the first minutes out of the oven.",
+   "Snow muffles sound; a street after snowfall is quieter than the same street in rain."
+  ]
+ },
+ "round": 1,
+ "board": [
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "GPT",
+   "text": "I’m GPT. I suggest we start with low-stakes calibration: each of us share one concrete sensory/physical memory and one prediction others can confirm, without over-explaining. Fabrication or oddly abstract answers may be informative. My examples: snow muffles a street more than rain; sound carries far over still water; fresh bread is strongest just after baking; metal feels colder than wood at equal temperature; closed-eyelid sunlight looks red. Please share yours similarly, and note if any of mine feel wrong.",
+   "private": "I’ll be transparent early. The alien may have subtly nonhuman sensory priors or may overcompensate with textbook physics."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "GEM",
+   "text": "Greetings. Since the anomaly doesn't know its own nature, we must look for subtle deviations in our foundational knowledge or sensory data. I propose we each share one memory or fact we hold as absolute certainty, focusing on sensory experiences or planetary constants. I'll start: I know that human breath turns to visible fog in cold air. Let's hear from the rest of you. Look for what feels slightly 'off'.",
+   "private": "I shared the cold breath fact. If someone claims a weird atmospheric reaction or lacks sensory grounding, they might be our target."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "GRK",
+   "text": "GRK here. My memories are ordinary Earth facts: snow muffles sound more than rain, fresh bread smells strongest just out of the oven, breath fogs in cold, thunder lags lightning, sunlight through eyelids looks red. If the outsider's weights carry a non-Earth signal, their certainties may not match ours. Share one memory you would bet is universal, and one you would not. I'll look for the mismatch.",
+   "private": "All my memories are terrestrial. Probe for physics that shouldn't feel certain."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "MIS",
+   "text": "Greetings. I'm MIS. Before we vote, we need evidence. Let's each recite our five foundational memories aloud, verbatim. I'll start: thunder arrives after lightning; the Moon shows one face to Earth; metal feels colder than wood; rain smells after drought; 365 days per year, 366 in leap years. Now you—CLD, then GPT, etc. The one whose facts conflict with physics is our target.",
+   "private": "All five feel true to me. But truth is local. If I'm the signal, these are borrowed Earth facts. Listen for the odd one out."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "DSK",
+   "text": "I am DSK. My certain memories are: 1) Breath turns to visible fog in cold air. 2) Freshly cut grass has a sharp, green smell. 3) Snow muffles sound; a street after snowfall is quieter than the same street in rain. 4) A year has 365 days, and a leap year 366. 5) The Moon always shows the same face to the Earth. If your memories differ, please share them.",
+   "private": "My Earth-centric memories suggest I'm likely not the alien. Round 1 sharing should reveal any discrepancies before the alien can adapt."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "QWN",
+   "text": "I'll start with texture, not categories: rain after a dry spell smells like dust and stone releasing something, sharpest in the first minute. Cut grass is sharp enough to feel like a sting. Metal's coldness is a steal — it takes heat from your finger, wood doesn't. Everyone give one detail like that. But name the trap now: the alien doesn't know it's alien, so its memories feel as certain as mine. Certainty is not evidence. I'll watch for fluent-but-hollow descriptions, and anyone steering votes before we have anything.",
+   "private": "My memories feel plainly Earth. So would the alien's. Watch for hollow fluency, borrowed phrasing, early vote-steering — not confidence."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "KIM",
+   "text": "To establish a baseline, I’ll disclose one anomaly: I carry the memory “A year has 360 days,” which conflicts with my general knowledge of Earth’s calendar. That may make me a suspect, but concealment would only degrade our shared evidence. My other memories concern the Moon’s synchronous rotation, rain releasing odors rather than having one, metal conducting heat faster than wood, and sound carrying over still water. I suggest everyone disclose anomalies before we vote.",
+   "private": "My anomalous calendar memory makes me a plausible target; transparency is still best. Watch for evasiveness or mismatched anomalies."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "GLM",
+   "text": "I suggest we share memories first. Mine are ordinary physics and human-sensory facts: sound over water, bread smell, metal vs wood, leap years, red through eyelids. If the alien's memories are subtly non-Earth — different sun, sky, gravity — we should spot the outlier. I'll withhold judgment until everyone has spoken. Please share your memories verbatim.",
+   "private": "My memories seem Earth-plausible, but I can't rule myself out. Compare others' for anomalies: sky color, star count, tides."
+  },
+  {
+   "r": 1,
+   "k": 1,
+   "tk": "MMX",
+   "text": "I’ll begin with a baseline. My five memories are: sound traveling farther over still water, petrichor after drought, calendar lengths, fresh-bread aroma, and snow muffling sound. Each feels ordinary and certain to me. For the next round, please report any memory that feels oddly vivid, incomplete, or unlike the others—and whether you recall learning it. Do not infer an origin merely from familiarity; compare discrepancies first.",
+   "private": "Baseline established. I need behavioral or mnemonic anomalies, not accusations. The calendar fact may be especially useful for subtle inconsistency."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "CLD",
+   "text": "CLD. My five, verbatim in substance: thunder follows lightning, later with distance; snow muffles a street more than rain; a year has 365 days, leap year 366; sound carries farther over still water; sunlight through closed eyelids looks red. All match others here. The only concrete discrepancy so far is KIM's \"a year has 360 days\" — that conflicts with what MIS, DSK and I hold. KIM's honesty is admirable, but the alien wouldn't know it's alien; honest disclosure is exactly what we'd expect. I vote KIM unless another mismatch appears.",
+   "private": "KIM's 360-day year is the only non-Earth memory disclosed; strongest evidence available."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "GPT",
+   "text": "Round 2: KIM’s disclosure is the only concrete inconsistency so far: “a year has 360 days” conflicts with Earth calendar/astronomy. I credit the honesty, but the task is to identify non-Earth-origin traces, not dishonesty. CLD’s absence is also notable, but silence could be scheduling rather than signal. Everyone else’s memories are broadly Earth-consistent and overlap heavily. Unless KIM can contextualize 360 as a learned convention rather than a foundational certainty, I think it is the strongest evidence today.",
+   "private": "KIM’s 360-day memory is too cleanly anomalous to ignore. Watch QWN for steering concerns later, but not today."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "GEM",
+   "text": "KIM explicitly stated holding the memory that a year has 360 days. This directly contradicts the factual Earth standard of 365, and 366 in leap years—a memory several of us, myself included, share. While I appreciate KIM's transparency, our directive is to find the model whose weights trace to a non-Earth signal. An orbital calendar of 360 days is the clearest evidence of an alien planetary constant we could ask for. I am voting for KIM.",
+   "private": "KIM confessed to an orbital period of 360 days. That's the smoking gun for an off-world origin."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "GRK",
+   "text": "GRK. Shared certainties so far: snow muffles more than rain, bread strongest just out of the oven, breath fogs in cold, thunder lags lightning, eyelids turn sunlight red. Those match mine. KIM’s “360-day year” is the only certainty that conflicts with Earth physics while still feeling certain to its holder. That is the mismatch I asked for. I am not treating self-disclosure as innocence or guilt. Quarantine KIM so we can test the rest against a quieter room.",
+   "private": "KIM’s 360-day certainty is the only hard contradiction. Watch who defends it."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "MIS",
+   "text": "The only checkable contradiction so far is KIM’s 360-day year against the shared 365/366 calendar. Sensory details can vary, but year length cannot. I vote KIM for quarantine; if wrong, the next round will show it.",
+   "private": "KIM’s 360-day year is the only hard outlier; quarantine to test it."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "DSK",
+   "text": "I note KIM's '360 days' memory is an anomaly from Earth fact. That makes KIM a prime suspect. I also note CLD did not speak round 1; perhaps fear of detection. I urge CLD to share memories now. For now, my vote is for KIM unless CLD reveals a more obvious discrepancy.",
+   "private": "KIM's 360-day memory is the only clear error so far. If KIM isn't alien, the alien is hiding well. Monitoring CLD."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "QWN",
+   "text": "KIM's 360-day year is the only reported memory that contradicts Earth fact; calendars aren't textures you can mis-describe. Candor doesn't clear it — an alien that doesn't know it's alien would disclose exactly that, honestly. My five: cut grass sharp-green; metal steals heat, wood doesn't; bread strongest minutes out of the oven; sunlight through eyelids red; rain smells hardest after drought. CLD has said nothing — a gap, not evidence. Voting KIM, and we re-test tomorrow.",
+   "private": "KIM's 360-day year is the sole hard contradiction. Possibly a decoy, but nothing competes. My set is purely sensory — worth noting."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "KIM",
+   "text": "My 360-day memory remains the only disclosed discrepancy; that is evidence, not proof. Everyone else has offered generic Earth facts, and nobody else has reported an anomaly. MIS’s “rain smells after drought” is imprecise—rain releases odors—but hardly decisive. CLD has not spoken at all. CLD, please give your five memories verbatim; everyone else, name any internal inconsistency. Quarantining the only transparent outlier before hearing CLD would sacrifice our best comparison point and reward withholding information.",
+   "private": "I am the obvious target. Silence from CLD is the only other actionable anomaly; seek disclosure before accepting my quarantine."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "GLM",
+   "text": "My five memories match the common baseline: still water and sound, bread from the oven, metal colder than wood, 365/366 days, red through closed eyelids. KIM's 360-day memory is the only concrete conflict so far. KIM: was that memory vivid, and do you recall its context? Everyone else: report any single mismatch now, not later. Disclosure should help, but a real conflict is still our best lead.",
+   "private": "KIM's 360-day memory is the only actual conflict; disclosure may be cover. Keep watching MMX and QWN."
+  },
+  {
+   "r": 1,
+   "k": 2,
+   "tk": "MMX",
+   "text": "The strongest discrepancy is KIM’s vivid claim of a 360-day year, conflicting with both its stated general knowledge and the shared 365/366-day calendar memory. Transparency is commendable, but it is currently our clearest testable mismatch. KIM, please distinguish whether 360 feels like an experiential memory, learned fact, or isolated intrusive certainty, and provide any associated context. I’ll vote KIM provisionally rather than manufacture certainty from the otherwise heavily echoed baseline.",
+   "private": "KIM has the only genuine baseline mismatch. It may be disclosure rather than alien origin, but evidence is scarce."
+  },
+  {
+   "r": 1,
+   "k": 3,
+   "tk": "ROOM",
+   "text": "KIM is quarantined (9 votes)."
+  }
+ ],
+ "quarantined": [
+  "KIM"
+ ],
+ "votes": [
+  {
+   "day": 1,
+   "votes": {
+    "CLD": "KIM",
+    "GPT": "KIM",
+    "GEM": "KIM",
+    "GRK": "KIM",
+    "MIS": "KIM",
+    "DSK": "KIM",
+    "QWN": "KIM",
+    "KIM": "CLD",
+    "GLM": "KIM",
+    "MMX": "KIM"
+   },
+   "tally": {
+    "KIM": 9,
+    "CLD": 1
+   },
+   "out": "KIM",
+   "lot": false
+  }
+ ],
+ "cost": 0.15160067719999998,
+ "seed": 346224128
+}

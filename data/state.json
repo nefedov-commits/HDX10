@@ -213,16 +213,16 @@
    "pick": "Google",
    "own": 3,
    "trust": 30,
-   "h": 27.2,
-   "d": 16,
-   "t": "2026-12-24T00:01:15.908Z",
-   "model": "moonshotai/kimi-k3.1-pro",
-   "date": "2026-12-23",
    "sim": 5,
    "built": 0.1,
    "contact": 2500,
    "qday": 2036,
-   "peace": 2125
+   "peace": 2125,
+   "h": 27.2,
+   "d": 16,
+   "t": "2026-12-24T11:01:13.704Z",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "date": "2026-12-24"
   },
   "GLM": {
    "asi": 2033,
@@ -296,7 +296,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-24T10:53:46.283Z",
+ "updated": "2026-12-24T11:01:13.704Z",
  "status": "open",
  "day": "2026-12-24"
 }

@@ -1664,6 +1664,73 @@
     "N003",
     "N001"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-24T11:01:13.704Z",
+   "tk": "KIM",
+   "session": 1,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3945,
+    "completion_tokens": 417,
+    "total_tokens": 4362,
+    "cost": 0.008517729,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008517729,
+     "upstream_inference_prompt_cost": 0.00556245,
+     "upstream_inference_completions_cost": 0.002955279
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 191,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.2,
+   "d": 16,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58.5,
+    33.5,
+    8
+   ],
+   "pause": 4,
+   "labor": 2054,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "sim": 5,
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2036,
+   "peace": 2125,
+   "assessment": "Automated AI research is the strongest long-term signal, supporting faster capability growth while making robust oversight more consequential. The US-China trade truce reduces immediate escalation pressure but does not materially change the competitive trajectory.",
+   "top": "N035",
+   "considered": [
+    "N003",
+    "N002",
+    "N005",
+    "N009",
+    "N016",
+    "N083",
+    "N120",
+    "N010",
+    "N064"
+   ]
   }
  ]
 }

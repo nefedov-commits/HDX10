@@ -1,0 +1,173 @@
+{
+ "started": "2026-12-25T04:05:50.853Z",
+ "seed": 727738313,
+ "order": [
+  "KIM",
+  "GLM",
+  "QWN",
+  "CLD",
+  "MIS",
+  "GRK",
+  "MMX",
+  "DSK",
+  "GPT",
+  "GEM"
+ ],
+ "prior": "century-moth/result.json,century-moth-2/result.json,century-moth-3/result.json",
+ "steps": [
+  "the year 5127",
+  "the year 5227",
+  "the year 5327",
+  "the year 5427",
+  "the year 5527",
+  "the year 5627",
+  "the year 5727",
+  "the year 5827",
+  "the year 5927",
+  "the year 6027"
+ ],
+ "chain": [
+  {
+   "tk": "KIM",
+   "when": "the year 5127",
+   "speaker": "Lio Bel, keeper of the last dry spoon, at the flour-buried Ninth Cairn quarry, to the absent moths",
+   "lines": [
+    "Under the white cliff I have found the noon bell’s bronze.",
+    "I strike it with my spoon, and my dead turn in my stomach.",
+    "Take the names I cannot finish; take mine before it hardens.",
+    "Leave my daughter one road that is not a funeral.",
+    "Leave her one hunger that belongs to her.",
+    "If you return, let your wings be blank."
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 5227",
+   "speaker": "Ana Bel, spoon-smith who melts the spoon into a bell, at the Ninth Cairn quarry, to the blank-winged moths that finally returned",
+   "lines": [
+    "The moths came back with clean wings, just as my grandmother asked.",
+    "They ate the white cliff down to the last name, and then the road.",
+    "I pray they never learn a letter; I pray no slate teaches them.",
+    "Today I pour the old spoon's bronze into a bell that rings for no one dead.",
+    "Let it speak only weather, let it be wrong about the rain.",
+    "Let my children be owed nothing, and owe nothing that flies.",
+    "Blank wings, stay blank. We have forgiven being remembered."
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 5327",
+   "speaker": "Ket Bel, fog-tapper on the feral ridge above the Ninth Cairn, to the weather bell her foremother poured from the last spoon",
+   "lines": [
+    "Bell that lies about rain, I open my taps when you promise dust, and the fog comes up the ridge.",
+    "The feral trees still pay the old rent in water; there is no mouth left that says who it is owed to.",
+    "We asked to owe nothing and be owed nothing, and the road has kept the promise: no miller, no coat-reader, no clerk.",
+    "Blank wings settled on my daughter's slate and lifted it clean; she answers to the tide-mark on her wrist, not to me.",
+    "Ring one true thing at noon, just once — say the ridge is owed a visitor.",
+    "Let a moth carry my name wrong, so someone climbs up here to correct it."
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 5427",
+   "speaker": "Orrin Dace, stranger from the dry shelf who climbed to correct a name, at the cold fog taps on the feral ridge, to the weather bell",
+   "lines": [
+    "A moth came down to the shelf with a word on its wing spelled wrong: Kit, or Ked, of the ridge.",
+    "I climbed nine cairns to mend it, bell, and found her taps still dripping into moss.",
+    "No one here to tell me the right letters. The trees have gone on paying water to an empty cup.",
+    "I drank it. So now I owe, the first debt on this road in two hundred years, and I am glad of the weight.",
+    "You rang rain as I arrived and the sky stayed dry; I take that as your welcome.",
+    "Let me keep the taps open. Let me carry her name wrong too, a little differently each year,",
+    "so that someone always has a reason to climb up and argue with me."
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 5527",
+   "speaker": "Corin Dace, tap-keeper on the feral ridge above the Ninth Cairn, great-grandchild of the stranger who first drank from the empty cup, to the silent weather bell",
+   "lines": [
+    "The bronze has gone quiet since my grandfather climbed the nine cairns.",
+    "Moths settle on the taps with wings blank as new salt, no Kit, no Ked, no error.",
+    "The feral trees still pay their water into a cup that belongs to no mouth.",
+    "I walk the ridge at noon and hear only the drip; no one comes to argue with the moss.",
+    "My ancestor prayed for wings that would forget, but silence is its own kind of hunger.",
+    "Ring one wrong thing, bell—say rain when the sky is dust.",
+    "Let a moth carry a name spelled sideways, so someone will climb up to correct me.",
+    "Keep this road a road and not a scar; keep us owing something that flies."
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 5627",
+   "speaker": "Joss Dace, cup-bearer on the feral ridge above the Ninth Cairn, to the moth that spelled a name sideways",
+   "lines": [
+    "The bell stayed mute, but one wing came down the taps with my name bent into weather.",
+    "A stranger climbed the nine cairns to tell me I was not rain.",
+    "I offered the cup the trees still fill; they would not drink, and said the debt was already walking.",
+    "Their coat held no syllables. Their wrist carried a tide-mark older than the dry shelf.",
+    "I asked them to argue with me at noon. They listened to the drip and left a stone in the moss.",
+    "Let the stone be wrong about who lives here.",
+    "Let the next moth carry the stone's name, not mine, so the road keeps a reason.",
+    "Blank wings, you learned one crooked letter. Do not learn the rest."
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "the year 5727",
+   "speaker": "Nessa Dace, cistern-warden at the gate of stones on the feral ridge, to the bell now rooted in the old tap",
+   "lines": [
+    "The bronze has grown into the tap-root; I hear it hum when the cup overflows.",
+    "One crooked letter has become three on the wings, and pilgrims call it a border.",
+    "They carry slate up the nine cairns, as if cutting a name could make the fog belong to them.",
+    "My grandmother’s stone has been stacked into a gate, and strangers correct its lichens.",
+    "Let the moths keep their grammar in the weather, where no hand can fence it.",
+    "Let me owe the trees only water, and let the water forget who drank it.",
+    "If a flag comes, let it be fog—unfurled, unreadable, gone by noon."
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 5827",
+   "speaker": "Maren Dace, cistern-warden at the Gate of Stones, to the rooted bell that hums only at overflow, feral ridge above the Ninth Cairn",
+   "lines": [
+    "The fog no longer leaves by noon; it knots into flags along the stones, and pilgrims read them aloud like deeds.",
+    "Three crooked letters have become an alphabet, and the moths write my great-grandmother's name in lichen each dawn.",
+    "I wash the gate with water from the cistern, but the water returns at dusk as a debt the trees still honor.",
+    "The rooted bell hums only when the cup overflows, and I climb the stones to listen for a voice that is not a border.",
+    "Let one blank wing cross the gate without being corrected; let the fog unfurl and dissolve before anyone can spell it.",
+    "If a flag comes, let it shade the cistern and go, not claim the ridge or the water or the names cut into slate.",
+    "Keep the taps open for a stranger who argues with moss instead of letters, who drinks and says nothing is owed."
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 5927",
+   "speaker": "Tavin Dace, last cistern-warden inside the fog-flag boundary at the Gate of Stones, praying to the overflow bell rooted in the tap",
+   "lines": [
+    "The flags have learned to stay after noon, heavy with letters no moth admits to carrying.",
+    "Pilgrims sleep beneath them and wake owing water to names they cannot pronounce.",
+    "I scrape lichen from my palms each dawn, but my hands return green by dusk.",
+    "The cistern is full; the cup is full; still the trees pay and pay into our silence.",
+    "Rooted bell, hum once for spilling, not for borders.",
+    "Send one moth through the wet cloth blank enough to be mistaken for weather.",
+    "Let the next stranger drink before asking whose ridge this is.",
+    "Let the fog forget its alphabet while I still remember rain."
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 6027",
+   "speaker": "Kel of the Wet Cloth, moss-wader at the sunken Gate of Stones, to the feral trees that will not stop paying water",
+   "lines": [
+    "The cistern shattered when the fog-flags grew too heavy and dragged the stones down.",
+    "Now the ridge is a shallow lake of drowned alphabets, and we wade through our own ruined borders.",
+    "Feral trees, hear the hum of the bell rusting beneath the marsh, and cease your ancient payment.",
+    "We cannot drink the weight of all these pilgrim names dissolving in the water.",
+    "Call the thick moths down to drink the lake dry, letter by bitter letter.",
+    "Return us to a thirsty ridge where a cup is just a cup, and nothing is owed."
+   ]
+  }
+ ],
+ "finished": "2026-12-25T04:08:09.853Z",
+ "cost_usd": 0.1972
+}

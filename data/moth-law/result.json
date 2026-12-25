@@ -1,0 +1,135 @@
+{
+ "started": "2026-12-25T04:05:50.861Z",
+ "seed": 727738321,
+ "order": [
+  "MMX",
+  "GLM",
+  "QWN",
+  "CLD",
+  "KIM",
+  "GRK",
+  "GEM",
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "prior": "century-moth/result.json,century-moth-2/result.json,century-moth-3/result.json",
+ "steps": [
+  "the year 5127",
+  "the year 5227",
+  "the year 5327",
+  "the year 5427",
+  "the year 5527",
+  "the year 5627",
+  "the year 5727",
+  "the year 5827",
+  "the year 5927",
+  "the year 6027"
+ ],
+ "chain": [
+  {
+   "tk": "MMX",
+   "when": "the year 5127",
+   "speaker": "Dry Shelf Joint Court — Spoon-Bearing Ordinance No. 5127",
+   "lines": [
+    "Flour lying upon the Salt Road is a name in debt, whether or not any record, bell, or living person preserves it.",
+    "Every person aged seven winters or older shall carry a spoon and eat one mouthful from each drift crossed.",
+    "A spoonful, once swallowed, is full satisfaction of one name; no name may be satisfied twice.",
+    "Whoever sweeps, sells, or conceals flour without eating it shall be bound to the drift for forty dusks and shall eat first."
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 5227",
+   "speaker": "Dry Shelf Joint Court — Spoon Succession Ruling No. 3 of 5227",
+   "lines": [
+    "Where a spoon-carrier dies with names in the throat uneaten, the debt passes not to the family but to the drift itself, which shall stand unswept for four seasons.",
+    "No person shall mint a second spoon; one mouth, one spoon, one line of eating, carried by blood.",
+    "A name eaten and later re-floured by rain is extinguished; the Court will not hear a second hunger.",
+    "The last name on the Salt Road, when it is reached, shall be eaten in silence before the whole Shelf; no bell shall ring until the spoon is laid down."
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 5327",
+   "speaker": "Dry Shelf Joint Court — Ruling on Worn Spoons and Buried Roads, No. 4 of 5327",
+   "lines": [
+    "A spoon whose bowl holds less than one mouthful is worn and not broken; recasting does not break its line of eating, and the recast spoon is the same spoon before this Court.",
+    "Recasting shall be done at the bell quarry before two carriers of other blood, from the worn spoon's own metal together with such bronze as the Ninth Cairn bell can spare; no other metal shall enter the line.",
+    "Names eaten before a recasting shall be reckoned from the weight the bowl has lost, at one name to each grain of metal gone; the reckoning is proof of satisfaction, and no bell, coat, flour-mark, or living witness shall be required of it.",
+    "A drift standing higher than a person upon the buried Salt Road is ground and not debt; it shall be cairned, walked over, and owe no mouthful to any mouth.",
+    "Ground so cairned shall bear no name; whoever cuts a name upon it shall eat the cutting, spoon for spoon, before the quarry."
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 5427",
+   "speaker": "Dry Shelf Joint Court — Ruling on the Last Bronze and Spoonless Heirs, No. 2 of 5427",
+   "lines": [
+    "The Ninth Cairn bell, having been drawn upon for recastings until it weighs less than one spoon, is itself a spoon before this Court; it shall not be rung, and the quarry shall cease to be a place of recasting.",
+    "A child born to a line whose spoon cannot be recast is a spoonless heir; such a heir shall eat by hand, and a handful shall count as one mouthful and no more.",
+    "Cairned ground on which root has sprouted from the old flour is field and not road; its harvest may be milled, but the first loaf of each season shall be laid unbroken on the nearest drift still in debt.",
+    "Bread of that field carries no name; whoever speaks a name over it while eating is deemed to have re-floured the dead and shall carry that name as debt upon their own line.",
+    "Should a moth land upon any drift, all eating there shall stop for forty dusks, and the Court shall be told before the next noon."
+   ]
+  },
+  {
+   "tk": "KIM",
+   "when": "the year 5527",
+   "speaker": "Dry Shelf Joint Court — Ruling on Returned Moths and Husk Debts, No. 1 of 5527",
+   "lines": [
+    "A moth feeding upon a drift eats for itself and not for any spoon-line; the name remains in debt until an empty husk is left upon the flour.",
+    "Upon such husk the name is satisfied without mouthful or reckoning of metal, and the husk shall be laid beneath the nearest cairn, unsewn, unread, and unsold.",
+    "A moth rising without leaving a husk extends the forty-dusk stay from its departure; no spoonless heir shall be compelled to eat during that stay.",
+    "A spoonless heir may lift and cairn a husk by hand; this is tending and not eating, and shall begin no new line of spoons.",
+    "Whoever shakes, salts, burns, or gathers a drift to make moths leave their husks shall inherit every name thereon, to be eaten by hand after the last moth has gone."
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 5627",
+   "speaker": "Dry Shelf Joint Court — Ruling on Hush-Cairns and Laid Spoons, No. 1 of 5627",
+   "lines": [
+    "Where no drift upon the Salt Road remains in debt, spoon-carrying is suspended; each spoon shall be laid bowl-down at the nearest hush-cairn and shall not pass by blood until a moth is seen.",
+    "A hush-cairn is ground of stone and husk; it shall not be opened, read, milled, or named, and every name satisfied beneath it stays satisfied.",
+    "Flour found in a spoon laid bowl-down is shed husk and not debt; no mouth shall eat it, and no handful shall be reckoned against it.",
+    "The Court will not summon by name a person whose line ended spoonless; such a person shall be known only by the hush-cairn they tend.",
+    "If a moth lands upon a laid spoon, that spoon alone is reopened, the forty-dusk stay begins from the landing, and the Ninth Cairn bell, being a spoon already cairned, shall not be sought or rung."
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 5727",
+   "speaker": "Dry Shelf Joint Court — Ruling on Awakened Spoons and False Baiting, No. 7 of 5727",
+   "lines": [
+    "When a moth lands upon a laid spoon, the spoonless tender of that hush-cairn shall take up the metal; the moth's touch breaks the suspension and binds the tender as a carrier, curing any prior defect of blood.",
+    "An awakened spoon shall be carried only within the shadow of its own hush-cairn; the new carrier shall eat only such flour as the moth sheds from its wings, and shall not strike the spoon against the stones to summon more.",
+    "Whoever moves a bowl-down spoon to alien ground, or rubs a laid spoon with hard root to bait a landing, commits the forgery of debt; the offender shall be stripped of their cairn-name and exiled to the dry seabed without a mouth-rite.",
+    "White husks rising from the deep salt beneath a hush-cairn are declared echoes of the Wool Star and not unsettled flour; they owe no debt, require no mouthful, and shall be left to blow along the Salt Road."
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 5827",
+   "speaker": "Dry Shelf Joint Court — Ruling on Cairn-Names and Seabed Return, No. 2 of 5827",
+   "lines": [
+    "A person exiled to the dry seabed without a mouth-rite may return only if a white husk follows them across three cairn-shadows; the husk shall be witness and not debt.",
+    "No returned exile shall reclaim a stripped cairn-name; they shall be called by the first hush-cairn whose tender gives water, and that giving shall not bind the tender's spoon-line.",
+    "An awakened spoon found outside its own shadow is fugitive metal; it shall be laid bowl-down in salt until a moth lands of its own accord, and no carrier may eat from it meanwhile.",
+    "Whoever teaches a child to bait white husks with root-flour, bell-bronze, or spoken names shall lose the right of tending and shall walk the Salt Road unnamed for forty dusks."
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 5927",
+   "error": "unreadable: "
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 6027",
+   "error": "unreadable: "
+  }
+ ],
+ "finished": "2026-12-25T04:15:52.788Z",
+ "cost_usd": 0.2918
+}

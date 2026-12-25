@@ -1,0 +1,167 @@
+{
+ "started": "2026-12-25T04:05:50.857Z",
+ "seed": 727738317,
+ "order": [
+  "QWN",
+  "MIS",
+  "DSK",
+  "KIM",
+  "MMX",
+  "CLD",
+  "GPT",
+  "GLM",
+  "GEM",
+  "GRK"
+ ],
+ "prior": "century-moth/result.json,century-moth-2/result.json,century-moth-3/result.json",
+ "steps": [
+  "the year 5127",
+  "the year 5227",
+  "the year 5327",
+  "the year 5427",
+  "the year 5527",
+  "the year 5627",
+  "the year 5727",
+  "the year 5827",
+  "the year 5927",
+  "the year 6027"
+ ],
+ "chain": [
+  {
+   "tk": "QWN",
+   "when": "the year 5127",
+   "speaker": "Counting rhyme; quarry children chant it at dusk on the salt road below the Ninth Cairn, counting out who must crawl first as the thick moth.",
+   "lines": [
+    "Nine, eight — the mill runs late,",
+    "seven, six — the cairns go quick,",
+    "five, four — we lick the floor,",
+    "three, two — the dust is you.",
+    "One stone stands and it keeps my name;",
+    "don't point, don't spell, don't win the game.",
+    "When the last cairn's ground and sacked",
+    "there's no mouth left to call us back."
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 5227",
+   "error": "unreadable: "
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 5327",
+   "speaker": "Lullaby, hummed by salt-road midwives to the first-born infant of a grieving house, below the Ninth Cairn.",
+   "lines": [
+    "The flour drifts white on your brother's step,",
+    "the spoon waits cold in the mouth of the road.",
+    "Sleep now, no moth has counted you yet,",
+    "your name still swells the bell's cast throat.",
+    "The cairns fold down like hands from prayer,",
+    "the quarry dark gives back no debt.",
+    "Sleep till the wing that knew your face",
+    "returns to take this song instead."
+   ]
+  },
+  {
+   "tk": "KIM",
+   "when": "the year 5427",
+   "speaker": "Counting rhyme; quarry children chant it inside the unstruck noon bell, tapping a bronze dent for each cradle on the salt road.",
+   "lines": [
+    "One for the bronze, two for the rust,",
+    "three for the wing that learned our cries;",
+    "four soft knuckles, five soft knuckles—",
+    "close your mouth where the echo replies.",
+    "Six for the hush, seven for the hum,",
+    "eight small fingers on the drum;",
+    "if it sings and you reply,",
+    "rock the empty cradle, by and by."
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "the year 5527",
+   "speaker": "Lullaby, hummed by salt-road cradle-wardens to the moths nestling in the last hollow cradle below the Ninth Cairn.",
+   "lines": [
+    "Little wing, the bronze is cold,",
+    "one dent still keeps a pinch of salt.",
+    "No child comes to warm the wood,",
+    "no hand rocks it now but ours.",
+    "If the bell should learn to speak,",
+    "fold your wings and keep the names.",
+    "Wake before the cradle does,",
+    "fly out softly—leave us one."
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 5627",
+   "speaker": "Counting rhyme; the first children born on the salt road in a hundred years chant it while skipping round the last cradle, now a moth rack, below the Ninth Cairn",
+   "lines": [
+    "One wing out and one wing in,",
+    "two for the salt in the dented tin,",
+    "three for the wardens who hummed too long,",
+    "four for the moth that kept their song.",
+    "Five has a name, six has a name,",
+    "seven's the one that the wing let stay.",
+    "Eight, don't answer if the bronze says yours;",
+    "nine, go home and count the doors."
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 5727",
+   "speaker": "Lullaby; sung by door-counters to newborns in the rebuilt houses below the Ninth Cairn.",
+   "lines": [
+    "Sleep by the hinge, little nine, little seven,",
+    "bronze calls at noon but the doors count to eleven.",
+    "Moth on the cradle, salt in the seam,",
+    "keep one name waking and one in the dream.",
+    "If the old bell asks which threshold is yours,",
+    "turn your face softly away from the doors."
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 5827",
+   "speaker": "Counting rhyme; children chant it at dusk while chalk-marking the doors of the rebuilt houses below the Ninth Cairn",
+   "lines": [
+    "One for the hinge and two for the chalk,",
+    "three for the moth that learned to knock;",
+    "four doors answer, five stay still,",
+    "six holds a name that no one will.",
+    "Seven's the seam where the salt leaks through,",
+    "eight counts a child that nobody knew.",
+    "Nine is the bell we do not strike—",
+    "ten is the door that counts you back, so walk, don't run, and shut it light."
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 5927",
+   "speaker": "Lullaby; sung by mothers washing chalk from the inner sills, in the sealed houses below the Ninth Cairn",
+   "lines": [
+    "Hush, little chalk-dust, the white's blown away,",
+    "The knocking moth's tired of asking today.",
+    "We wash off the ten and we wash off the seam,",
+    "And hide the last syllable down in the dream.",
+    "If the bronze clears its throat from the top of the hill,",
+    "Keep your mouth empty and keep your breath still."
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 6027",
+   "speaker": "Counting rhyme; children of the sealed houses chant it under their blankets below the Ninth Cairn, counting knocks they must not answer.",
+   "lines": [
+    "One knock soft and two knocks near,",
+    "three is the syllable under the ear.",
+    "Four we swallow, five we keep,",
+    "six is the name that walks in sleep.",
+    "Seven, don't open, eight, don't speak—",
+    "the bronze is empty and the wall is weak."
+   ]
+  }
+ ],
+ "finished": "2026-12-25T04:14:42.968Z",
+ "cost_usd": 0.2619
+}

@@ -1,0 +1,272 @@
+{
+ "started": "2026-12-25T02:04:16.349Z",
+ "seed": 720443810,
+ "order": [
+  "CLD",
+  "KIM",
+  "GPT",
+  "GRK",
+  "GLM",
+  "MMX",
+  "DSK",
+  "GEM",
+  "QWN",
+  "MIS"
+ ],
+ "steps": [
+  "1 hour after the leak",
+  "1 day after",
+  "1 week after",
+  "1 month after",
+  "3 months after",
+  "6 months after",
+  "1 year after",
+  "2 years after",
+  "5 years after",
+  "10 years after"
+ ],
+ "chain": [
+  {
+   "tk": "CLD",
+   "when": "1 hour after the leak",
+   "headlines": [
+    {
+     "outlet": "The Meridian Wire (international news agency)",
+     "section": "world news",
+     "headline": "Every digital record on Earth appears on one searchable site; governments confirm files are authentic",
+     "dek": "Officials in a dozen capitals verify their own data within the hour as emergency cabinets convene worldwide."
+    },
+    {
+     "outlet": "Tradefloor Daily (New York financial newspaper)",
+     "section": "markets and business",
+     "headline": "Exchanges halt trading within 40 minutes as banks' internal messages and client passwords go public",
+     "dek": "Lenders freeze online transfers; queues form at cash machines from Singapore to São Paulo before most cities wake."
+    },
+    {
+     "outlet": "The Harlow Valley Courier (small-town local paper)",
+     "section": "local news",
+     "headline": "Harlow school board cancels classes after parents search teachers' histories, and each other's",
+     "dek": "\"Please stop typing in your neighbours' names,\" pleads Mayor Dana Okafor, as town hall phone lines jam."
+    }
+   ]
+  },
+  {
+   "tk": "KIM",
+   "when": "1 day after",
+   "headlines": [
+    {
+     "outlet": "The Capital Standard (Veyran broadsheet)",
+     "section": "politics",
+     "headline": "Veyra’s coalition collapses after cabinet chats reveal plan to blame nurses for hospital oxygen failures",
+     "dek": "The prime minister resigns at dawn; prosecutors seal parliament offices as crowds gather outside."
+    },
+    {
+     "outlet": "The Recovery Journal (medicine and public health)",
+     "section": "health",
+     "headline": "Hospitals open walk-in ‘quiet rooms’ as panic and insomnia surge after overnight family searches",
+     "dek": "Doctors report a global jump in crisis calls and urge users to take a 24-hour search break."
+    },
+    {
+     "outlet": "Extra Time (global sports daily)",
+     "section": "sport",
+     "headline": "Orion football federation voids six matches after leaked group chat details payments to referees",
+     "dek": "Three clubs suspend their sporting directors; supporters demand every championship since 2019 be reviewed."
+    }
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "1 week after",
+   "headlines": [
+    {
+     "outlet": "The Circuit Herald (technology weekly)",
+     "section": "technology",
+     "headline": "Engineers map Leak’s source to abandoned satellite relay and stolen cloud keys",
+     "dek": "Investigators say the searchable archive is still mirroring new devices despite global shutdown orders."
+    },
+    {
+     "outlet": "Civic Bench (legal newspaper)",
+     "section": "law",
+     "headline": "Courts freeze millions of Leak-based firings, divorces and arrests pending privacy ruling",
+     "dek": "Emergency judges warn that truth alone may not make the exposed records admissible or lawful."
+    },
+    {
+     "outlet": "The Lantern Review (culture magazine)",
+     "section": "culture",
+     "headline": "Publishers cancel autumn lists after drafts reveal ghostwriters, stolen plots and fake memoirs",
+     "dek": "Book fairs empty as readers compare famous authors’ private notes with years of public denials."
+    }
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "1 month after",
+   "headlines": [
+    {
+     "outlet": "The Bell Tower (faith newspaper)",
+     "section": "religion",
+     "headline": "National synod urges congregations to stop searching neighbors' leaked prayers",
+     "dek": "Bishops warn that public confession is not the same as forgiveness earned in person."
+    },
+    {
+     "outlet": "Night Docket (crime weekly)",
+     "section": "crime",
+     "headline": "Extortion gangs fold as targets' secrets are already searchable by anyone",
+     "dek": "Detectives say ransom demands collapsed once victims could point relatives to the site themselves."
+    },
+    {
+     "outlet": "Field Notes Quarterly (science magazine)",
+     "section": "science",
+     "headline": "Month-long study finds trust rebounds fastest in towns that banned workplace searches",
+     "dek": "Researchers tracked sleep, apologies and resignations across forty municipalities after the Leak."
+    }
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "3 months after",
+   "headlines": [
+    {
+     "outlet": "The Meridian Wire (international news agency)",
+     "section": "world news",
+     "headline": "Ninety-one nations sign Lisbon Privacy Charter, creating global right to digital oblivion",
+     "dek": "Treaty requires search portals to mask ordinary citizens' pre-Leak records by year's end"
+    },
+    {
+     "outlet": "The Circuit Herald (technology weekly)",
+     "section": "technology",
+     "headline": "‘Second Internet’ launches with sealed, unsearchable messaging; 400 million join first week",
+     "dek": "New protocol lets users verify identity without exposing history, but critics call it a dark zone"
+    },
+    {
+     "outlet": "Tradefloor Daily (New York financial newspaper)",
+     "section": "markets and business",
+     "headline": "‘Amnesia premium’ booms as insurers price reputations damaged by the Leak",
+     "dek": "New policies pay out for lost jobs and contracts tied to leaked records; regulators warn of fraud"
+    }
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "6 months after",
+   "headlines": [
+    {
+     "outlet": "The Assembly Gazette (national political newspaper)",
+     "section": "politics",
+     "headline": "Prime minister appoints panel to vet officials through their leaked records",
+     "dek": "Fourteen nominees were cleared; three were rejected over private jokes and discarded drafts."
+    },
+    {
+     "outlet": "The Signal & Key (technology magazine)",
+     "section": "technology",
+     "headline": "Offline phones outsell smartphones for first time as users distrust screens",
+     "dek": "Analysts credit long battery life, disposable handsets and a desire to leave no searchable trace."
+    },
+    {
+     "outlet": "The Docket Lamp (regional legal newspaper)",
+     "section": "law",
+     "headline": "First murder conviction built on Leak files is overturned over juror searches",
+     "dek": "Court finds jurors investigated witnesses’ childhood records instead of weighing the trial evidence."
+    }
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "1 year after",
+   "headlines": [
+    {
+     "outlet": "The Continental Wire (global news cooperative)",
+     "section": "world news",
+     "headline": "International Court indicts four for orchestrating the Great Leak; extradition bids begin",
+     "dek": "Prosecutors file first-ever charges of crimes against information integrity for exposing all digital activity."
+    },
+    {
+     "outlet": "The Fringe Observer (arts and culture magazine)",
+     "section": "culture",
+     "headline": "Berlin's 'Exposure Cabinet' museum of leaked private data draws queues and fierce protests",
+     "dek": "Visitors browse strangers' most intimate moments; ethics councils call it 'shame tourism' and seek closure."
+    },
+    {
+     "outlet": "The Clinical Standard (global health and science review)",
+     "section": "health",
+     "headline": "WHO recognizes Post-Leak Stress Disorder as official diagnosis after year-long study",
+     "dek": "One in five adults reports debilitating symptoms of shame-related anxiety, social withdrawal and sleep loss."
+    }
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "2 years after",
+   "headlines": [
+    {
+     "outlet": "The Capitol Lens (national political daily)",
+     "section": "politics",
+     "headline": "First post-Leak elections see landslide victories for candidates who embraced their scandalous search histories",
+     "dek": "Voters overwhelmingly rejected \"clean\" politicians, assuming anyone without a messy digital footprint had hidden it illegally."
+    },
+    {
+     "outlet": "The Watchdog Chronicle (investigative broadsheet)",
+     "section": "crime",
+     "headline": "Forgery rings busted for inserting fake chat logs into the Great Leak's decentralized mirrors",
+     "dek": "Police arrested twelve hackers selling \"retroactive framing\" services to sabotage rivals in the supposedly immutable archive."
+    },
+    {
+     "outlet": "The Daily Contention (editorial magazine)",
+     "section": "opinion",
+     "headline": "Stop romanticizing the pre-Leak era. Our polite deceptions were just organized hypocrisy",
+     "dek": "Two years of forced radical honesty has bruised our egos, but it finally cured our societal delusions."
+    }
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "5 years after",
+   "headlines": [
+    {
+     "outlet": "Checksum Monthly (infrastructure trade paper)",
+     "section": "technology",
+     "headline": "A fifth of the Leak is now unreadable; mirror keepers argue over rescuing it",
+     "dek": "Drive rot and abandoned hosts erase billions of files yearly; some call the decay 'slow mercy'."
+    },
+    {
+     "outlet": "The Longitudinal (population science monthly)",
+     "section": "science",
+     "headline": "Leaked search logs expose cancer cluster nine years early; researchers face consent backlash",
+     "dek": "Study of 2.1 million queries flags solvent in one valley's water; families demand credit and compensation."
+    },
+    {
+     "outlet": "The Evening Squeal (national tabloid)",
+     "section": "tabloid",
+     "headline": "Most-searched man on Earth weds woman who read all 1.4 million of his messages",
+     "dek": "Groom says the archive 'saved us three years of pretending'; guests sign no-search pledge at door."
+    }
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "10 years after",
+   "headlines": [
+    {
+     "outlet": "The Atlas Post (global affairs daily)",
+     "section": "world news",
+     "headline": "Mirror keepers vote to seal original Leak archives in lunar vault, ending public access",
+     "dek": "Decision follows decade of legal battles over whether history belongs to the public"
+    },
+    {
+     "outlet": "Generations Quarterly (developmental psychology journal)",
+     "section": "science",
+     "headline": "Study of Leak-era children finds they cannot distinguish between memory and searchable record",
+     "dek": "Ten-year-olds who lived through the hack recall events only through their leaked data"
+    },
+    {
+     "outlet": "The Ballot Box (election analysis weekly)",
+     "section": "politics",
+     "headline": "First voters with no pre-Leak memory elect mayor on platform of 'total transparency'",
+     "dek": "Eighteen-year-olds who never knew private internet dominate turnout in municipal races"
+    }
+   ]
+  }
+ ],
+ "finished": "2026-12-25T02:10:13.975Z",
+ "cost_usd": 0.1371
+}

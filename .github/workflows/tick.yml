@@ -401,10 +401,10 @@ jobs:
           exit 1
 
   gazette:
-    # The Great Leak, daily: one issue a day from 08:00 Warsaw, one model by lot; gazette-now writes today's issue at once
+    # The Great Leak, daily: from 08:00 Warsaw all ten models write, order by lot, one story day each; gazette-now writes today's edition at once
     if: github.event_name == 'schedule' || github.event.inputs.task == 'tick' || github.event.inputs.task == '' || github.event.inputs.task == 'gazette-now'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

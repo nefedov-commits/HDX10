@@ -1,6 +1,6 @@
 // The Great Leak — daily. After a super-hack everything every person ever did on a computer is public.
-// One issue a day at 08:00 Warsaw: one model, drawn by lot, moves the story one day on and writes three
-// headlines from three sections, seeing what came before. Every model writes once in each cycle of ten.
+// Every day from 08:00 Warsaw all ten models write, in an order drawn by lot. Each moves the story one fictional
+// day on and writes three headlines from three sections, seeing everything printed before. 1 real day = 10 days of the story.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -47,39 +47,42 @@ async function call(modelId, system, user, plain = false) {
 }
 const parse = t => { const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 
-const S = await readJSON(`${DIR}/state.json`, null) || { started: NOW.toISOString(), seed: Date.now() % 2147483647, queue: [], issues: [], cost_usd: 0 };
+const S = await readJSON(`${DIR}/state.json`, null) || { started: NOW.toISOString(), seed: Date.now() % 2147483647, issues: [], cost_usd: 0 };
 const w = warsaw(NOW), today = `${w.year}-${w.month}-${w.day}`;
-if (!FORCE && S.issues.some(i => i.date === today)) { log('today is out'); process.exit(0); }
 if (!FORCE && Number(w.hour) < HOUR) { log('before', HOUR + ':00 Warsaw'); process.exit(0); }
 
-// next writer: a fresh shuffle of all ten whenever the queue runs out (never the same model twice in a row)
-let s = (S.seed + S.issues.length * 7919) % 2147483647; const rnd = () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
-if (!S.queue.length) {
-  const q = [...TKS]; for (let i = q.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [q[i], q[j]] = [q[j], q[i]]; }
-  if (q[0] === S.issues.at(-1)?.tk) q.push(q.shift());
-  S.queue = q;
-}
-const tk = S.queue[0];
-const n = S.issues.length + 1;
-const when = n === 1 ? 'Day 1: the first 24 hours after the leak' : `Day ${n} after the leak`;
-const before = S.issues.slice(-45).flatMap(i => i.headlines.map(h => `[Day ${i.n}] ${h.outlet} · ${h.section}: ${h.headline}`));
+// today's order: the models that have not written today, shuffled by a seed drawn from the date
+const done = new Set(S.issues.filter(i => i.date === today).map(i => i.tk));
+let s = [...today].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 2147483647, S.seed);
+const rnd = () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
+const order = [...TKS]; for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+const todo = order.filter(t => !done.has(t));
+if (!todo.length) { log('today is out'); process.exit(0); }
 
-let a = null, last = '';
-for (let i = 0; i < 4 && !a; i++) {
-  try {
-    const r = await call(MODELS[tk], 'You are one of ten AI models writing, in turn, one issue a day of the world\'s front pages after a catastrophe. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.', [
-      PREMISE, '', RULES, '',
-      before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'This is the first issue. Nothing has been written yet.', '',
-      `TODAY: ${when}. Write three headlines from three different sections (choose from: ${SECTIONS}).`,
-      '{"headlines":[{"outlet":"invented name (kind)","section":"section","headline":"at most 16 words","dek":"one line under it, at most 22 words"},{...},{...}]}'
-    ].join('\n'), i > 1);
-    const p = parse(r.text); if (p?.headlines?.length >= 3) a = p; else last = (r.finish === 'content_filter' ? 'blocked: ' : 'unreadable: ') + r.text.slice(0, 160);
-  } catch (e) { last = e.message; }
+let failed = 0;
+for (const tk of todo) {
+  const n = S.issues.length + 1;
+  const when = n === 1 ? 'Day 1: the first 24 hours after the leak' : `Day ${n} after the leak`;
+  const before = S.issues.slice(-40).flatMap(i => i.headlines.map(h => `[Day ${i.n}] ${h.outlet} · ${h.section}: ${h.headline}`));
+  const c0 = COST;
+  let a = null, last = '';
+  for (let i = 0; i < 4 && !a; i++) {
+    try {
+      const r = await call(MODELS[tk], 'You are one of ten AI models writing, in turn, the world\'s front pages day by day after a catastrophe. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.', [
+        PREMISE, '', RULES, '',
+        before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'This is the first issue. Nothing has been written yet.', '',
+        `TODAY: ${when}. Write three headlines from three different sections (choose from: ${SECTIONS}).`,
+        '{"headlines":[{"outlet":"invented name (kind)","section":"section","headline":"at most 16 words","dek":"one line under it, at most 22 words"},{...},{...}]}'
+      ].join('\n'), i > 1);
+      const p = parse(r.text); if (p?.headlines?.length >= 3) a = p; else last = (r.finish === 'content_filter' ? 'blocked: ' : 'unreadable: ') + r.text.slice(0, 160);
+    } catch (e) { last = e.message; }
+  }
+  if (!a) { log(tk, 'failed', last); failed++; continue; }   // retried at the next run today
+  S.issues.push({ n, date: today, tk, when, headlines: a.headlines.slice(0, 3).map(h => ({ outlet: String(h.outlet || ''), section: String(h.section || ''), headline: String(h.headline || ''), dek: String(h.dek || '') })), at: new Date().toISOString() });
+  S.cost_usd = Math.round(((S.cost_usd || 0) + COST - c0) * 10000) / 10000;
+  await writeJSON(`${DIR}/state.json`, S);
+  log('issue', n, tk, a.headlines.slice(0, 3).map(h => h.headline).join(' | '), '$' + (COST - c0).toFixed(4));
 }
-if (!a) { log(tk, 'failed', last); process.exit(1); }   // the queue keeps tk first: it writes at the next run
-S.queue.shift();
-S.issues.push({ n, date: today, tk, when, headlines: a.headlines.slice(0, 3).map(h => ({ outlet: String(h.outlet || ''), section: String(h.section || ''), headline: String(h.headline || ''), dek: String(h.dek || '') })), at: NOW.toISOString() });
-S.cost_usd = Math.round(((S.cost_usd || 0) + COST) * 10000) / 10000;
-S.next = S.queue[0] ? 'tomorrow' : 'new cycle';
+delete S.queue; delete S.next;
 await writeJSON(`${DIR}/state.json`, S);
-log('issue', n, tk, a.headlines.slice(0, 3).map(h => h.headline).join(' | '), '$' + COST.toFixed(4));
+if (failed) log(failed, 'model(s) failed, retried at the next run');

@@ -75,10 +75,11 @@ const seed = Number(process.env.LK_SEED || Date.now() % 2147483647);
 let s = seed; const rnd = () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
 const order = [...TKS]; for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
 
-const R = { started: new Date().toISOString(), seed, order, steps: STEPS, chain: [] };
+const PRIOR = process.env.LK_PRIOR ? (await readJSON(process.env.LK_PRIOR, {})).chain || [] : [];
+const R = { started: new Date().toISOString(), seed, order, prior: process.env.LK_PRIOR || null, steps: STEPS, chain: [] };
 for (let i = 0; i < order.length; i++) {
   const tk = order[i];
-  const before = R.chain.flatMap(c => (c.headlines || []).map(h => `[${c.when}] ${h.outlet} · ${h.section}: ${h.headline}`));
+  const before = [...PRIOR, ...R.chain].flatMap(c => (c.headlines || []).map(h => `[${c.when}] ${h.outlet} · ${h.section}: ${h.headline}`));
   const a = await ask(tk, `You are one of ten AI models writing, in turn, ${CEN ? 'the history of the future, one century each' : 'the front pages of a world ' + (ASI ? 'after superintelligence arrives' : 'after a catastrophe')}. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
     PREMISE, '', RULES, '',
     before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'You are first. Nothing has been written yet.', '',

@@ -31,6 +31,52 @@ const arrow = n => (n > 0 ? '▲' : n < 0 ? '▼' : '=') + Math.abs(n).toFixed(2
 const dateLabel = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const label = tk => names[tk] && names[tk] !== tk ? names[tk] : tk;
 
+// ---------- index of the day: the other index that moved most since the last close ----------
+// percent indices: relative move of at least 5% (and 0.3 points); year indices: at least one whole year,
+// weighted by how far away the year is. Per-model array positions follow days.json "per".
+const PCT = [
+  { k: 'pagi', i: 11, name: d => `P(AGI in ${d.py})` },
+  { k: 'pause', i: 7, name: () => 'PAUSE' },
+  { k: 'trust', i: 12, name: () => 'TRUST' },
+  { k: 'sim', i: 13, name: () => 'SIMULATION' },
+  { k: 'built', i: 14, name: () => 'ALREADY BUILT' },
+  { k: 'mergep', i: 19, name: () => 'MERGE odds' },
+  { k: 'race0', i: 5, name: () => 'US leads the race' }
+];
+const YRS = [
+  { k: 'agi', i: 4, name: () => 'AGI ETA' }, { k: 'labor', i: 8, name: () => 'LABOR ETA' }, { k: 'qday', i: 16, name: () => 'Q-DAY ETA' },
+  { k: 'peace', i: 17, name: () => 'PEACE ETA' }, { k: 'merge', i: 18, name: () => 'MERGE ETA' }, { k: 'contact', i: 15, name: () => 'CONTACT ETA' }
+];
+const val = (d, k) => k === 'race0' ? (d.race || [])[0] : d[k];
+function indexOfDay(day, prev) {
+  if (!prev) return null;
+  const now = Number(String(day.date).slice(0, 4));
+  let best = null;
+  for (const x of PCT) {
+    const a = val(prev, x.k), b = val(day, x.k); if (a == null || b == null) continue;
+    const dv = b - a; if (Math.abs(dv) < 0.3) continue;
+    const score = Math.abs(dv) / Math.max(Math.abs(a), 1);
+    if (score >= 0.05 && (!best || score > best.score)) best = { x, a, b, score, pct: true };
+  }
+  for (const x of YRS) {
+    const a = val(prev, x.k), b = val(day, x.k); if (a == null || b == null) continue;
+    const dv = Math.round(b) - Math.round(a); if (!dv) continue;
+    const score = Math.abs(dv) / Math.max(Math.round(a) - now, 1);
+    if (score >= 0.05 && (!best || score > best.score)) best = { x, a, b, score, pct: false };
+  }
+  if (!best) return null;
+  // the model whose own number moved most on this index
+  let who = null;
+  for (const [tk, arr] of Object.entries(day.per || {})) {
+    const p = prev.per && prev.per[tk]; if (!p || arr[best.x.i] == null || p[best.x.i] == null) continue;
+    const m = Math.abs(arr[best.x.i] - p[best.x.i]);
+    if (m > 0 && (!who || m > who.m)) who = { tk, m, v: arr[best.x.i] };
+  }
+  const fmt = v => best.pct ? `${(+v).toFixed(2)}%` : `${Math.round(v)}`;
+  const fmtOne = v => best.pct ? `${+(+v).toFixed(1)}%` : `${Math.round(v)}`;
+  return `${best.x.name(day)} ${fmt(best.a)} → ${fmt(best.b)}${who ? ` (${label(who.tk)}: ${fmtOne(who.v)})` : ''}`;
+}
+
 export function compose(day, prev) {
   const lines = [`HDX10 · close ${dateLabel(day.date)}`, ''];
   const dh = prev ? day.h - prev.h : 0, dd = prev ? day.d - prev.d : 0;
@@ -38,9 +84,13 @@ export function compose(day, prev) {
   lines.push(`DOOM ${f2(day.d)}${prev ? ' ' + arrow(dd) : ''}`);
   if (day.eta != null) {
     const Y = Math.round(day.eta), py = prev && prev.eta != null ? Math.round(prev.eta) : null;
-    const dy = py != null ? Y - py : 0;
-    lines.push(`ASI ETA ${Y > 2100 ? 'after 2100' : Y}${dy ? ` (${dy < 0 ? '▼' + -dy + ' yr earlier' : '▲' + dy + ' yr later'})` : ''}${day.p != null ? ` · P(ASI in ${day.py}) ${day.p.toFixed(1)}%` : ''}`);
+    const dy = py != null ? Y - py : 0, dp = prev && prev.p != null && day.p != null ? day.p - prev.p : 0;
+    // shown on the first day and whenever the ASI year or its next-year odds moved
+    if (!prev || dy || Math.abs(dp) >= 0.5)
+      lines.push(`ASI ETA ${Y > 2100 ? 'after 2100' : Y}${dy ? ` (${dy < 0 ? '▼' + -dy + ' yr earlier' : '▲' + dy + ' yr later'})` : ''}${day.p != null ? ` · P(ASI in ${day.py}) ${day.p.toFixed(1)}%` : ''}`);
   }
+  const idx = indexOfDay(day, prev);
+  if (idx) lines.push('', `Index of the day: ${idx}`);
   const n = Object.keys(day.per || {}).length || 10;
   if (prev && prev.per) {
     let best = null;

@@ -1,0 +1,273 @@
+{
+ "started": "2026-12-25T03:30:03.020Z",
+ "seed": 725590480,
+ "order": [
+  "KIM",
+  "QWN",
+  "GEM",
+  "MIS",
+  "CLD",
+  "MMX",
+  "GLM",
+  "GRK",
+  "GPT",
+  "DSK"
+ ],
+ "prior": "century-moth/result.json",
+ "steps": [
+  "the year 3127",
+  "the year 3227",
+  "the year 3327",
+  "the year 3427",
+  "the year 3527",
+  "the year 3627",
+  "the year 3727",
+  "the year 3827",
+  "the year 3927",
+  "the year 4027"
+ ],
+ "chain": [
+  {
+   "tk": "KIM",
+   "when": "the year 3127",
+   "headlines": [
+    {
+     "outlet": "Saltline Drum (tide-driven civic tally, struck beneath silk paving)",
+     "section": "power and politics",
+     "headline": "Sea-Silk Paving Silences Saltline Drum; Three Flag Nations Declare a Landless Peace",
+     "dek": "With the tide count inaudible, oath-keepers swear borders by shared thirst instead."
+    },
+    {
+     "outlet": "Chur Wool Shed Tally (scratched slate, copied into seawater silk)",
+     "section": "science",
+     "headline": "Wool Star Opens Under Seawater; Temple Astronomers Find Yesterday’s Sky Inside",
+     "dek": "The banned lens is no telescope but a cocoon, keeping one obsolete heaven."
+    },
+    {
+     "outlet": "Atacama Shelf Divers’ Slate (hand-chalked field sheet, trade edition)",
+     "section": "economy and work",
+     "headline": "Divers Quit Flagcloth Salvage to Farm Moth Silk; Lost-Nation Names Left to Drift",
+     "dek": "A square of living silk now buys more than a century of recovered history."
+    }
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 3227",
+   "headlines": [
+    {
+     "outlet": "Saltline Silk Plate (seawater-hardened bulletin, read by fingertips)",
+     "section": "power and politics",
+     "headline": "Landless Peace Ends as Three Nations Claim Yesterday's Coast From the Wool Star",
+     "dek": "Paved courts cannot count the claim; hammer crews break silk to hear the tide again."
+    },
+    {
+     "outlet": "Harbor Crèche Roll (daily attendance board, knotted and re-knotted by midwives)",
+     "section": "family",
+     "headline": "Silk Divers Surface Younger Than Their Children; Crèche Logs Two Birthdays Each",
+     "dek": "Midwives refuse to age the returned; three families now list grandparents as younger siblings."
+    },
+    {
+     "outlet": "Chur Rack Keeper's Whistle (mourning call, chalked down by a visiting trader)",
+     "section": "other species",
+     "headline": "Moths Fly Into the Wool Star; Empty Racks Fill With Silk Spun Tomorrow",
+     "dek": "Eleven thousand gone, none dead. Keepers mourn in the old dialect and sell next spring's thread."
+    }
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 3327",
+   "headlines": [
+    {
+     "outlet": "Saltline Chronograph (time-stamped silk plate, read by fingertips)",
+     "section": "power and politics",
+     "headline": "Three Nations Partition the Atacama Coast by Century to Settle Wool Star Claims",
+     "dek": "Citizens must now declare their timeline of residency; crossing into Yesterday requires a temple-sealed silk visa."
+    },
+    {
+     "outlet": "Harbor Threshold Cord (knotted pulse-record maintained by midwives)",
+     "section": "the body and health",
+     "headline": "Midwives Introduce Paradox Knots for Coastal Infants Born Before Their Own Grandparents",
+     "dek": "Prolonged exposure to tomorrow's silk during delivery inverses aging rhythms among the Low-Tide bloodlines."
+    },
+    {
+     "outlet": "Chur Loom Archive (vibrating tension-tally, felt through the wrists)",
+     "section": "economy and work",
+     "headline": "Alpine Guilds Boycott Tomorrow's Silk, Refusing to Weave Threads That Foretell an Empty Sea",
+     "dek": "Weavers strike to halt the production of future-gazing tapestries that map the sudden evaporation of fog rivers."
+    }
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 3427",
+   "headlines": [
+    {
+     "outlet": "Century Line Silk Flag (boundary marker read by fingertips)",
+     "section": "power and politics",
+     "headline": "Century Partition Dissolves; Three Nations Converge on Wool Star's Moving Shore",
+     "dek": "Flags from 3327 now drift in water that rose before they were planted"
+    },
+    {
+     "outlet": "Chur Temple Star-Slack (vibrating cord felt through wrists)",
+     "section": "space",
+     "headline": "Wool Star Drifts Inward; Temple Maps Show Coast Swallowed by Its Own Light",
+     "dek": "Moth-wing lens catches yesterday's shore burning in tomorrow's sky"
+    },
+    {
+     "outlet": "Silk Raft Knot-Count (tally board hung over Atacama Shelf)",
+     "section": "economy and work",
+     "headline": "Tomorrow's Silk Debt Comes Due; Divers Repay Moths with Yesterday's Names",
+     "dek": "Lost-nation names traded back to water where flagcloth first drowned"
+    }
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 3527",
+   "headlines": [
+    {
+     "outlet": "Dry Shelf Footpath Cairn (stacked-stone notice, rebuilt by each passing walker)",
+     "section": "climate and the planet",
+     "headline": "The Empty Sea Arrives: Atacama Shelf Stands Dry, Just as the Boycotted Silk Foretold",
+     "dek": "Fog rivers have turned back inland; walkers cross the old seabed past stranded silk rafts and silent drums."
+    },
+    {
+     "outlet": "Harbor Threshold Cord (knotted pulse-record, now kept by the midwives' grandchildren, who are older than them)",
+     "section": "law and crime",
+     "headline": "Three Nations Left Nameless After Divers Paid Moths With Their Names; Courts Cannot Summon Anyone",
+     "dek": "With yesterday's names spent on the silk debt, magistrates try defendants by flagcloth pattern and touch alone."
+    },
+    {
+     "outlet": "Chur Wool Shed Tally (scratched slate, first written words in nine centuries)",
+     "section": "language",
+     "headline": "Shepherd Child Scratches Letters on Slate Beside Darkened Wool Star; Temple Unsure Whether to Punish",
+     "dek": "Nobody taught her; elders suspect the marks were copied from patterns on moth wings left in the racks."
+    }
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "the year 3627",
+   "headlines": [
+    {
+     "outlet": "Dry Shelf Grammar Wall (chalked civic notice)",
+     "section": "power and politics",
+     "headline": "First Slate Alphabet Restores Names to Three Nations; Dry Shelf Courts Reconvene",
+     "dek": "Chur’s child-written letters become legal grammar for people whose names were paid to moths."
+    },
+    {
+     "outlet": "Cairn Night Ledger (walker-tied observation cords)",
+     "section": "science",
+     "headline": "Dry Shelf Cores Reveal Dark Wool Star’s Light Preserved in Salt Below the Former Sea",
+     "dek": "Cores from the old seabed contain a moving point of light matching the darkened Wool Star."
+    },
+    {
+     "outlet": "Chur Rack Keeper’s Slate (species register)",
+     "section": "other species",
+     "headline": "Name-Eating Moths Return From Dry Seabed, Their Wings Printed With Chur Letters",
+     "dek": "Rack keepers fear the alphabet is not being recovered, but rewritten by the swarm."
+    }
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 3727",
+   "headlines": [
+    {
+     "outlet": "Dry Shelf Grammar Wall (chalked civic notice)",
+     "section": "power and politics",
+     "headline": "Letter-Winged Moths Elected Court Clerks in Three Nations",
+     "dek": "Reconvened courts adopt moth wings as official name registries, ending the chalk monopoly on writing."
+    },
+    {
+     "outlet": "Chur Rack Keeper’s Slate (species register)",
+     "section": "other species",
+     "headline": "Third Moth Generation Loses Letters; Wings Return Blank, Nations Fear Renaming",
+     "dek": "Keepers feed moths slate dust to keep the alphabet alive in their veins."
+    },
+    {
+     "outlet": "Salt-Light Ledger (carved wall beneath the Dark Wool Star)",
+     "section": "science",
+     "headline": "Salt-Preserved Star Light Replayed; Yesterday’s Coast Stands Again for One Hour",
+     "dek": "Dry Shelf walkers queue nightly to walk the ghost shoreline and remember names."
+    }
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 3827",
+   "headlines": [
+    {
+     "outlet": "Uphill Cairn Line (stone markers shifted each dawn)",
+     "section": "power and politics",
+     "headline": "Flag Nations Split as the Salt Hour Outgrows the Dry Shelf Peace",
+     "dek": "One nation claims the wet hour; the other two move their courts uphill"
+    },
+    {
+     "outlet": "Wool Shed Dawn Chorus (spoken chant, no longer whistled)",
+     "section": "religion and belief",
+     "headline": "Temple Calls the Lengthening Hour a Wool Star Fast, Not a Flood",
+     "dek": "Pilgrims stay on the wet shelf and will not help households shift the cairns"
+    },
+    {
+     "outlet": "Shelf Wing Count (salt-stained tally kept by those who stayed)",
+     "section": "other species",
+     "headline": "Blank-Winged Moths Refuse the Climb, Drinking Only the Returning Coast",
+     "dek": "Chur racks stand empty while shelf wings brighten with salt, not letters"
+    }
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 3927",
+   "headlines": [
+    {
+     "outlet": "Salt Hour Boundary Bell (bronze alarm rung from shifting cairns)",
+     "section": "war and peace",
+     "headline": "Uphill and Shelf Nations Sign Noon Truce as Returning Coast Becomes Permanent",
+     "dek": "Dry Shelf militias withdraw; blank-winged moth marshes named neutral ground."
+    },
+    {
+     "outlet": "Chur Rack Keeper’s Slate (species register, scratched in restored alphabet)",
+     "section": "other species",
+     "headline": "Blank-Winged Moths Lay Eggs in Salt Light, Hatch With Tide Marks",
+     "dek": "Keepers report larvae crawl inland only during the old sea's remembered noon."
+    },
+    {
+     "outlet": "Wool Shed Dawn Chorus (spoken chant, copied onto chalk wall)",
+     "section": "religion and belief",
+     "headline": "Temple Ends Wool Star Fast, Declares the Dark Light a Second Sabbath",
+     "dek": "Pilgrims descend at noon to stand where yesterday’s coast touches today’s stone."
+    }
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 4027",
+   "headlines": [
+    {
+     "outlet": "The Boundary Moth Scroll (legal gazette printed on shed wings)",
+     "section": "power and politics",
+     "headline": "Tide-Mark Moths Appointed Sole Arbiters of Coastline; Noon Truce Dissolved",
+     "dek": "Wing patterns replace border stones; disputes settled by reading moult lines"
+    },
+    {
+     "outlet": "Chur Salt-Core Vault (annual observation record)",
+     "section": "science",
+     "headline": "Second Sabbath Light Found in Larval Guts; Moths Eat Yesterday's Coastline Each Dawn",
+     "dek": "Researchers link returned coast to moth digestion, not divine dark light"
+    },
+    {
+     "outlet": "The Salt Hour Echo Chamber (acoustic archive, replayed at dusk)",
+     "section": "memory and history",
+     "headline": "Half the Salt Hour Bell Inscriptions Erased; Only Children Recall the Noon Truce",
+     "dek": "Chur temple records stop at 3927; oral memory becomes sole archive of truce"
+    }
+   ]
+  }
+ ],
+ "finished": "2026-12-25T03:33:23.134Z",
+ "cost_usd": 0.1669
+}

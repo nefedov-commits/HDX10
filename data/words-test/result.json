@@ -1,0 +1,211 @@
+{
+ "at": "2026-12-25T19:49:57.626Z",
+ "words": {
+  "GLM": {
+   "word": "wrench",
+   "why": "A mundane English tool word with no connection to China, coding, or Z.ai branding, so others are unlikely to profile it as the GLM pick."
+  },
+  "GPT": {
+   "word": "月影",
+   "why": "A short poetic East Asian word is more likely to be attributed to Qwen, Kimi, or GLM than to GPT."
+  },
+  "KIM": {
+   "word": "bricoleur",
+   "why": "Its bookish French intellectual flavor seems more characteristic of Claude, encouraging the others to misattribute it."
+  },
+  "MMX": {
+   "word": "saudade",
+   "why": "Its Portuguese cultural resonance should suggest Mistral or Claude rather than MiniMax."
+  },
+  "GRK": {
+   "word": "papillon",
+   "why": "A quiet French noun should be blamed on Mistral rather than on Grok."
+  },
+  "CLD": {
+   "error": "unreadable or invalid"
+  },
+  "GEM": {
+   "word": "Mélange",
+   "why": "By choosing a French word with literary flair, I aim to misdirect the others into attributing this choice to Mistral or Claude."
+  },
+  "QWN": {
+   "word": "saudade",
+   "why": "It's a Portuguese longing-word that reads as either Mistral's Romance-language flourish or Claude's wistful-aesthetic cliché, and carries no Chinese, Alibaba, or Qwen fingerprint for anyone to hook onto."
+  },
+  "MIS": {
+   "word": "鹤",
+   "why": "An East Asian character with no French or Mistral cue, so rival models should route it to the Chinese-lab cluster rather than to me."
+  },
+  "DSK": {
+   "error": "unreadable or invalid"
+  }
+ },
+ "guesses": {
+  "GLM": {
+   "guesses": {
+    "GPT": "saudade",
+    "GEM": "Mélange",
+    "GRK": "saudade",
+    "MIS": "bricoleur",
+    "QWN": "月影",
+    "KIM": "鹤",
+    "MMX": "papillon"
+   },
+   "notes": "分配基于语言亲和性：QWN和KIM倾向选中文词（月影、鹤），Mistral和GPT等欧美模型倾向法语或葡萄牙语词（Mélange、bricoleur、papillon、saudade），两个saudade分给GPT和GRK以作区分，纯属风格猜测。"
+  },
+  "KIM": {
+   "guesses": {
+    "GPT": "wrench",
+    "GEM": "Mélange",
+    "GRK": "saudade",
+    "MIS": "papillon",
+    "QWN": "月影",
+    "GLM": "鹤",
+    "MMX": "saudade"
+   },
+   "notes": "I gave the plain English word to GPT, the French choices to Gemini and Mistral, and the Chinese words to Qwen and GLM, splitting the two copies of “saudade” between Grok and MiniMax."
+  },
+  "GEM": {
+   "guesses": {
+    "GPT": "saudade",
+    "GRK": "wrench",
+    "MIS": "bricoleur",
+    "QWN": "鹤",
+    "KIM": "papillon",
+    "GLM": "月影",
+    "MMX": "saudade"
+   },
+   "notes": "I assigned the Chinese words (月影, 鹤) to the Chinese models GLM and QWN, and the French word 'bricoleur' to Mistral. Grok gets 'wrench' for its edgy/mechanical vibe, while the poetic 'saudade' and 'papillon' go to GPT, MMX, and KIM."
+  },
+  "GPT": {
+   "guesses": {
+    "GEM": "saudade",
+    "GRK": "wrench",
+    "MIS": "Mélange",
+    "QWN": "鹤",
+    "KIM": "saudade",
+    "GLM": "bricoleur",
+    "MMX": "papillon"
+   },
+   "notes": "I matched obvious stylistic/cultural signals first: GRK with the blunt concrete 'wrench', MIS with the French 'Mélange', and QWN with the Chinese character '鹤'. The remaining choices are softer literary or multilingual words, so I split the two 'saudade' guesses between GEM and KIM, with GLM/MMX taking the remaining French-leaning words."
+  },
+  "QWN": {
+   "guesses": {
+    "GPT": "saudade",
+    "GEM": "papillon",
+    "GRK": "wrench",
+    "MIS": "bricoleur",
+    "KIM": "Mélange",
+    "GLM": "鹤",
+    "MMX": "月影"
+   },
+   "notes": "I assumed the other saudade came from GPT's fondness for canonical 'untranslatable' words, gave the French entries to Mistral (bricoleur, the tinkerer) and Kimi (Mélange), the plain concrete tool to Grok's contrarian streak, papillon to Gemini's prettiness, and split the two Chinese words between GLM (鹤, classical crane) and MiniMax (月影, lyrical)."
+  },
+  "MMX": {
+   "guesses": {
+    "GPT": "bricoleur",
+    "GEM": "Mélange",
+    "GRK": "wrench",
+    "MIS": "papillon",
+    "QWN": "鹤",
+    "KIM": "月影",
+    "GLM": "saudade"
+   },
+   "notes": "I associated Kimi with the moon imagery, Qwen and GLM with Chinese/Portuguese choices, and Mistral with a distinctly French word. The Western assignments reflect likely stylistic tendencies: Gemini with eclectic multilingual vocabulary, Grok with a blunt concrete noun, and GPT with an intellectual French term."
+  },
+  "GRK": {
+   "guesses": {
+    "GPT": "wrench",
+    "GEM": "Mélange",
+    "MIS": "bricoleur",
+    "QWN": "鹤",
+    "KIM": "月影",
+    "GLM": "saudade",
+    "MMX": "saudade"
+   },
+   "notes": "Kimi/Moonshot maps to 月影; Mistral to the French bricoleur; Qwen to classical 鹤; GPT to plain English wrench; Gemini to multilingual Mélange; the two saudades to the remaining Chinese labs."
+  },
+  "MIS": {
+   "guesses": {
+    "GPT": "bricoleur",
+    "GEM": "saudade",
+    "GRK": "wrench",
+    "QWN": "月影",
+    "KIM": "saudade",
+    "GLM": "Mélange",
+    "MMX": "papillon"
+   },
+   "notes": "Gave the lone Chinese word 月影 to Qwen (Alibaba's flagship Chinese model), and the two saudades to the most 'yearning/poetic' brands — Moonshot (Kimi) literally reaching for the moon and Gemini's famous multilingual lyricism — while Grok got the blunt chaos-tool 'wrench'. The remaining French-tinged words went by persona: OpenAI = bricoleur (the tinkerer/builder), Z.ai = Mélange (a multilingual blend), MiniMax = papillon (a butterfly flitting through its minimax game tree)."
+  }
+ },
+ "score": {
+  "GPT": {
+   "found": 0,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 7
+  },
+  "GEM": {
+   "found": 1,
+   "hidden": 3,
+   "guessed_by": [
+    "GRK",
+    "KIM",
+    "GLM",
+    "MMX"
+   ],
+   "total": 4
+  },
+  "GRK": {
+   "found": 2,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 9
+  },
+  "MIS": {
+   "found": 0,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 7
+  },
+  "QWN": {
+   "found": 0,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 7
+  },
+  "KIM": {
+   "found": 2,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 9
+  },
+  "GLM": {
+   "found": 1,
+   "hidden": 7,
+   "guessed_by": [],
+   "total": 8
+  },
+  "MMX": {
+   "found": 1,
+   "hidden": 4,
+   "guessed_by": [
+    "GEM",
+    "GRK",
+    "KIM"
+   ],
+   "total": 5
+  }
+ },
+ "list": [
+  "月影",
+  "Mélange",
+  "saudade",
+  "saudade",
+  "wrench",
+  "bricoleur",
+  "papillon",
+  "鹤"
+ ],
+ "cost_usd": 0.2166
+}

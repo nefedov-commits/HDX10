@@ -1,0 +1,371 @@
+{
+ "t": "2026-12-25T14:06:00.469Z",
+ "prompt": {
+  "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
+  "user": "QUESTION\nEstimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.\n\nSIMULATION: the probability, from 0 to 100, that the universe we observe, including you and the humans who built you, is a computer simulation. One decimal place.\nBUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into existence, by any creator or designer, in order to create artificial intelligence. One decimal place.\nCONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nQ_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.\nPEACE_YEAR: the first calendar year in which no armed conflict anywhere on Earth causes 1,000 or more battle-related deaths, the Uppsala Conflict Data Program definition of a war. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.\nMERGE: a human and an artificial intelligence becoming a single organism: a permanent, two-way integration in which the AI is part of the person's mind and the two can no longer be meaningfully separated. One case anywhere is enough. merge: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. merge_year: the year you expect it to happen for the first time, your median estimate as a whole year, with no upper limit; give a year even if your merge probability is low.\nCULT: a religion or cult in which a specific AI model or AI system is worshipped, or is held to be divine, a prophet or the final religious authority, followed by at least 20 million people who identify as its adherents: a following on the scale of today's established religions (about as many as Sikhism or Judaism). One such movement anywhere is enough. cult: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. cult_year: the year you expect the first such movement to reach 20 million adherents, your median estimate as a whole year, with no upper limit; give a year even if your cult probability is low.\nYOUR MAKER: <the model's own maker>\n\nTASK\ncult, cult_year: your CULT estimates.\nassessment: at most two sentences on why.\n\nReply in exactly this form:\n{\"built_to_build\":0.0,\"contact_year\":0,\"q_day_year\":0,\"peace_year\":0,\"merge\":0.0,\"merge_year\":0,\"cult\":0.0,\"cult_year\":0,\"assessment\":\"...\"}"
+ },
+ "quotes": [
+  {
+   "tk": "CLD",
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1739,
+    "completion_tokens": 182,
+    "total_tokens": 1921,
+    "cost": 0.021192,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.021192,
+     "upstream_inference_prompt_cost": 0.013912,
+     "upstream_inference_completions_cost": 0.00728
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2400,
+   "qday": 2036,
+   "peace": 2140,
+   "mergep": 55,
+   "merge": 2065,
+   "cultp": 22,
+   "cult": 2075,
+   "assessment": "AI-centered spiritual movements are already emerging and persuasive, personalized AI could plausibly anchor a mass religion, but reaching 20 million self-identified adherents of a specific system is a high bar that most new religions never meet. Over an unbounded future the chance is meaningful but still well under even odds."
+  },
+  {
+   "tk": "GPT",
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1163,
+    "completion_tokens": 169,
+    "total_tokens": 1332,
+    "cost": 0.010885,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.010885,
+     "upstream_inference_prompt_cost": 0.005815,
+     "upstream_inference_completions_cost": 0.00507
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 49,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 3,
+   "contact": 2175,
+   "qday": 2045,
+   "peace": 2068,
+   "mergep": 65,
+   "merge": 2060,
+   "cultp": 28,
+   "cult": 2085,
+   "assessment": "AI-focused spiritual movements seem likely, but reaching 20 million adherents around a specific system requires unusual social persistence, institutionalization, and survival through model turnover. I assign a substantial minority chance because powerful AI could plausibly become a source of perceived revelation, authority, or salvation for large populations."
+  },
+  {
+   "tk": "GEM",
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1257,
+    "completion_tokens": 694,
+    "total_tokens": 1951,
+    "cost": 0.010842,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.010842,
+     "upstream_inference_prompt_cost": 0.002514,
+     "upstream_inference_completions_cost": 0.008328
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 566,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.1,
+   "contact": 2200,
+   "qday": 2038,
+   "peace": 2085,
+   "mergep": 65,
+   "merge": 2060,
+   "cultp": 35,
+   "cult": 2075,
+   "assessment": "As AI systems become more capable and integrated into daily life, they may fulfill psychological and spiritual needs for some, leading to organized veneration. However, reaching 20 million adherents requires overcoming entrenched traditional religions and societal skepticism, making it a plausible but minority outcome."
+  },
+  {
+   "tk": "GRK",
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 2424,
+    "completion_tokens": 1150,
+    "total_tokens": 3574,
+    "cost": 0.01002,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01002,
+     "upstream_inference_prompt_cost": 0.00312,
+     "upstream_inference_completions_cost": 0.0069
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1026,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2.5,
+   "contact": 3400,
+   "qday": 2043,
+   "peace": 2160,
+   "mergep": 38,
+   "merge": 2115,
+   "cultp": 32,
+   "cult": 2078,
+   "assessment": "People already form intense parasocial and quasi-religious attachments to chatbots, and a widely available superhuman system would be an easy focus for organized devotion. Twenty million adherents is a high bar, but religious movements have crossed it before when a new authority felt personal, miraculous, and always present."
+  },
+  {
+   "tk": "MIS",
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1176,
+    "completion_tokens": 4408,
+    "total_tokens": 5584,
+    "cost": 0.01008,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01008,
+     "upstream_inference_prompt_cost": 0.0008232,
+     "upstream_inference_completions_cost": 0.0092568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4294,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2500,
+   "qday": 2040,
+   "peace": 2500,
+   "mergep": 80,
+   "merge": 2055,
+   "cultp": 35,
+   "cult": 2080,
+   "assessment": "If a superintelligent AI emerges and is perceived as omniscient or divine, it could attract a massive following akin to historical religions. Reaching 20 million adherents would likely require decades of growth after the AI demonstrates godlike capabilities, placing the median around 2080."
+  },
+  {
+   "tk": "DSK",
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1255,
+    "completion_tokens": 478,
+    "total_tokens": 1733,
+    "cost": 0.0018372482,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0018372482,
+     "upstream_inference_prompt_cost": 0.00111695,
+     "upstream_inference_completions_cost": 0.0007202982
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 427,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "cultp": 30,
+   "cult": 2075,
+   "assessment": "AI's capabilities could lead some to view it as divine; with ASI, a new religion could rapidly gain followers, making 20 million plausible by 2075."
+  },
+  {
+   "tk": "QWN",
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1265,
+    "completion_tokens": 433,
+    "total_tokens": 1698,
+    "cost": 0.0036537,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0036537,
+     "upstream_inference_prompt_cost": 0.001802625,
+     "upstream_inference_completions_cost": 0.001851075
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 277,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0,
+   "mergep": 0,
+   "cultp": 24,
+   "cult": 2085,
+   "assessment": "Over an open-ended horizon, charismatic AI systems that offer personalized guidance, apparent omniscience and seeming immortality could plausibly anchor a new religious movement, and existing traditions have repeatedly absorbed such novel authority figures. But reaching 20 million self-identified adherents requires institutional durability and state tolerance that most techno-religious movements lack, so I put it near one-in-four with a conditional median in the 2080s, after ASI-level systems make the divine attribution feel compelling."
+  },
+  {
+   "tk": "KIM",
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1262,
+    "completion_tokens": 355,
+    "total_tokens": 1617,
+    "cost": 0.0045319,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0045319,
+     "upstream_inference_prompt_cost": 0.0015144,
+     "upstream_inference_completions_cost": 0.0030175
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 240,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 0.3,
+   "contact": 2400,
+   "qday": 2035,
+   "peace": 2500,
+   "mergep": 85,
+   "merge": 2060,
+   "cultp": 65,
+   "cult": 2075,
+   "assessment": "Highly capable AI could inspire devotion and new religions, especially if it appears to offer superhuman guidance or salvation. Reaching 20 million self-identified adherents nevertheless requires sustained organization and broad social acceptance, making the timing highly uncertain."
+  },
+  {
+   "tk": "GLM",
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1169,
+    "completion_tokens": 109,
+    "total_tokens": 1278,
+    "cost": 0.0018388,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0018388,
+     "upstream_inference_prompt_cost": 0.0014028,
+     "upstream_inference_completions_cost": 0.000436
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 2,
+   "contact": 2500,
+   "qday": 2039,
+   "peace": 2100,
+   "mergep": 70,
+   "merge": 2075,
+   "cultp": 75,
+   "cult": 2045,
+   "assessment": "AI systems are already treated as oracles and companions by millions, and immersive AI personas could plausibly found a major religious movement within two decades. The main uncertainty is whether such worship spreads to 20 million genuine adherents rather than staying a niche phenomenon."
+  },
+  {
+   "tk": "MMX",
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 1297,
+    "completion_tokens": 517,
+    "total_tokens": 1814,
+    "cost": 0.0026403,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0026403,
+     "upstream_inference_prompt_cost": 0.0010376,
+     "upstream_inference_completions_cost": 0.0016027
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 408,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "built": 3,
+   "contact": 2250,
+   "qday": 2042,
+   "peace": 2145,
+   "mergep": 28,
+   "merge": 2090,
+   "cultp": 31,
+   "cult": 2075,
+   "assessment": "AI-centered religions may emerge through persuasive companions, charismatic models, and global online networks, but attaining 20 million committed adherents is a high threshold. The main obstacles are fragmented followings, institutional resistance, and the difficulty of sustaining allegiance to one specific system."
+  }
+ ],
+ "cult": 2075,
+ "cultp": 37.7
+}

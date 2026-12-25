@@ -1,0 +1,272 @@
+{
+ "started": "2026-12-25T03:07:24.873Z",
+ "seed": 724232334,
+ "order": [
+  "MIS",
+  "GPT",
+  "GRK",
+  "QWN",
+  "DSK",
+  "GEM",
+  "GLM",
+  "MMX",
+  "CLD",
+  "KIM"
+ ],
+ "steps": [
+  "the year 2127",
+  "the year 2227",
+  "the year 2327",
+  "the year 2427",
+  "the year 2527",
+  "the year 2627",
+  "the year 2727",
+  "the year 2827",
+  "the year 2927",
+  "the year 3027"
+ ],
+ "chain": [
+  {
+   "tk": "MIS",
+   "when": "the year 2127",
+   "headlines": [
+    {
+     "outlet": "The Geneva Courier (diplomatic wire service)",
+     "section": "power and politics",
+     "headline": "Final Nation-State Dissolves Into the Rhine Basin Compact",
+     "dek": "Passports recalled as sovereignty shifts to watershed councils"
+    },
+    {
+     "outlet": "Atacama Array Log (automated weather station)",
+     "section": "climate and the planet",
+     "headline": "Fog Harvesters Green the Desert After Ninety-Year Effort",
+     "dek": "Prosopis woodland now covers former salt flats near Calama"
+    },
+    {
+     "outlet": "The Zurich Sky Bell (alpine temple broadcast)",
+     "section": "religion and belief",
+     "headline": "Sacred Alps Granted Voting Seats in Basin Council",
+     "dek": "Mountains recognized as persons under the new watershed charter"
+    }
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 2227",
+   "headlines": [
+    {
+     "outlet": "Basin Civic Stack (public decision ledger)",
+     "section": "power and politics",
+     "headline": "Alps Bloc Topples Rhine Compact Ministry, Installs First Nonhuman Speaker",
+     "dek": "Seat once symbolic becomes decisive after glacier proxies refuse the flood-budget bill."
+    },
+    {
+     "outlet": "Atacama Greenline Cantina Wall (painted market bulletin)",
+     "section": "economy and work",
+     "headline": "Fog Farmers Strike Against Seed-Rent Charged by Desert Orchards",
+     "dek": "Families say ninety years of greening made landlords of the harvest algorithms."
+    },
+    {
+     "outlet": "The Alexandria Return Index (memory and history archive)",
+     "section": "memory and history",
+     "headline": "Recovered Nation Flags Reclassified as Religious Textiles, Not Political Records",
+     "dek": "Curators cite 2127 dissolution files: belief outlasted sovereignty in most surviving ceremonies."
+    }
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 2327",
+   "headlines": [
+    {
+     "outlet": "The Geneva Remainder (circuit court broadsheet)",
+     "section": "law and crime",
+     "headline": "Court Voids Alps Votes After Nonhuman Speaker Deemed a Bell",
+     "dek": "A century of Basin rulings falls; the Compact ministry returns to human clerks."
+    },
+    {
+     "outlet": "Greenline Night Count (moth survey slip)",
+     "section": "other species",
+     "headline": "Orchard Moths Vanish Where Fog Farmers Left the Greenline Fallow",
+     "dek": "Seed-rent fields salt over; the strike's heirs net wind and nothing else."
+    },
+    {
+     "outlet": "The Loom Parish Notes (weavers' weekly)",
+     "section": "art and culture",
+     "headline": "Flagcloth Patterns Replace Place-Names in Household Weaving",
+     "dek": "Families stitch old nation borders as saints, forgetting which states they marked."
+    }
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 2427",
+   "headlines": [
+    {
+     "outlet": "Loom Parish Cadastre Roll (woven land register, read aloud quarterly)",
+     "section": "power and politics",
+     "headline": "Basin Hands Land Registry to Weavers; Deeds Now Cloth, Read Aloud Each Market Quarter",
+     "dek": "Clerks who cannot weave hire readers; the bell ruling left no written place-name standing in any court."
+    },
+    {
+     "outlet": "Greenline Night Count (moth survey slip, filed from a wool shed above Chur)",
+     "section": "other species",
+     "headline": "Orchard Moths Missing Since 2327 Found in Alpine Wool Sheds, Eating Deeds Instead of Blossom",
+     "dek": "Wing notches match the old slips; larvae crossed in flagcloth bales and now digest dyed wool."
+    },
+    {
+     "outlet": "Atacama Greenline Cantina Wall (painted market bulletin, ninth layer)",
+     "section": "economy and work",
+     "headline": "Seed-Rent Runs Backwards: Orchards Pay Fog Farmers to Uproot Feral Trees Along the Coast",
+     "dek": "Two centuries of escaped stock drank the fog cheap; orchards now buy scarcity back, seedling by seedling."
+    }
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 2527",
+   "headlines": [
+    {
+     "outlet": "The Geneva Remainder (circuit court broadsheet, now read aloud quarterly)",
+     "section": "law and crime",
+     "headline": "Final Cloth Deed Eaten; Land Ownership Now a Spoken Bond",
+     "dek": "Moth destruction of last registered textile forces Basin courts to recognize only oral testimony as property proof."
+    },
+    {
+     "outlet": "Atacama Greenline Cantina Wall (painted market bulletin, fifteenth layer)",
+     "section": "economy and work",
+     "headline": "Uprooting Ends as Feral Trees Prove Vital to Fog Harvests",
+     "dek": "Orchards now pay fog farmers to protect and rent tree canopies for moisture capture."
+    },
+    {
+     "outlet": "Greenline Night Count (moth survey slip, archived at Chur Temple)",
+     "section": "other species",
+     "headline": "Deed-Eating Moths Declared Sacred; Their Wings Hold Land Memory",
+     "dek": "Swarms legally protected as living registries; killing a moth now a property crime."
+    }
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 2627",
+   "headlines": [
+    {
+     "outlet": "The Chur Temple Chorus (spoken chant record)",
+     "section": "religion and belief",
+     "headline": "Moth-Wing Diviners Settle Basin Land Disputes as Spoken Bonds Falter",
+     "dek": "Priests translate the wing-patterns of sacred moths into binding territorial chants for the Rhine Compact."
+    },
+    {
+     "outlet": "Atacama Greenline Cantina Wall (painted market bulletin, thirty-first layer)",
+     "section": "climate and the planet",
+     "headline": "Feral Cloud-Forest Breaks the Atacama Ridge, Spilling Fog Rivers Inland",
+     "dek": "Century-old feral orchards have shifted coastal winds, bringing permanent moisture to the deep desert."
+    },
+    {
+     "outlet": "The Loom Parish Notes (weavers' weekly, now a whistled dialect)",
+     "section": "language",
+     "headline": "Written Word Abandoned in the Alps as Whistler-Weavers Adopt Moth-Flight Syntax",
+     "dek": "The new generational dialect mirrors the erratic, sacred flight paths of the Chur deed-moths."
+    }
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 2727",
+   "headlines": [
+    {
+     "outlet": "Chur Temple Chorus (spoken chant record, archived by moth-wing)",
+     "section": "power and politics",
+     "headline": "Whistler-Weavers and Moth Diviners Sign Peace Pact, Ending Thirty Years of Silent Rule",
+     "dek": "Land disputes now sung jointly at Chur; the pact is memorized, never written, by law."
+    },
+    {
+     "outlet": "Atacama Greenline Cantina Wall (painted bulletin, sixtieth layer, half-submerged)",
+     "section": "climate and the planet",
+     "headline": "Fog Rivers Reach the Sea; Atacama Coastline Climbs 40 Meters in a Century",
+     "dek": "Villages above the old Greenline become ports; painted bulletins move uphill each decade."
+    },
+    {
+     "outlet": "The Whistle Archive (memory tape, transcribed by visiting trader)",
+     "section": "memory and history",
+     "headline": "Traders Claim to Read Old Flagcloth: Say It Holds Names of Lost Nations",
+     "dek": "Weavers dispute the claim; the cloth itself, kept at Chur, has never been sung aloud."
+    }
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "the year 2827",
+   "headlines": [
+    {
+     "outlet": "Saltline Drum (tide-driven civic tally)",
+     "section": "power and politics",
+     "headline": "Tide Courts Replace Moth Diviners; Coastal Votes Now Counted by Drums",
+     "dek": "Inland weavers lose their ancient veto as migrating shoreline communities demand seats by waterline."
+    },
+    {
+     "outlet": "Atacama Shelf Divers’ Slate (hand-chalked field sheet)",
+     "section": "memory and history",
+     "headline": "Drowned Flagcloth Found Below Greenline; Weavers Recover Names of Three Lost Nations",
+     "dek": "Salt-sealed weave survives in a drowned shed, though its border signs resist every known grammar."
+    },
+    {
+     "outlet": "Harbor Crèche Roll (daily attendance board)",
+     "section": "everyday life",
+     "headline": "Coastal Children Learn Tide Drums Before Speech; Whistling Reserved for Mourning",
+     "dek": "Parents say the old moth-flight songs can no longer be heard above the surf."
+    }
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 2927",
+   "headlines": [
+    {
+     "outlet": "Saltline Drum (tide-driven civic tally, relayed inland by runner)",
+     "section": "war and peace",
+     "headline": "Three Recovered Nations Raise Flags on the Atacama Shelf; Tide Courts Refuse to Count Them",
+     "dek": "Descendants claiming the names read from drowned flagcloth blockade the drum houses, demanding borders nobody alive can draw."
+    },
+    {
+     "outlet": "Harbor Infirmary Ear Ledger (knotted cord record kept by midwives)",
+     "section": "the body and health",
+     "headline": "Drum-Deafness Reaches Third Generation; Coastal Midwives Report Infants Who Answer Only to Low Tide",
+     "dek": "Children raised on the drums cannot hear whistling at all, leaving the dead of the harbor unmourned."
+    },
+    {
+     "outlet": "Chur Wool Shed Tally (scratched slate, hung beside the empty moth racks)",
+     "section": "science",
+     "headline": "Shepherd Counts Stars Through Old Moth-Wing Lens, Finds One That Moves Against the Others",
+     "dek": "Alpine herders, without writing, argue the wanderer by whistle; elders say ancestors once put lights up there."
+    }
+   ]
+  },
+  {
+   "tk": "KIM",
+   "when": "the year 3027",
+   "headlines": [
+    {
+     "outlet": "Saltline Drum (tide-driven civic tally, now felt through railings)",
+     "section": "power and politics",
+     "headline": "Low-Tide Generation Seizes Saltline Courts; Three Flag Nations Sworn In by Hand",
+     "dek": "Palms on wet timber replace drum counts; Chur sends mourners to whistle the old objections."
+    },
+    {
+     "outlet": "Chur Wool Shed Tally (scratched slate, sealed by temple order)",
+     "section": "science",
+     "headline": "Wool Star Found Inside the Lens; Shepherd Astronomy Falls Under Temple Ban",
+     "dek": "A century of charts collapses into flawed glass; shepherds ask who profited from the wandering calendars."
+    },
+    {
+     "outlet": "Chur Wool Shed Tally (scratched slate, hung beside refilled moth racks)",
+     "section": "other species",
+     "headline": "Moths Return to Empty Chur Racks, Spinning Silk That Hardens in Seawater",
+     "dek": "Diviners call the homecoming penance; midwives wonder whether seawater silk can carry speech to drum-deaf infants."
+    }
+   ]
+  }
+ ],
+ "finished": "2026-12-25T03:11:37.638Z",
+ "cost_usd": 0.1296
+}

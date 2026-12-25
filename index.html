@@ -173,6 +173,9 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .shr{display:inline-flex;gap:8px;flex-wrap:wrap;vertical-align:middle;margin-top:6px}
 .sh{font:500 12px var(--mono);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;padding:8px 10px;cursor:pointer;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
 .sh:hover{border-color:var(--up);color:var(--up)}
+.lab-more td{padding:10px 0!important;border-bottom:1px solid var(--line)}
+.lab-more button{background:none;border:0;color:var(--dim);font:500 13px var(--mono);cursor:pointer;padding:4px 0}
+.lab-more button:hover{color:var(--ink)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -290,12 +293,6 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div id="built-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="built-prev">—</dd></div><div><dt>Most convinced</dt><dd id="built-hi">—</dd></div><div><dt>Least convinced</dt><dd id="built-lo">—</dd></div></dl>
     </article>
-    <article class="board pboard" id="contactb">
-      <div class="top"><div class="name"><b>CONTACT ETA</b>Year science confirms an extraterrestrial civilization, median of ten</div><div class="chg" id="contact-chg"></div></div>
-      <div class="val" id="contact-val">2500</div>
-      <div id="contact-box"></div>
-      <dl><div><dt>Prev. close</dt><dd id="contact-prev">—</dd></div><div><dt>Earliest</dt><dd id="contact-lo">—</dd></div><div><dt>Latest</dt><dd id="contact-hi">—</dd></div></dl>
-    </article>
     <article class="board pboard" id="qdayb">
       <div class="top"><div class="name"><b>Q-DAY ETA</b>Year a quantum computer breaks RSA-2048 encryption, median of ten</div><div class="chg" id="qday-chg"></div></div>
       <div class="val" id="qday-val">2042</div>
@@ -321,6 +318,12 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <div id="cult-p" style="font:14px var(--mono);color:var(--dim);margin:-4px 0 8px">Probability it ever happens: —</div>
       <div id="cult-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="cult-prev">—</dd></div><div><dt>Earliest</dt><dd id="cult-lo">—</dd></div><div><dt>Latest</dt><dd id="cult-hi">—</dd></div></dl>
+    </article>
+    <article class="board pboard" id="contactb">
+      <div class="top"><div class="name"><b>CONTACT ETA</b>Year science confirms an extraterrestrial civilization, median of ten</div><div class="chg" id="contact-chg"></div></div>
+      <div class="val" id="contact-val">2500</div>
+      <div id="contact-box"></div>
+      <dl><div><dt>Prev. close</dt><dd id="contact-prev">—</dd></div><div><dt>Earliest</dt><dd id="contact-lo">—</dd></div><div><dt>Latest</dt><dd id="contact-hi">—</dd></div></dl>
     </article>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
@@ -628,6 +631,7 @@ function builtBoard(prevRow) {
   $('built-hi').textContent = ws.length ? `${f1(ws.at(-1)[0])} · ${ws.at(-1)[1]}` : '—';
   $('built-lo').textContent = ws.length ? `${f1(ws[0][0])} · ${ws[0][1]}` : '—';
 }
+let LABS_OPEN = false;
 function labOdds() {
   const labs = TKS.map(tk => MODELS[tk][0]), rows = {};
   for (const n of [...labs, 'other']) rows[n] = { by: [] };
@@ -636,7 +640,12 @@ function labOdds() {
   const list = Object.entries(rows).filter(([n, r]) => n !== 'other' || r.by.length).sort((a, b) => b[1].by.length - a[1].by.length || (own(b[0]) ?? -1) - (own(a[0]) ?? -1));
   const n = TKS.filter(tk => LAST[tk]?.pick).length;
   if (!n) { $('labs-rows').innerHTML = `<tr><td colspan="4" class="by">The models give their first picks with the next quotes.</td></tr>`; return; }
-  $('labs-rows').innerHTML = list.map(([lab, r]) => `<tr><td class="lab">${lab === 'other' ? 'Other' : esc(lab)}</td><td class="num"><span class="vt"><span class="vb" style="width:${r.by.length / TKS.length * 100}%"></span></span>${r.by.length}/${n}</td><td class="by">${r.by.map(tk => tk + (MODELS[tk][0] === lab ? ' <span class="badge b-ins">INSIDER</span>' : '')).join(' · ') || '—'}</td><td class="n">${own(lab) != null ? f1(own(lab)) + '%' : '—'}</td></tr>`).join('');
+  const row = ([lab, r]) => `<tr${r.by.length ? '' : ' class="lab0"'}><td class="lab">${lab === 'other' ? 'Other' : esc(lab)}</td><td class="num"><span class="vt"><span class="vb" style="width:${r.by.length / TKS.length * 100}%"></span></span>${r.by.length}/${n}</td><td class="by">${r.by.map(tk => tk + (MODELS[tk][0] === lab ? ' <span class="badge b-ins">INSIDER</span>' : '')).join(' · ') || '—'}</td><td class="n">${own(lab) != null ? f1(own(lab)) + '%' : '—'}</td></tr>`;
+  const zero = list.filter(([, r]) => !r.by.length).length;
+  // labs nobody picked stay folded under one row; the choice survives the minute refresh
+  $('labs-rows').innerHTML = list.filter(([, r]) => r.by.length).map(row).join('') +
+    (zero ? `<tr class="lab-more"><td colspan="4"><button type="button" id="labs-more">${LABS_OPEN ? 'Hide' : 'Show'} ${zero} lab${zero > 1 ? 's' : ''} with no votes ${LABS_OPEN ? '▴' : '▾'}</button></td></tr>` + (LABS_OPEN ? list.filter(([, r]) => !r.by.length).map(row).join('') : '') : '');
+  const b = $('labs-more'); if (b) b.addEventListener('click', () => { LABS_OPEN = !LABS_OPEN; labOdds(); });
 }
 function etaSpark(id, idx, color, name) {
   const pts = VIEW.filter(p => p[idx] != null);

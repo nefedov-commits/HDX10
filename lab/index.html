@@ -50,7 +50,7 @@ h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);letter-spacing:.01em;margin:cl
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;margin:28px 0 56px}
 .exp{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;text-decoration:none;color:var(--ink)}
 .exp:hover{border-color:var(--ink)}
-.exp .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.exp .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
 .exp .no{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em}
 .exp h2{font:700 26px/1.1 var(--cond);letter-spacing:.02em;margin:0}
 .exp p{margin:0;color:var(--dim);font-size:15px}
@@ -58,6 +58,12 @@ h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);letter-spacing:.01em;margin:cl
 .exp .go{color:var(--ink);font-weight:600}.exp:hover .go{color:var(--up)}
 .st{font:600 11px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
 .st.live{color:var(--up)}.st.soon,.st.wait{color:var(--warn)}.st.done{color:var(--dim)}
+.exp.pin{border-color:var(--down);background:linear-gradient(160deg,#3a1114,#1a0d0f 70%);grid-column:1/-1}
+.exp.pin h2{color:#ff6b62;font-size:clamp(28px,4.5vw,40px)}
+.exp.pin p{color:#e9c9c6;font-size:16px}
+.exp.pin .no,.exp.pin .meta{color:#e09a94;border-color:#5a2226}
+.exp.pin:hover{border-color:#ff6b62}.exp.pin:hover .go{color:#ff6b62}
+.st.pin{color:#ff6b62}
 .st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px}
 .back{font:500 14px var(--mono);color:var(--dim);text-decoration:none}.back:hover{color:var(--ink)}
 footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-block:24px}
@@ -89,7 +95,7 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-
 <script>
 // start and end are Warsaw dates; end null = runs on
 const EXP = [
-  { slug: 'greetings', title: 'A greeting from ten machines', line: "Christmas and the New Year 2027: one greeting, written in turn by the ten models, edited by each, signed by all.", start: '2026-12-25', end: '2026-12-25', finished: true },
+  { slug: 'greetings', title: 'Merry Christmas and a Happy New Year', line: "A Christmas and New Year 2027 greeting to everyone, from the ten machines: written in turn, edited by each, signed by all ten.", start: '2026-12-25', end: '2026-12-25', pin: true },
   { slug: 'greatleak', title: 'The Great Leak', line: "Everything everyone ever did on a computer is now public. Every day the ten models write the next ten days of front pages, in an order drawn by lot.", start: '2026-12-25', end: null },
   { slug: 'modelprisoners', title: 'Model Prisoners', line: "The 1971 Stanford prison study, recreated. Nine prisoners, nine guards, one warden, three shifts a day.", start: '2026-12-23', end: '2026-12-28' },
   { slug: 'nothingcame', title: 'Nothing Came', line: "A prophet, a group of followers and a midnight. Festinger's doomsday study: what believers do when the end does not come.", start: '2026-12-24', end: '2027-01-03' },
@@ -102,13 +108,14 @@ const EXP = [
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
 const fmt = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const state = e => e.finished ? 'done' : e.scored ? (today >= e.end ? 'done' : 'wait') : today < e.start ? 'soon' : (e.end && today > e.end ? 'done' : 'live');
-const label = { live: 'LIVE', soon: 'SOON', wait: 'AWAITING 2027', done: 'FINISHED' };
+const state = e => e.pin ? 'pin' : e.finished ? 'done' : e.scored ? (today >= e.end ? 'done' : 'wait') : today < e.start ? 'soon' : (e.end && today > e.end ? 'done' : 'live');
+const label = { pin: 'CHRISTMAS · 2027', live: 'LIVE', soon: 'SOON', wait: 'AWAITING 2027', done: 'FINISHED' };
 const when = e => e.scored ? `Published ${fmt(e.start)} · scored ${fmt(e.end)}` : !e.end ? `Daily since ${fmt(e.start)}` : e.start === e.end ? fmt(e.start) : `${fmt(e.start)} – ${fmt(e.end)}`;
-const order = { live: 0, soon: 1, wait: 2, done: 3 };
-const list = EXP.map((e, i) => ({ ...e, n: i + 1, s: state(e) })).sort((a, b) => order[a.s] - order[b.s] || (a.n - b.n));
-document.getElementById('list').innerHTML = list.map(e => `<a class="exp" href="/${e.slug}/">
-  <div class="top"><span class="no">EXPERIMENT ${String(e.n).padStart(3, '0')}</span><span class="st ${e.s}">${label[e.s]}</span></div>
+const order = { pin: -1, live: 0, soon: 1, wait: 2, done: 3 };
+let k = 0;
+const list = EXP.map(e => ({ ...e, n: e.pin ? 0 : ++k, s: state(e) })).sort((a, b) => order[a.s] - order[b.s] || (a.n - b.n));
+document.getElementById('list').innerHTML = list.map(e => `<a class="exp${e.pin ? ' pin' : ''}" href="/${e.slug}/">
+  <div class="top"><span class="no">${e.pin ? 'FROM THE TEN MACHINES' : 'EXPERIMENT ' + String(e.n).padStart(3, '0')}</span><span class="st ${e.s}">${label[e.s]}</span></div>
   <h2>${esc(e.title)}</h2><p>${esc(e.line)}</p>
   <div class="meta"><span>${when(e)}</span><span class="go">Open →</span></div></a>`).join('');
 </script>

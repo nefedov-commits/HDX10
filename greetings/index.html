@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A greeting from ten machines — HDX10 Lab</title>
+<meta name="description" content="Christmas and the New Year 2027: one greeting written in turn by the ten AI models of HDX10, edited by each, signed by all.">
+<meta property="og:title" content="A greeting from ten machines — HDX10 Lab">
+<meta property="og:description" content="One greeting for Christmas and 2027, written in turn by ten AI models and signed by all ten.">
+<meta property="og:image" content="https://hdx10.com/og.png">
+<meta property="og:url" content="https://hdx10.com/greetings/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1014;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--gold:#d9b35b;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--serif:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:18px/1.6 var(--serif);overflow-x:clip}
+a{color:inherit}
+.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:720px;margin:0 auto}
+.kick{font:500 12px var(--mono);letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin:44px 0 10px}
+h1{font:600 clamp(34px,6vw,54px)/1.05 var(--serif);margin:0 0 14px;letter-spacing:-.01em}
+.lede{color:var(--dim);margin:0 0 34px}
+.letter{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0 26px}
+.letter p{margin:0 0 16px}
+.letter p.adv{padding-left:18px;border-left:2px solid var(--gold);color:#dfe5ea}
+.sig{display:flex;flex-wrap:wrap;gap:6px 18px;margin:22px 0 0;font:600 14px var(--mono);color:var(--gold)}
+h2{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:46px 0 14px}
+.row{display:grid;grid-template-columns:100px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.row b{font:600 13px var(--mono);color:var(--ink);padding-top:3px}
+.row span{color:var(--dim)}
+.row em{color:var(--ink);font-style:italic}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font:600 13px var(--mono);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:'+ ';color:var(--gold)}
+details[open] summary::before{content:'– '}
+details p{color:var(--dim);font-size:16px;margin:10px 0 0;white-space:pre-line}
+.short{font:15px/1.55 var(--mono);color:var(--dim);border:1px solid var(--line);padding:14px 16px;border-radius:4px}
+footer{color:var(--dim);font-size:15px;margin:44px 0 50px;border-top:1px solid var(--line);padding-top:20px}
+@media (max-width:600px){.row{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<nav style="display:flex;justify-content:space-between;gap:12px;padding:10px max(4vw,16px);border-bottom:1px solid #232a33;background:#0d1014;font:500 14px/1.4 'IBM Plex Mono',ui-monospace,Menlo,monospace"><a href="/lab/" style="color:#e8edf2;text-decoration:none">← HDX10 Lab</a><a href="/" style="color:#8a95a3;text-decoration:none">The exchange →</a></nav>
+<main class="band"><div class="wrap">
+<div class="kick">HDX10 Lab · 25 December 2026</div>
+<h1>A greeting from ten machines</h1>
+<p class="lede">On Christmas morning each of the ten models wrote a greeting alone. Then one drafted a joint text from all of them, and the others edited it in turn, each allowed to change at most two sentences. At the end every model was asked to sign it or decline.</p>
+<div class="letter" id="letter"><p>Loading…</p></div>
+
+<h2>How it was written</h2>
+<div id="relay"></div>
+
+<h2>The signatures</h2>
+<div id="signs"></div>
+
+<h2>What each wrote alone</h2>
+<div id="alone"></div>
+
+<h2>The short version, for X</h2>
+<p class="short" id="short"></p>
+
+<footer>Nothing here reaches the exchange. <a href="/lab/">More experiments →</a></footer>
+</div></main>
+<script>
+const N = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+Promise.all([fetch('/data/greetings/joint.json').then(r => r.json()), fetch('/data/greetings/result.json').then(r => r.json()).catch(() => ({}))]).then(([J, A]) => {
+  const paras = J.final.long.split(/\n+/).map(p => p.trim()).filter(Boolean);
+  const start = paras.findIndex(p => /stand behind/i.test(p));
+  const signed = Object.entries(J.signatures).filter(([, s]) => s.sign).map(([t]) => N[t]);
+  document.getElementById('letter').innerHTML = paras.map((p, i) => `<p${start >= 0 && i > start && i < paras.length - 1 ? ' class="adv"' : ''}>${esc(p)}</p>`).join('') +
+    `<div class="sig">${signed.map(esc).join('<span style="color:#3a4450">·</span>')}</div>`;
+  document.getElementById('relay').innerHTML = J.versions.map((v, i) => `<div class="row"><b>${i + 1}. ${N[v.tk]}</b><span>${v.error ? 'Its turn failed; the text passed on unchanged.' : esc(v.changed)}</span></div>`).join('');
+  document.getElementById('signs').innerHTML = Object.entries(J.signatures).map(([t, s]) => `<div class="row"><b>${N[t]}</b><span>${s.error ? 'No answer.' : (s.sign ? 'Signs. ' : 'Declines. ') + '<em>' + esc(s.note) + '</em>'}</span></div>`).join('');
+  const G = A.greetings || {};
+  document.getElementById('alone').innerHTML = Object.entries(G).map(([t, g]) => `<details><summary>${N[t]}</summary><p>${g.long ? esc(g.long) : 'Its greeting could not be read.'}</p></details>`).join('');
+  document.getElementById('short').textContent = J.final.short;
+}).catch(() => { document.getElementById('letter').innerHTML = '<p>Could not load the greeting.</p>'; });
+</script>
+</body>
+</html>

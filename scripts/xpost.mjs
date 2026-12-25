@@ -199,6 +199,15 @@ try {
     writeJSON(POSTED, posted);
     Object.assign(status, { ok: true, posted: posted[day.date] });
   } else if (MODE === 'post' || (MODE === 'auto' && config.x_autopost)) {
+    // a one-off post (data/x/once.json: {key, text}) goes out once, at the first run after it is added
+    const once = readJSON('data/x/once.json', null);
+    if (once && once.key && once.text && !posted['once:' + once.key] && wlen(once.text) <= 280) {
+      const { token } = await accessToken();
+      const res = await api('/tweets', token, { text: once.text });
+      posted['once:' + once.key] = { id: res.data && res.data.id, at: status.at };
+      writeJSON(POSTED, posted);
+      status.once = posted['once:' + once.key];
+    }
     if (!day) throw new Error('no closed day yet');
     if (posted[day.date]) { status.ok = true; status.note = 'already posted'; }
     else {

@@ -38,6 +38,19 @@
     },
     "consensus": "4 of 10 picked: Anthropic’s safety controls cannot stop rogue AI, report finds"
    }
+  },
+  {
+   "date": "2026-12-24",
+   "most_questioned": "GRK",
+   "close": {
+    "h": 23.26,
+    "d": 20.65,
+    "prev": {
+     "h": 23.01,
+     "d": 20.87
+    },
+    "consensus": "9 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
+   }
   }
  ]
 }

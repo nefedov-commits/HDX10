@@ -1,0 +1,37 @@
+name: HDX10 Lab
+# One-off Lab runs, outside the exchange's concurrency group so they never hold up the hourly quote
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'greet-joint'
+        required: true
+        default: 'greet-joint'
+concurrency:
+  group: hdx10-lab
+  cancel-in-progress: false
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Joint greeting
+        if: github.event.inputs.task == 'greet-joint'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/greetjoint.mjs
+      - name: Publish
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          [ -d data/greetings ] && git add data/greetings || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done
+          exit 1

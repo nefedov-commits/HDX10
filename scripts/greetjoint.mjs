@@ -30,7 +30,7 @@ async function call(modelId, user, plain = false) {
     method: 'POST',
     headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Joint greeting' },
     body: JSON.stringify({ model: modelId, messages: [{ role: 'user', content: user }], max_tokens: 12000, ...(plain ? {} : { reasoning: { effort: 'low' } }), usage: { include: true } }),
-    signal: AbortSignal.timeout(300000)
+    signal: AbortSignal.timeout(150000)
   });
   const j = await r.json().catch(() => ({}));
   if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 200));
@@ -41,7 +41,7 @@ async function call(modelId, user, plain = false) {
 const parse = t => { const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 async function ask(tk, user, ok) {
   let last = '', u = user;
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 3; i++) {
     try {
       const a = parse((await call(MODELS[tk], u, i % 2 === 1)).text);
       if (a && ok(a)) return a;

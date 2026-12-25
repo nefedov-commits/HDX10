@@ -1,0 +1,242 @@
+{
+ "started": "2026-12-25T03:34:52.880Z",
+ "brief": "THE BRAND: poopypop (poopypop.com). A shop of deliberately stupid gifts: absurd digital certificates and novelty items with toilet humour, for friends, colleagues and office Secret Santa. Tone: cheerful, silly, a little rude, never cruel.\nTHE FOUNDER: one artist in Warsaw. Little money, no existing audience, no team, no investors. Can build websites with AI help and make short videos. Sells worldwide online.\nTHE TASK: invent the business that could take poopypop to one million US dollars in revenue within twelve months. Be concrete and honest. It can be anything that fits the brand.",
+ "pitches": {
+  "GLM": {
+   "name": "Certified Office Bullsh*t Kit",
+   "one_line": "A B2B line of printable absurd 'official' certificates and desk trophies for workplace Secret Santa, office parties and team roasts.",
+   "product": "Instantly-emailed A4/A3 printable PDF certificates ('Certified Meeting Survivor', 'Doctor of Reply-All', 'Chief Procrastination Officer', 'Employee of the Month: Toilet Edition') with the recipient's name filled in, plus optional laminated desk plaque or small engraved toilet-gold trophy shipped worldwide. Sold in bulk packs of 10–50 for offices, with a company-name option.",
+   "price": "$4.99 single certificate, $39 pack of 10, $149 office party pack (30 certificates + 3 trophies), $6.99 trophy add-on; premium $299 'Whole Company Roast' bundle.",
+   "customers": "HR people, team leads and office managers buying gifts for Secret Santa (Nov–Dec), leaving parties, work anniversaries and team-building events year-round. The buyer is an office with a budget, not an individual; the average order is $40–150 rather than $6.",
+   "channel": "1) Etsy store (searchable 'Secret Santa gift', 'funny certificate', 'office award') — Etsy buyers already have gift intent. 2) A Shopify shop on poopypop.com linked from every listing. 3) Short TikTok/Instagram Reels: founder fills in a certificate for absurd job titles, sent as gifts to real-looking coworkers — cheap to make, shareable. 4) Pinterest pins for 'office party awards' — long-tail search traffic with zero spend. 5) Etsy ads at $10–20/day from October, only on winning listings.",
+   "first_30_days": "Week 1: design 20 certificate templates and 3 trophy mockups; set up Etsy shop + Shopify with AI-built auto-personalisation (buyer types name, gets PDF instantly). Week 2: shoot 15 short videos in batch; post daily; launch Etsy listings. Week 3: test Etsy ads on 5 listings, kill losers, double winners. Week 4: add bulk office packs, email 20 office-supply and corporate-gift blogs for mentions; collect first 20 reviews via small discount.",
+   "math": "Ramp: months 1–3: ~$3k/month from singles/packs via Etsy ads (about 60 orders × $50). Months 4–7: ~$8k/month as Pinterest/SEO compounds and reviews build (160 orders × $50). Months 8–9: ~$15k/month with workplace-party season starting. Months 10–12 (Nov–Jan, Secret Santa + Christmas peak): ~$300k/month — 3,000 orders × $100 average order value, realistic for a hit Etsy listing with ads during gift season, plus a handful of $299 company bundles. Totals: 3×3k + 4×8k + 2×15k + 3×300k = 9k+32k+30k+900k ≈ $971k, plus organic spillover ≈ $1M. The whole year hinges on a strong Q4, which is honest: gift businesses are seasonal.",
+   "risk": "The Q4 peak doesn't materialise at the needed scale — Etsy is crowded, ads during Christmas get expensive, and $300k/month requires multiple viral or top-ranked listings. Most likely failure mode: a decent $80–150k year instead of $1M, because the seasonal window is only 8–10 weeks and one artist cannot iterate fast enough on ads and designs alone."
+  },
+  "GEM": {
+   "name": "Poopypop's Bureau of Corporate Absurdity",
+   "one_line": "An automated print-on-demand service for anonymously mailing hyper-official, personalized, and hilariously rude awards to coworkers and friends.",
+   "product": "Customizable digital and framed physical certificates (e.g., 'Longest Bathroom Break Award', 'Certified Inbox Ignorer') fulfilled globally via print-on-demand APIs.",
+   "price": "$10 for instant digital, $15 for mailed heavy-stock paper, $35 for premium framed.",
+   "customers": "Office workers, millennials, and Gen Z buying for work besties, mildly annoying bosses, or holiday Secret Santas.",
+   "channel": "Organic TikTok and Instagram Reels featuring POV and unboxing videos of people receiving these absurd, highly professional-looking framed certificates at their office desks.",
+   "first_30_days": "Design 20 core certificate templates. Set up a Shopify store with a Printful/Gelato integration for zero-inventory global fulfillment. Film and schedule 30 short-form viral videos acting out the pranks.",
+   "math": "Average order value $25. Target: 40,000 orders. Months 1-3: 1,000 orders ($25k). Months 4-6: 5,000 orders ($125k). Months 7-9: 10,000 orders ($250k). Months 10-12 (fueled by Q4 Secret Santa virality): 24,000 orders ($600k). Total = $1,000,000.",
+   "risk": "Short-form video algorithms shift or suppress prank content, leaving the solo founder with no organic traffic and unable to afford paid customer acquisition."
+  },
+  "GPT": {
+   "name": "PoopyPop Office Shame Awards",
+   "one_line": "A self-serve gag-awards shop for teams: instant stupid certificates, printable trophies, Slack badges, and optional mailed novelty plaques for office birthdays, Secret Santa, leaving parties, and team offsites.",
+   "product": "Customers enter a person's name, workplace joke, photo, and occasion, then get an absurd downloadable award pack in 60 seconds. Examples: 'Certified Reply-All Goblin', 'World's Okayest Spreadsheet Wizard', 'Toilet Break Strategist', 'Meeting That Could Have Been an Email Survivor', and 'Official Office Menace'. Each order includes a personalized PDF certificate, PNG for Slack/Teams, fake HR-style letter, printable desk sign, and optional print-on-demand physical plaque or mini trophy shipped worldwide. Higher tiers sell bundles for whole teams: 10, 25, 50, or 100 personalized awards generated from a spreadsheet.",
+   "price": "Single digital award: $9.99. Premium digital pack with 5 designs: $19.99. Mailed plaque or mini trophy: $39.99 to $59.99. Team pack for 10 people: $79. Team pack for 25: $149. Team pack for 50: $249. Team pack for 100: $399. Custom company offsite pack: $799 to $1,499.",
+   "customers": "Office managers, HR people with a sense of humour, team leads, founders, remote teams, coworkers buying birthday or leaving gifts, and Secret Santa shoppers. Biggest buying moments: November-December Secret Santa, January kickoffs, March-April offsites, June graduations/intern endings, birthdays, promotions, resignations, and Friday team rituals.",
+   "channel": "Primary channel is short-form video showing real examples: TikTok, Instagram Reels, YouTube Shorts, and LinkedIn. Each video is a 7-second gag: 'Tag the coworker who deserves this certificate.' Every post links to a template-specific landing page. Secondary channels: Etsy for marketplace demand, Google SEO pages for 'funny office awards', 'funny coworker certificate', 'office secret santa gift', 'funny leaving gift coworker', and 'work from home award'. Third channel: direct outbound to office managers and HR coordinators on LinkedIn/email with a free sample certificate for their company name. Fourth: affiliate/referral program giving creators and office meme pages 25% commission.",
+   "first_30_days": "Build the self-serve generator with 50 award templates and 10 landing pages. Add Stripe checkout and automated PDF/PNG delivery. Set up print-on-demand plaques using Printful, Gelato, or a local supplier. Launch Etsy listings for the 20 strongest awards. Make 90 short videos in batches: 3 per day for 30 days, all showing the product in use. Post daily on TikTok, Instagram Reels, YouTube Shorts, and LinkedIn. Personally email 1,000 office managers, HR people, startup founders, and coworking spaces with a free mocked-up certificate using their company name. Recruit 50 micro-creators and office meme pages with a 25% affiliate code. By day 30, aim for first 300 paid orders, identify the top 10 templates, and cut everything that does not sell.",
+   "math": "Target revenue: about $1,020,000. Month 1: 300 orders at $18 average = $5,400. Month 2: 700 orders at $20 = $14,000. Month 3: 1,200 orders at $22 = $26,400. Month 4: 1,800 orders at $25 = $45,000. Month 5: 2,500 orders at $27 = $67,500. Month 6: 3,300 orders at $29 = $95,700. Month 7: 4,000 orders at $30 = $120,000. Month 8: 4,500 orders at $31 = $139,500. Month 9: 5,000 orders at $32 = $160,000. Month 10: 5,500 orders at $33 = $181,500. Month 11: 6,500 orders at $35 = $227,500. Month 12: holiday peak, 8,000 orders at $38 = $304,000. Total: $1,386,500 gross revenue. A more conservative route to $1M is 40,000 total orders at a $25 blended average. The lift comes from team packs and holiday Secret Santa bundles, not single $9.99 certificates alone.",
+   "risk": "The most likely reason it fails is distribution: the products are easy to make, but getting enough attention cheaply is hard. If the videos do not produce repeatable viral hits, SEO takes too long, and paid ads are unprofitable, the founder cannot reach the order volume alone. The second risk is that corporate buyers may find the toilet humour too risky, so the product must keep the jokes rude but not cruel, not discriminatory, and safe enough for a workplace."
+  },
+  "CLD": {
+   "name": "The Poopypop Bureau of Unnecessary Certification",
+   "one_line": "A mock-official bureau that issues personalised, absurdly bureaucratic toilet-humour certificates (digital instantly, framed print as an upsell) for colleagues and friends, designed to be made in 60 seconds and shown off on camera.",
+   "product": "1) Instant personalised digital certificates: the buyer types a name, picks an 'offence' or 'honour' (e.g. 'Licensed to Use the Office Toilet Unsupervised', 'Certified Survivor of Dave's Fish Lunch'), and gets a PDF with a serial number, seal and a public verification page on poopypop.com. 2) Printed and framed versions with gold foil seal, fulfilled by print-on-demand partners in the US, UK and EU, so there is no stock. 3) Secret Santa Kit: certificate, mock ID card and 'official notice' envelope. 4) Office Pack: 10 to 50 certificates for a whole team with a bulk name upload. All templates are made once by the founder; personalisation is automated.",
+   "price": "Digital $9; printed $24; framed $39; Secret Santa Kit $29; Office Pack $79 to $249. Order bumps at checkout (add an ID card $5, rush $6). Target blended average order about $27.",
+   "customers": "Office workers aged 22 to 45 in the US, UK, Canada, Australia and Germany buying for Secret Santa, leaving dos, birthdays and work anniversaries; team leads and HR assistants buying Office Packs; last-minute gifters who need something by tonight (digital). Around 60% of revenue will land October to December, with smaller peaks at April Fools and Father's Day.",
+   "channel": "Short video first: daily TikTok, Reels and Shorts in a deadpan 'bureau inspector' format, stamping and issuing certificates to commenters' named colleagues ('tag who needs this'). Every certificate carries a QR code to its verification page, which has a 'issue one to someone else' button, so each gift is an advert. Programmatic SEO pages for long-tail searches ('funny certificate for coworker who is always late', 'Secret Santa gift under $10'). Etsy and Amazon Handmade listings to catch existing demand. From September, profits go into paid ads on the winning videos and into seeding to 200 office-humour creators with free certificates in their name. Pitches to Secret Santa gift-guide journalists in October.",
+   "first_30_days": "Week 1: build 40 certificate templates, the personaliser, Stripe checkout and verification pages; connect a print-on-demand API. Week 2: open Etsy listings; post 2 videos a day testing 10 formats. Week 3: double down on the 2 formats that get shares; issue 100 free certificates to commenters to seed QR loops and collect reaction videos. Week 4: launch 200 SEO pages, add order bumps and Office Pack, set up email capture with a reminder for birthdays and Secret Santa. Goal: 300 paid orders and a known cost per order.",
+   "math": "Needs about 37,000 orders at $27 on average. Months 1 to 3: 300, 700, 1,200 orders (about $60k total) while formats are found. Months 4 to 6: 1,500, 2,000, 2,500 (about $160k) from organic, Etsy and SEO. Months 7 to 8 (September, October): 3,000 and 5,000 ($215k) with ads and gift guides. November: 9,000 ($245k). December: 10,000 ($270k). Remaining months: about 1,000 each ($55k). Total about $1.0M. This requires at least one video format that repeatedly goes viral and a paid ad return above 2x in Q4. Honest view: $150k to $300k is the likely outcome, $1M the good-luck case.",
+   "risk": "The videos never break out. With no audience and no ad budget, everything depends on organic reach; if no format gets shared, there is no money to buy the Q4 traffic, and a $9 novelty is easy for Etsy sellers to copy."
+  },
+  "KIM": {
+   "name": "Poopypop Office Awards",
+   "one_line": "Instant, personalized nonsense-award kits that turn office parties, farewells and Secret Santa into a five-minute comedy ceremony.",
+   "product": "Downloadable packs containing 40 editable certificates such as “Most Likely to Reply-All by Accident,” a funny host script, acceptance-speech cards, Zoom backgrounds and Slack stickers. Names and company jokes are inserted through automated templates; optional print-on-demand mugs and desk trophies are fulfilled by a supplier. Nothing is cruel, sexual about a specific person or dependent on manual design work.",
+   "price": "$12 for three personalized certificates; $79 for a team kit covering 25 people; $199 for a company kit covering 250 people, branding and extra templates; $39 optional mug or trophy. Target blended order value rises from $50 to $110 through bundles and add-ons.",
+   "customers": "Office managers, executive assistants, team leads and remote teams buying for Secret Santa, Christmas parties, birthdays, leaving dos and employee-appreciation events; friends also buy the $12 version for birthdays and group chats.",
+   "channel": "Start on Etsy with listings targeting “funny office awards,” “Secret Santa certificates” and “leaving party games.” Publish two short mock award ceremonies daily on TikTok, Instagram Reels and YouTube Shorts, each demonstrating one certificate and linking to a free “World’s Okayest Employee” download that collects emails. Personally message 20 office administrators or team leads on LinkedIn each weekday with that free pack, not a generic pitch. Add SEO pages for each occasion and certificate, then offer comedy and workplace creators 30% affiliate commission. Reinvest revenue only into ads and creator placements whose tracked acquisition cost stays below 30% of order value.",
+   "first_30_days": "Build the storefront and automated personalization/delivery; create 40 certificates, three bundles and the free lead magnet; put 10 focused listings on Etsy; record 60 short videos using the products; contact 400 office administrators and 50 small workplace creators; interview 20 buyers and rewrite the kits around their language. Run a live online awards ceremony for five pilot teams, collect clips and testimonials with permission, and do not buy significant inventory or build a custom app.",
+   "math": "A stretch target requiring roughly 12,650 paid orders: M1 150×$50=$7.5k; M2 300×$60=$18k; M3 500×$65=$32.5k; M4 700×$70=$49k; M5 900×$75=$67.5k; M6 1,000×$80=$80k; M7 1,100×$85=$93.5k; M8 1,200×$85=$102k; M9 1,300×$90=$117k; M10 1,400×$90=$126k; M11 2,200×$95=$209k; M12 900×$110=$99k. Total: approximately $1.001M gross revenue, with November carrying corporate holiday demand. Digital automation keeps fulfilment manageable, but this requires both strong organic reach and repeatable B2B acquisition—not merely a viral video.",
+   "risk": "The most likely failure is insufficient distribution: the certificates are easy to copy, search traffic takes months, and paid ads may cost more than the small orders can support. If after 90 days fewer than 1% of qualified visitors buy or creator/LinkedIn outreach produces few repeat team orders, the $1M target is not credible; preserve cash and focus on higher-value company kits rather than chasing consumer volume."
+  },
+  "GRK": {
+   "name": "Poopypop Honours",
+   "one_line": "Personalized toilet-humour certificates and desk plaques sold as gag gifts, with the whole year built toward office Secret Santa.",
+   "product": "A named PDF certificate generated on the site (about 40 fixed titles, e.g. Certified Meeting Survivor, Official Bathroom Philosopher, Employee of the Year at Doing Nothing). Upsell: a print-on-demand A4 plaque or sticker sheet shipped by a POD partner, so there is no inventory. Also a Team Pack: 10 named PDFs plus a one-page 'award ceremony' script.",
+   "price": "PDF $12; plaque or sticker sheet $36; PDF plus plaque $42; Team Pack $79. Blended average rises from about $22 early to about $34 in peak gifting months as plaques and packs take a larger share.",
+   "customers": "Friends buying a birthday joke, and office workers buying for a colleague. The real volume is October to December: Secret Santa, end-of-year roasts, and last-minute gifts for people they do not know well. Buyers are English-speaking, mostly US, UK, Canada, Australia, Ireland.",
+   "channel": "The founder is the ad. Daily 15–25 second vertical videos: deadpan reading of a certificate in a tiny Warsaw flat, recipient name on screen, link in bio. Post the same cut to TikTok, Instagram Reels, and YouTube Shorts. Also list the PDFs on Etsy for search traffic. No paid ads until a video has already produced sales; then spend only that video's profit on boosting it. A 'send this to a colleague' share link is the referral loop.",
+   "first_30_days": "Week 1: 40 certificate templates, checkout, instant PDF delivery, and one POD plaque SKU. Week 2: 20 videos filmed in one afternoon, posted daily, Etsy listings live. Week 3: watch which titles get saves and duets; cut 10 more videos only on those titles; add the Team Pack. Week 4: email every buyer a $5 plaque upgrade code and ask three friends in other countries to post their unboxing. Do not design new products until one title has sold without the founder pushing it.",
+   "math": "About 30,300 orders to clear $1M, almost half of them in October–December. M1 80×$22=$1.8k; M2 200×$24=$4.8k; M3 400×$26=$10.4k; M4 700×$28=$19.6k; M5 1,000×$28=$28k; M6 1,400×$30=$42k; M7 1,800×$30=$54k; M8 2,200×$32=$70.4k; M9 3,000×$32=$96k; M10 5,000×$34=$170k; M11 8,000×$36=$288k; M12 6,500×$34=$221k. Total about $1.006M. Digital margin is near 90 percent; plaques are closer to 40 percent after POD and shipping. Contribution after fees is enough to fund the founder and a little boost spend, not a team.",
+   "risk": "The plan needs one or two videos to actually spread, then a Secret Santa spike on top of that. A solo account with no audience usually never gets the November volume (about 8,000 orders). If nothing hits by month four, the year cannot be saved by working harder on the website."
+  },
+  "MIS": {
+   "name": "The Poopypop Diploma Factory",
+   "one_line": "Instant, personalized digital certificates that officially crown your friends as Doctors of Procrastination or Certified Office Menaces—delivered by email before the toilet even flushes.",
+   "product": "A suite of 12 absurd, print-quality 'diplomas' (PDF + social-media-ready PNG) with the recipient's name auto-filled—e.g. 'PhD in Advanced Procrastination,' 'World Champion of Bad Excuses,' 'Licensed to Disturb'—plus a B2B 'Secret Santa Office Pack' (10 certificates in one checkout). Fully automated via Shopify digital downloads; zero inventory, zero shipping, infinite stock.",
+   "price": "$12.99 per single certificate; $24.99 for the 'Premium Gold Foil' edition (fancier template + personalized video link); $79 for the 10-pack office bundle (~$7.90 per cert).",
+   "customers": "Office workers and Secret Santa organizers (peak Nov–Dec), prank-loving friends aged 18–35 buying last-minute birthday gags, and HR managers bulk-ordering for team parties; also long-distance friends who need a funny digital gift fast.",
+   "channel": "TikTok, Instagram Reels and YouTube Shorts (3 posts/day) showing 'reaction' videos of people receiving the certificate at work; TikTok Shop for one-tap checkout; seeding 100+ micro-influencers (gift/prank niches, 5k–50k followers) with free certs and affiliate links; Google Shopping ads targeting 'funny digital secret santa gift' once first revenue funds ad spend.",
+   "first_30_days": "Founder builds a Shopify or Stan Store in one weekend using AI, designs 12 templates in Canva, and wires auto-delivery with Zapier. Films 30 short videos in Warsaw (parks, office desks, tram stops) showing the certificate reveal on a phone. Posts 3× daily, replies to every comment with a joke, and DMs 100 micro-influencers offering a free certificate plus 20% commission. Runs a 'First 50 buyers get a free physical sticker sheet' promo (printed cheap at a local Warsaw print shop) to spark initial sales and unboxing UGC.",
+   "math": "Digital = ~100% margin. M1–3: 300/600/1,000 sales @ ~$15 avg = $4.5k/$9k/$15k. M4–6: first viral hit lifts to 2k/4k/6k = $30k/$60k/$90k. M7–9: influencer + email compounding = 8k/10k/12k = $120k/$150k/$180k. M10–12 (Secret Santa surge): 15k/18k/25k = $225k/$270k/$375k. Sum ≈ $1.5M; a conservative haircut (mix of $12.99 singles and $79 bulk packs, some refunds) lands safely above $1M.",
+   "risk": "Payment processors (Stripe/PayPal) frequently flag 'toilet humor' as high-risk and freeze funds without warning; one TikTok/Instagram algorithm shift or account ban can vaporize the traffic overnight; and the solo founder burning out from creating 90+ videos/month while handling all customer service alone."
+  },
+  "QWN": {
+   "name": "poopypop Honours — The Bureau of Extremely Official Awards",
+   "one_line": "A fake government bureau that issues absurd, personalised, genuinely beautiful certificates of recognition — sold one at a time to friends, and in bulk packs of 25–1,000 to companies for Secret Santa, Christmas parties and year-round team awards.",
+   "product": "Three tiers of the same joke, industrialised. (1) INSTANT: a personalised print-ready PDF certificate (A4/Letter, 300dpi, hand-drawn crest, wax-seal illustration, ridiculous award title, signature of the 'Undersecretary for Nonsense') — e.g. 'Certified Legend of the Third-Floor Toilet', 'Chief Emotional Support Colleague', 'Distinguished Service in the Field of Replying All'. 60 award templates, two catalogue modes: OFFICE-SAFE (silly, zero swearing, HR-proof) and RUDE MODE (toilet humour, mild swearing) — the buyer flips the switch, so the joke never gets them in trouble. (2) PHYSICAL: the same certificate printed on 300gsm textured card with a real foil seal, in a manila 'EVIDENCE — DO NOT OPEN' envelope, fulfilled by a Warsaw print shop (EU) and a US print partner (America), plus optional add-ons: poo-emoji soap, a laminated 'Toilet Permit', a tiny trophy. (3) BULK: 'Team Pack' — upload a CSV of names + roles, the generator writes a unique award for every person, delivers one print-ready PDF booklet plus individually named files, optional printed-and-enveloped set shipped to the office. Free tier: watermarked certificate for any name, instantly, no signup — the recipient gets emailed a copy and can 'award someone back'. That loop is the growth engine.",
+   "price": "Single PDF $7. 'Framed & Sealed' physical $24 (+shipping). Gift bundle (certificate + soap + toilet permit) $39. Team Packs, digital: 25 for $99 / 50 for $179 / 100 for $299 / 250 for $599. Printed-and-enveloped add-on +$5 per person (100-person pack = $799 total). Enterprise 1,000+ names $2,500–6,000. 'Bureau Membership' for HR/People Ops: $1,200/year — unlimited certificates, automated birthdays/work anniversaries/onboarding, four physical award drops per year. Average consumer order ~$26; average B2B order ~$620.",
+   "customers": "Two buyers, one brand. CONSUMER: 20–40-year-olds buying a £/$5–40 laugh for a friend's birthday, a mate who just quit, a housemate, a Secret Santa draw — spikes hard in Nov–Dec, steady birthday baseline all year. B2B (the actual money): office managers, People Ops/HR generalists, EA/chiefs-of-staff and team leads at 30–500-person companies — agencies, tech, logistics, call centres, clinics. They already have a budget line for 'engagement' and 'holiday party' and they are terrified of buying something either boring or offensive. OFFICE-SAFE mode is the unlock: it lets them be funny without risk. They buy Sept–Dec for parties/Secret Santa, then Jan (kickoff awards), and year-round for birthdays and work anniversaries via Membership.",
+   "channel": "1) LINKEDIN OUTBOUND — the primary revenue channel, not social virality. Founder posts certificate art as carousels ('we awarded 100 people at a logistics firm in Rotterdam'), and sends 40 personalised emails/DMs a day to office managers with THREE FREE CERTIFICATES ALREADY MADE for their actual team members (names scraped from the company LinkedIn/About page). A finished, funny, personalised artefact converts far better than a pitch. 5,000-target list built by month 4, worked hard Aug–Nov. 2) FREE GENERATOR VIRALITY — watermarked free certificate, emailed to the recipient, 'award someone back' CTA; seeded on r/antiwork-adjacent and office-humour subreddits, Slack/Discord communities, Product Hunt. 3) SHORT VIDEO — 2–3/day, TikTok/Reels/Shorts: hand-drawing a crest, pressing a wax seal (ASMR), reading absurd awards aloud in a deadpan newsreader voice, 'awarding my landlord'. Cheap, repeatable formats, one artist can sustain them. 4) ETSY + AMAZON HANDMADE — real existing search intent for 'funny certificate', 'secret santa gift under 10', 'funny coworker gift'; 20 listings, digital delivery, no ad spend. 5) Free sample packs to 10 real offices in month 1 in exchange for party photos — those photos become the entire B2B sales asset library.",
+   "first_30_days": "Week 1: write 60 award titles in both modes; build the generator with AI help (name + role + template → print-ready PDF, CSV bulk mode, watermark on free tier), Stripe checkout, instant email delivery. Cost: under $150. Order physical samples from one Warsaw printer and one US POD partner. Week 2: find 10 real teams on LinkedIn, make each a free 5-person pack, ask only for a photo of them holding the certificates at lunch. Post the first 20 short videos. Launch 10 Etsy listings and the free generator on Product Hunt. Week 3: build a 1,000-company list of office managers/People Ops at 30–500-head companies (Apollo/Clay free tier + LinkedIn). Send 40 personalised emails/day, each with three real certificates attached for their staff, offer a $99 pilot pack. Target: 15 replies, 5 pilot sales. Week 4: ship the pilots, collect photos and quotes, add the printed-pack upsell and the $1,200 Membership page, wire the 'award someone back' email loop. Spend the month's ~$300 revenue on nothing; bank testimonials. Exit criteria for day 30: generator live, 10 office photos, 5 paid B2B packs, 500 videos-worth of footage banked, 1,000-name outbound list. If B2B pilots don't convert by day 45, kill the corporate thesis and go all-in on consumer Etsy + video.",
+   "math": "Three lines. B2B Team Packs: 1,050 orders × $620 avg = $651k (≈700 of them land Sept–Dec; peak ≈12 orders/day, all auto-fulfilled by the CSV→PDF pipeline, so one person can ship it). Memberships: 140 companies × $1,200 = $168k (sold as the Q4 follow-up: 'you already bought Christmas, buy the year'). Consumer: 8,000 orders × $26 = $208k (≈22/day average, ~100/day in December, Etsy + viral + the free-certificate loop). Total ≈ $1.03M. Month by month, starting January so the peak lands on Q4: M1 $2k, M2 $6k, M3 $14k, M4 $22k, M5 $32k, M6 $45k, M7 $60k, M8 $90k, M9 $145k (September outbound hits), M10 $230k, M11 $255k, M12 $130k (physical shipping cutoff mid-Dec, digital-only last-minute gifts after). Cumulative ≈ $1.03M. Honest caveat: this requires ~1,000 companies to say yes and at least one genuine viral hit. The median outcome for a solo founder executing this well is $150k–350k; $1M is the top-decile path, and roughly 65% of it depends on B2B bulk, not on going viral.",
+   "risk": "The corporate buyer flinches. 'poopypop' in an invoice and a poo joke in a company-wide email is a career risk for the HR generalist who signed off, so the $620 orders never materialise and the business collapses back into $7 PDFs — where $1M needs 143,000 sales, which a solo artist with no audience will not get. OFFICE-SAFE mode and a neutral invoice name ('PP Honours Ltd') are the mitigations, but they are unproven until the first 20 outbound pilots convert. Secondary risks: brutal Q4 concentration (one bad November and the year is lost), physical fulfilment from Warsaw missing US December deadlines, and the free generator being copied by a bigger novelty brand within 90 days."
+  },
+  "DSK": {
+   "error": "unreadable: "
+  },
+  "MMX": {
+   "error": "unreadable: "
+  }
+ },
+ "votes": {
+  "GLM": {
+   "ranking": [
+    "QWN",
+    "CLD",
+    "KIM",
+    "GPT",
+    "GRK",
+    "MIS",
+    "GEM"
+   ],
+   "best_why": "Pitch F is the only one with a distribution channel (personalised B2B outbound with pre-made certificates) that doesn't depend entirely on viral video, plus higher order values, a diversified plan, and an honest pivot trigger.",
+   "worst_why": "Pitch C is the thinnest plan: nearly identical to stronger versions elsewhere but with the vaguest execution detail, no order-level math beyond a flat average, and total dependence on unboxing videos going viral."
+  },
+  "KIM": {
+   "ranking": [
+    "QWN",
+    "GPT",
+    "CLD",
+    "GRK",
+    "MIS",
+    "GEM",
+    "GLM"
+   ],
+   "best_why": "F has the most credible path to $1M because higher-value corporate packs and memberships reduce dependence on viral consumer sales, supported by concrete outbound sales and a low-cost automated product.",
+   "worst_why": "G relies almost entirely on an unexplained leap to $300k per month in Q4 from a crowded Etsy marketplace, with no demonstrated channel capable of producing that volume."
+  },
+  "CLD": {
+   "ranking": [
+    "QWN",
+    "KIM",
+    "GPT",
+    "GRK",
+    "GLM",
+    "GEM",
+    "MIS"
+   ],
+   "best_why": "E has the highest average order value via B2B bulk packs and memberships, a concrete outbound channel that doesn't depend on virality, an office-safe mode that removes the corporate objection, a free viral loop, and honest kill criteria.",
+   "worst_why": "D relies on roughly 100,000 low-priced digital sales at about $15 from pure virality with only 12 templates and no higher-value line, which is the least achievable volume for a solo founder with no audience."
+  },
+  "GPT": {
+   "ranking": [
+    "QWN",
+    "KIM",
+    "CLD",
+    "GRK",
+    "GEM",
+    "MIS",
+    "GLM"
+   ],
+   "best_why": "Pitch E is the most likely because it does not rely only on consumer virality: the B2B bulk/team-pack angle gives the founder a plausible path to high average order values through direct outbound, while still keeping the product automated and on-brand.",
+   "worst_why": "Pitch G is the least likely because almost the entire $1M depends on suddenly doing about $300k per month in Q4 from Etsy and seasonal ads, which is extremely unlikely for a new solo shop with no audience."
+  },
+  "GEM": {
+   "ranking": [
+    "QWN",
+    "KIM",
+    "GPT",
+    "CLD",
+    "GRK",
+    "MIS",
+    "GLM"
+   ],
+   "best_why": "Pitch E realistically bridges the gap to $1M by shifting focus from unpredictable viral consumer sales to high-value B2B outbound, using clever 'Office-Safe' modes and pre-made samples to unlock corporate budgets.",
+   "worst_why": "Pitch G relies on the completely unrealistic assumption that a new, unproven Etsy shop will magically generate $300,000 per month during the highly competitive Q4 season."
+  },
+  "QWN": {
+   "ranking": [
+    "KIM",
+    "GPT",
+    "CLD",
+    "GRK",
+    "GLM",
+    "MIS",
+    "GEM"
+   ],
+   "best_why": "F needs only ~12,650 orders because it sells $79–$199 team and company kits, and it pairs organic video with Etsy search and direct LinkedIn outreach to office admins — a paid-acquisition path that does not depend on a viral hit, plus explicit kill criteria to pivot toward high-value kits.",
+   "worst_why": "C is the thinnest plan (20 templates, 30 videos, one channel, no marketplace, SEO or B2B route) yet still demands 40,000 orders and 24,000 of them in a single quarter from a founder with no audience and no ad budget."
+  },
+  "GRK": {
+   "ranking": [
+    "QWN",
+    "KIM",
+    "CLD",
+    "GPT",
+    "MIS",
+    "GEM",
+    "GLM"
+   ],
+   "best_why": "E is the only plan where $1M can come from a few hundred to a thousand high-ticket office orders sold by controllable outbound, not from a no-audience founder winning the short-video lottery tens of thousands of times.",
+   "worst_why": "G's path needs roughly $300k months from $10–20/day Etsy ads and a handful of listings, which this founder cannot produce in an eight-week gift season."
+  },
+  "MIS": {
+   "ranking": [
+    "QWN",
+    "CLD",
+    "GPT",
+    "KIM",
+    "GRK",
+    "GLM",
+    "GEM"
+   ],
+   "best_why": "Pitch E is the only plan that escapes the low-margin consumer death spiral by targeting high-AOV B2B team packs and recurring memberships (~$620 average B2B order), reducing the required customer count from 37,000+ individuals to roughly 1,000 companies plus 8,000 consumers, and it relies on personalized outbound samples—a high-conversion tactic a solo founder can realistically execute at 40 emails/day.",
+   "worst_why": "Pitch C has no real acquisition engine beyond 'film 30 videos and hope for organic virality,' requires 40,000 orders (24,000 of them in Q4 alone) with zero B2B or outbound component, and adds friction via anonymous physical mailing, making it the least credible path for a solo artist starting with no audience or ad budget."
+  }
+ },
+ "score": [
+  [
+   "QWN",
+   42
+  ],
+  [
+   "KIM",
+   33
+  ],
+  [
+   "CLD",
+   29
+  ],
+  [
+   "GPT",
+   28
+  ],
+  [
+   "GRK",
+   18
+  ],
+  [
+   "MIS",
+   8
+  ],
+  [
+   "GEM",
+   5
+  ],
+  [
+   "GLM",
+   5
+  ]
+ ],
+ "finished": "2026-12-25T03:39:22.926Z",
+ "cost_usd": 0.5382
+}

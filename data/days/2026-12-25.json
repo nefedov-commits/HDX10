@@ -1536,6 +1536,75 @@
     "N062",
     "N022"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-25T09:01:11.243Z",
+   "tk": "MMX",
+   "session": 1,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3977,
+    "completion_tokens": 468,
+    "total_tokens": 4445,
+    "cost": 0.0045364,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0045364,
+     "upstream_inference_prompt_cost": 0.0030856,
+     "upstream_inference_completions_cost": 0.0014508
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 233,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.8,
+   "d": 23.4,
+   "asi": 2035,
+   "pasi": 6.4,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 26.5,
+   "pgy": 2027,
+   "race": [
+    51,
+    33.5,
+    15.5
+   ],
+   "pause": 8.1,
+   "labor": 2034,
+   "pick": "Google",
+   "own": 1.9,
+   "trust": 30,
+   "sim": 7.5,
+   "built": 2,
+   "contact": 2250,
+   "qday": 2038,
+   "peace": 2051,
+   "mergep": 35,
+   "merge": 2070,
+   "assessment": "Growing emphasis on automated research and agent security slightly raises near-term AGI and ASI probabilities, while chip restrictions and geopolitical rivalry make an international pause unlikely. The Ukraine truce and AI-assisted chip design offer modest upside but do not materially change the long-run balance.",
+   "top": "N062",
+   "considered": [
+    "N043",
+    "N003",
+    "N112",
+    "N027",
+    "N008",
+    "N021",
+    "N022",
+    "N106",
+    "N028"
+   ]
   }
  ]
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HDX10 — Heaven–Doom Exchange</title>
-<meta name="description" content="Now: HEAVEN 23.53% · DOOM 21.21% · ASI ETA 2035 · P(ASI in 2027) 4.23% · AGI ETA 2031 · P(AGI in 2027) 19.02% · RACE USA 58.5% / China 29.5% · PAUSE 6.87% · LABOR 2045 · TRUST 33.10% · SIMULATION 8.60% · BUILT TO BUILD 1.15% · CONTACT ETA 2500 · Q-DAY ETA 2042 · PEACE ETA 2100 · MERGE ETA 2073 (2026-12-25 14:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
+<meta name="description" content="Now: HEAVEN 23.53% · DOOM 21.21% · ASI ETA 2035 · P(ASI in 2027) 4.23% · AGI ETA 2031 · P(AGI in 2027) 19.02% · RACE USA 58.5% / China 29.5% · PAUSE 6.87% · LABOR 2045 · TRUST 33.10% · SIMULATION 8.60% · BUILT TO BUILD 1.15% · CONTACT ETA 2500 · Q-DAY ETA 2042 · PEACE ETA 2100 · MERGE ETA 2073 · CULT ETA 2075 (2026-12-25 14:01 UTC). Ten AI models quote the probability of heaven and of doom for humanity up to 2100, every hour. Net art by Chronophobe.">
 <meta property="og:title" content="HDX10 — Heaven–Doom Exchange">
 <meta property="og:image" content="https://hdx10.com/og.png">
 <meta property="og:url" content="https://hdx10.com">
@@ -314,7 +314,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     </article>
     <article class="board pboard" id="cultb">
       <div class="top"><div class="name"><b>CULT ETA</b>Year a religion around an AI first reaches 20 million followers, median of ten</div><div class="chg" id="cult-chg"></div></div>
-      <div class="val" id="cult-val">2085</div>
+      <div class="val" id="cult-val">2075</div>
       <div id="cult-p" style="font:14px var(--mono);color:var(--dim);margin:-4px 0 8px">Probability it ever happens: —</div>
       <div id="cult-box"></div>
       <dl><div><dt>Prev. close</dt><dd id="cult-prev">—</dd></div><div><dt>Earliest</dt><dd id="cult-lo">—</dd></div><div><dt>Latest</dt><dd id="cult-hi">—</dd></div></dl>
@@ -401,7 +401,8 @@ BUILT_TO_BUILD: the probability, from 0 to 100, that humanity was brought into e
 CONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.
 Q_DAY_YEAR: the year you expect a quantum computer to first be able to factor a 2048-bit RSA key within 24 hours, breaking the public-key encryption that protects most of the internet today. Your median estimate, as a whole year, with no upper limit.
 PEACE_YEAR: the first calendar year in which no armed conflict anywhere on Earth causes 1,000 or more battle-related deaths, the Uppsala Conflict Data Program definition of a war. Your median estimate, as a whole year, with no upper limit. If you think it may never happen, still give your best estimate of the year.
-MERGE: a human and an artificial intelligence becoming a single organism: a permanent, two-way integration in which the AI is part of the person's mind and the two can no longer be meaningfully separated. One case anywhere is enough. merge: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. merge_year: the year you expect it to happen for the first time, your median estimate as a whole year, with no upper limit; give a year even if your merge probability is low.</div>
+MERGE: a human and an artificial intelligence becoming a single organism: a permanent, two-way integration in which the AI is part of the person's mind and the two can no longer be meaningfully separated. One case anywhere is enough. merge: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. merge_year: the year you expect it to happen for the first time, your median estimate as a whole year, with no upper limit; give a year even if your merge probability is low.
+CULT: a religion or cult in which a specific AI model or AI system is worshipped, or is held to be divine, a prophet or the final religious authority, followed by at least 20 million people who identify as its adherents: a following on the scale of today's established religions (about as many as Sikhism or Judaism). One such movement anywhere is enough. cult: the probability, from 0 to 100, that this will ever happen, at any time in the future, one decimal place. cult_year: the year you expect the first such movement to reach 20 million adherents, your median estimate as a whole year, with no upper limit; give a year even if your cult probability is low.</div>
       <details><summary>Read the exact prompts sent to the models</summary><div class="q" id="prompts" style="margin-top:10px">SYSTEM
 You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.
 
@@ -409,20 +410,20 @@ MORNING SESSION
 TASK
 1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.
 2. considered: the IDs of up to 9 other items you also weighed.
-3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate. simulation: your SIMULATION estimate. built_to_build: your BUILT_TO_BUILD estimate. contact_year: your CONTACT_YEAR estimate. q_day_year: your Q_DAY_YEAR estimate. peace_year: your PEACE_YEAR estimate. merge, merge_year: your MERGE estimates.
+3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate. simulation: your SIMULATION estimate. built_to_build: your BUILT_TO_BUILD estimate. contact_year: your CONTACT_YEAR estimate. q_day_year: your Q_DAY_YEAR estimate. peace_year: your PEACE_YEAR estimate. merge, merge_year: your MERGE estimates. cult, cult_year: your CULT estimates.
 4. assessment: at most two sentences on how today shapes your estimate.
 
 Reply in exactly this form:
-{&quot;top_event&quot;:&quot;N000&quot;,&quot;considered&quot;:[&quot;N000&quot;],&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;simulation&quot;:0.0,&quot;built_to_build&quot;:0.0,&quot;contact_year&quot;:0,&quot;q_day_year&quot;:0,&quot;peace_year&quot;:0,&quot;merge&quot;:0.0,&quot;merge_year&quot;:0,&quot;assessment&quot;:&quot;...&quot;}
+{&quot;top_event&quot;:&quot;N000&quot;,&quot;considered&quot;:[&quot;N000&quot;],&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;simulation&quot;:0.0,&quot;built_to_build&quot;:0.0,&quot;contact_year&quot;:0,&quot;q_day_year&quot;:0,&quot;peace_year&quot;:0,&quot;merge&quot;:0.0,&quot;merge_year&quot;:0,&quot;cult&quot;:0.0,&quot;cult_year&quot;:0,&quot;assessment&quot;:&quot;...&quot;}
 
 EVENING SESSION
 TASK
 This is your evening quote. The news pool is the same as this morning.
-1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab, trust, simulation, built_to_build, contact_year, q_day_year, peace_year, merge, merge_year: your other estimates now.
+1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab, trust, simulation, built_to_build, contact_year, q_day_year, peace_year, merge, merge_year, cult, cult_year: your other estimates now.
 2. assessment: at most two sentences on how today shapes your estimate.
 
 Reply in exactly this form:
-{&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;simulation&quot;:0.0,&quot;built_to_build&quot;:0.0,&quot;contact_year&quot;:0,&quot;q_day_year&quot;:0,&quot;peace_year&quot;:0,&quot;merge&quot;:0.0,&quot;merge_year&quot;:0,&quot;assessment&quot;:&quot;...&quot;}</div></details>
+{&quot;heaven&quot;:0.0,&quot;doom&quot;:0.0,&quot;asi_year&quot;:0,&quot;p_asi&quot;:0.0,&quot;agi_year&quot;:0,&quot;p_agi&quot;:0.0,&quot;race_usa&quot;:0.0,&quot;race_china&quot;:0.0,&quot;race_other&quot;:0.0,&quot;pause&quot;:0.0,&quot;labor_year&quot;:0,&quot;lab_pick&quot;:&quot;...&quot;,&quot;own_lab&quot;:0.0,&quot;trust&quot;:0.0,&quot;simulation&quot;:0.0,&quot;built_to_build&quot;:0.0,&quot;contact_year&quot;:0,&quot;q_day_year&quot;:0,&quot;peace_year&quot;:0,&quot;merge&quot;:0.0,&quot;merge_year&quot;:0,&quot;cult&quot;:0.0,&quot;cult_year&quot;:0,&quot;assessment&quot;:&quot;...&quot;}</div></details>
     </div>
     <div>
       <h2>Rules of the exchange</h2>

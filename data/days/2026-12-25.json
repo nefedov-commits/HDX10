@@ -2257,6 +2257,39 @@
    "cultp": 75,
    "cult": 2045,
    "assessment": "The news pool shows steady frontier progress (agent deployments, automated research) alongside rising US-China chip friction, which slightly raises coordination risk without changing my timelines. I keep my morning estimates, as no item meaningfully shifts the probability of heaven, doom, or ASI arrival by 2100."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-25T20:01:10.616Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "halted",
+   "usage": {
+    "prompt_tokens": 4110,
+    "completion_tokens": 6000,
+    "total_tokens": 10110,
+    "cost": 0.0126993,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0126993,
+     "upstream_inference_prompt_cost": 0.0036579,
+     "upstream_inference_completions_cost": 0.0090414
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6000,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "reason": "No quote given",
+   "raw": ""
   }
  ]
 }

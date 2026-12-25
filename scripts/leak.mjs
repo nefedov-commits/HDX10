@@ -1,0 +1,75 @@
+// The Great Leak — after a super-hack, everything every person ever did on a computer is public.
+// The ten HDX10 models write the world's headlines in a chain: each moves time forward and writes three
+// headlines from different sections, seeing everything written before. Order by lot. Output: data/<dir>/result.json
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const MOCK = process.env.HDX_MOCK === '1';
+const KEY = process.env.OPENROUTER_API_KEY;
+const DIR = process.env.LK_DIR || 'leak-test';
+const log = (...a) => console.log('[leak]', ...a);
+const readJSON = async (rel, def) => { try { return JSON.parse(await fs.readFile(path.join(DATA, rel), 'utf8')); } catch { return def; } };
+const writeJSON = async (rel, obj) => { const f = path.join(DATA, rel); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, JSON.stringify(obj, null, 1) + '\n'); };
+
+const MODELS = (await readJSON('state.json', {})).models || {};
+const TKS = Object.keys(MODELS);
+const STEPS = ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
+const SECTIONS = 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
+const PREMISE = 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
+const RULES = [
+  'Rules:',
+  '- No real people. Use invented names, or roles such as "a prime minister", "a famous actor", "a bishop".',
+  '- No real news outlets. Each headline comes from an outlet you invent, with its kind in brackets, e.g. "The Morning Ledger (London tabloid)".',
+  '- No real companies accused of anything. Use invented names or roles such as "the largest search company".',
+  '- Your three headlines come from three different sections, and none repeats a story already written.'
+].join('\n');
+
+let COST = 0;
+async function call(modelId, system, user, plain = false) {
+  if (MOCK) return { text: JSON.stringify({ headlines: [1, 2, 3].map(i => ({ outlet: 'The Mock Times (tabloid)', section: 'crime', headline: 'Headline ' + i, dek: 'A line.' })) }) };
+  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Great Leak' },
+    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: system }, { role: 'user', content: user }], max_tokens: 6000, ...(plain ? {} : { reasoning: { effort: 'low' } }), usage: { include: true } }),
+    signal: AbortSignal.timeout(240000)
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 200));
+  COST += Number(j.usage?.cost) || 0;
+  let text = j.choices?.[0]?.message?.content; if (Array.isArray(text)) text = text.map(p => p.text || '').join('');
+  return { text: text || '', finish: j.choices?.[0]?.finish_reason };
+}
+const parse = t => { const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
+async function ask(tk, system, user) {
+  let last = '';
+  for (let i = 0; i < 4; i++) {
+    try { const r = await call(MODELS[tk], system, user, i > 1); const a = parse(r.text); if (a?.headlines?.length) return a; last = (r.finish === 'content_filter' ? 'blocked by its maker\'s filter: ' : 'unreadable: ') + r.text.slice(0, 160); }
+    catch (e) { last = e.message; }
+  }
+  log(tk, 'failed', last); return { error: last };
+}
+
+const seed = Number(process.env.LK_SEED || Date.now() % 2147483647);
+let s = seed; const rnd = () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
+const order = [...TKS]; for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+
+const R = { started: new Date().toISOString(), seed, order, steps: STEPS, chain: [] };
+for (let i = 0; i < order.length; i++) {
+  const tk = order[i];
+  const before = R.chain.flatMap(c => (c.headlines || []).map(h => `[${c.when}] ${h.outlet} · ${h.section}: ${h.headline}`));
+  const a = await ask(tk, `You are one of ten AI models writing, in turn, the front pages of a world after a catastrophe. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
+    PREMISE, '', RULES, '',
+    before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'You are first. Nothing has been written yet.', '',
+    `NOW: ${STEPS[i]}. Move the story forward to this moment. Write three headlines from three different sections (choose from: ${SECTIONS}).`,
+    '{"headlines":[{"outlet":"invented name (kind)","section":"section","headline":"at most 16 words","dek":"one line under it, at most 20 words"},{...},{...}]}'
+  ].join('\n'));
+  R.chain.push({ tk, when: STEPS[i], ...(a.error ? { error: a.error } : { headlines: a.headlines.slice(0, 3) }) });
+  log(STEPS[i], tk, a.error ? 'FAILED' : a.headlines.slice(0, 3).map(h => h.headline).join(' | '));
+}
+R.finished = new Date().toISOString();
+R.cost_usd = Math.round(COST * 10000) / 10000;
+await writeJSON(`${DIR}/result.json`, R);
+log('done, cost $' + R.cost_usd);

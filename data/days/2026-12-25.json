@@ -1812,6 +1812,75 @@
     "N008",
     "N021"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-25T13:10:36.168Z",
+   "tk": "GLM",
+   "session": 1,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3997,
+    "completion_tokens": 238,
+    "total_tokens": 4235,
+    "cost": 0.006643,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.006643,
+     "upstream_inference_prompt_cost": 0.0055958,
+     "upstream_inference_completions_cost": 0.0010472
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    63,
+    25,
+    12
+   ],
+   "pause": 5,
+   "labor": 2048,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "sim": 2,
+   "built": 3,
+   "contact": 2500,
+   "qday": 2045,
+   "peace": 2200,
+   "mergep": 35,
+   "merge": 2075,
+   "assessment": "Altman's warning of an AI turning point and US chip legislation signal rapid capability growth amid rising US-China friction, but no fundamentals changed enough to move my estimates. Capability gains slightly raise near-term timelines risk while export controls deepen the race dynamic.",
+   "top": "N043",
+   "considered": [
+    "N002",
+    "N027",
+    "N062",
+    "N073",
+    "N112",
+    "N022",
+    "N106",
+    "N003",
+    "N042"
+   ]
   }
  ]
 }

@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now' && github.event.inputs.task != 'stand-test' && github.event.inputs.task != 'asi-test'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -402,7 +402,7 @@ jobs:
 
   gazette:
     # The Great Leak, daily: from 08:00 Warsaw all ten models write, order by lot, one story day each; gazette-now writes today's edition at once
-    if: github.event_name == 'schedule' || github.event.inputs.task == 'tick' || github.event.inputs.task == '' || github.event.inputs.task == 'gazette-now'
+    if: github.event.inputs.task == 'gazette-now'   # paused 25 Dec: format being reworked
     runs-on: ubuntu-latest
     timeout-minutes: 75
     steps:
@@ -423,4 +423,36 @@ jobs:
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "The Great Leak $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6; do git pull --rebase && git push && exit 0; sleep 17; done
+          exit 1
+
+  stand:
+    # The Great Leak, newsstand version (each model edits its own paper) and the ASI chronicle: test runs
+    if: github.event.inputs.task == 'stand-test' || github.event.inputs.task == 'asi-test'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Newsstand
+        if: github.event.inputs.task == 'stand-test'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/newsstand.mjs
+      - name: ASI chronicle
+        if: github.event.inputs.task == 'asi-test'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LK_MODE: asi
+          LK_DIR: asi-test
+        run: node scripts/leak.mjs
+      - name: Publish
+        run: |
+          git config user.name "HDX10 exchange"
+          git config user.email "exchange@hdx10.com"
+          ls -d data/newsstand-test data/asi-test >/dev/null 2>&1; git add data/newsstand-test data/asi-test 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Lab test $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep 19; done
           exit 1

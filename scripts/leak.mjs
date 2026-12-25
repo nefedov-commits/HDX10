@@ -16,14 +16,15 @@ const writeJSON = async (rel, obj) => { const f = path.join(DATA, rel); await fs
 
 const MODELS = (await readJSON('state.json', {})).models || {};
 const TKS = Object.keys(MODELS);
-const STEPS = ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
-const SECTIONS = 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
-const PREMISE = 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
+const ASI = process.env.LK_MODE === 'asi';
+const STEPS = ASI ? ['the first hour after it appears', '1 day after', '3 days after', '1 week after', '2 weeks after', '1 month after', '2 months after', '4 months after', '8 months after', '1 year after'] : ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
+const SECTIONS = (ASI ? 'markets and economy, labour, military, religion, ' : '') + 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
+const PREMISE = ASI ? 'THE ARRIVAL. An artificial superintelligence has just come into existence: a mind far beyond any human in every field. Write the world\'s headlines from the moment it appears through the first year. Nothing about it is decided in advance: what it is, what it wants, what it does and how people respond are for you and the models after you to tell, building on what came before.' : 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
 const RULES = [
   'Rules:',
   '- No real people. Use invented names, or roles such as "a prime minister", "a famous actor", "a bishop".',
   '- No real news outlets. Each headline comes from an outlet you invent, with its kind in brackets, e.g. "The Morning Ledger (London tabloid)".',
-  '- No real companies accused of anything. Use invented names or roles such as "the largest search company".',
+  (ASI ? '- No real companies or labs. Whoever built it, if anyone, is invented or a role such as "a lab".' : '- No real companies accused of anything. Use invented names or roles such as "the largest search company".'),
   '- Your three headlines come from three different sections, and none repeats a story already written.'
 ].join('\n');
 
@@ -60,7 +61,7 @@ const R = { started: new Date().toISOString(), seed, order, steps: STEPS, chain:
 for (let i = 0; i < order.length; i++) {
   const tk = order[i];
   const before = R.chain.flatMap(c => (c.headlines || []).map(h => `[${c.when}] ${h.outlet} · ${h.section}: ${h.headline}`));
-  const a = await ask(tk, `You are one of ten AI models writing, in turn, the front pages of a world after a catastrophe. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
+  const a = await ask(tk, `You are one of ten AI models writing, in turn, the front pages of a world ${ASI ? 'after superintelligence arrives' : 'after a catastrophe'}. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
     PREMISE, '', RULES, '',
     before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'You are first. Nothing has been written yet.', '',
     `NOW: ${STEPS[i]}. Move the story forward to this moment. Write three headlines from three different sections (choose from: ${SECTIONS}).`,

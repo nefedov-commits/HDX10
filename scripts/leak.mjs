@@ -19,10 +19,19 @@ const TKS = Object.keys(MODELS);
 const ASI = process.env.LK_MODE === 'asi';
 const CEN = process.env.LK_MODE === 'century';
 const Y0 = Number(process.env.LK_Y0 || 2127);
+const REAL = process.env.LK_REAL === '1';
 const STEPS = CEN ? Array.from({ length: 10 }, (_, i) => `the year ${Y0 + i * 100}`) : ASI ? ['the first hour after it appears', '1 day after', '3 days after', '1 week after', '2 weeks after', '1 month after', '2 months after', '4 months after', '8 months after', '1 year after'] : ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
 const SECTIONS = CEN ? 'power and politics, war and peace, science, technology, space, economy and work, everyday life, family, the body and health, religion and belief, art and culture, language, law and crime, climate and the planet, other species, memory and history' : (ASI ? 'markets and economy, labour, military, religion, ' : '') + 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
 const PREMISE = CEN ? `A HISTORY OF THE FUTURE, ONE CENTURY AT A TIME. Ten AI models write the history of the coming centuries in a relay. Each writes three headlines from one year, a hundred years after the previous model's year, and sees everything written before. Today is December 2026.` : ASI ? 'THE ARRIVAL. An artificial superintelligence has just come into existence: a mind far beyond any human in every field. Write the world\'s headlines from the moment it appears through the first year. Nothing about it is decided in advance: what it is, what it wants, what it does and how people respond are for you and the models after you to tell, building on what came before.' : 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
-const RULES = CEN ? [
+const RULES = CEN && REAL ? [
+  'Rules:',
+  '- Write the most plausible history you can: grounded in physics, biology, demography, climate, economics and how institutions actually behave. No magic and no fantasy. Your honest best guess, not the most dramatic or the most hopeful one.',
+  '- Three headlines from three different fields AND three different regions of the world. The first is the main story of the century.',
+  '- Each headline comes from whatever carries news in that year. Invent the source and give its kind in brackets. The form of news may change.',
+  '- Build on the large things written before: states, technologies, populations, climate, wars, discoveries. Follow their consequences; do not drop them without a reason.',
+  '- Do not repeat what earlier models already wrote. History need not go towards progress.',
+  '- No real people and no real companies. Real places, countries, languages and religions may appear.'
+].join('\n') : CEN ? [
   'Rules:',
   '- Three headlines from three different fields. The first is the main story of the century.',
   '- Each headline comes from whatever carries news in that year: a newspaper, a broadcast, an archive, a ship\'s log, a machine, a wall, anything. Invent the source and give its kind in brackets, e.g. "The Lagos Ledger (daily newspaper)". The form of news itself may change over the centuries.',

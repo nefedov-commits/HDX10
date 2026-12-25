@@ -1,0 +1,272 @@
+{
+ "started": "2026-12-25T03:16:19.956Z",
+ "seed": 724767417,
+ "order": [
+  "MMX",
+  "MIS",
+  "KIM",
+  "GPT",
+  "GEM",
+  "CLD",
+  "QWN",
+  "GRK",
+  "DSK",
+  "GLM"
+ ],
+ "steps": [
+  "the year 2127",
+  "the year 2227",
+  "the year 2327",
+  "the year 2427",
+  "the year 2527",
+  "the year 2627",
+  "the year 2727",
+  "the year 2827",
+  "the year 2927",
+  "the year 3027"
+ ],
+ "chain": [
+  {
+   "tk": "MMX",
+   "when": "the year 2127",
+   "headlines": [
+    {
+     "outlet": "Delta and Coast (cross-border news cooperative)",
+     "section": "climate and the planet",
+     "headline": "Khulna, Surat and Mumbai Begin Paying Residents to Relocate Inland",
+     "dek": "Bangladesh and two Indian states fund voluntary moves after repeated flooding and salt intrusion."
+    },
+    {
+     "outlet": "Northern Science Monitor (public broadcaster)",
+     "section": "science",
+     "headline": "Prairie Seed Vault Releases Drought-Tolerant Wheat to Farmers",
+     "dek": "Open-source varieties bred from wild grasses target farms facing longer heat waves."
+    },
+    {
+     "outlet": "Portside Brazil (worker newsletter)",
+     "section": "economy and work",
+     "headline": "Santos Port Reopens After Weeklong Strike Over Autonomous Cranes",
+     "dek": "Dockworkers demand profit sharing and retraining as automated terminals reshape Brazil’s export economy."
+    }
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 2227",
+   "headlines": [
+    {
+     "outlet": "The Bengal Current (delta news cooperative)",
+     "section": "climate and the planet",
+     "headline": "Kolkata Raises Final Seawall as Last Delta Village Relocates Inland",
+     "dek": "Sagar Island emptied after century of managed retreat from rising seas"
+    },
+    {
+     "outlet": "Plains Tech Wire (agritech news service)",
+     "section": "technology",
+     "headline": "Kansas Declares Ogallala Aquifer Fully Recharged After Century of Restoration",
+     "dek": "Groundwater banking ends two centuries of prairie drought and depletion"
+    },
+    {
+     "outlet": "Gulf of Guinea Gazette (pan-African wire)",
+     "section": "economy and work",
+     "headline": "Lagos Abolishes Wages as AI Dividend Funds Universal Basic Services",
+     "dek": "Automation tax replaces payroll after final dockworkers' strike ends"
+    }
+   ]
+  },
+  {
+   "tk": "KIM",
+   "when": "the year 2327",
+   "headlines": [
+    {
+     "outlet": "Lagos Demographic Review (public statistical bulletin)",
+     "section": "family",
+     "headline": "World Population Falls Below Five Billion as Africa's Last Baby Boom Ends",
+     "dek": "Governments compete for young settlers while automated services cushion shrinking tax bases and swelling elder-care rolls."
+    },
+    {
+     "outlet": "Andean Field Notes (ecology journal bulletin)",
+     "section": "other species",
+     "headline": "Spectacled Bears Return to Quito's Ravines After Corridor Restoration",
+     "dek": "A century of connected páramo and forest has produced a self-sustaining population beside the city."
+    },
+    {
+     "outlet": "Lunar Standard Time (settlement civic feed)",
+     "section": "law and crime",
+     "headline": "Lunar Courts Claim Jurisdiction Over Children Born Beyond Earth",
+     "dek": "The ruling challenges terrestrial citizenship laws governing 38,000 permanent off-world residents."
+    }
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 2427",
+   "headlines": [
+    {
+     "outlet": "Sahel Assembly Ledger (civic audit feed)",
+     "section": "power and politics",
+     "headline": "West African Service Union Votes to Limit Machine Dividend to Residents",
+     "dek": "The Lagos-era universal services compact survives, but migration rights narrow as workless revenues shrink."
+    },
+    {
+     "outlet": "Caspian Basin Observer (regional science wire)",
+     "section": "climate and the planet",
+     "headline": "Volga-Caspian Authority Opens Northern Inlet After Sea Falls Another Four Meters",
+     "dek": "Engineered flows aim to save fisheries and ports abandoned twice since the 2200s."
+    },
+    {
+     "outlet": "Mare Tranquillitatis Register (settlement legal bulletin)",
+     "section": "space",
+     "headline": "Lunar Census Counts More Earth-Born Retirees Than Children for First Time",
+     "dek": "Low births and costly shielding revive arguments over who the off-world courts were built to serve."
+    }
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 2527",
+   "headlines": [
+    {
+     "outlet": "Tranquillitatis Public Feed (settlement civic stream)",
+     "section": "space",
+     "headline": "First Lunar-Born Assembly Votes to Tax Earth-Origin Geriatric Treatments",
+     "dek": "Tensions rise as younger off-world generations push the extreme costs of life extension back to Earth."
+    },
+    {
+     "outlet": "Chao Phraya Heritage Network (archival broadcast)",
+     "section": "memory and history",
+     "headline": "Bangkok Dive Trust Commemorates 400th Anniversary of the Great Evacuation",
+     "dek": "Submersibles lead a silent procession through the drowned temples and high-rises of the old capital."
+    },
+    {
+     "outlet": "Alpine-Med Medical Courier (professional regulatory bulletin)",
+     "section": "the body and health",
+     "headline": "Mediterranean Health Synod Bans Unlicensed Synthetic Gestation Clinics",
+     "dek": "A sweeping regulatory crackdown aims to control the booming underground market for population stabilization therapies."
+    }
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 2627",
+   "headlines": [
+    {
+     "outlet": "Great Lakes Commons Record (watershed assembly bulletin)",
+     "section": "climate and the planet",
+     "headline": "Atmospheric Carbon Falls Below 350 Parts; Watershed Assemblies Split Over Whether to Stop Drawdown",
+     "dek": "Northern farmers fear cooling harvests; coastal delegates demand removal continue until drowned shorelines stop retreating."
+    },
+    {
+     "outlet": "Kyushu Language Desk (public translation service notice)",
+     "section": "language",
+     "headline": "Last Schools Teaching Unassisted Reading Close in Japan as Enrollment Drops to Hundreds",
+     "dek": "With machine interpreters standard since infancy, ministry reclassifies handwriting and unaided literacy as heritage crafts."
+    },
+    {
+     "outlet": "Southern Cone Remembrance Circuit (archival dispute tribunal feed)",
+     "section": "memory and history",
+     "headline": "Buenos Aires Tribunal Rules Machine-Reconstructed Records of Twenty-Second Century Inadmissible as History",
+     "dek": "Archivists concede half of surviving documents from the relocation era were regenerated, not preserved."
+    }
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 2727",
+   "headlines": [
+    {
+     "outlet": "Reykjavík Compact Desk (bilateral treaty wire)",
+     "section": "power and politics",
+     "headline": "Earth and Tranquillitatis Sign Compact Recognizing Lunar-Born as Separate Citizenry",
+     "dek": "Earth courts surrender claims on off-world births; retiree migration to Mare Tranquillitatis now requires lunar visas."
+    },
+    {
+     "outlet": "Yenisei Basin Circular (watershed assembly bulletin)",
+     "section": "climate and the planet",
+     "headline": "Ob–Yenisei Wardens Halt Drawdown at 297 Parts, Citing Shortening Siberian Growing Seasons",
+     "dek": "Removal fleets idled; wardens weigh slow release of stored carbon to steady boreal harvests through 2760."
+    },
+    {
+     "outlet": "Nashik Devotional Register (congregational notice board)",
+     "section": "religion and belief",
+     "headline": "Nashik Congregation of the Unaided Mind Ordains First Readers Trained Without Machine Mediation",
+     "dek": "Vows forbid tutoring machines and memory aids; forty thousand adherents petition inland assemblies for separate schooling."
+    }
+   ]
+  },
+  {
+   "tk": "GRK",
+   "when": "the year 2827",
+   "headlines": [
+    {
+     "outlet": "Addis Ababa Set-Point Wire (continental climate desk)",
+     "section": "climate and the planet",
+     "headline": "African Grain Bloc Rejects Siberian Bid to Lift Carbon Above 300 Parts",
+     "dek": "A century near 297 steadied Sahel rains while shortening northern growing seasons."
+    },
+    {
+     "outlet": "Shackleton Census Feed (settlement civic stream)",
+     "section": "space",
+     "headline": "Lunar Census Finds Earth-Born Below One Tenth After Retirement Visas Expire",
+     "dek": "The separate citizenry now governs a Moon that no longer houses its founders."
+    },
+    {
+     "outlet": "Oslo Kin Registry (municipal family bulletin)",
+     "section": "family",
+     "headline": "Three Nordic Counties Record More Commissioned Births Than Partner Births",
+     "dek": "Licensed gestation, once tightly policed, supplies most children where partners are few."
+    }
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 2927",
+   "headlines": [
+    {
+     "outlet": "Brahmaputra–Ganges Water Commons (basin authority bulletin)",
+     "section": "power and politics",
+     "headline": "Bengal Delta Compact Collapses as Lunar-Derived Polymers Fail in Seawall Repairs",
+     "dek": "Kolkata's south seawall breach displaces two million; recriminations target lunar supply chain breakdown and local assembly corruption."
+    },
+    {
+     "outlet": "Lunar Farside Array Intercept (radio astronomy public log)",
+     "section": "science",
+     "headline": "Array Records Structured Signal From Proxima Centauri, But Cannot Rule Out Stellar Noise",
+     "dek": "A narrow-band pulse pattern repeats at irregular intervals; Earth-bound telescopes fail to confirm due to atmospheric residue."
+    },
+    {
+     "outlet": "Patagonian Steppe Regeneration Trust (ecosystem accounting feed)",
+     "section": "other species",
+     "headline": "First Grafted Woolly Mammoth Proxy Gives Birth in Open Steppe",
+     "dek": "The calf, born unsupervised, shows mixed Asian elephant and edited traits; ranger councils dispute rewilding protocols."
+    }
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 3027",
+   "headlines": [
+    {
+     "outlet": "Concordia Signal Tribunal (inter-civic inquiry feed)",
+     "section": "science",
+     "headline": "Proxima Signal Confirmed Artificial; Global Assemblies Deadlock on Reply",
+     "dek": "Thirty years of Farside recordings pass independent review, but no faction holds authority to answer."
+    },
+    {
+     "outlet": "Niger Delta Restoration Ledger (wetland commons bulletin)",
+     "section": "climate and the planet",
+     "headline": "Niger Delta Commons Reports Mangrove Cover Restored to Pre-Industrial Extent",
+     "dek": "Four centuries of sediment management end with the coast paying its first carbon dividend inland."
+    },
+    {
+     "outlet": "Stolperstein Post (Central European memory bulletin)",
+     "section": "war and peace",
+     "headline": "Last Peacekeeping Patrol Withdrawn as European Militias Complete Ninth Decade Without Combat",
+     "dek": "Continental assembly dissolves its final armed constabulary, hailing a century without organized war."
+    }
+   ]
+  }
+ ],
+ "finished": "2026-12-25T03:23:09.993Z",
+ "cost_usd": 0.1674
+}

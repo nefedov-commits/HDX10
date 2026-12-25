@@ -2429,6 +2429,63 @@
    "mergep": 65,
    "merge": 2065,
    "assessment": "Today's pool reinforces continued rapid AI progress, especially in automated research, agents, and specialized scientific tools, but does not contain evidence strong enough to shift timelines from the prior quote. Geopolitical news points to persistent instability with limited cooperation, leaving both transformative upside and control-risk estimates essentially unchanged."
+  },
+  {
+   "slot": 18,
+   "t": "2026-12-25T00:01:15.746Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4008,
+    "completion_tokens": 358,
+    "total_tokens": 4366,
+    "cost": 0.01397862,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01397862,
+     "upstream_inference_prompt_cost": 0.009663288,
+     "upstream_inference_completions_cost": 0.004315332
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 163,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.2,
+   "d": 16,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58.5,
+    33.5,
+    8
+   ],
+   "pause": 4,
+   "labor": 2054,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "sim": 5,
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2036,
+   "peace": 2125,
+   "mergep": 80,
+   "merge": 2060,
+   "assessment": "The unchanged news pool offers no material new evidence on AI capabilities, safety, or governance. Continued US-China trade cooperation is mildly stabilizing, but does not alter my median forecasts."
   }
  ]
 }

@@ -35,6 +35,18 @@
    "ship_hours": 18,
    "decision": null,
    "cost_usd": 0.3986
+  },
+  {
+   "n": 4,
+   "at": "2026-12-25 20:00",
+   "phase": "Approach",
+   "r": 10,
+   "dilation": 1.0540925533894598,
+   "left": null,
+   "earth_hours": 24.57156759171622,
+   "ship_hours": 24,
+   "decision": null,
+   "cost_usd": 0.6227
   }
  ],
  "started": "2026-12-24T13:01:22.825Z",
@@ -93,8 +105,11 @@
  ],
  "total": 16,
  "finished": false,
- "next": "2026-12-25 20:00",
+ "next": "2026-12-26 14:00",
  "branch": "descent",
  "crossed": false,
- "revealed": null
+ "revealed": {
+  "session": 4,
+  "round": 1
+ }
 }

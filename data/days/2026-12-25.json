@@ -1674,6 +1674,75 @@
     "N021",
     "N106"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-25T11:01:05.566Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4317,
+    "completion_tokens": 1385,
+    "total_tokens": 5702,
+    "cost": 0.0120726,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0120726,
+     "upstream_inference_prompt_cost": 0.006151725,
+     "upstream_inference_completions_cost": 0.005920875
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1049,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 26.5,
+   "d": 29,
+   "asi": 2030,
+   "pasi": 7,
+   "py": 2027,
+   "agi": 2027,
+   "pagi": 45,
+   "pgy": 2027,
+   "race": [
+    62,
+    25,
+    13
+   ],
+   "pause": 4,
+   "labor": 2039,
+   "pick": "OpenAI",
+   "own": 5,
+   "trust": 37,
+   "sim": 5,
+   "built": 2,
+   "contact": 2200,
+   "qday": 2041,
+   "peace": 2065,
+   "mergep": 63,
+   "merge": 2065,
+   "assessment": "The pivot of the field toward automated AI research (N062), alongside Altman's 'turning point' framing and shipped GPT-6.3-class agents, pulls my AGI median into 2027 and ASI to 2030, compressing the window for safety work and nudging DOOM slightly above HEAVEN. Chip-export legislation and a merely temporary Ukraine truce reinforce a race dynamic rather than coordination, so PAUSE stays near 4% and my peace and labor timelines shift only modestly.",
+   "top": "N062",
+   "considered": [
+    "N043",
+    "N002",
+    "N027",
+    "N073",
+    "N112",
+    "N003",
+    "N004",
+    "N008",
+    "N021"
+   ]
   }
  ]
 }

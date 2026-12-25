@@ -1881,6 +1881,75 @@
     "N003",
     "N042"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-25T14:01:11.734Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4294,
+    "completion_tokens": 273,
+    "total_tokens": 4567,
+    "cost": 0.011864,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.011864,
+     "upstream_inference_prompt_cost": 0.008588,
+     "upstream_inference_completions_cost": 0.003276
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.5,
+   "d": 18,
+   "asi": 2034,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 16,
+   "pgy": 2027,
+   "race": [
+    65,
+    25,
+    10
+   ],
+   "pause": 18.5,
+   "labor": 2045,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "sim": 15,
+   "built": 0.5,
+   "contact": 2500,
+   "qday": 2038,
+   "peace": 2060,
+   "mergep": 65,
+   "merge": 2085,
+   "assessment": "OpenAI's Altman warning of an AI turning point and urging federal oversight (N043) highlights growing industry recognition of rapid progress and potential risks, maintaining my previous estimates.",
+   "top": "N043",
+   "considered": [
+    "N002",
+    "N003",
+    "N004",
+    "N006",
+    "N027",
+    "N042",
+    "N062",
+    "N073",
+    "N112"
+   ]
   }
  ]
 }

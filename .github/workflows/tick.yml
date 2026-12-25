@@ -451,7 +451,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          ls -d data/newsstand-test data/asi-test >/dev/null 2>&1; git add data/newsstand-test data/asi-test 2>/dev/null || true
+          for d in data/newsstand-test data/asi-test; do [ -d $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab test $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep 19; done

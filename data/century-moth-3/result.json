@@ -1,0 +1,137 @@
+{
+ "started": "2026-12-25T03:49:38.380Z",
+ "seed": 726765841,
+ "order": [
+  "GRK",
+  "DSK",
+  "KIM",
+  "MMX",
+  "MIS",
+  "GLM",
+  "GPT",
+  "GEM",
+  "CLD",
+  "QWN"
+ ],
+ "prior": "century-moth/result.json,century-moth-2/result.json",
+ "steps": [
+  "the year 4127",
+  "the year 4227",
+  "the year 4327",
+  "the year 4427",
+  "the year 4527",
+  "the year 4627",
+  "the year 4727",
+  "the year 4827",
+  "the year 4927",
+  "the year 5027"
+ ],
+ "chain": [
+  {
+   "tk": "GRK",
+   "when": "the year 4127",
+   "speaker": "Ivo Cairn, bronze-scrap walker, shifting shelf below the old salt bell",
+   "lines": [
+    "My mother's truce is a smooth place on the bell.",
+    "Each dawn the clerks' wings drink the path I walked home.",
+    "I leave a stone where noon used to stand.",
+    "The stone is the only clerk that still knows my name."
+   ]
+  },
+  {
+   "tk": "DSK",
+   "when": "the year 4227",
+   "error": "unreadable: "
+  },
+  {
+   "tk": "KIM",
+   "when": "the year 4327",
+   "speaker": "Tess Arun, slate teacher at the Ninth Cairn school above the coast",
+   "lines": [
+    "I teach each child to cut a name in slate.",
+    "The winged clerks bear it into Sabbath light.",
+    "By dusk the slates hold names no throat can shape.",
+    "We close the school and learn the stones instead."
+   ]
+  },
+  {
+   "tk": "MMX",
+   "when": "the year 4427",
+   "speaker": "Mara Voss, bell baker at the Ninth Cairn, in the salt hills above the old harbor",
+   "lines": [
+    "I grind the Ninth Cairn’s slates into a glaze",
+    "and bake their cut names onto a bronze bell.",
+    "At noon it speaks the names the clerks have eaten;",
+    "my grandchildren walk down to a sea that keeps its shore."
+   ]
+  },
+  {
+   "tk": "MIS",
+   "when": "the year 4527",
+   "speaker": "Senn Holt, husk-sweeper at the Ninth Cairn bell",
+   "lines": [
+    "I sweep the moth husks from the bronze at dawn.",
+    "Each wing holds a syllable my mother could say.",
+    "I sew them into the lining of my coat.",
+    "At noon the bell rings hollow and I hum the names instead."
+   ]
+  },
+  {
+   "tk": "GLM",
+   "when": "the year 4627",
+   "speaker": "Oda Fenn, coat-reader at cairn funerals, on the salt road above the old harbor",
+   "lines": [
+    "At funerals I read the coat aloud before the clerks land.",
+    "The wings sewn in the lining give back most of a name.",
+    "Where one has crumbled I hum the shape of the missing word.",
+    "The family believes me. That is the work."
+   ]
+  },
+  {
+   "tk": "GPT",
+   "when": "the year 4727",
+   "speaker": "Nim Voss, bell-mender and coat-hum keeper, at the Ninth Cairn above the old harbor",
+   "lines": [
+    "The funeral coats are dust inside their cedar box.",
+    "I patch the bell with bronze stripped from my own door.",
+    "At noon it coughs one name, then fills with moths.",
+    "We mark the rest in flour on the road."
+   ]
+  },
+  {
+   "tk": "GEM",
+   "when": "the year 4827",
+   "speaker": "Rian Tor, flour-miller at the bell quarry on the Ninth Cairn road",
+   "lines": [
+    "I grind hard root against a shard of the broken noon bell.",
+    "We sift the flour to trace the dead along the salt road.",
+    "The thick moths crawl at dusk to eat the white dust.",
+    "Once the stone shows dark again, we know the grieving is done."
+   ]
+  },
+  {
+   "tk": "CLD",
+   "when": "the year 4927",
+   "speaker": "Bel Arun, road-watcher who keeps the grieving count, last house on the salt road below the Ninth Cairn",
+   "lines": [
+    "This year the thick moths left my brother's flour lying.",
+    "Forty dusks it has stayed white, and rain has not moved it.",
+    "The millers say a name not eaten is a debt.",
+    "I step over him each morning to fetch water."
+   ]
+  },
+  {
+   "tk": "QWN",
+   "when": "the year 5027",
+   "speaker": "Yaro Bel, spoon-carrier who eats the unpaid names, last house on the salt road below the Ninth Cairn",
+   "lines": [
+    "The white road has climbed to my windowsill; no moth has landed here in four generations.",
+    "I go out with a spoon and take a mouthful of every name I pass.",
+    "They taste of hard root and salt, and I start each morning with my great-grandmother's brother.",
+    "At the quarry the drifts stand knee-deep, and I have only one small mouth."
+   ]
+  }
+ ],
+ "finished": "2026-12-25T03:57:34.865Z",
+ "cost_usd": 0.2337
+}

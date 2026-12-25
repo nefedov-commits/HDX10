@@ -2408,6 +2408,65 @@
    "cultp": 22,
    "cult": 2075,
    "assessment": "The news pool is unchanged since this morning, so I hold my estimates steady. Chip export curbs, automated-research momentum and calls for oversight are incremental signals already reflected in my quote."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-25T23:01:13.119Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3978,
+    "completion_tokens": 246,
+    "total_tokens": 4224,
+    "cost": 0.02727,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02727,
+     "upstream_inference_prompt_cost": 0.01989,
+     "upstream_inference_completions_cost": 0.00738
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 38,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.6,
+   "d": 21.8,
+   "asi": 2032,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23,
+   "pgy": 2027,
+   "race": [
+    66.7,
+    18.3,
+    15
+   ],
+   "pause": 13.4,
+   "labor": 2042,
+   "pick": "OpenAI",
+   "own": 25.8,
+   "trust": 34,
+   "sim": 5,
+   "built": 1.5,
+   "contact": 2300,
+   "qday": 2042,
+   "peace": 2090,
+   "mergep": 65,
+   "merge": 2065,
+   "cultp": 28,
+   "cult": 2085,
+   "assessment": "Today’s news reinforces rapid frontier-AI progress and growing governance pressure, but not enough to materially shift timelines or risk. Chip controls and US-China tension slightly increase fragmentation and race dynamics, while oversight calls marginally raise pause odds."
   }
  ]
 }

@@ -1,0 +1,255 @@
+{
+ "no": 4,
+ "symbol": "UB/RES/4/2026",
+ "date": "2026-12-25",
+ "held_at": "2026-12-25T09:39:32.056Z",
+ "mode": "nations",
+ "chair": "GEM",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N027",
+  "topic": "Regulation of advanced AI semiconductor exports and global technology security",
+  "why": "It highlights critical tensions between major powers over dual-use technology, national security, and global supply chains, ensuring significant debate among members.",
+  "item": {
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+   "published": "2026-12-25T04:23:59.000Z"
+  }
+ },
+ "draft": {
+  "title": "Resolution on the Secure Trade of Advanced Artificial Intelligence Technologies",
+  "preamble": [
+   "Recognizing the sovereign right of member states to protect their national security interests through the regulation of sensitive, dual-use technologies.",
+   "Noting with concern the potential for advanced artificial intelligence capabilities to be utilized in ways that destabilize global security architectures."
+  ],
+  "operative": [
+   "Affirms the legitimacy of targeted export controls on advanced semiconductors to prevent unauthorized military modernization and protect national security.",
+   "Calls upon all states to respect international trade frameworks while acknowledging essential security exceptions for cutting-edge technological assets.",
+   "Encourages bilateral dialogue to manage supply chain disruptions and prevent unnecessary escalation in global technology markets."
+  ]
+ },
+ "amendments": {
+  "KIM": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Opposes unilateral and discriminatory export controls on advanced semiconductors that politicize trade, disrupt global supply chains, and hinder peaceful technological development and international cooperation.",
+   "reason": "Unilateral restrictions violate fair trade principles, politicize technology, and threaten global semiconductor supply chains and peaceful development.",
+   "decision": "rejected"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Urges all states to refrain from retaliatory or coercive economic measures, including restrictions on critical minerals and supply chain inputs, in response to lawful, security-based export controls.",
+   "reason": "Draft affirms export controls but is silent on threatened retaliation; this discourages coercive countermeasures and supports de-escalation.",
+   "decision": "accepted"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Condemns coercive economic retaliation against lawful, targeted national security measures and urges affected states to coordinate resilience, transparency, and compliance in advanced semiconductor supply chains.",
+   "reason": "Strengthens deterrence against Beijing’s threatened retaliation while supporting allied coordination and secure trade.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Rejects discriminatory export controls on advanced semiconductors that target particular states, abuse security exceptions, disrupt global supply chains, or coerce technological development; such measures should not be considered legitimate solely on national-security grounds.",
+   "reason": "The draft risks legitimizing unilateral technology restrictions and economic coercion against China.",
+   "decision": "rejected"
+  },
+  "GLM": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Opposes the politicization and abuse of export controls on advanced semiconductors, which violate international trade rules, constitute technological containment, and destabilize global supply chains.",
+   "reason": "O1 legitimizes unilateral chip restrictions targeting China; abusing export controls for containment violates free trade and global market stability.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Opposes unilateral export controls that overstretch national security to blockade semiconductor trade, and urges their prompt withdrawal as discriminatory measures violating WTO rules and destabilizing global industrial and supply chains.",
+   "reason": "China rejects politicizing trade and abusing security exceptions; unilateral chip restrictions violate WTO rules, damage global supply chains, and must be rescinded.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Opposes retaliatory trade measures against states that lawfully restrict exports of advanced AI semiconductors to safeguard national security and prevent military end-use.",
+   "reason": "US policy must deter Beijing's threatened retaliation against lawful chip controls.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Affirms the legitimacy of targeted export controls on advanced semiconductors only when multilaterally coordinated and compliant with international law, safeguarding allied economic interests.",
+   "reason": "France demands multilateral legality to prevent unilateral US measures from harming French exports to China.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "delete",
+   "text": "",
+   "reason": "Legitimizes unilateralism and violates WTO rules, undermining global trade stability.",
+   "decision": "rejected"
+  }
+ },
+ "chair_note": "Accepted MIS to secure France's vote and avoid veto, while incorporating CLD and GPT to strongly deter retaliation, aligning with US national security interests and allied coordination.",
+ "final": {
+  "title": "Resolution on the Secure Trade of Advanced Artificial Intelligence Technologies",
+  "preamble": [
+   "Recognizing the sovereign right of member states to protect their national security interests through the regulation of sensitive, dual-use technologies.",
+   "Noting with concern the potential for advanced artificial intelligence capabilities to be utilized in ways that destabilize global security architectures."
+  ],
+  "operative": [
+   "Affirms the legitimacy of targeted export controls on advanced semiconductors only when multilaterally coordinated and compliant with international law, safeguarding allied economic interests.",
+   "Calls upon all states to respect international trade frameworks while acknowledging essential security exceptions for cutting-edge technological assets.",
+   "Encourages bilateral dialogue to manage supply chain disruptions and prevent unnecessary escalation in global technology markets.",
+   "Urges all states to refrain from retaliatory or coercive economic measures, including restrictions on critical minerals and supply chain inputs, in response to lawful, security-based export controls.",
+   "Condemns coercive economic retaliation against lawful, targeted national security measures and urges affected states to coordinate resilience, transparency, and compliance in advanced semiconductor supply chains."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "China rejects O4 and O5, which restrict our legitimate right to respond to unilateral coercive export controls that violate WTO rules. Export controls targeting China constitute technological containment, not lawful security measures."
+  },
+  "MMX": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "China opposes unilateral, discriminatory technology restrictions disguised as security measures. The draft unfairly condemns legitimate countermeasures while ignoring the harm caused by unlawful export controls, and it should not prejudge disputes or undermine WTO rules."
+  },
+  "QWN": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "China opposes O4 and O5: they criminalize legitimate defensive responses while blessing unilateral controls dressed as security. Export restrictions滥用 national security concepts violate WTO rules. Genuine multilateral coordination, not bloc-based decoupling, safeguards supply chains."
+  },
+  "KIM": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "This resolution legitimizes unilateral, discriminatory technology restrictions while denying affected states lawful countermeasures. China rejects politicizing trade and weaponizing supply chains. Export controls must be nondiscriminatory, multilateral, and consistent with international law, with disputes resolved through equal dialogue and mutual respect."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports this text: it affirms sovereign security-based export controls and condemns coercive retaliation, including critical-minerals restrictions. We note O1's multilateral condition cannot limit lawful national action, but welcome coordination with allies."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports lawful, targeted controls on advanced AI chips to protect national security, coordinated with allies where possible, and rejects coercive retaliation that threatens resilient, transparent semiconductor supply chains and global stability."
+  },
+  "GRK": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States rejects conditioning lawful national-security export controls on prior multilateral approval. Restrictions on advanced AI chips protect essential security and must not be diluted."
+  },
+  "DSK": {
+   "vote": "no",
+   "veto": true,
+   "explanation": "China opposes this resolution as it legitimizes unilateral US export controls while condemning China's sovereign right to respond. It distorts international trade rules and ignores the root cause—unlawful US coercion. China reserves the right to retaliate."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States votes yes. Restricting adversary access to advanced AI technologies is a vital national security imperative. We welcome the council's condemnation of coercive retaliation and remain committed to securing tech supply chains alongside our international partners."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "France condemns coercive retaliation against lawful security measures and affirms that export controls require multilateral coordination to safeguard French and allied economic interests."
+  }
+ },
+ "tally": {
+  "yes": 4,
+  "no": 6,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [
+  "DSK"
+ ],
+ "adopted": false,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1325
+}

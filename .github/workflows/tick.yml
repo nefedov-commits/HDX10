@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now' && github.event.inputs.task != 'stand-test' && github.event.inputs.task != 'asi-test' && github.event.inputs.task != 'century-test' && github.event.inputs.task != 'century-real' && github.event.inputs.task != 'century-moth2' && github.event.inputs.task != 'pitch-test' && github.event.inputs.task != 'moth-verse' && github.event.inputs.task != 'moth-forms' && github.event.inputs.task != 'greet'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now' && github.event.inputs.task != 'stand-test' && github.event.inputs.task != 'asi-test' && github.event.inputs.task != 'century-test' && github.event.inputs.task != 'century-real' && github.event.inputs.task != 'century-moth2' && github.event.inputs.task != 'pitch-test' && github.event.inputs.task != 'moth-verse' && github.event.inputs.task != 'moth-forms' && github.event.inputs.task != 'greet' && github.event.inputs.task != 'greet-joint'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -427,7 +427,7 @@ jobs:
 
   stand:
     # The Great Leak, newsstand version (each model edits its own paper) and the ASI chronicle: test runs
-    if: github.event.inputs.task == 'stand-test' || github.event.inputs.task == 'asi-test' || github.event.inputs.task == 'century-test' || github.event.inputs.task == 'century-real' || github.event.inputs.task == 'century-moth2' || github.event.inputs.task == 'pitch-test' || github.event.inputs.task == 'moth-verse' || github.event.inputs.task == 'moth-forms' || github.event.inputs.task == 'greet'
+    if: github.event.inputs.task == 'stand-test' || github.event.inputs.task == 'asi-test' || github.event.inputs.task == 'century-test' || github.event.inputs.task == 'century-real' || github.event.inputs.task == 'century-moth2' || github.event.inputs.task == 'pitch-test' || github.event.inputs.task == 'moth-verse' || github.event.inputs.task == 'moth-forms' || github.event.inputs.task == 'greet' || github.event.inputs.task == 'greet-joint'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -491,6 +491,11 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/greet.mjs
+      - name: Joint greeting
+        if: github.event.inputs.task == 'greet-joint'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/greetjoint.mjs
       - name: Pitch
         if: github.event.inputs.task == 'pitch-test'
         env:

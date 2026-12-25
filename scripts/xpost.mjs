@@ -41,11 +41,12 @@ const PCT = [
   { k: 'sim', i: 13, name: () => 'SIMULATION' },
   { k: 'built', i: 14, name: () => 'ALREADY BUILT' },
   { k: 'mergep', i: 19, name: () => 'MERGE odds' },
+  { k: 'cultp', i: 21, name: () => 'AI CULT odds' },
   { k: 'race0', i: 5, name: () => 'US leads the race' }
 ];
 const YRS = [
   { k: 'agi', i: 4, name: () => 'AGI ETA' }, { k: 'labor', i: 8, name: () => 'LABOR ETA' }, { k: 'qday', i: 16, name: () => 'Q-DAY ETA' },
-  { k: 'peace', i: 17, name: () => 'PEACE ETA' }, { k: 'merge', i: 18, name: () => 'MERGE ETA' }, { k: 'contact', i: 15, name: () => 'CONTACT ETA' }
+  { k: 'peace', i: 17, name: () => 'PEACE ETA' }, { k: 'merge', i: 18, name: () => 'MERGE ETA' }, { k: 'contact', i: 15, name: () => 'CONTACT ETA' }, { k: 'cult', i: 20, name: () => 'CULT ETA' }
 ];
 const val = (d, k) => k === 'race0' ? (d.race || [])[0] : d[k];
 function indexOfDay(day, prev) {

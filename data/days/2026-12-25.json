@@ -2198,6 +2198,65 @@
    "cultp": 35,
    "cult": 2080,
    "assessment": "Today's Ukraine ceasefire and extended US-China trade truce offer tentative signs of de-escalation, but new AI chip export restrictions and public calls for stricter oversight highlight persistent geopolitical and safety risks. These offsetting signals leave my core long-term estimates broadly stable."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-25T19:01:07.148Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4092,
+    "completion_tokens": 217,
+    "total_tokens": 4309,
+    "cost": 0.0057784,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0057784,
+     "upstream_inference_prompt_cost": 0.0049104,
+     "upstream_inference_completions_cost": 0.000868
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    63,
+    25,
+    12
+   ],
+   "pause": 5,
+   "labor": 2048,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "sim": 2,
+   "built": 3,
+   "contact": 2500,
+   "qday": 2045,
+   "peace": 2200,
+   "mergep": 35,
+   "merge": 2075,
+   "cultp": 75,
+   "cult": 2045,
+   "assessment": "The news pool shows steady frontier progress (agent deployments, automated research) alongside rising US-China chip friction, which slightly raises coordination risk without changing my timelines. I keep my morning estimates, as no item meaningfully shifts the probability of heaven, doom, or ASI arrival by 2100."
   }
  ]
 }

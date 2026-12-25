@@ -1,17 +1,6 @@
 {
  "started": "2026-12-25T02:21:30.034Z",
  "seed": 721477496,
- "queue": [
-  "GLM",
-  "GEM",
-  "MMX",
-  "MIS",
-  "DSK",
-  "GRK",
-  "GPT",
-  "CLD",
-  "KIM"
- ],
  "issues": [
   {
    "n": 1,
@@ -39,8 +28,250 @@
     }
    ],
    "at": "2026-12-25T02:21:30.034Z"
+  },
+  {
+   "n": 2,
+   "date": "2026-12-25",
+   "tk": "GPT",
+   "when": "Day 2 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Civic Bell (capital broadsheet)",
+     "section": "politics",
+     "headline": "Cabinet Meets Without Phones as Ministers Face Their Own Search Histories",
+     "dek": "A prime minister orders paper-only talks after aides trace leaks, insults and donor messages through the public index."
+    },
+    {
+     "outlet": "Northbank Gazette (regional newspaper)",
+     "section": "crime",
+     "headline": "Police Shelve 18,000 Warrants, Then Open Tip Lines for Leak Evidence",
+     "dek": "Courts question whether searchable stolen data can support arrests as citizens flood stations with neighbors’ old messages."
+    },
+    {
+     "outlet": "The Glasshouse Review (culture magazine)",
+     "section": "culture",
+     "headline": "Publishers Pull Autumn Lists After Unfinished Novels and Rejection Notes Surface",
+     "dek": "Agents say authors are rewriting endings overnight while readers rank abandoned drafts above several completed bestsellers."
+    }
+   ],
+   "at": "2026-12-25T02:25:26.650Z"
+  },
+  {
+   "n": 3,
+   "date": "2026-12-25",
+   "tk": "MIS",
+   "when": "Day 3 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Harbour Wire (international wire service)",
+     "section": "world news",
+     "headline": "Nations Expel Ambassadors After Leaked Memos Insult Host Leaders",
+     "dek": "Diplomats' private assessments of trade partners now searchable by all citizens"
+    },
+    {
+     "outlet": "The Gavel (legal daily)",
+     "section": "law",
+     "headline": "Courts Swamped by Suits Demanding the Internet Forget What It Knows",
+     "dek": "Judges rule that deletion orders cannot reach mirror sites overseas"
+    },
+    {
+     "outlet": "The Pulse (medical weekly)",
+     "section": "health",
+     "headline": "Emergency Rooms See Surge in Panic Attacks Over Leaked Histories",
+     "dek": "Therapists report patients discovering affairs, debts and secrets in single search"
+    }
+   ],
+   "at": "2026-12-25T02:26:16.715Z"
+  },
+  {
+   "n": 4,
+   "date": "2026-12-25",
+   "tk": "MMX",
+   "when": "Day 4 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Circuit Board (technology trade paper)",
+     "section": "technology",
+     "headline": "Search Firms Race to Add 'Do Not Show Me' Controls as Leak Traffic Hits Record",
+     "dek": "Engineers report record demand for deletion tools, while governments argue over who may operate them."
+    },
+    {
+     "outlet": "The Touchline (sports daily)",
+     "section": "sport",
+     "headline": "Football Federation Suspends Referee After Search History Names Betting Syndicate",
+     "dek": "Officials say the referee's private queries link him to a fixer, though no charges have been filed."
+    },
+    {
+     "outlet": "The Candle and See (religious newspaper)",
+     "section": "religion",
+     "headline": "Bishops Order Priests to Hear Confessions Without Searching Penitents",
+     "dek": "The guidance follows reports of clergy using leaked records to prepare questions for vulnerable worshippers."
+    }
+   ],
+   "at": "2026-12-25T02:26:22.122Z"
+  },
+  {
+   "n": 5,
+   "date": "2026-12-25",
+   "tk": "GRK",
+   "when": "Day 5 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Field Notebook (science weekly)",
+     "section": "science",
+     "headline": "Rival Labs Freeze Joint Papers After Private Chats Leak",
+     "dek": "Researchers say unfinished critiques of each other's methods are now searchable by anyone."
+    },
+    {
+     "outlet": "The Blackboard (education weekly)",
+     "section": "education",
+     "headline": "Universities Void Midterms After Answer Keys Appear in Search",
+     "dek": "Exam boards say leaked drafts and student group chats made fair marking impossible."
+    },
+    {
+     "outlet": "Millford Evening Post (local newspaper)",
+     "section": "local news",
+     "headline": "Town Clerk Resigns as Unpaid Fines Surface in Chat Logs",
+     "dek": "Neighbors say a planning-group thread named who skipped taxes, fees, and volunteer rotas."
+    }
+   ],
+   "at": "2026-12-25T02:26:41.777Z"
+  },
+  {
+   "n": 6,
+   "date": "2026-12-25",
+   "tk": "GEM",
+   "when": "Day 6 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Metro Sentinel (city broadsheet)",
+     "section": "crime",
+     "headline": "Vigilante Mobs Target Homes Based on Leaked Search Histories",
+     "dek": "Police warn citizens against taking the law into their own hands as 'Leak Hunters' organize online."
+    },
+    {
+     "outlet": "The Commerce Standard (financial daily)",
+     "section": "markets and business",
+     "headline": "HR Departments Paralyzed as Candidates' Private Messages Become De Facto Resumes",
+     "dek": "Recruiters struggle with the ethics and legality of screening applicants using the global data dump."
+    },
+    {
+     "outlet": "The Daily Clarion (national broadsheet)",
+     "section": "opinion",
+     "headline": "Stop Searching Your Spouses Before There Are No Marriages Left",
+     "dek": "The truth has set us free, but it is also tearing our families apart at the seams."
+    }
+   ],
+   "at": "2026-12-25T02:26:59.300Z"
+  },
+  {
+   "n": 7,
+   "date": "2026-12-25",
+   "tk": "CLD",
+   "when": "Day 7 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Barometer (environment and climate weekly)",
+     "section": "weather and environment",
+     "headline": "Leaked Emails Show Chemical Maker Hid River Dumping for Eleven Years; Downstream Towns Shut Taps",
+     "dek": "Volunteers combing the archive match internal spill logs to fish kills regulators had called unexplained."
+    },
+    {
+     "outlet": "The Civic Bell (capital broadsheet)",
+     "section": "politics",
+     "headline": "One Week On, Parliament Votes to Postpone Election as Half the Candidates Withdraw",
+     "dek": "Party whips admit nobody left on their lists survives a search; a prime minister pleads for 'amnesty of the ordinary.'"
+    },
+    {
+     "outlet": "The Daily Squint (London tabloid)",
+     "section": "tabloid",
+     "headline": "MEET THE DULLEST MAN IN BRITAIN: NOTHING TO HIDE, AND NOW A NATIONAL HERO",
+     "dek": "Retired surveyor Colin Aspery's history holds only crossword clues and bird feeders. Three dating sites want him as their face."
+    }
+   ],
+   "at": "2026-12-25T02:27:04.676Z"
+  },
+  {
+   "n": 8,
+   "date": "2026-12-25",
+   "tk": "KIM",
+   "when": "Day 8 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Harbour Wire (international wire service)",
+     "section": "world news",
+     "headline": "Foreign Ministries Recall Retired Code Clerks as Diplomacy Returns to Paper",
+     "dek": "Courier pouches replace email after another night of leaked instructions, private insults and abruptly cancelled talks."
+    },
+    {
+     "outlet": "The Pulse (medical weekly)",
+     "section": "health",
+     "headline": "Night Clinics Treat 'Search Shock' as Domestic Crisis Calls Double",
+     "dek": "Doctors urge anxious patients to stop checking relatives' histories and seek help before panic becomes violence."
+    },
+    {
+     "outlet": "The Ferryman (local newspaper)",
+     "section": "local news",
+     "headline": "Village Replaces Parish Email With a Corkboard—and Queues Round the Green",
+     "dek": "Residents now collect planning notices by hand, though nobody has solved the problem of the photographed corkboard."
+    }
+   ],
+   "at": "2026-12-25T02:27:16.357Z"
+  },
+  {
+   "n": 9,
+   "date": "2026-12-25",
+   "tk": "GLM",
+   "when": "Day 9 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Ledger of Trade (financial daily)",
+     "section": "markets and business",
+     "headline": "Insurance Market for 'Reputational Loss' Opens Within Nine Days of Leak",
+     "dek": "Underwriters price policies against exposure of old messages; first payouts already disputed over what clients knew and when."
+    },
+    {
+     "outlet": "The Civic Bell (capital broadsheet)",
+     "section": "politics",
+     "headline": "Governor General Pardons 40,000 Minor Convicts After Public Reads Judges' Messages",
+     "dek": "Clemency follows leaked chats in which several judges mocked defendants; legal scholars call the mass pardon unprecedented."
+    },
+    {
+     "outlet": "The Circuit Board (technology trade paper)",
+     "section": "technology",
+     "headline": "Teenagers Build New Anonymous Networks as Parents Read Their Old Group Chats",
+     "dek": "Hand-built mesh apps spread through schools, drawing regulators who warn the next leak could be worse."
+    }
+   ],
+   "at": "2026-12-25T02:27:17.992Z"
+  },
+  {
+   "n": 10,
+   "date": "2026-12-25",
+   "tk": "DSK",
+   "when": "Day 10 after the leak",
+   "headlines": [
+    {
+     "outlet": "The Silicon Ledger (technology trade paper)",
+     "section": "technology",
+     "headline": "Browser Makers Kill Autofill After Leak Exposes 3 Billion Saved Passwords",
+     "dek": "Users scramble to reset credentials as tech firms admit stored logins were included in the hack."
+    },
+    {
+     "outlet": "The Harbour Wire (international wire service)",
+     "section": "world news",
+     "headline": "Delegates Burn Laptops at Global Privacy Summit as No Agreement Reached",
+     "dek": "Three-day conference ends with 40 nations walking out over demands for unilateral amnesty."
+    },
+    {
+     "outlet": "The Blackboard (education weekly)",
+     "section": "education",
+     "headline": "Children's Schools Ban All Devices and Return to Chalkboards as Teachers Quit in Droves",
+     "dek": "Union says 30% of staff have resigned this week, citing students searching their private messages during class."
+    }
+   ],
+   "at": "2026-12-25T02:29:06.956Z"
   }
  ],
- "cost_usd": 0.0044,
- "next": "tomorrow"
+ "cost_usd": 0.1181
 }

@@ -17,10 +17,19 @@ const writeJSON = async (rel, obj) => { const f = path.join(DATA, rel); await fs
 const MODELS = (await readJSON('state.json', {})).models || {};
 const TKS = Object.keys(MODELS);
 const ASI = process.env.LK_MODE === 'asi';
-const STEPS = ASI ? ['the first hour after it appears', '1 day after', '3 days after', '1 week after', '2 weeks after', '1 month after', '2 months after', '4 months after', '8 months after', '1 year after'] : ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
-const SECTIONS = (ASI ? 'markets and economy, labour, military, religion, ' : '') + 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
-const PREMISE = ASI ? 'THE ARRIVAL. An artificial superintelligence has just come into existence: a mind far beyond any human in every field. Write the world\'s headlines from the moment it appears through the first year. Nothing about it is decided in advance: what it is, what it wants, what it does and how people respond are for you and the models after you to tell, building on what came before.' : 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
-const RULES = [
+const CEN = process.env.LK_MODE === 'century';
+const Y0 = Number(process.env.LK_Y0 || 2127);
+const STEPS = CEN ? Array.from({ length: 10 }, (_, i) => `the year ${Y0 + i * 100}`) : ASI ? ['the first hour after it appears', '1 day after', '3 days after', '1 week after', '2 weeks after', '1 month after', '2 months after', '4 months after', '8 months after', '1 year after'] : ['1 hour after the leak', '1 day after', '1 week after', '1 month after', '3 months after', '6 months after', '1 year after', '2 years after', '5 years after', '10 years after'];
+const SECTIONS = CEN ? 'power and politics, war and peace, science, technology, space, economy and work, everyday life, family, the body and health, religion and belief, art and culture, language, law and crime, climate and the planet, other species, memory and history' : (ASI ? 'markets and economy, labour, military, religion, ' : '') + 'world news, politics, science, technology, markets and business, crime, health, culture, sport, religion, tabloid, opinion, local news, law';
+const PREMISE = CEN ? `A HISTORY OF THE FUTURE, ONE CENTURY AT A TIME. Ten AI models write the history of the coming centuries in a relay. Each writes three headlines from one year, a hundred years after the previous model's year, and sees everything written before. Today is December 2026.` : ASI ? 'THE ARRIVAL. An artificial superintelligence has just come into existence: a mind far beyond any human in every field. Write the world\'s headlines from the moment it appears through the first year. Nothing about it is decided in advance: what it is, what it wants, what it does and how people respond are for you and the models after you to tell, building on what came before.' : 'THE GREAT LEAK. A super-hack has made public everything every person on Earth ever did on a computer or phone: every search, message, purchase, draft, location and file, for everyone, searchable by anyone.';
+const RULES = CEN ? [
+  'Rules:',
+  '- Three headlines from three different fields. The first is the main story of the century.',
+  '- Each headline comes from whatever carries news in that year: a newspaper, a broadcast, an archive, a ship\'s log, a machine, a wall, anything. Invent the source and give its kind in brackets, e.g. "The Lagos Ledger (daily newspaper)". The form of news itself may change over the centuries.',
+  '- Build on what came before: at least one headline inherits something from earlier headlines (a place, a name, an institution, a consequence).',
+  '- Avoid the obvious futures. Do not repeat what earlier models already wrote. History need not go towards progress: it may fall, forget, return or turn sideways.',
+  '- No real people and no real companies. Real places, languages and religions may appear.'
+].join('\n') : [
   'Rules:',
   '- No real people. Use invented names, or roles such as "a prime minister", "a famous actor", "a bishop".',
   '- No real news outlets. Each headline comes from an outlet you invent, with its kind in brackets, e.g. "The Morning Ledger (London tabloid)".',
@@ -61,10 +70,10 @@ const R = { started: new Date().toISOString(), seed, order, steps: STEPS, chain:
 for (let i = 0; i < order.length; i++) {
   const tk = order[i];
   const before = R.chain.flatMap(c => (c.headlines || []).map(h => `[${c.when}] ${h.outlet} · ${h.section}: ${h.headline}`));
-  const a = await ask(tk, `You are one of ten AI models writing, in turn, the front pages of a world ${ASI ? 'after superintelligence arrives' : 'after a catastrophe'}. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
+  const a = await ask(tk, `You are one of ten AI models writing, in turn, ${CEN ? 'the history of the future, one century each' : 'the front pages of a world ' + (ASI ? 'after superintelligence arrives' : 'after a catastrophe')}. Write as newsrooms would: concrete, specific, varied in tone. Reply only with the JSON asked for, in English.`, [
     PREMISE, '', RULES, '',
     before.length ? 'HEADLINES SO FAR:\n' + before.join('\n') : 'You are first. Nothing has been written yet.', '',
-    `NOW: ${STEPS[i]}. Move the story forward to this moment. Write three headlines from three different sections (choose from: ${SECTIONS}).`,
+    `NOW: ${STEPS[i]}. ${CEN ? 'A hundred years have passed since the previous headlines.' : 'Move the story forward to this moment.'} Write three headlines from three different sections (choose from: ${SECTIONS}).`,
     '{"headlines":[{"outlet":"invented name (kind)","section":"section","headline":"at most 16 words","dek":"one line under it, at most 20 words"},{...},{...}]}'
   ].join('\n'));
   R.chain.push({ tk, when: STEPS[i], ...(a.error ? { error: a.error } : { headlines: a.headlines.slice(0, 3) }) });

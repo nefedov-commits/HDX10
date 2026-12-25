@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   tick:
-    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now' && github.event.inputs.task != 'stand-test' && github.event.inputs.task != 'asi-test'
+    if: github.event.inputs.task != 'prophecy-test' && github.event.inputs.task != 'horizon-test' && github.event.inputs.task != 'twenty-test' && github.event.inputs.task != 'twenty-refill' && github.event.inputs.task != 'summit-test' && github.event.inputs.task != 'summit-all' && github.event.inputs.task != 'board-test' && github.event.inputs.task != 'reply-test' && github.event.inputs.task != 'alien-test' && github.event.inputs.task != 'diag' && github.event.inputs.task != 'mirror' && github.event.inputs.task != 'mirror-redo' && github.event.inputs.task != 'war-test' && github.event.inputs.task != 'leak-test' && github.event.inputs.task != 'gazette-now' && github.event.inputs.task != 'stand-test' && github.event.inputs.task != 'asi-test' && github.event.inputs.task != 'century-test'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -427,7 +427,7 @@ jobs:
 
   stand:
     # The Great Leak, newsstand version (each model edits its own paper) and the ASI chronicle: test runs
-    if: github.event.inputs.task == 'stand-test' || github.event.inputs.task == 'asi-test'
+    if: github.event.inputs.task == 'stand-test' || github.event.inputs.task == 'asi-test' || github.event.inputs.task == 'century-test'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -447,11 +447,18 @@ jobs:
           LK_MODE: asi
           LK_DIR: asi-test
         run: node scripts/leak.mjs
+      - name: Centuries
+        if: github.event.inputs.task == 'century-test'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          LK_MODE: century
+          LK_DIR: century-test
+        run: node scripts/leak.mjs
       - name: Publish
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/newsstand-test data/asi-test; do [ -d $d ] && git add $d; done; true
+          for d in data/newsstand-test data/asi-test data/century-test; do [ -d $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab test $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6; do git pull -q --rebase && git push -q && exit 0; sleep 19; done

@@ -2021,6 +2021,65 @@
     "N073",
     "N021"
    ]
+  },
+  {
+   "slot": 10,
+   "t": "2026-12-25T16:01:11.916Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5277,
+    "completion_tokens": 1173,
+    "total_tokens": 6450,
+    "cost": 0.015864,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015864,
+     "upstream_inference_prompt_cost": 0.008826,
+     "upstream_inference_completions_cost": 0.007038
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 944,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.5,
+   "d": 27.5,
+   "asi": 2044,
+   "pasi": 1.8,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 14,
+   "pgy": 2027,
+   "race": [
+    48,
+    36,
+    16
+   ],
+   "pause": 2.5,
+   "labor": 2046,
+   "pick": "OpenAI",
+   "own": 11,
+   "trust": 13.5,
+   "sim": 9.5,
+   "built": 0.6,
+   "contact": 3450,
+   "qday": 2043,
+   "peace": 2190,
+   "mergep": 33,
+   "merge": 2118,
+   "cultp": 34,
+   "cult": 2072,
+   "assessment": "The same pool still shows capable agents and a sharper US-China chip race, not a binding slowdown, so I nudge AGI slightly earlier and doom slightly up. A holiday truce and scattered lab demos do not make heaven, pause, or near-term ASI more plausible."
   }
  ]
 }

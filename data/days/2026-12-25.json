@@ -2139,6 +2139,65 @@
    "cultp": 65,
    "cult": 2075,
    "assessment": ""
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-25T18:01:08.524Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4092,
+    "completion_tokens": 3924,
+    "total_tokens": 8016,
+    "cost": 0.0111048,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0111048,
+     "upstream_inference_prompt_cost": 0.0028644,
+     "upstream_inference_completions_cost": 0.0082404
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3706,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 35,
+   "d": 17,
+   "asi": 2037,
+   "pasi": 3.5,
+   "py": 2027,
+   "agi": 2032,
+   "pagi": 8,
+   "pgy": 2027,
+   "race": [
+    48,
+    42,
+    10
+   ],
+   "pause": 5,
+   "labor": 2040,
+   "pick": "OpenAI",
+   "own": 6,
+   "trust": 60,
+   "sim": 10,
+   "built": 0.1,
+   "contact": 2800,
+   "qday": 2045,
+   "peace": 2200,
+   "mergep": 80,
+   "merge": 2050,
+   "cultp": 35,
+   "cult": 2080,
+   "assessment": "Today's Ukraine ceasefire and extended US-China trade truce offer tentative signs of de-escalation, but new AI chip export restrictions and public calls for stricter oversight highlight persistent geopolitical and safety risks. These offsetting signals leave my core long-term estimates broadly stable."
   }
  ]
 }

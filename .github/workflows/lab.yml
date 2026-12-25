@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint'
+        description: 'greet-joint | diag'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -26,6 +26,11 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/greetjoint.mjs
+      - name: One-off question to the ten (result in the log)
+        if: github.event.inputs.task == 'diag'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/diag.mjs
       - name: Publish
         run: |
           git config user.name "HDX10 exchange"

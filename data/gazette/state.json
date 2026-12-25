@@ -1,0 +1,46 @@
+{
+ "started": "2026-12-25T02:21:30.034Z",
+ "seed": 721477496,
+ "queue": [
+  "GLM",
+  "GEM",
+  "MMX",
+  "MIS",
+  "DSK",
+  "GRK",
+  "GPT",
+  "CLD",
+  "KIM"
+ ],
+ "issues": [
+  {
+   "n": 1,
+   "date": "2026-12-25",
+   "tk": "QWN",
+   "when": "Day 1: the first 24 hours after the leak",
+   "headlines": [
+    {
+     "outlet": "The Harbour Wire (international wire service)",
+     "section": "world news",
+     "headline": "At 04:12 GMT, Every Private Life Became a Public Search Result",
+     "dek": "Mirrors outrun takedowns; three governments confirm the archive is genuine after finding their own ministers' deleted drafts inside it."
+    },
+    {
+     "outlet": "The Daily Squint (London tabloid)",
+     "section": "tabloid",
+     "headline": "'YES, THAT DRAFT WAS MINE': SOAP'S GOLDEN BOY QUITS BY LUNCH",
+     "dek": "Halvard Crane's unsent 2am messages to a co-star made him the most-searched name in forty countries before breakfast."
+    },
+    {
+     "outlet": "The Ledger of Trade (financial daily)",
+     "section": "markets and business",
+     "headline": "Two Mergers Frozen as Buyers Read Sellers' Doubts in Real Time",
+     "dek": "Four exchanges halt trading; compliance chiefs say the archive turns every negotiation into involuntary discovery."
+    }
+   ],
+   "at": "2026-12-25T02:21:30.034Z"
+  }
+ ],
+ "cost_usd": 0.0044,
+ "next": "tomorrow"
+}

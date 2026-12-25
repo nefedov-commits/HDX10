@@ -56,7 +56,7 @@ const SESSIONS = [
   { at: '2026-12-30 14:00', phase: 'Inside', left: 60 },
   { at: '2026-12-30 20:00', phase: 'Inside', left: 40 },
   { at: '2026-12-31 14:00', phase: 'Inside', left: 20 },
-  { at: '2026-12-31 20:00', phase: 'Inside', left: 3, last: true }
+  { at: '2027-01-01 00:00', phase: 'Inside', left: 3, last: true }   // midnight at the turn of the year
 ];
 const RETURN = [ // if the crew turns back and the override is not used
   { phase: 'Return', r: 1.01 }, { phase: 'Return', r: 1.5 }, { phase: 'Return', r: 5 }, { phase: 'Return', r: 20 }, { phase: 'Return', r: 60 }, { phase: 'Return', r: 150, last: true }

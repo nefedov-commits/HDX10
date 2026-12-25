@@ -2080,6 +2080,65 @@
    "cultp": 34,
    "cult": 2072,
    "assessment": "The same pool still shows capable agents and a sharper US-China chip race, not a binding slowdown, so I nudge AGI slightly earlier and doom slightly up. A holiday truce and scattered lab demos do not make heaven, pause, or near-term ASI more plausible."
+  },
+  {
+   "slot": 11,
+   "t": "2026-12-25T17:01:10.782Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4127,
+    "completion_tokens": 2281,
+    "total_tokens": 6408,
+    "cost": 0.0256278,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0256278,
+     "upstream_inference_prompt_cost": 0.00680955,
+     "upstream_inference_completions_cost": 0.01881825
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2108,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27.3,
+   "d": 16.1,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58.5,
+    33.5,
+    8
+   ],
+   "pause": 4,
+   "labor": 2054,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "sim": 5,
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2036,
+   "peace": 2125,
+   "mergep": 80,
+   "merge": 2060,
+   "cultp": 65,
+   "cult": 2075,
+   "assessment": ""
   }
  ]
 }

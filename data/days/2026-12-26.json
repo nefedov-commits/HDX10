@@ -1763,6 +1763,77 @@
     "N015",
     "N096"
    ]
+  },
+  {
+   "slot": 6,
+   "t": "2026-12-26T12:01:06.786Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4137,
+    "completion_tokens": 2147,
+    "total_tokens": 6284,
+    "cost": 0.01315236,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01315236,
+     "upstream_inference_prompt_cost": 0.00645372,
+     "upstream_inference_completions_cost": 0.00669864
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1896,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 26,
+   "d": 25,
+   "asi": 2035,
+   "pasi": 1.8,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 25,
+   "pgy": 2027,
+   "race": [
+    59.5,
+    29,
+    11.5
+   ],
+   "pause": 5,
+   "labor": 2045,
+   "pick": "OpenAI",
+   "own": 13.5,
+   "trust": 23.5,
+   "sim": 18,
+   "built": 0.1,
+   "contact": 2500,
+   "qday": 2050,
+   "peace": 2110,
+   "mergep": 25,
+   "merge": 2200,
+   "cultp": 30,
+   "cult": 2075,
+   "assessment": "The US chip bill (N020) hardens US-China AI rivalry, slightly increasing doom and shifting ASI race odds toward the US. No transformative AI news appeared, so AGI/ASI timelines and other long-run estimates stay near previous levels.",
+   "top": "N020",
+   "considered": [
+    "N001",
+    "N015",
+    "N055",
+    "N080",
+    "N096",
+    "N113",
+    "N024",
+    "N088",
+    "N042"
+   ]
   }
  ]
 }

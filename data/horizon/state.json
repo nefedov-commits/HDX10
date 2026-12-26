@@ -160,9 +160,9 @@
    "last": true
   }
  ],
- "done": 4,
- "ship_hours": 24,
- "earth_hours": 24.57156759171622,
+ "done": 5,
+ "ship_hours": 30,
+ "earth_hours": 31.920036820065754,
  "revealed": {
   "session": 4,
   "round": 1

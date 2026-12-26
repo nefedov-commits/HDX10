@@ -1557,6 +1557,77 @@
     "N041",
     "N112"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-26T09:01:08.725Z",
+   "tk": "MIS",
+   "session": 1,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4186,
+    "completion_tokens": 3488,
+    "total_tokens": 7674,
+    "cost": 0.010255,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.010255,
+     "upstream_inference_prompt_cost": 0.0029302,
+     "upstream_inference_completions_cost": 0.0073248
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3244,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 34,
+   "d": 18,
+   "asi": 2036,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2032,
+   "pagi": 9,
+   "pgy": 2027,
+   "race": [
+    49,
+    41,
+    10
+   ],
+   "pause": 4,
+   "labor": 2039,
+   "pick": "OpenAI",
+   "own": 6,
+   "trust": 60,
+   "sim": 10,
+   "built": 0.1,
+   "contact": 2800,
+   "qday": 2045,
+   "peace": 2200,
+   "mergep": 80,
+   "merge": 2050,
+   "cultp": 38,
+   "cult": 2080,
+   "assessment": "Automated research dominating the year's biggest AI conference signals capability acceleration that nudges ASI and AGI timelines slightly earlier, while chip-access restrictions and ongoing conflicts temper hopes for a pause and keep doom risk elevated.",
+   "top": "N055",
+   "considered": [
+    "N001",
+    "N020",
+    "N015",
+    "N113",
+    "N047",
+    "N066",
+    "N019",
+    "N060",
+    "N096"
+   ]
   }
  ]
 }

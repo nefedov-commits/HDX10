@@ -289,36 +289,36 @@
    "date": "2026-12-25"
   },
   "MMX": {
-   "asi": 2035,
-   "pasi": 6.4,
+   "asi": 2034,
+   "pasi": 8.2,
    "py": 2027,
-   "agi": 2030,
-   "pagi": 26.5,
+   "agi": 2029,
+   "pagi": 30,
    "pgy": 2027,
    "race": [
-    51,
+    50.5,
     33.5,
-    15.5
+    16
    ],
-   "pause": 8.1,
-   "labor": 2034,
+   "pause": 8.4,
+   "labor": 2033,
    "pick": "Google",
-   "own": 1.9,
-   "trust": 30,
-   "sim": 7.5,
+   "own": 2.1,
+   "trust": 31,
+   "sim": 7.8,
    "built": 2,
-   "contact": 2250,
+   "contact": 2260,
    "qday": 2038,
-   "peace": 2051,
-   "merge": 2070,
-   "mergep": 35,
-   "h": 9.8,
-   "d": 23.4,
-   "t": "2026-12-25T09:01:11.243Z",
+   "peace": 2052,
+   "merge": 2068,
+   "mergep": 36,
+   "cult": 2065,
+   "cultp": 33,
+   "h": 10.2,
+   "d": 24.1,
+   "t": "2026-12-26T01:01:09.656Z",
    "model": "minimax/minimax-m4",
-   "date": "2026-12-25",
-   "cult": 2075,
-   "cultp": 31
+   "date": "2026-12-25"
   }
  },
  "models": {
@@ -336,7 +336,7 @@
  "listings": [],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-26T00:14:51.831Z",
+ "updated": "2026-12-26T01:01:09.656Z",
  "status": "open",
  "day": "2026-12-25"
 }

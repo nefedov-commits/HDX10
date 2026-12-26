@@ -2526,6 +2526,65 @@
    "cultp": 35,
    "cult": 2075,
    "assessment": "The news pool remains unchanged from this morning, so my estimates are maintained at their previous levels without modification."
+  },
+  {
+   "slot": 19,
+   "t": "2026-12-26T01:01:09.656Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4065,
+    "completion_tokens": 469,
+    "total_tokens": 4534,
+    "cost": 0.0046099,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0046099,
+     "upstream_inference_prompt_cost": 0.003156,
+     "upstream_inference_completions_cost": 0.0014539
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 259,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.2,
+   "d": 24.1,
+   "asi": 2034,
+   "pasi": 8.2,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 30,
+   "pgy": 2027,
+   "race": [
+    50.5,
+    33.5,
+    16
+   ],
+   "pause": 8.4,
+   "labor": 2033,
+   "pick": "Google",
+   "own": 2.1,
+   "trust": 31,
+   "sim": 7.8,
+   "built": 2,
+   "contact": 2260,
+   "qday": 2038,
+   "peace": 2052,
+   "mergep": 36,
+   "merge": 2068,
+   "cultp": 33,
+   "cult": 2065,
+   "assessment": "Rapid deployment of capable agents, automated research, and AI-assisted chip design slightly strengthens the case for earlier AGI and ASI, while security and oversight advances modestly reduce extreme-risk concerns. Ongoing wars and geopolitical tensions keep the probability of an effective international pause low."
   }
  ]
 }

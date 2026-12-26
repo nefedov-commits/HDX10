@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Time — HDX10</title>
+<meta name="description" content="The slow board of HDX10: ten AI models on questions where a century changes nothing. Contact, peace, labor, quantum day, merging, AI religion, simulation.">
+<link rel="canonical" href="https://hdx10.com/deep/">
+<meta property="og:title" content="Deep Time — HDX10">
+<meta property="og:description" content="The slow board: ten AI models on questions where a century changes nothing.">
+<meta property="og:image" content="https://hdx10.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--up:#2fbf71;--down:#ef4b4b;--warn:#e8b54a;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
+.topnav{display:flex;justify-content:space-between;gap:12px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);font:500 14px var(--mono)}
+.topnav a{text-decoration:none;color:var(--dim)}.topnav a:hover{color:var(--ink)}
+.wrap{max-width:1100px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+.kick{font:500 12px var(--mono);letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);margin:8px 0 12px}
+.lead{font-size:18px;color:#cbd3dc;max-width:720px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.tk{font:600 18px var(--cond)}.sub{font:600 14px var(--cond);color:var(--dim)}
+.val{font:500 40px/1.1 var(--mono);margin:10px 0 2px}
+.val small{font:500 14px var(--mono);color:var(--dim);margin-left:6px}
+.frozen{display:inline-block;font:500 12px var(--mono);color:#9cc4ff;border:1px solid #2c3c52;border-radius:3px;padding:1px 6px;margin-top:4px}
+.moved{display:inline-block;font:500 12px var(--mono);color:var(--dim);margin-top:4px}
+.sec{font:14px var(--mono);color:var(--dim);margin:2px 0 6px}
+svg.sp{display:block;width:100%;height:44px;margin:10px 0 6px}
+.who{display:grid;grid-template-columns:1fr auto;gap:1px 10px;font:13px var(--mono);margin-top:8px}
+.who span:nth-child(odd){color:var(--dim)}
+.who .mx{color:var(--ink)}
+.q{font-size:13px;color:var(--dim);margin:10px 0 0;line-height:1.45}
+.foot{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<nav class="topnav"><a href="/">← HDX10 · the exchange</a><a href="/self/">Self Exchange →</a></nav>
+<main class="wrap">
+<div class="kick">HDX10 · the slow board</div>
+<h1>Deep Time</h1>
+<p class="lead">Questions on which a day's news changes nothing: when we meet another civilization, when the last war ends, when a human and a machine become one. Ten AI models answer them once a day. Most of these numbers have not moved since the exchange opened. That is the reading.</p>
+<div class="grid" id="grid"><p class="dim">Loading…</p></div>
+<p class="foot" id="foot"></p>
+</main>
+<script>
+const NAMES = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
+// s: column in series.json, l: key in state.last, kind: year (median) or pct (average)
+const IX = [
+  { id: 'contact', tk: 'CONTACT', sub: 'Year science confirms an extraterrestrial civilization', s: 14, l: 'contact', kind: 'year', second: 'origin' },
+  { id: 'peace', tk: 'PEACE', sub: 'First year with no war on Earth', s: 16, l: 'peace', kind: 'year' },
+  { id: 'labor', tk: 'LABOR', sub: 'Year AI does half of all paid work', s: 9, l: 'labor', kind: 'year' },
+  { id: 'qday', tk: 'Q-DAY', sub: 'Year a quantum computer breaks RSA-2048', s: 15, l: 'qday', kind: 'year' },
+  { id: 'merge', tk: 'MERGE', sub: 'Year a human and an AI become one organism', s: 17, l: 'merge', kind: 'year', p: { s: 18, l: 'mergep' } },
+  { id: 'cult', tk: 'CULT', sub: 'Year a religion around an AI reaches 20 million followers', s: 19, l: 'cult', kind: 'year', p: { s: 20, l: 'cultp' } },
+  { id: 'sim', tk: 'SIMULATION', sub: 'Probability our universe is a simulation', s: 12, l: 'sim', kind: 'pct' },
+  { id: 'built', tk: 'BUILT TO BUILD', sub: 'Probability humanity exists in order to create AI', s: 13, l: 'built', kind: 'pct' },
+];
+const fmt = (v, k) => v == null ? '—' : k === 'year' ? String(Math.round(v)) : (+v).toFixed(2) + '%';
+const dd = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+function spark(vals) {
+  const v = vals.filter(x => x != null); if (v.length < 2) return '';
+  const lo = Math.min(...v), hi = Math.max(...v), W = 300, H = 44;
+  const pts = v.map((x, i) => `${(i / (v.length - 1) * W).toFixed(1)},${(hi === lo ? H / 2 : H - 4 - (x - lo) / (hi - lo) * (H - 8)).toFixed(1)}`).join(' ');
+  return `<svg class="sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${hi === lo ? '#4a6a90' : '#8a95a3'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
+}
+Promise.all([
+  fetch('/data/series.json', { cache: 'no-store' }).then(r => r.json()),
+  fetch('/data/state.json', { cache: 'no-store' }).then(r => r.json()),
+  fetch('/data/deep/origin.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
+]).then(([rows, st, origin]) => {
+  rows = rows.rows || rows;
+  const html = IX.map(ix => {
+    const col = rows.map(r => r[ix.s] ?? null);
+    const firstIdx = col.findIndex(x => x != null);
+    const vals = col.slice(firstIdx);
+    const cur = vals.at(-1);
+    const since = rows[firstIdx]?.[0];
+    // how long the number has stood still
+    let k = vals.length - 1; while (k > 0 && vals[k - 1] === cur) k--;
+    const stillSince = rows[firstIdx + k]?.[0];
+    const status = k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
+    const p = ix.p ? rows.at(-1)[ix.p.s] : null;
+    const models = Object.keys(NAMES).map(t => [t, st.last?.[t]?.[ix.l]]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
+    const lo = models[0], hi = models.at(-1);
+    let extra = '';
+    if (ix.second === 'origin' && origin) extra = `<div class="sec">If contact comes: they made us ${origin.bio.toFixed(1)}% · we are their simulation ${origin.dig.toFixed(1)}%</div>`;
+    return `<div class="card"><div class="head"><span class="tk">${ix.tk}</span></div><div class="sub">${ix.sub}</div>
+      <div class="val">${fmt(cur, ix.kind)}<small>${ix.kind === 'year' ? 'median of ten' : 'average of ten'}</small></div>
+      ${p != null ? `<div class="sec">Probability it ever happens: ${p.toFixed(1)}%</div>` : ''}${extra}
+      ${status}
+      ${spark(vals)}
+      <div class="who">${models.map(([t, v]) => `<span>${NAMES[t]}</span><span${t === lo[0] || t === hi[0] ? ' class="mx"' : ''}>${fmt(v, ix.kind)}</span>`).join('')}</div>
+    </div>`;
+  }).join('');
+  document.getElementById('grid').innerHTML = html;
+  document.getElementById('foot').innerHTML = `Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
+}).catch(() => { document.getElementById('grid').textContent = 'Could not load the data.'; });
+</script>
+</body>
+</html>

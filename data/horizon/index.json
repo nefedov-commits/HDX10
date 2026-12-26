@@ -59,6 +59,18 @@
    "ship_hours": 30,
    "decision": null,
    "cost_usd": 0.6925
+  },
+  {
+   "n": 6,
+   "at": "2026-12-26 20:00",
+   "phase": "Orbit",
+   "r": 1.5,
+   "dilation": 1.732050807568877,
+   "left": null,
+   "earth_hours": 42.31234166547902,
+   "ship_hours": 36,
+   "decision": null,
+   "cost_usd": 0.7346
   }
  ],
  "started": "2026-12-24T13:01:22.825Z",
@@ -117,7 +129,7 @@
  ],
  "total": 16,
  "finished": false,
- "next": "2026-12-26 20:00",
+ "next": "2026-12-27 14:00",
  "branch": "descent",
  "crossed": false,
  "revealed": {

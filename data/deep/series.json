@@ -1,0 +1,21 @@
+[
+ {
+  "date": "2026-12-26",
+  "c": {
+   "labor": 2045.5,
+   "contact": 2275,
+   "qday": 2040,
+   "peace": 2121,
+   "merge": 2072.5,
+   "cult": 2066,
+   "birth": 2067.5,
+   "sim": 10.45,
+   "built": 1.92,
+   "mergep": 51.7,
+   "cultp": 40.85,
+   "birthp": 82.8,
+   "origin_bio": 7.15,
+   "origin_dig": 9
+  }
+ }
+]

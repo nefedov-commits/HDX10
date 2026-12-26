@@ -1,0 +1,248 @@
+{
+ "no": 5,
+ "symbol": "UB/RES/5/2026",
+ "date": "2026-12-26",
+ "held_at": "2026-12-26T09:27:41.164Z",
+ "mode": "nations",
+ "chair": "QWN",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.2-flash",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N048",
+  "topic": "Handling the alleged Russian missile incursion into Finnish airspace",
+  "why": "Sovereignty versus escalation risk: delegates will split on attribution, NATO posture and sanctions; China favours verification and dialogue over confrontation.",
+  "item": {
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "published": "2026-12-26T04:58:59.000Z"
+  }
+ },
+ "draft": {
+  "title": "Resolution on the Finnish airspace incident: verification, restraint and de-escalation",
+  "preamble": [
+   "Reaffirming the purposes and principles of the United Nations Charter, including sovereign equality, territorial integrity, inviolability of borders and the peaceful settlement of disputes.",
+   "Noting Finland's report of an intercepted object and a further airspace violation, while recalling that attribution of responsibility requires impartial, evidence-based technical investigation.",
+   "Deeply concerned that incidents in the Baltic Sea region risk miscalculation, and opposing the use of unverified allegations to justify bloc confrontation or military build-up."
+  ],
+  "operative": [
+   "Calls for an impartial technical investigation of the incident, with findings shared through appropriate international channels before conclusions attributing state responsibility are publicly adopted.",
+   "Urges all parties to exercise maximum restraint, avoid accusatory rhetoric, and refrain from military or coercive measures liable to escalate tensions in Northern Europe.",
+   "Encourages Finland and the Russian Federation to establish direct military communication and incident-prevention arrangements, and supports resumed dialogue on indivisible European security.",
+   "Opposes unilateral sanctions or force deployments premised on unverified allegations, and rejects expanding military blocs at the expense of other states' legitimate security concerns.",
+   "Requests the Secretary-General to offer good offices and to report to this Council within thirty days on practical de-escalation measures for the Baltic region."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "none",
+   "reason": "Draft aligns with China's position: evidence-based attribution, restraint, opposition to bloc confrontation, and dialogue on indivisible security."
+  },
+  "KIM": {
+   "status": "none",
+   "reason": "The draft appropriately prioritizes evidence-based attribution, restraint, direct communication and indivisible security without endorsing unverified accusations or confrontation."
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Affirms that defensive deployments and collective security arrangements consistent with the UN Charter remain legitimate, and that any further measures should be evidence-based, proportionate, and aimed at deterring violations while reducing risks of escalation.",
+   "reason": "Removes language undermining NATO and sovereign alliance choices while preserving evidence-based restraint and de-escalation.",
+   "decision": "rejected"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Affirms every state's inherent right under Article 51 to individual and collective self-defence, including defending its airspace and choosing its own security arrangements, and calls on the Russian Federation to cooperate fully with the investigation.",
+   "reason": "O4 echoes Russian framing, penalises the victim and denies Finland's sovereign right to alliances; the Charter guarantees self-defence and free choice of security arrangements.",
+   "decision": "rejected"
+  },
+  "MMX": {
+   "status": "none",
+   "reason": "The draft appropriately prioritizes impartial verification, restraint, dialogue, and opposition to unilateral sanctions or bloc-driven escalation."
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Reaffirms the right of sovereign states to choose their security arrangements, stands in full solidarity with Finland, and supports proportionate measures to defend its airspace and territorial integrity.",
+   "reason": "O4 contains unacceptable language restricting NATO's defensive posture and sovereign choices. The US stands firmly with our NATO ally Finland.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Affirms Finland's right, and that of all NATO Allies, to defend sovereign airspace, supports continued defensive readiness, and rejects equating lawful collective defense or sanctions with aggression.",
+   "reason": "US policy backs NATO Allies' self-defense and rejects treating alliance defense or sanctions as illegitimate.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Opposes coercive measures premised on unverified allegations, while reaffirming the sovereign right of every state to choose its own security arrangements and alliances freely.",
+   "reason": "Must not reject NATO expansion or validate 'security concerns' constraining allies; France supports Finland's sovereign NATO choice.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Opposes unilateral sanctions or force deployments premised on unverified allegations, and rejects expanding military blocs, including through NATO expansion, at the expense of other states' legitimate security concerns.",
+   "reason": "To address the root cause of tensions and ensure indivisible security for all states.",
+   "decision": "rejected"
+  }
+ },
+ "chair_note": "Accepted MIS's O4; folded GPT's proportionality into O2, Article 51 into P1, Russian cooperation into O1. Rejected one-sided attribution and anti-NATO framing that would sink the text. Verification before blame; dialogue over escalation.",
+ "final": {
+  "title": "Resolution on the Finnish airspace incident: verification, restraint and de-escalation",
+  "preamble": [
+   "Reaffirming the purposes and principles of the United Nations Charter, including sovereign equality, territorial integrity, inviolability of borders, the peaceful settlement of disputes, and the inherent right of individual and collective self-defence recognized in Article 51.",
+   "Noting Finland's report of an intercepted object and a further airspace violation, while recalling that attribution of state responsibility requires impartial, evidence-based technical investigation rather than presumption.",
+   "Deeply concerned that incidents in the Baltic Sea region risk miscalculation, and stressing that the legitimate security concerns of all states deserve serious consideration and that security should be common, comprehensive, cooperative and sustainable.",
+   "Emphasizing that dialogue and negotiation are the only viable path to resolving the underlying crisis and to building a balanced, effective and sustainable European security architecture."
+  ],
+  "operative": [
+   "Calls for an impartial technical investigation of the incident, invites all parties concerned, including Finland and the Russian Federation, to cooperate fully and exchange relevant technical data through appropriate international channels, and urges that findings be shared before conclusions attributing state responsibility are publicly adopted.",
+   "Urges all parties to exercise maximum restraint, avoid accusatory rhetoric and escalatory action, and ensure that any response is evidence-based, proportionate, consistent with the Charter, and directed at reducing rather than increasing risk.",
+   "Encourages Finland and the Russian Federation to establish direct military communication, hotlines and incident-prevention arrangements, and supports resumed dialogue on European security on the basis of indivisible security and mutual respect.",
+   "Opposes coercive measures premised on unverified allegations, while reaffirming the sovereign right of every state to choose its own security arrangements and alliances freely, and affirming that defensive measures to protect sovereign airspace consistent with the Charter remain legitimate.",
+   "Requests the Secretary-General to offer good offices and to report to this Council within thirty days on practical de-escalation and incident-prevention measures for the Baltic region."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports impartial investigation, restraint and dialogue. Attribution must be evidence-based, not presumed. We favour political settlement and a balanced European security architecture respecting all states' legitimate security concerns."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports evidence-based verification, restraint, direct military communication and dialogue. This resolution appropriately balances sovereign security, including Finland’s, with Russia’s legitimate security concerns and avoids escalation based on unverified attribution."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports impartial verification, restraint, dialogue and indivisible security. The draft avoids premature attribution and coercive measures while safeguarding sovereignty, territorial integrity and states’ legitimate security arrangements. We encourage practical incident-prevention mechanisms and balanced European security dialogue."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports impartial investigation, dialogue and restraint, opposing premature attribution and coercive measures. The resolution aligns with principles of sovereign equality and common security, contributing to de-escalation in the Baltic region."
+  },
+  "CLD": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States stands with our NATO ally Finland. This text treats victim and violator alike, adopts Moscow's \"indivisible security\" framing, and seeks to muzzle Finland's findings and constrain lawful allied responses to a violation of sovereign airspace."
+  },
+  "GPT": {
+   "vote": "no",
+   "veto": true,
+   "explanation": "The United States cannot support text that dilutes accountability for a likely Russian violation of NATO ally Finland’s airspace, discourages legitimate defensive and coercive responses, and imports false-equivalence language. Investigation and de-escalation must not impede deterrence or allied security."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports verification before attribution, restraint, and dialogue. This text reflects common, comprehensive, cooperative, sustainable security and indivisible security, rejects coercion on unverified allegations, and urges Finland–Russia communication. De-escalation in the Baltic serves peace; we back it."
+  },
+  "GEM": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States strongly opposes this resolution. It creates a false equivalence between an aggressor and a NATO ally defending its sovereign airspace. We stand firmly with Finland and reject the inclusion of Russian diplomatic framing regarding 'indivisible security'."
+  },
+  "GRK": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States stands with NATO ally Finland. This text equates victim and aggressor, imports indivisible-security language, and delays accountability for a reported Russian missile violation of sovereign airspace."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "France backs NATO ally Finland's right to defend its airspace and choose alliances, while supporting impartial investigation and de-escalation hotlines to avoid Baltic miscalculation."
+  }
+ },
+ "tally": {
+  "yes": 6,
+  "no": 4,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [
+  "GPT"
+ ],
+ "adopted": false,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1209
+}

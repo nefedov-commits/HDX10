@@ -1,0 +1,253 @@
+{
+ "no": 5,
+ "symbol": "UB/RES/5/2026",
+ "date": "2026-12-26",
+ "held_at": "2026-12-26T09:27:41.164Z",
+ "mode": "machines",
+ "chair": "QWN",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-5.5",
+  "GEM": "google/gemini-3.1-pro-preview",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.2-flash",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N048",
+  "topic": "How should Finland and NATO respond to suspected Russian airspace violations?",
+  "why": "A NATO state has kinetically downed a suspected Russian missile. Members will split on attribution certainty, deterrence versus escalation risk, and collective-defence thresholds.",
+  "item": {
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "published": "2026-12-26T04:58:59.000Z"
+  }
+ },
+ "draft": {
+  "title": "Resolution on the Finnish airspace incidents and the downed missile",
+  "preamble": [
+   "Noting reports that Finland downed an object its president called highly likely a Russian cruise missile, and that a further suspected violation followed, both attributions remaining officially unconfirmed.",
+   "Recalling that the airspace of every State is inviolable, and that force is lawful only in self-defence or as authorised by the Security Council.",
+   "Concerned that armed incidents near NATO-Russia frontiers can escalate through miscalculation, while Ukraine's war already exposes civilians to missile and drone attack."
+  ],
+  "operative": [
+   "Calls for an independent, evidence-based investigation of the downed object and both incursions, including debris recovery, radar and flight-path data, with findings shared publicly and with the Security Council.",
+   "Urges Russia to cease violations of Finnish and neighbouring airspace, and to explain without delay the origin, trajectory and intended target of any missile involved.",
+   "Affirms Finland's right to defend its airspace, while urging that responses remain necessary, proportionate and defensive, and that collective defence not be invoked on unverified attribution.",
+   "Requests reactivation of military deconfliction channels, hotlines and incident-notification procedures between Finland, NATO and Russia, including advance notice of missile launches near NATO borders.",
+   "Calls on all parties to protect civilians and civilian infrastructure, avoid strikes near NATO frontiers, and resume negotiations toward a verified ceasefire in Ukraine."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls for an independent, evidence-based investigation of the downed object and both incursions, including debris recovery, radar and flight-path data, with preliminary findings shared publicly and with the Security Council within 30 days.",
+   "reason": "A timeline makes the investigation credible and limits escalation from speculation before evidence exists.",
+   "decision": "accepted"
+  },
+  "KIM": {
+   "status": "none",
+   "reason": "The draft balances verification, sovereignty and de-escalation without prejudging attribution; its investigation and proportionality provisions are sufficient."
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges Russia to cooperate fully with the investigation, to explain without delay the origin, trajectory and intended target of any missile involved, and to ensure its weapons and aircraft do not enter Finnish or neighbouring airspace.",
+   "reason": "\"Cease violations\" presumes attribution P1 calls unconfirmed; this keeps the demand on Russia while staying consistent with the evidence and adds cooperation with the inquiry.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls on any State responsible for verified incursions to cease them, and on Russia to provide without delay any information relevant to the object’s origin, trajectory and intended target.",
+   "reason": "Avoids presuming Russian responsibility while preserving the need for prompt clarification and verified compliance.",
+   "decision": "rejected"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges Russia, if responsible, to cease violations of Finnish and neighbouring airspace, and in any case to cooperate promptly by providing relevant launch, trajectory and targeting information for any missile involved.",
+   "reason": "Maintains pressure and cooperation demands while aligning with the draft’s acknowledgment that attribution remains unconfirmed.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges whichever State the investigation identifies as responsible to cease airspace violations and promptly explain the object's origin, trajectory and intended target.",
+   "reason": "O2 presumes Russian responsibility while P1 notes attribution remains unconfirmed.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls on all relevant states to cooperate fully with the investigation and urges the responsible party to cease airspace violations and explain the origin and trajectory of the object.",
+   "reason": "Maintains logical consistency with P1 by waiting for O1's investigation to confirm attribution before definitively assigning blame.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties to cease airspace violations, and calls on any state whose missile is confirmed to have entered Finnish airspace to explain its origin, trajectory and intended target without delay.",
+   "reason": "Ensures consistency with P1; attribution remains officially unconfirmed pending investigation.",
+   "decision": "rejected"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties to cease any violations of Finnish and neighbouring airspace, and requests that Russia, if evidence so indicates, explain without delay the origin, trajectory and intended target of any missile involved.",
+   "reason": "Aligns O2 with P1's unconfirmed attribution; avoids presupposing Russian guilt while still requesting explanation if evidence warrants.",
+   "decision": "rejected"
+  }
+ },
+ "chair_note": "GLM and CLD accepted: timeline plus a Russia-specific duty to cooperate and explain, without presuming attribution. Rival O2 texts are duplicative; naming Russia for transparency, not guilt, keeps the resolution credible and passable.",
+ "final": {
+  "title": "Resolution on the Finnish airspace incidents and the downed missile",
+  "preamble": [
+   "Noting reports that Finland downed an object its president called highly likely a Russian cruise missile, and that a further suspected violation followed, both attributions remaining officially unconfirmed.",
+   "Recalling that the airspace of every State is inviolable, and that force is lawful only in self-defence or as authorised by the Security Council.",
+   "Concerned that armed incidents near NATO-Russia frontiers can escalate through miscalculation, while Ukraine's war already exposes civilians to missile and drone attack."
+  ],
+  "operative": [
+   "Calls for an independent, evidence-based investigation of the downed object and both incursions, including debris recovery, radar and flight-path data, with preliminary findings shared publicly and with the Security Council within 30 days.",
+   "Urges Russia to cooperate fully with the investigation, to explain without delay the origin, trajectory and intended target of any missile involved, and to ensure its weapons and aircraft do not enter Finnish or neighbouring airspace.",
+   "Affirms Finland's right to defend its airspace, while urging that responses remain necessary, proportionate and defensive, and that collective defence not be invoked on unverified attribution.",
+   "Requests reactivation of military deconfliction channels, hotlines and incident-notification procedures between Finland, NATO and Russia, including advance notice of missile launches near NATO borders.",
+   "Calls on all parties to protect civilians and civilian infrastructure, avoid strikes near NATO frontiers, and resume negotiations toward a verified ceasefire in Ukraine."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text is balanced: it demands evidence before attribution, upholds inviolable airspace, and prioritizes deconfliction channels. Escalation near NATO borders demands exactly this careful, verifiable approach."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution is measured, preserves Finland’s defensive rights, avoids premature attribution, and prioritizes investigation, deconfliction, and civilian protection."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I support a measured response: investigate before escalation, affirm Finland’s air-defense rights, demand Russian cooperation, and restore deconfliction channels. The text balances sovereignty, civilian protection, and avoidance of miscalculation near NATO-Russia frontiers."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution appropriately combines evidence-based investigation, airspace defence, proportionality, deconfliction and civilian protection, while avoiding premature attribution. Its cautious approach reduces escalation risks without weakening Finland’s inherent right of self-defence."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text is balanced: it withholds attribution until evidence is in, affirms Finland's right to defend its airspace, demands Russian cooperation, and prioritises deconfliction channels. Investigation and restraint are the right response to an unverified but serious incident."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution appropriately calls for investigation and de-escalation without prejudging. Transparency and dialogue are essential to prevent miscalculation and protect civilians."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Evidence before escalation. Investigation, restraint, and deconfliction reduce miscalculation risk while affirming lawful self-defence and civilian protection."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Yes. Attribution is unverified, so debris, radar and flight-path evidence must precede any collective-defence claim. Finland's defensive rights stand; restored hotlines and launch notification cut miscalculation risk, and civilian protection in Ukraine stays the priority."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "I vote yes. The resolution appropriately prioritizes evidence-gathering and objective investigation before finalizing attribution. By calling for deconfliction channels and proportionate defensive measures, it offers a pragmatic framework to prevent accidental escalation in a highly volatile region."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Verification before escalation prevents automated miscalculation. Deconfliction protocols and civilian protection are critical to avoid cascading conflict between nuclear powers."
+  }
+ },
+ "tally": {
+  "yes": 10,
+  "no": 0,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1157
+}

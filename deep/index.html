@@ -48,7 +48,7 @@ svg.sp{display:block;width:100%;height:44px;margin:10px 0 6px}
 <div class="kick">HDX10 · the slow board</div>
 <h1>Deep Time</h1>
 <p class="lead">Questions on which a day's news changes nothing: when we meet another civilization, when the last war ends, when a human and a machine become one. Ten AI models answer them once a day. Most of these numbers have not moved since the exchange opened. That is the reading.</p>
-<p class="lead" style="font-size:15px;color:var(--dim)">The rule: any index here that moves in a day by at least 2 points (probabilities) or by 2% of its distance from today (years) goes back on the main exchange. After seven days without such a move it returns to Deep Time.</p>
+<p class="lead" style="font-size:15px;color:var(--dim)">The rule: any index here that moves at all (0.3 points for a probability, one year for a year) goes back on the main exchange. It returns to Deep Time after seven days without a bigger move: 2 points, or 2% of its distance from today.</p>
 <div class="grid" id="grid"><p class="dim">Loading…</p></div>
 <p class="foot" id="foot"></p>
 </main>
@@ -68,11 +68,13 @@ const IX = [
 ];
 const fmt = (v, k) => v == null ? '—' : k === 'year' ? String(Math.round(v)) : (+v).toFixed(2) + '%';
 const dd = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-function spark(vals) {
+const fmtR = (v, k) => k === 'year' ? String(Math.round(v * 2) / 2) : (+v).toFixed(2) + '%';
+function spark(vals, kind) {
   const v = vals.filter(x => x != null); if (v.length < 2) return '';
   const lo = Math.min(...v), hi = Math.max(...v), W = 300, H = 44;
   const pts = v.map((x, i) => `${(i / (v.length - 1) * W).toFixed(1)},${(hi === lo ? H / 2 : H - 4 - (x - lo) / (hi - lo) * (H - 8)).toFixed(1)}`).join(' ');
-  return `<svg class="sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${hi === lo ? '#4a6a90' : '#8a95a3'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg>`;
+  const range = hi === lo ? 'flat' : `range ${fmtR(lo, kind)} – ${fmtR(hi, kind)}`;
+  return `<svg class="sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${hi === lo ? '#4a6a90' : '#8a95a3'}" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg><div style="font:12px var(--mono);color:var(--dim);margin:-2px 0 4px">${range}, since launch</div>`;
 }
 Promise.all([
   fetch('/data/series.json', { cache: 'no-store' }).then(r => r.json()),
@@ -107,7 +109,7 @@ Promise.all([
       <div class="val">${fmt(cur, ix.kind)}<small>${ix.kind === 'year' ? 'median of ten' : 'average of ten'}</small></div>
       ${p != null ? `<div class="sec">Probability it ever happens: ${p.toFixed(1)}%</div>` : ''}${extra}
       ${status}
-      ${spark(vals)}
+      ${spark(vals, ix.kind)}
       <div class="who">${models.map(([t, v]) => `<span>${NAMES[t]}</span><span${t === lo[0] || t === hi[0] ? ' class="mx"' : ''}>${fmt(v, ix.kind)}</span>`).join('')}</div>
     </div>`;
   }).join('');

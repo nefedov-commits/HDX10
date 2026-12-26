@@ -1,8 +1,8 @@
 // Deep Time: once a day, at the opening bell, the ten models answer the slow questions (moved out of the hourly quote on 26 Dec 2026).
 // Writes data/deep/latest.json, data/deep/series.json and data/deep/days/<date>.json.
 // The hourly tick carries these answers into each model's last quote, so the exchange's own series keeps them.
-// Promotion rule: an index that moves in a day by at least 2 points (probabilities) or by 2% of its distance
-// from today (years) goes back on the main exchange, and returns to Deep Time after 7 days without such a move.
+// Promotion rule: any visible daily move (0.3 points / one year) puts an index back on the main exchange; it returns
+// to Deep Time after 7 days without a move of 2 points (probabilities) or 2% of its distance from today (years).
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -78,15 +78,19 @@ const composite = Object.fromEntries(Object.entries(IX).map(([k, kind]) => {
   return [k, kind === 'year' ? med(v) : v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length * 100) / 100 : null];
 }));
 
-// promotion: compare with yesterday's composite
+// promotion: compare with yesterday's composite.
+// Up: any visible move (0.3 points for probabilities, one year for years) puts an index back on the main exchange.
+// Down: it returns to Deep Time after 7 days without a bigger move (2 points, or 2% of its distance from today).
 const last = series.at(-1)?.c || null;
-const promoted = { ...(prev?.promoted || {}) };   // key → date of the last qualifying move
+const promoted = { ...(prev?.promoted || {}) };   // key → date of the last move that keeps it on the main exchange
 const moves = {};
 for (const [k, kind] of Object.entries(IX)) {
   const a = last?.[k], b = composite[k];
   if (a == null || b == null) continue;
-  const d = b - a, need = kind === 'pct' ? 2 : Math.max(1, 0.02 * (Math.min(a, b) - now));
-  if (Math.abs(d) >= need) { promoted[k] = today; moves[k] = +d.toFixed(2); }
+  const d = b - a, up = kind === 'pct' ? 0.3 : 1, keep = kind === 'pct' ? 2 : Math.max(1, 0.02 * (Math.min(a, b) - now));
+  if (Math.abs(d) >= up) moves[k] = +d.toFixed(2);
+  if (!promoted[k] && Math.abs(d) >= up) promoted[k] = today;
+  else if (promoted[k] && Math.abs(d) >= keep) promoted[k] = today;
 }
 for (const [k, since] of Object.entries(promoted)) if ((Date.parse(today) - Date.parse(since)) / 864e5 >= 7) delete promoted[k];
 

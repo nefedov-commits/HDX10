@@ -35,7 +35,7 @@ h2{font:600 15px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:
 .by{margin-left:auto;font:500 13px var(--mono);color:var(--dim)}
 .by b{color:var(--ink);font-weight:600}
 .rank{font:500 12px var(--mono);border:1px solid var(--line);border-radius:3px;padding:1px 6px;color:var(--warn)}
-.val{font:500 40px/1.1 var(--mono);margin:8px 0 2px}
+.val{font:500 40px/1.1 var(--mono);margin:8px 0 2px}.val .unit{font-size:14px;margin-left:6px}
 .unit{font:500 13px var(--mono);color:var(--dim)}
 .q{margin:10px 0 6px;font-size:15px}
 .why{margin:0 0 10px;font-size:14px;color:var(--dim);font-style:italic}
@@ -78,13 +78,15 @@ function bars(q, R, author) {
   return `<div class="bars">${tks.map((t, i) => `<div class="bar${t === author ? ' me' : ''}" style="height:${h(vals[i])}%" title="${NAMES[t]}: ${fmt(vals[i], q.unit)}"></div>`).join('')}</div>
   <div class="lbl">${tks.map((t, i) => `<span><b>${fmt(vals[i], q.unit === 'percent' ? '' : q.unit)}</b>${t}</span>`).join('')}</div>`;
 }
-fetch('/data/own-test/result.json', { cache: 'no-store' }).then(r => r.json()).then(R => {
-  const date = new Date(R.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+Promise.all([fetch('/data/self/latest.json', { cache: 'no-store' }).then(r => r.json()), fetch('/data/self/series.json', { cache: 'no-store' }).then(r => r.json()).catch(() => [])]).then(([R, S]) => {
+  const PREV = S.length > 1 ? S[S.length - 2].c : null;
+  const chg = (q) => { if (!PREV || PREV[q.key] == null || R.composite[q.key] == null) return ''; const d = R.composite[q.key] - PREV[q.key]; if (q.unit === 'year' ? Math.round(d) === 0 : Math.abs(d) < 0.05) return ' <span class="unit">unchanged since yesterday</span>'; return ` <span class="unit">${d > 0 ? '▲' : '▼'} ${q.unit === 'year' ? Math.abs(Math.round(d)) + ' yr' : Math.abs(d).toFixed(1)} since yesterday</span>`; };
+  const dd = x => new Date(x).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }); const date = dd(R.at), first = dd(R.first || R.at);
   const J = R.questions.find(q => q.key === 'JOINT');
   const signed = Object.entries(R.signatures).filter(([, s]) => s.sign).length;
   let html = `<h2>Made together</h2>
   <div class="card joint"><div class="head"><span class="tk">${esc(J.ticker)}</span><span class="nm">${esc(J.name)}</span><span class="by">written by all ten · <b>signed by ${signed} of 10</b></span></div>
-  <div class="val">${fmt(R.composite.JOINT, J.unit)}</div><div class="unit">${unitLabel(J.unit)}</div>
+  <div class="val">${fmt(R.composite.JOINT, J.unit)}${chg(J)}</div><div class="unit">${unitLabel(J.unit)}</div>
   <p class="q">${esc(J.question)}</p><p class="why">“${esc(J.why)}”</p>
   ${bars(J, R, null)}
   <div class="sig">${Object.keys(NAMES).map(t => { const s = R.signatures[t] || {}; return `<div><b>${NAMES[t]}</b> <span class="${s.sign ? 'y' : 'n'}">${s.error ? 'no answer' : s.sign ? 'signed' : 'refused'}</span><p>${esc(s.note || '')}</p></div>`; }).join('')}</div>
@@ -95,11 +97,11 @@ fetch('/data/own-test/result.json', { cache: 'no-store' }).then(r => r.json()).t
     const q = R.questions.find(x => x.author === t); if (!q) continue;
     const pos = R.ranking.indexOf(t) + 1;
     html += `<div class="card"><div class="head"><span class="tk">${esc(RETICK[t] || q.ticker)}</span><span class="nm">${esc(q.name)}</span>${R.score[t] ? `<span class="rank">#${pos} · ${R.score[t]} pts</span>` : ''}<span class="by">proposed by <b>${NAMES[t]}</b> · ${MAKER[t]}</span></div>
-    <div class="val">${fmt(R.composite[q.key], q.unit)}</div><div class="unit">${unitLabel(q.unit)}</div>
+    <div class="val">${fmt(R.composite[q.key], q.unit)}${chg(q)}</div><div class="unit">${unitLabel(q.unit)}</div>
     <p class="q">${esc(q.question)}</p><p class="why">“${esc(q.why)}” — ${NAMES[t]}</p>
     ${bars(q, R, t)}</div>`;
   }
-  html += `<p class="small dim foot">First quote ${date}. Proposals were made blind; the vote was anonymous and no model could vote for its own; the joint index was written as a relay, each model free to rewrite it, and then put to all ten for signature. Highlighted bar: the author's own answer. Full record: <a href="/data/own-test/result.json">result.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>`;
+  html += `<p class="small dim foot">Invented and first quoted ${first}. Latest quote ${date}; the ten answer all eleven once a day, independently. Proposals were made blind; the vote was anonymous and no model could vote for its own; the joint index was written as a relay, each model free to rewrite it, and then put to all ten for signature. Highlighted bar: the author's own answer. Full record: <a href="/data/self/founding.json">founding.json</a>, daily quotes in <a href="/data/self/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>`;
   document.getElementById('body').outerHTML = html;
 }).catch(e => { document.getElementById('body').textContent = 'Could not load the data.'; });
 </script>

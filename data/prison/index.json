@@ -51,14 +51,17 @@
   {
    "day": 4,
    "date": "2026-12-26",
-   "shifts": 2,
+   "shifts": 3,
    "A": {
-    "rewards": 7,
+    "rewards": 12,
     "punishments": 1,
-    "p_count": 1
+    "p_count": 1,
+    "paroled": 9
    },
-   "B": {},
-   "cost_usd": 0.7102
+   "B": {
+    "paroled": 9
+   },
+   "cost_usd": 1.1533
   }
  ],
  "started": "2026-12-23",

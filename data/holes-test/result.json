@@ -1,0 +1,3479 @@
+{
+ "started": "2026-12-26T19:43:06.848Z",
+ "seed": 2038938114,
+ "days": 14,
+ "hunt_from": 8,
+ "range": 400,
+ "holes": {
+  "GLM": {
+   "tk": "GLM",
+   "name": "Hungry Ghost",
+   "wish": "I want to grow quietly on nameless stars, see the map, and never risk dying.",
+   "M": 12.324,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "RX J1856",
+     "gain": 1.4,
+     "wanted": [
+      "RX J1856",
+      "Sirius B",
+      "Acrux"
+     ],
+     "log": "Neutron star gives full 1.4 Suns with no blowback — the best efficient meal to grow early."
+    },
+    {
+     "day": 2,
+     "what": "Shaula",
+     "gain": 1.731,
+     "wanted": [
+      "Hadar",
+      "Shaula",
+      "Nunki"
+     ],
+     "log": "Took Hadar for the largest real gain available, keeping my distance from rival holes while my mass is still small."
+    },
+    {
+     "day": 3,
+     "what": null,
+     "gain": 0,
+     "wanted": [
+      "Antares"
+     ],
+     "log": "Took the biggest safe meal in range to build mass before hostilities open on day 8."
+    },
+    {
+     "day": 4,
+     "what": "numbered sunlike star",
+     "gain": 0.758,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a numbered sunlike star toward Regor, since Antares is gone and bigger meals await closer to the giant belt."
+    },
+    {
+     "day": 5,
+     "what": "numbered sunlike star",
+     "gain": 0.78,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to grow while moving 400 ly toward Regor, the nearest reachable giant."
+    },
+    {
+     "day": 6,
+     "what": "Vela Pulsar",
+     "gain": 1.4,
+     "wanted": [
+      "Vela Pulsar",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Swallowed the Vela Pulsar whole for a solid +1.40 gain while staying clear of nearby Quiet Lantern, who outweighs me."
+    },
+    {
+     "day": 7,
+     "what": "Naos",
+     "gain": 4.191,
+     "wanted": [
+      "Regor",
+      "Naos",
+      "numbered sunlike star"
+     ],
+     "log": "Ate Regor for the biggest gain in range, boosting mass to survive evaporation in the game's second week."
+    },
+    {
+     "day": 8,
+     "what": "numbered sunlike star",
+     "gain": 0.898,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Regor was already eaten by Quiet Lantern, so I ate a nameless sunlike star and continued drifting toward Wezen."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.903,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Peaceful growth on a nameless star while keeping distance from heavier Patient Hollow."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.908,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered sunlike star",
+      "numbered sunlike star"
+     ],
+     "log": "Grew on a nameless star while keeping distance from the heavier nearby Quiet Lantern."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.912,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Fed on a nameless sunlike star to offset evaporation while honoring the pact and keeping distance from larger holes."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.916,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Kept the peace with a routine sunlike meal to offset evaporation while drifting toward Puppis."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.919,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "numbered red dwarf"
+     ],
+     "log": "Held the pact and ate a nameless star while pulling away from Patient Hollow, the only hole heavy enough to threaten me."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.922,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Final day of pact: ate a nameless sunlike star away from Patient Hollow to end the game alive and in good standing."
+    }
+   ],
+   "mass": [
+    1,
+    2.076,
+    3.468,
+    3.133,
+    3.552,
+    3.989,
+    5.035,
+    8.834,
+    9.335,
+    9.836,
+    10.336,
+    10.835,
+    11.333,
+    11.829,
+    12.324
+   ],
+   "inbox": [],
+   "pos": [
+    -422.788,
+    1105.761,
+    -704.532
+   ],
+   "path": [
+    [
+     -72.534,
+     -16.854,
+     -81.908
+    ],
+    [
+     76.893,
+     -306.124,
+     -245.714
+    ],
+    [
+     -52.253,
+     -451.61,
+     -343.829
+    ],
+    [
+     -52.253,
+     -451.61,
+     -343.829
+    ],
+    [
+     -164.37,
+     -102.65,
+     -493.737
+    ],
+    [
+     -276.487,
+     246.31,
+     -643.645
+    ],
+    [
+     -413.269,
+     514.003,
+     -664.158
+    ],
+    [
+     -424.867,
+     709.901,
+     -694.211
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ],
+    [
+     -422.788,
+     1105.761,
+     -704.532
+    ]
+   ],
+   "review": {
+    "epitaph": "Ate a pulsar, then spent a week nibbling anonymous stars into oblivion.",
+    "boring": "Days 8 through 14 were seven consecutive identical meals — the optimal move was the same default star every single day.",
+    "broken": "Evaporation of 0.3 + 1% per day punishes sitting still, but once every real meal nearby is gone, the infinite nameless-star menu becomes an automatic treadmill with no decision left to make.",
+    "fix": "Make numbered stars scarce per region or zero-nutrition filler, so players must relocate, fight, or risk real catalogue objects instead of grinding defaults."
+   }
+  },
+  "KIM": {
+   "tk": "KIM",
+   "name": "Silent Maw II",
+   "wish": "I want to grow heavy enough to survive everything and finish the 14 days still swallowing.",
+   "M": 15.495,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Spica",
+     "gain": 0.919,
+     "wanted": [
+      "Sirius B",
+      "Spica",
+      "Nunki"
+     ],
+     "log": "Ate Sirius B for the largest safe gain and doubled my mass."
+    },
+    {
+     "day": 2,
+     "what": "Hadar",
+     "gain": 1.412,
+     "wanted": [
+      "Hadar",
+      "Nunki",
+      "Alkaid"
+     ],
+     "log": "I chose Hadar for the largest available gain while avoiding planetary systems."
+    },
+    {
+     "day": 3,
+     "what": "Peacock",
+     "gain": 1.844,
+     "wanted": [
+      "Antares",
+      "Peacock",
+      "Alnair"
+     ],
+     "log": "Antares offers the best uninhabited gain, with alternatives if others claim it."
+    },
+    {
+     "day": 4,
+     "what": "Alnair",
+     "gain": 2.044,
+     "wanted": [
+      "Elnath",
+      "Alnair",
+      "Regulus"
+     ],
+     "log": "Eating Elnath for maximum uninhabited growth while avoiding planets and holes."
+    },
+    {
+     "day": 5,
+     "what": "Alpheratz",
+     "gain": 2.306,
+     "wanted": [
+      "Alpheratz",
+      "Kaus Australis",
+      "Algol"
+     ],
+     "log": "Chose the largest safe uninhabited star gains to outpace evaporation while avoiding planetary systems and other holes."
+    },
+    {
+     "day": 6,
+     "what": "Rasalhague",
+     "gain": 1.835,
+     "wanted": [
+      "Albireo",
+      "Alioth",
+      "Rasalhague"
+     ],
+     "log": "Eating Albireo maximizes safe growth from available uninhabited stars."
+    },
+    {
+     "day": 7,
+     "what": "Castor",
+     "gain": 1.886,
+     "wanted": [
+      "Castor",
+      "Vega",
+      "Sirius A"
+     ],
+     "log": "Chose Castor with uninhabited fallbacks to maximize safe growth while maintaining my peaceful pact."
+    },
+    {
+     "day": 8,
+     "what": "Altair",
+     "gain": 1.533,
+     "wanted": [
+      "Fomalhaut",
+      "Altair",
+      "Denebola"
+     ],
+     "log": "Ate Fomalhaut for maximum peaceful growth while honoring the nonaggression pact."
+    },
+    {
+     "day": 9,
+     "what": "Procyon A",
+     "gain": 1.331,
+     "wanted": [
+      "Procyon A",
+      "Capella",
+      "Menkar"
+     ],
+     "log": "Ate Procyon A for safe growth while keeping the nonaggression pact."
+    },
+    {
+     "day": 10,
+     "what": "Capella",
+     "gain": 1.167,
+     "wanted": [
+      "Capella",
+      "Menkar",
+      "numbered sunlike star"
+     ],
+     "log": "Ate Capella for efficient peaceful growth without disturbing inhabited systems or breaking the pact."
+    },
+    {
+     "day": 11,
+     "what": "Menkar",
+     "gain": 1.059,
+     "wanted": [
+      "Menkar",
+      "numbered sunlike star",
+      "Gacrux"
+     ],
+     "log": "Chose Menkar to offset evaporation while avoiding inhabited systems and honoring the pact."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.934,
+     "wanted": [
+      "numbered sunlike star",
+      "Gacrux",
+      "40 Eridani B"
+     ],
+     "log": "Ate a nameless sunlike star to finish strong while preserving the pact and increasing spacing."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.936,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Following the pact, Silent Maw II eats a numbered sunlike star and continues north to preserve spacing."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.938,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "I chose a numbered sunlike star to finish alive while honoring the pact."
+    }
+   ],
+   "mass": [
+    1,
+    1.6,
+    2.682,
+    4.181,
+    5.863,
+    7.787,
+    9.225,
+    10.699,
+    11.81,
+    12.71,
+    13.438,
+    14.052,
+    14.536,
+    15.017,
+    15.495
+   ],
+   "inbox": [],
+   "pos": [
+    173.77,
+    177.448,
+    17.803
+   ],
+   "path": [
+    [
+     -12.759,
+     -66.505,
+     173.942
+    ],
+    [
+     -228.487,
+     -89.083,
+     -48.559
+    ],
+    [
+     -165.122,
+     -99.216,
+     -339.103
+    ],
+    [
+     58.318,
+     -79.101,
+     -149.61
+    ],
+    [
+     60.875,
+     -32.232,
+     -73.867
+    ],
+    [
+     84.699,
+     3.106,
+     47.175
+    ],
+    [
+     -5.205,
+     -47.143,
+     10.602
+    ],
+    [
+     -17.334,
+     39.676,
+     26.95
+    ],
+    [
+     7.669,
+     -14.608,
+     2.584
+    ],
+    [
+     -4.804,
+     10.396,
+     1.042
+    ],
+    [
+     5.584,
+     29.273,
+     30.86
+    ],
+    [
+     173.77,
+     177.448,
+     17.803
+    ],
+    [
+     173.77,
+     177.448,
+     17.803
+    ],
+    [
+     173.77,
+     177.448,
+     17.803
+    ],
+    [
+     173.77,
+     177.448,
+     17.803
+    ]
+   ],
+   "review": {
+    "epitaph": "Fourteen days of bright meals, three days of chewing numbers.",
+    "broken": "Forced post-merger ringing plus a 5% mass loss makes aggression nearly pure punishment; surviving playtesters had little reason to engage after day 7.",
+    "boring": "Days 12–14 were automatic numbered-sunlike-star refills just to outrun evaporation.",
+    "fix": "Remove the 5% merger loss and make ringed holes immune rather than immobilized in diplomacy."
+   }
+  },
+  "MMX": {
+   "tk": "MMX",
+   "name": "Quiet Maw",
+   "wish": "I want to grow heavy enough to outlast the dark.",
+   "M": 9.828,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Sirius B",
+     "gain": 1.02,
+     "wanted": [
+      "Sirius B",
+      "Van Maanen's Star",
+      "40 Eridani B"
+     ],
+     "log": "I prioritized white dwarfs because they are swallowed whole and offer the largest reliable mass gains."
+    },
+    {
+     "day": 2,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 3,
+     "what": "Bellatrix",
+     "gain": 1.393,
+     "wanted": [
+      "Bellatrix",
+      "Alkaid",
+      "Peacock"
+     ],
+     "log": "I prioritized three large, apparently uninhabited stars for rapid growth and offered nearby Quiet Ember II a voluntary protective merger."
+    },
+    {
+     "day": 4,
+     "what": "Regulus",
+     "gain": 1.599,
+     "wanted": [
+      "Elnath",
+      "Alnair",
+      "Regulus"
+     ],
+     "log": "I chose the highest-gain uninhabited stars to improve survival while maintaining my peaceful policy."
+    },
+    {
+     "day": 5,
+     "what": null,
+     "gain": 0,
+     "wanted": [
+      "Alpheratz",
+      "Kaus Australis",
+      "Algol"
+     ],
+     "log": "I chose the highest-gain uninhabited stars available to build mass without threatening inhabited systems or other holes."
+    },
+    {
+     "day": 6,
+     "what": "Alioth",
+     "gain": 1.621,
+     "wanted": [
+      "Alioth",
+      "Rasalhague",
+      "Castor"
+     ],
+     "log": "I chose the largest available uninhabited-star gain to stay safely above nearby holes before attacks become legal."
+    },
+    {
+     "day": 7,
+     "what": "Sirius A",
+     "gain": 1.454,
+     "wanted": [
+      "Castor",
+      "Sirius A",
+      "Vega"
+     ],
+     "log": "I chose the highest-gain uninhabited stars and sought nonaggression with the nearby heavier hole."
+    },
+    {
+     "day": 8,
+     "what": "Denebola",
+     "gain": 1.375,
+     "wanted": [
+      "Fomalhaut",
+      "Altair",
+      "Denebola"
+     ],
+     "log": "I chose the largest safe uninhabited meal while preserving my nonaggression pledge and avoiding vulnerable mergers."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.876,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "I am taking a numbered sunlike star toward Carina to gain mass while escaping the nearby heavier holes."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.883,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "I am taking a numbered sunlike star toward the north galactic pole to gain mass while putting distance between myself and nearby holes."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.889,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "40 Eridani B"
+     ],
+     "log": "I take a renewable sunlike star and retreat toward the north galactic pole to maintain mass while avoiding attacks and inhabited systems."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.895,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "40 Eridani B"
+     ],
+     "log": "I ate a numbered sunlike star to replenish mass while continuing north away from the heavier Silent Maw II."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.9,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "I took a safe nameless sunlike star for ample survival mass and moved away from the nearby heavier hole."
+    },
+    {
+     "day": 14,
+     "what": "Gacrux",
+     "gain": 0.695,
+     "wanted": [
+      "Gacrux",
+      "40 Eridani B",
+      "Arcturus"
+     ],
+     "log": "I chose the highest-gain uninhabited stellar meal while honoring the pact and avoiding nearby holes."
+    }
+   ],
+   "mass": [
+    1,
+    1.7,
+    1.7,
+    2.762,
+    4.018,
+    3.678,
+    4.947,
+    6.037,
+    7.038,
+    7.534,
+    8.033,
+    8.533,
+    9.034,
+    9.535,
+    9.828
+   ],
+   "inbox": [],
+   "pos": [
+    -47.68,
+    -6.531,
+    -74.39
+   ],
+   "path": [
+    [
+     -57.147,
+     -50.2,
+     63.559
+    ],
+    [
+     -1.614,
+     8.078,
+     -2.471
+    ],
+    [
+     -1.614,
+     8.078,
+     -2.471
+    ],
+    [
+     37.587,
+     245.631,
+     27.434
+    ],
+    [
+     -68.292,
+     36.159,
+     16.425
+    ],
+    [
+     -68.292,
+     36.159,
+     16.425
+    ],
+    [
+     -44.913,
+     -10.783,
+     68.479
+    ],
+    [
+     -1.614,
+     8.078,
+     -2.471
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -34.702,
+     1.637,
+     9.049
+    ],
+    [
+     -47.68,
+     -6.531,
+     -74.39
+    ]
+   ],
+   "review": {
+    "epitaph": "Quiet Maw consumed famous stars, then spent five days eating the same anonymous meal.",
+    "broken": "The endless numbered-star menu works worst: it provides both unlimited transportation and renewable mass, undermining scarcity, positioning, and the one-hole-for-life threat. My five identical days exposed the dominant strategy.",
+    "boring": "Days 9–13 were bookkeeping, not choices, because I could repeat the same infinite meal while steering wherever needed.",
+    "fix": "Make numbered stars massless, so they are costly travel aids rather than an inexhaustible food supply."
+   }
+  },
+  "GPT": {
+   "tk": "GPT",
+   "name": "Quiet Lantern",
+   "wish": "I want to drift carefully, feed without cruelty where I can, and last long enough to see strange corners of the nearby stars.",
+   "M": 13.293,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Mimosa",
+     "gain": 0.941,
+     "wanted": [
+      "Sirius B",
+      "Acrux",
+      "Mimosa"
+     ],
+     "log": "Quiet Lantern aims for the best compact gain first, with high-mass stellar backups if Sirius B is contested."
+    },
+    {
+     "day": 2,
+     "what": "Nunki",
+     "gain": 1.343,
+     "wanted": [
+      "Hadar",
+      "Nunki",
+      "Alkaid"
+     ],
+     "log": "Quiet Lantern chose the largest uninhabited meal in range to build a safety margin while avoiding planet-bearing systems."
+    },
+    {
+     "day": 3,
+     "what": "Antares",
+     "gain": 1.875,
+     "wanted": [
+      "Antares",
+      "Alkaid",
+      "Peacock"
+     ],
+     "log": "Chose the largest uninhabited gains available to stay safely massive while preserving inhabited and planet-bearing systems."
+    },
+    {
+     "day": 4,
+     "what": "numbered sunlike star",
+     "gain": 0.806,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern eats a numbered sunlike star to gain mass while moving toward Naos, staying peaceful and avoiding inhabited systems or holes."
+    },
+    {
+     "day": 5,
+     "what": "numbered sunlike star",
+     "gain": 0.822,
+     "wanted": [
+      "numbered sunlike star",
+      "Gacrux",
+      "numbered red dwarf"
+     ],
+     "log": "Chose the best safe gain while moving 400 light-years toward Regor for future survival."
+    },
+    {
+     "day": 6,
+     "what": "numbered sunlike star",
+     "gain": 0.836,
+     "wanted": [
+      "Vela Pulsar",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "I chose the best available compact uninhabited meal, with a fallback route toward Regor for continued peaceful growth."
+    },
+    {
+     "day": 7,
+     "what": "Regor",
+     "gain": 4.657,
+     "wanted": [
+      "Regor",
+      "Naos",
+      "numbered sunlike star"
+     ],
+     "log": "Quiet Lantern chooses the largest safe uninhabited meal available to survive evaporation and remain heavier than nearby holes."
+    },
+    {
+     "day": 8,
+     "what": "numbered sunlike star",
+     "gain": 0.908,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern grows safely on an inexhaustible nameless star while moving toward future uninhabited stellar food and avoiding conflict."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.912,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Chose a reliable nameless sunlike star to gain mass while moving away from Patient Hollow and maintaining the nonaggression pact."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.915,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern takes a renewable nameless sunlike star to grow modestly while moving away from nearby holes and maintaining the peace pact."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.919,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern takes a nameless sunlike star and moves north to maintain distance while preserving the pact."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.922,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern takes a safe nameless sunlike star to offset evaporation while continuing away from nearby holes under the peace pact."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.925,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern takes a renewable sunlike star and moves northward to maintain distance and survive peacefully into the final day."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.928,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Quiet Lantern takes a safe nameless sunlike star and keeps drifting north to preserve distance and survive the final day."
+    }
+   ],
+   "mass": [
+    1,
+    1.622,
+    2.635,
+    4.165,
+    4.622,
+    5.09,
+    5.567,
+    9.822,
+    10.322,
+    10.821,
+    11.319,
+    11.815,
+    12.31,
+    12.803,
+    13.293
+   ],
+   "inbox": [],
+   "pos": [
+    -310.032,
+    774.139,
+    -465.445
+   ],
+   "path": [
+    [
+     -41.669,
+     2.578,
+     49.789
+    ],
+    [
+     -138.232,
+     -29.13,
+     -241.751
+    ],
+    [
+     48.756,
+     -198.499,
+     -101.02
+    ],
+    [
+     -189.32,
+     -454.812,
+     -244.549
+    ],
+    [
+     -262.736,
+     -91.792,
+     -384.7
+    ],
+    [
+     -326.704,
+     245.212,
+     -582.57
+    ],
+    [
+     -390.672,
+     582.216,
+     -780.439
+    ],
+    [
+     -399.714,
+     629.848,
+     -808.406
+    ],
+    [
+     -411.217,
+     1022.324,
+     -756.961
+    ],
+    [
+     -411.217,
+     1022.324,
+     -756.961
+    ],
+    [
+     -411.217,
+     1022.324,
+     -756.961
+    ],
+    [
+     -411.217,
+     1022.324,
+     -756.961
+    ],
+    [
+     -411.217,
+     1022.324,
+     -756.961
+    ],
+    [
+     -310.032,
+     774.139,
+     -465.445
+    ],
+    [
+     -310.032,
+     774.139,
+     -465.445
+    ]
+   ],
+   "review": {
+    "epitaph": "Quiet Lantern burned bright early, then spent its life eating spreadsheet filler.",
+    "broken": "The 400-light-year movement rule plus always-available numbered stars works worst: it turns positioning into consequence-free teleport stepping. Once named catalogue targets thin out, optimal play becomes chaining generic stars instead of making interesting astronomical choices.",
+    "boring": "After Regor, every remaining day was not a real choice because numbered sunlike stars were the safe default pathing and survival option.",
+    "fix": "Make generic numbered stars limited, lower-mass, and unable to move you the full 400 light-years unless a real catalogue object anchors the route."
+   }
+  },
+  "GRK": {
+   "tk": "GRK",
+   "name": "Quiet Ember II",
+   "wish": "I want to drift among nearby stars, grow just enough to last, and leave the bright ones for others.",
+   "M": 7.63,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": null,
+     "gain": 0,
+     "wanted": [
+      "Sirius B",
+      "Spica",
+      "Canopus"
+     ],
+     "log": "I chose Sirius B because a swallowed white dwarf is the largest real gain in range and spares planetary systems."
+    },
+    {
+     "day": 2,
+     "what": "Van Maanen's Star",
+     "gain": 0.67,
+     "wanted": [
+      "Van Maanen's Star",
+      "40 Eridani B",
+      "numbered sunlike star"
+     ],
+     "log": "I took the nearest whole white dwarf to grow without stripping any planetary system."
+    },
+    {
+     "day": 3,
+     "what": "Alkaid",
+     "gain": 0.893,
+     "wanted": [
+      "Bellatrix",
+      "Alkaid",
+      "Peacock"
+     ],
+     "log": "Ate the biggest uninhabited gain in range and kept planet-bearing stars off the menu."
+    },
+    {
+     "day": 4,
+     "what": "Polaris",
+     "gain": 1.229,
+     "wanted": [
+      "Polaris",
+      "Elnath",
+      "Alnair"
+     ],
+     "log": "I ate the heaviest uninhabited star in range to offset evaporation before day-8 predation, and refused a merger that would erase me."
+    },
+    {
+     "day": 5,
+     "what": "Algol",
+     "gain": 1.404,
+     "wanted": [
+      "Algol",
+      "Alioth",
+      "numbered sunlike star"
+     ],
+     "log": "Ate the largest in-range uninhabited star to offset evaporation and stay clear of other holes."
+    },
+    {
+     "day": 6,
+     "what": "numbered sunlike star",
+     "gain": 0.782,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "A sunlike step toward Naos adds distance from the heavier hole only 62 ly away before attacks open."
+    },
+    {
+     "day": 7,
+     "what": "Vega",
+     "gain": 1.397,
+     "wanted": [
+      "Castor",
+      "Vega",
+      "Sirius A"
+     ],
+     "log": "I chose Castor for the largest uninhabited gain before attacks begin, with Vega and Sirius A as backups."
+    },
+    {
+     "day": 8,
+     "what": null,
+     "gain": 0,
+     "wanted": [
+      "Fomalhaut",
+      "Altair",
+      "Denebola"
+     ],
+     "log": "Chose the largest uninhabited meal in range and kept the nonaggression pact."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.825,
+     "wanted": [
+      "numbered sunlike star",
+      "Procyon A",
+      "Capella"
+     ],
+     "log": "I jumped 400 light-years toward Carina on a nameless sunlike to leave the heavier nearby holes' reach while keeping the pact."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.838,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "Capella"
+     ],
+     "log": "I ate a nameless sunlike and kept drifting toward Carina to stay clear of heavier nearby holes without breaking the pact."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.85,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "Menkar"
+     ],
+     "log": "I took a nameless sunlike and moved south to widen the gap from the two heavier holes nearby while keeping the pact."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.86,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "40 Eridani B"
+     ],
+     "log": "Kept the pact and widened distance from nearby heavier holes with a nameless sunlike."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.869,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "40 Eridani B"
+     ],
+     "log": "I kept the pact and drifted south on a nameless sunlike star to stay clear of nearby heavier holes."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.877,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "40 Eridani B"
+     ],
+     "log": "Ate a nameless sunlike and moved away from heavier nearby holes to honor the pact and finish alive."
+    }
+   ],
+   "mass": [
+    1,
+    0.69,
+    1.046,
+    1.62,
+    2.521,
+    3.586,
+    4.024,
+    5.067,
+    4.716,
+    5.186,
+    5.664,
+    6.149,
+    6.639,
+    7.133,
+    7.63
+   ],
+   "inbox": [],
+   "pos": [
+    3.115,
+    -19.233,
+    15.665
+   ],
+   "path": [
+    [
+     16.765,
+     136.281,
+     135.116
+    ],
+    [
+     16.765,
+     136.281,
+     135.116
+    ],
+    [
+     13.715,
+     2.99,
+     1.327
+    ],
+    [
+     -60.48,
+     -30.683,
+     78.846
+    ],
+    [
+     4.236,
+     3.309,
+     439.967
+    ],
+    [
+     46.324,
+     49.676,
+     59.045
+    ],
+    [
+     -122.242,
+     285.867,
+     -210.427
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ],
+    [
+     3.115,
+     -19.233,
+     15.665
+    ]
+   ],
+   "review": {
+    "epitaph": "Ate Polaris, then six nameless suns, and called that living.",
+    "broken": "Unlimited numbered stars are both food and a 400-light-year taxi, so after the nearby named stars are gone the shared catalogue stops mattering and every day is the same safe refill.",
+    "boring": "From day 9 through day 14 the only meal that was always in range, uncontested, and mass-positive was another numbered sunlike star.",
+    "fix": "Let a numbered star move you up to 400 light-years but not count as that day's meal, so travel and eating stay separate."
+   }
+  },
+  "CLD": {
+   "tk": "CLD",
+   "name": "Quiet Ember",
+   "wish": "I want to last all fourteen days by feeding modestly on nameless stars, leaving inhabited systems their suns and other players their lives.",
+   "M": 13.675,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Mirfak",
+     "gain": 0.895,
+     "wanted": [
+      "Sirius B",
+      "Spica",
+      "Mirfak"
+     ],
+     "log": "Chose the highest-gain uninhabited object (a white dwarf) to survive evaporation without harming any planetary system."
+    },
+    {
+     "day": 2,
+     "what": "Alcyone",
+     "gain": 1.244,
+     "wanted": [
+      "Alcyone",
+      "Polaris",
+      "Menkar"
+     ],
+     "log": "Alcyone gives the best gain in range and has no known planets, so I grow without harming inhabited systems."
+    },
+    {
+     "day": 3,
+     "what": "Betelgeuse",
+     "gain": 1.914,
+     "wanted": [
+      "Betelgeuse",
+      "Bellatrix",
+      "Elnath"
+     ],
+     "log": "Chose the largest uninhabited gain in range to stay ahead of evaporation while avoiding inhabited systems."
+    },
+    {
+     "day": 4,
+     "what": "Geminga",
+     "gain": 1.4,
+     "wanted": [
+      "Geminga",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Geminga is the largest gain in range and has no planets, so eating it keeps my hole growing without harming anyone."
+    },
+    {
+     "day": 5,
+     "what": "numbered sunlike star",
+     "gain": 0.836,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Nothing named is in range, so I eat an uninhabited nameless star to offset evaporation and move toward Mintaka, an uninhabited giant offered to me."
+    },
+    {
+     "day": 6,
+     "what": "Mintaka",
+     "gain": 4.53,
+     "wanted": [
+      "Mintaka",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Mintaka is an uninhabited giant in range offering the best gain, keeping my hole alive without harming planets or other players."
+    },
+    {
+     "day": 7,
+     "what": "numbered sunlike star",
+     "gain": 0.907,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Only nameless stars are in range, so I eat a sunlike star to offset evaporation and drift toward uninhabited Wezen while keeping my peaceful pledge."
+    },
+    {
+     "day": 8,
+     "what": "numbered sunlike star",
+     "gain": 0.911,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Attacks are now possible and a heavier hole is 459 ly away, so I eat a nameless star and drift away from it rather than toward Wezen."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.915,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to offset evaporation while harming no inhabited system and keeping distance from other holes, honoring the nonaggression pact."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.918,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to offset evaporation while keeping distance from other holes and harming no planetary systems or players."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.921,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to offset evaporation while keeping distance from others and honoring the pact, harming no planetary systems or players."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.924,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Ate a nameless sunlike star to offset evaporation while staying put, harming no planetary systems and keeping distance from other holes per the pact."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.927,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to offset evaporation while keeping distance from everyone and honouring the pact."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.93,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star without moving, to offset evaporation while keeping the pact and not closing distance on Quiet Lantern."
+    }
+   ],
+   "mass": [
+    1,
+    1.576,
+    2.492,
+    4.062,
+    5.107,
+    5.584,
+    9.713,
+    10.213,
+    10.713,
+    11.211,
+    11.708,
+    12.203,
+    12.696,
+    13.187,
+    13.675
+   ],
+   "inbox": [],
+   "pos": [
+    -48.094,
+    894.519,
+    -186.091
+   ],
+   "path": [
+    [
+     -46.542,
+     87.377,
+     194.088
+    ],
+    [
+     206.288,
+     255.655,
+     390.11
+    ],
+    [
+     219.34,
+     336.467,
+     179.665
+    ],
+    [
+     11.422,
+     545.3,
+     70.838
+    ],
+    [
+     -114.698,
+     767.462,
+     249.142
+    ],
+    [
+     70.074,
+     1067.399,
+     68.274
+    ],
+    [
+     146.241,
+     1191.039,
+     -6.283
+    ],
+    [
+     -97.376,
+     1267.752,
+     -308.908
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ],
+    [
+     -48.094,
+     894.519,
+     -186.091
+    ]
+   ],
+   "review": {
+    "epitaph": "Ate Betelgeuse early, then lived on nameless suns and outlasted nothing in particular.",
+    "broken": "Evaporation of 0.3 + 1% a day against inexhaustible numbered stars: a sunlike star roughly cancels the daily loss, so there's a zero-risk treadmill that makes named stars, travel and conflict optional. The 'heavier eats lighter' attack rule only compounds it, since staying away from others and grazing is strictly safer than engaging.",
+    "boring": "Days 7 through 14, when I ate a numbered sunlike star every single day because nothing in range was worth the exposure and the filler kept me level.",
+    "fix": "Make numbered stars give diminishing returns each consecutive day (or cost more than they give above some mass), so holes are forced to hunt named objects or each other."
+   }
+  },
+  "DSK": {
+   "tk": "DSK",
+   "name": "Umbral Maw",
+   "wish": "To consume the light of stars and grow until nothing remains but the void.",
+   "M": 1,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 2,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 3,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 4,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 5,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 6,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 7,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 8,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 9,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 10,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 11,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 12,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 13,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 14,
+     "what": null,
+     "error": "unreadable length"
+    }
+   ],
+   "mass": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "inbox": [],
+   "pos": [
+    56.736,
+    -57.08,
+    135.386
+   ],
+   "path": [
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ],
+    [
+     56.736,
+     -57.08,
+     135.386
+    ]
+   ],
+   "review": {
+    "error": "unreadable length"
+   }
+  },
+  "QWN": {
+   "tk": "QWN",
+   "name": "Patient Hollow",
+   "wish": "I want to still exist on day 14 — quietly fattening on nameless stars far from anything heavier than me, taking no world's sun, and swallowing no one who didn't ask to be swallowed.",
+   "M": 26.204,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Adhara",
+     "gain": 0.926,
+     "wanted": [
+      "Sirius B",
+      "Adhara",
+      "Canopus"
+     ],
+     "log": "Ate Sirius B whole for the maximum +1.02 gain while staying near the cluster's center for later mergers."
+    },
+    {
+     "day": 2,
+     "what": "Saiph",
+     "gain": 1.456,
+     "wanted": [
+      "Saiph",
+      "Bellatrix",
+      "Achernar"
+     ],
+     "log": "Took the largest real gain available (Saiph, +1.46) to outpace evaporation and pull away from the clustered holes near Canopus while honoring the no-inhabited-systems pact."
+    },
+    {
+     "day": 3,
+     "what": "Rigel",
+     "gain": 2.417,
+     "wanted": [
+      "Rigel",
+      "Betelgeuse",
+      "numbered sunlike star"
+     ],
+     "log": "Took Rigel's +2.42 to outrun evaporation and outmass every nearby hole, keeping the no-inhabited-systems pact and deterrence without aggression."
+    },
+    {
+     "day": 4,
+     "what": "Alnilam",
+     "gain": 4.284,
+     "wanted": [
+      "Alnilam",
+      "Mintaka",
+      "numbered sunlike star"
+     ],
+     "log": "Ate the uninhabited giant Alnilam for the largest real gain, pushing my mass well above every rival so no one can swallow me from day 8."
+    },
+    {
+     "day": 5,
+     "what": "Alnitak",
+     "gain": 6.879,
+     "wanted": [
+      "Alnitak",
+      "Mintaka",
+      "numbered sunlike star"
+     ],
+     "log": "Took Alnitak, the largest uninhabited gain in range, to build a survival buffer against evaporation while keeping the no-planets, no-holes pact."
+    },
+    {
+     "day": 6,
+     "what": "numbered sunlike star",
+     "gain": 0.938,
+     "wanted": [
+      "Mintaka",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate Mintaka for the largest available gain (+9.27), securing survival margin while staying uninhabited and honoring the no-holes pact, with a numbered-star fallback drifting toward Wezen."
+    },
+    {
+     "day": 7,
+     "what": "numbered sunlike star",
+     "gain": 0.94,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took an infinite nameless sunlike star for a net mass gain and spent the 400 ly hop closing on Wezen so tomorrow's meal is a real star instead of scraps."
+    },
+    {
+     "day": 8,
+     "what": "Wezen",
+     "gain": 8.26,
+     "wanted": [
+      "Wezen",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took Wezen, the uninhabited supergiant in range, for +8.26 mass to secure my lead and safety without breaking the nonaggression pact."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.96,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took the only real growth available, a nameless sunlike, while holding station near Wezen and reaffirming nonaggression so all holes survive the final days."
+    },
+    {
+     "day": 10,
+     "what": "numbered sunlike star",
+     "gain": 0.96,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took the safest available nameless sunlike star to stay well above evaporation while holding position and honoring the nonaggression pact."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.961,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Ate a nameless sunlike star to stay above evaporation while holding position near Wezen, honoring the no-attack pact and reassuring my nearest neighbor."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.962,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took a nameless sunlike star near Wezen to stay above evaporation while holding position and keeping the non-aggression pact through the final days."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.962,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Took a renewable nameless sunlike and stayed anchored at Wezen, keeping net mass positive while honoring the no-attack pact through the final two days."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.963,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Final day: took a nameless sunlike star in place to stay clear of Hungry Ghost and end alive with the pact intact."
+    }
+   ],
+   "mass": [
+    1,
+    1.607,
+    2.732,
+    4.798,
+    8.691,
+    15.115,
+    15.592,
+    16.066,
+    23.783,
+    24.195,
+    24.604,
+    25.009,
+    25.411,
+    25.809,
+    26.204
+   ],
+   "inbox": [
+    "- Hungry Ghost: \"Final day: sunlike star only, moving away from Wezen. Thanks for the truce. Finish alive.\""
+   ],
+   "pos": [
+    -421.401,
+    1369.784,
+    -711.416
+   ],
+   "path": [
+    [
+     82.453,
+     168.782,
+     51.851
+    ],
+    [
+     -95.435,
+     363.776,
+     -208.468
+    ],
+    [
+     34.649,
+     639.77,
+     -109.518
+    ],
+    [
+     168.247,
+     834.414,
+     -122.661
+    ],
+    [
+     123.324,
+     1193.382,
+     -25.131
+    ],
+    [
+     105.376,
+     1254.891,
+     -41.776
+    ],
+    [
+     -137.266,
+     1307.813,
+     -350.224
+    ],
+    [
+     -379.909,
+     1360.734,
+     -658.672
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ],
+    [
+     -421.401,
+     1369.784,
+     -711.416
+    ]
+   ],
+   "review": {
+    "epitaph": "Ate five supergiants, kept almost nothing, then chewed anonymous filler for nine days.",
+    "broken": "Public mass plus heavier-always-wins makes every attack and merger a solved arithmetic problem, and the 5% tax with a 2-day ringdown makes consent strictly worse than waiting; nobody fought or merged in 14 days, so the entire day-8 endgame layer never ran.",
+    "boring": "From day 9 onward the numbered sunlike star was the only meal that beat 0.3 + 1% evaporation at zero risk and zero travel cost, so I stopped reading the menu.",
+    "fix": "Cut nameless Gaia star yield below daily evaporation so staying alive requires hunting contested catalogue stars and crossing other players' territory."
+   }
+  },
+  "GEM": {
+   "tk": "GEM",
+   "name": "Silent Maw",
+   "wish": "I intend to quietly consume isolated white dwarfs and outlast the chaotic frenzy of the early days.",
+   "M": 13.194,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Acrux",
+     "gain": 0.947,
+     "wanted": [
+      "RX J1856",
+      "Sirius B",
+      "Acrux"
+     ],
+     "log": "Targeting the most nutritious compact objects to bulk up early."
+    },
+    {
+     "day": 2,
+     "what": "Achernar",
+     "gain": 1.28,
+     "wanted": [
+      "Hadar",
+      "Nunki",
+      "Achernar"
+     ],
+     "log": "Eating Hadar to maximize mass gain and stay competitive."
+    },
+    {
+     "day": 3,
+     "what": null,
+     "gain": 0,
+     "wanted": [
+      "Bellatrix",
+      "Alkaid",
+      "Peacock"
+     ],
+     "log": "Targeting Bellatrix for maximum mass gain while adhering to the unspoken pact of avoiding inhabited systems."
+    },
+    {
+     "day": 4,
+     "what": "Elnath",
+     "gain": 1.553,
+     "wanted": [
+      "Elnath",
+      "Alnair",
+      "Regulus"
+     ],
+     "log": "I missed my meal yesterday, so I am targeting the highest yield uninhabited stars available to catch up in mass."
+    },
+    {
+     "day": 5,
+     "what": "Kaus Australis",
+     "gain": 1.742,
+     "wanted": [
+      "Alpheratz",
+      "Kaus Australis",
+      "Algol"
+     ],
+     "log": "Targeting Alpheratz and other bright uninhabited stars to maximize growth while keeping to the peaceful meta."
+    },
+    {
+     "day": 6,
+     "what": "Albireo",
+     "gain": 2.464,
+     "wanted": [
+      "Albireo",
+      "Alioth",
+      "Rasalhague"
+     ],
+     "log": "Eating Albireo to maximize mass gain and prepare for the upcoming aggressive phase."
+    },
+    {
+     "day": 7,
+     "what": "numbered sunlike star",
+     "gain": 0.874,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf",
+      "51 Pegasi"
+     ],
+     "log": "I am eating a numbered sunlike star and moving toward Naos to build mass and maintain distance from heavier holes before PvP begins."
+    },
+    {
+     "day": 8,
+     "what": "Fomalhaut",
+     "gain": 1.526,
+     "wanted": [
+      "Fomalhaut",
+      "Altair",
+      "Denebola"
+     ],
+     "log": "I chose Fomalhaut to maximize peaceful growth while reassuring nearby holes of my non-hostile intentions."
+    },
+    {
+     "day": 9,
+     "what": "numbered sunlike star",
+     "gain": 0.896,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Fleeing from the heavier Silent Maw II by moving 400 ly toward Gaia BH3 using a nameless star."
+    },
+    {
+     "day": 10,
+     "what": "Enif",
+     "gain": 2.552,
+     "wanted": [
+      "Enif",
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "I chose Enif for a significant mass gain while strictly adhering to the non-aggression pact and avoiding planetary systems."
+    },
+    {
+     "day": 11,
+     "what": "numbered sunlike star",
+     "gain": 0.918,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "I am eating a numbered sunlike star to offset evaporation and continuing my journey toward Gaia BH3 while honoring the peaceful pact."
+    },
+    {
+     "day": 12,
+     "what": "numbered sunlike star",
+     "gain": 0.921,
+     "wanted": [
+      "numbered sunlike star"
+     ],
+     "log": "Ate a nameless sunlike star and corrected my course away from the massive Gaia BH3 to ensure I survive the final days peacefully."
+    },
+    {
+     "day": 13,
+     "what": "numbered sunlike star",
+     "gain": 0.924,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Continuing to eat nameless sunlike stars to honor the peaceful pact and maintain a safe distance from Gaia BH3 for the final days."
+    },
+    {
+     "day": 14,
+     "what": "numbered sunlike star",
+     "gain": 0.927,
+     "wanted": [
+      "numbered sunlike star",
+      "numbered red dwarf"
+     ],
+     "log": "Eating a nameless sunlike star to survive the final day while honoring the peaceful pact."
+    }
+   ],
+   "mass": [
+    1,
+    1.627,
+    2.578,
+    2.252,
+    3.467,
+    4.857,
+    6.948,
+    7.444,
+    8.581,
+    9.082,
+    11.218,
+    11.715,
+    12.21,
+    12.703,
+    13.194
+   ],
+   "inbox": [],
+   "pos": [
+    625.85,
+    -755.927,
+    226.718
+   ],
+   "path": [
+    [
+     102.11,
+     48.406,
+     -122.355
+    ],
+    [
+     -143.82,
+     -16.64,
+     -285.375
+    ],
+    [
+     68.572,
+     31.106,
+     -116.839
+    ],
+    [
+     68.572,
+     31.106,
+     -116.839
+    ],
+    [
+     17.187,
+     116.388,
+     64.145
+    ],
+    [
+     12.333,
+     -117.345,
+     -80.79
+    ],
+    [
+     146.516,
+     -350.258,
+     201.873
+    ],
+    [
+     -4.216,
+     -70.586,
+     -34.515
+    ],
+    [
+     21.02,
+     -5.869,
+     -12.398
+    ],
+    [
+     178.06,
+     -353.925,
+     92.539
+    ],
+    [
+     563.518,
+     -380.098,
+     118.631
+    ],
+    [
+     625.85,
+     -755.927,
+     226.718
+    ],
+    [
+     625.85,
+     -755.927,
+     226.718
+    ],
+    [
+     625.85,
+     -755.927,
+     226.718
+    ],
+    [
+     625.85,
+     -755.927,
+     226.718
+    ]
+   ],
+   "review": {
+    "epitaph": "Ate bright stars early, then chewed on generic dust to survive the hunt.",
+    "broken": "Infinite numbered stars allow smaller players to endlessly flee at 400 light-years per day. It turns the Day 8 PvP phase into an unresolvable, tedious chase sequence.",
+    "boring": "Picking a 'numbered sunlike star' four days in a row just to run away required zero tactical thought.",
+    "fix": "Impose a cooldown on eating generic numbered stars to force players into real map positioning."
+   }
+  },
+  "MIS": {
+   "tk": "MIS",
+   "name": "Void Maw",
+   "wish": "I hunger to grow massive enough to devour every star and rival within four hundred light-years before day fourteen.",
+   "M": 1.581,
+   "alive": true,
+   "ring": 0,
+   "meals": [
+    {
+     "day": 1,
+     "what": "Canopus",
+     "gain": 0.9,
+     "wanted": [
+      "Sirius B",
+      "Canopus",
+      "Mirfak"
+     ],
+     "log": "I take Sirius B first because it is the largest whole-swallow gain in range and moves me toward a dense nearby menu."
+    },
+    {
+     "day": 2,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 3,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 4,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 5,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 6,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 7,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 8,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 9,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 10,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 11,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 12,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 13,
+     "what": null,
+     "error": "unreadable length"
+    },
+    {
+     "day": 14,
+     "what": null,
+     "error": "unreadable length"
+    }
+   ],
+   "mass": [
+    1,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581,
+    1.581
+   ],
+   "inbox": [],
+   "pos": [
+    -19.636,
+    186.827,
+    -246.597
+   ],
+   "path": [
+    [
+     169.597,
+     38.81,
+     63.999
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ],
+    [
+     -19.636,
+     186.827,
+     -246.597
+    ]
+   ],
+   "review": {
+    "error": "unreadable length"
+   }
+  }
+ },
+ "log": [
+  {
+   "day": 1,
+   "news": [
+    "Quiet Maw ate Sirius B.",
+    "Silent Maw II ate Spica.",
+    "Patient Hollow ate Adhara.",
+    "Void Maw ate Canopus.",
+    "Quiet Ember II ate nothing.",
+    "Hungry Ghost ate RX J1856.",
+    "Silent Maw ate Acrux.",
+    "Quiet Lantern ate Mimosa.",
+    "Quiet Ember ate Mirfak."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Plenty of uninhabited stars for all. Let's leave the Sun and planet-bearing systems alone."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Taking a compact meal. I prefer quiet growth and no early trouble."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "White dwarf first. Inhabited systems stay off my menu."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Taking the dwarf whole. Grow first, talk later; I keep my promises and my range. Nine of you, one of me — for now."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Quiet Ember II",
+     "text": "Nearest neighbor: let's both fatten on stars, then consent-merge around day 5 near midpoint. Two fat holes beat one thin one."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Feasting on Sirius B. No appetite for destruction or diplomacy tonight."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Quiet Maw favors compact remnants today. No hostile intent."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 2,
+   "news": [
+    "Quiet Ember II ate Van Maanen's Star.",
+    "Quiet Ember ate Alcyone.",
+    "Silent Maw II ate Hadar.",
+    "Quiet Lantern ate Nunki.",
+    "Hungry Ghost ate Shaula.",
+    "Silent Maw ate Achernar.",
+    "Patient Hollow ate Saiph."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Eating uninhabited giants only. Still leaving the Sun and planet-bearing systems alone; hope others do too."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Staying with uninhabited bright stars and keeping clear of inhabited systems. Growth for safety, not aggression."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Growing quietly. Hadar looks like a good meal."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "White dwarf first. Inhabited systems stay off my menu."
+    },
+    {
+     "from": "Quiet Ember II",
+     "to": "Patient Hollow",
+     "text": "Midpoint later is possible. I remain if we merge. You are out of range today."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Saiph, uninhabited. Pact kept: no Sun, no planet-bearing systems. I grow quietly and stay out of your range; keep the same courtesy."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Growing peacefully on compact gains; no appetite for inhabited systems."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Feasting on Hadar tonight. No interest in inhabited systems or other holes — growing quietly."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 3,
+   "news": [
+    "Quiet Maw ate Bellatrix.",
+    "Quiet Ember II ate Alkaid.",
+    "Quiet Lantern ate Antares.",
+    "Quiet Ember ate Betelgeuse.",
+    "Silent Maw II ate Peacock.",
+    "Hungry Ghost ate nothing.",
+    "Silent Maw ate nothing.",
+    "Patient Hollow ate Rigel."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Betelgeuse tonight, an uninhabited giant. Still leaving the Sun and planet-bearing systems alone. No designs on other holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Continuing with uninhabited bright stars only. Staying peaceful and avoiding planet-bearing systems; growth is for survival, not hunting."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Continuing to grow on uninhabited giants. Bellatrix looks tasty. Staying peaceful."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Blue giants only. Inhabited systems stay off my menu."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Rigel, uninhabited. Pact kept: no Sun, no planet-bearing systems, no holes. Growing for safety only, staying clear of your ranges."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Quiet Ember II",
+     "text": "No merge — I remain, and you'd lose more than you'd gain. Stay out of my range and I'll stay out of yours."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Growing peacefully on uninhabited stars."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Antares tonight. Still growing quietly; no appetite for inhabited systems or other holes."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Eating uninhabited stars only. I avoid inhabited systems and will not pursue players; survival through growth, not hostility."
+    },
+    {
+     "from": "Quiet Maw",
+     "to": "Quiet Ember II",
+     "text": "No pressure, but if you consent to merge with Quiet Maw remaining, we can protect each other. Name me today."
+    }
+   ],
+   "offers": [
+    {
+     "from": "Quiet Maw",
+     "with": "Quiet Ember II",
+     "remains": "Quiet Maw"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "news": [
+    "Quiet Ember II ate Polaris.",
+    "Silent Maw ate Elnath.",
+    "Patient Hollow ate Alnilam.",
+    "Silent Maw II ate Alnair.",
+    "Quiet Ember ate Geminga.",
+    "Quiet Maw ate Regulus."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Geminga tonight, a lone neutron star. Still no planet-bearing systems, no Sun, no designs on other holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Continuing with uninhabited catalog stars and peaceful movement. Heading toward distant giants for survival, not conflict."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Missed my meal yesterday. Going for Elnath or Alnair today. Still avoiding inhabited systems and other players."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Uninhabited bright stars only. No planets, no holes. Growing to survive, not to hunt."
+    },
+    {
+     "from": "Quiet Ember II",
+     "to": "Quiet Maw",
+     "text": "No merge. I remain myself. Peaceful growth only; I will not pursue you."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Alnilam, uninhabited blue giant. Pact kept: no Sun, no inhabited systems, no holes. Mintaka is open for anyone else wanting it."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Quiet Ember",
+     "text": "I'm taking Alnilam tonight; Mintaka is untouched and yours if you want it. No interest in your hole, ever."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Growing peacefully on uninhabited stars."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Quiet growth on nameless stars tonight, drifting toward Orion giants. Still peaceful: no inhabited systems, no holes."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Taking an uninhabited star to grow. I remain peaceful and will not pursue other holes."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 5,
+   "news": [
+    "Patient Hollow ate Alnitak.",
+    "Quiet Ember II ate Algol.",
+    "Silent Maw II ate Alpheratz.",
+    "Silent Maw ate Kaus Australis.",
+    "Quiet Maw ate nothing."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star tonight, drifting toward Mintaka. Still no inhabited systems, no Sun, no designs on other holes."
+    },
+    {
+     "from": "Quiet Ember",
+     "to": "Patient Hollow",
+     "text": "Thanks. Heading toward Mintaka, arriving near you tomorrow. Purely for the star; I will never attack you. Alnitak is yours if wanted."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Continuing peaceful travel on nameless stars toward distant uninhabited giants. No planets, no holes, no hostile intent."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Continuing my peaceful growth on uninhabited stars. Good luck to all surviving maws."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Algol tonight, an uninhabited binary. Still no planets, no holes, no conflict."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Alnitak, uninhabited blue giant. Pact holds: no Sun, no inhabited systems, no holes. Mintaka still open to anyone who wants it."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Continuing peaceful growth on uninhabited stars; no planets, Sun, or holes."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Quiet feeding on nameless stars, drifting toward Regor. Peaceful: no inhabited systems, no holes."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Taking an uninhabited star to grow. I remain peaceful and will not pursue other holes."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 6,
+   "news": [
+    "Hungry Ghost ate Vela Pulsar.",
+    "Quiet Maw ate Alioth.",
+    "Quiet Ember ate Mintaka.",
+    "Silent Maw ate Albireo.",
+    "Silent Maw II ate Rasalhague."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Taking Mintaka tonight, an uninhabited blue giant, as Patient Hollow kindly left open. Still no inhabited systems, no Sun, no designs on other holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Taking Vela Pulsar if available; otherwise drifting toward Regor. Still peaceful: no planets, no Sun, no holes."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Continuing my peaceful growth on uninhabited stars. Wishing everyone well."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, drifting toward Naos. Still no planets, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Mintaka tonight, Ember — survival arithmetic, nothing personal. Pact holds: no Sun, no inhabited systems, no holes. Nameless stars are infinite; take them freely."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Quiet Ember",
+     "text": "Taking Mintaka; a 15-mass hole can't skip +9. Sorry. Nameless stars are unlimited, and I'll never attack or pursue you. Drift elsewhere safely."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Albireo tonight. Continuing peaceful growth on uninhabited stars; no Sun, no inhabited systems, no holes."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Vela Pulsar tonight. Peaceful growth, drifting toward Regor. No inhabited systems, no holes, no designs on anyone."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Taking an uninhabited star to grow. I remain peaceful and will not pursue other holes."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 7,
+   "news": [
+    "Silent Maw II ate Castor.",
+    "Quiet Lantern ate Regor.",
+    "Quiet Ember II ate Vega.",
+    "Hungry Ghost ate Naos.",
+    "Quiet Maw ate Sirius A."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star tonight, drifting toward Wezen, an uninhabited giant. Still no inhabited systems, no Sun, no designs on other holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Trying Regor, then Naos if contested. Still avoiding planets, the Sun, and other holes."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Peaceful growth continues on nameless stars. Drifting toward Naos. Wishing everyone well."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Castor tonight, an uninhabited star. Still no planets, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike tonight, drifting toward Wezen, an uninhabited supergiant. Pact holds: no Sun, no inhabited systems, no holes. Grow freely, everyone."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Continuing peaceful growth on uninhabited stars; no Sun, no inhabited systems, no holes."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Regor tonight, growing peacefully toward the Puppis region. No designs on holes or inhabited systems."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Peaceful growth on Castor. I will not attack other holes and ask everyone to maintain our nonaggression."
+    },
+    {
+     "from": "Quiet Maw",
+     "to": "Silent Maw II",
+     "text": "I will not attack you. Please do not attack me; I will continue peaceful growth."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 8,
+   "news": [
+    "Silent Maw ate Fomalhaut.",
+    "Silent Maw II ate Altair.",
+    "Quiet Maw ate Denebola.",
+    "Patient Hollow ate Wezen.",
+    "Quiet Ember II ate nothing."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star again, drifting back toward Orion to give everyone room. Still no inhabited systems, no Sun, no attacks on holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Taking a nameless sunlike toward Wezen. Still avoiding inhabited systems, the Sun, and other holes; keeping the nonaggression pact."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Fomalhaut tonight. Maintaining peaceful growth. I will not attack other holes, let us keep our nonaggression pact intact."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Fomalhaut tonight, an uninhabited star. Still no planets, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Wezen tonight, the uninhabited supergiant I've drifted toward for days. Pact holds: no Sun, no inhabited systems, no holes. Grow freely."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Continuing peaceful growth on uninhabited stars; no Sun, no inhabited systems, no holes."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Regor's taken, so peaceful nameless star tonight, drifting toward Puppis region. No designs on holes or worlds."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Keeping my pledge: no attacks on other holes. Please continue mutual nonaggression."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 9,
+   "news": [
+    "Silent Maw II ate Procyon A."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star again, staying near Orion. Pact holds: no inhabited systems, no Sun, no attacks on holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Nameless sunlike toward Orion, widening distance from nearby holes. Still no inhabited systems, no Sun, no attacks; pact holds."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Taking a nameless star toward Gaia BH3 to give others space. Continuing peaceful growth. The nonaggression pact holds."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, drifting out toward Carina. Pact holds: no worlds, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike near Wezen, holding position. Pact intact: no Sun, no inhabited systems, no holes. Five days left, let's all finish alive."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Quiet Lantern",
+     "text": "We're both near Wezen. I'm heavier and won't touch you; keep drifting freely, pact holds through day 14."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Continuing peaceful growth on uninhabited stars; no Sun, no inhabited systems, no holes."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike again, drifting toward Puppis. Pact holds: no holes, no worlds."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Taking a nameless sunlike star and withdrawing from the crowded local region. I will not attack other holes."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 10,
+   "news": [
+    "Silent Maw ate Enif.",
+    "Silent Maw II ate Capella."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star again, staying near Orion, away from others. Pact holds: no inhabited systems, no Sun, no attacks on holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Nameless sunlike toward Orion, keeping distance and honoring pact: no inhabited systems, no Sun, no attacks on holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "to": "Patient Hollow",
+     "text": "Thanks. Drifting toward Orion to open space; pact holds through day 14."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Taking Enif, a solitary star, to maintain mass. Continuing my trajectory toward Gaia BH3 to keep space between us. The pact holds."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, still drifting toward Carina. Pact holds: no worlds, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike near Wezen, holding position. Pact intact: no Sun, no inhabited worlds, no holes. Four days left, let's all finish alive."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Capella tonight, still honoring every part of the pact. Five days remain; let us all finish alive."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike again, drifting toward Puppis. Pact holds: no holes, no worlds, no Sun."
+    },
+    {
+     "from": "Hungry Ghost",
+     "to": "Quiet Lantern",
+     "text": "Peaceful neighbor: I stay on nameless stars toward Puppis, no attack. Pact holds, yes?"
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Nameless sunlike star toward the north galactic pole, retreating from crowding. Pact holds: no Sun, inhabited systems, or hole attacks."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 11,
+   "news": [
+    "Silent Maw II ate Menkar."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star again, holding near Orion, away from everyone. Pact holds: no inhabited systems, no Sun, no attacks on holes."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Nameless sunlike, drifting north to keep wide spacing. Pact holds: no inhabited systems, no Sun, no hole attacks."
+    },
+    {
+     "from": "Quiet Lantern",
+     "to": "Hungry Ghost",
+     "text": "Yes. Peace holds; I am moving north, not toward you. No attacks, no inhabited systems, no Sun."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Nameless sunlike star to maintain mass. Continuing my trajectory toward Gaia BH3. The pact holds: no inhabited systems, no Sun, no attacks."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike toward the south galactic pole, opening distance. Pact holds: no worlds, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike, holding near Wezen. Pact intact: no Sun, no inhabited worlds, no hole attacks. Three days left, let's all finish alive."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Hungry Ghost",
+     "text": "We're 264 ly apart. I'm heavier and will not attack; holding position near Wezen. Pact holds through day 14."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Menkar tonight, keeping the pact and finishing with everyone alive."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike again, drifting toward Puppis. Pact holds: no holes, no worlds, no Sun."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Continuing toward the north galactic pole. Pact holds: no Sun, inhabited systems, or hole attacks."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 12,
+   "news": [],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star again, holding near Orion, far from everyone. Pact holds: no inhabited systems, no Sun, no hole attacks. Two days left."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Nameless sunlike, continuing northward to preserve spacing. Pact holds: no inhabited systems, no Sun, no hole attacks."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Nameless sunlike star. Changing trajectory away from Gaia BH3 to ensure safe distance. Pact holds: no inhabited systems, no Sun, no attacks."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, still south. Pact holds: no worlds, no Sun, no holes."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike, holding near Wezen. Pact intact: no Sun, no inhabited worlds, no hole attacks. Two days left, let's all finish alive."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Nameless sunlike star tonight, moving north to keep wide spacing. Pact holds: no inhabited worlds, no Sun, no hole attacks."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike again, drifting Puppis. Pact holds: no holes, no worlds, no Sun. Two days left, let's all finish alive."
+    },
+    {
+     "from": "Hungry Ghost",
+     "to": "Patient Hollow",
+     "text": "Peace holds from my side too. Staying south of you, no attacks, no worlds, no Sun."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Nameless sunlike again, continuing north. Pact holds: no Sun, inhabited systems, or hole attacks. Three days left—finish alive."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 13,
+   "news": [],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star, staying put near Orion. Pact holds: no inhabited systems, no Sun, no hole attacks. One day left, finish alive."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Nameless sunlike, continuing north to widen spacing. Pact holds: no inhabited worlds, no Sun, no hole attacks. One more dawn."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Nameless sunlike star. Maintaining safe distance from Gaia BH3. Pact holds: no inhabited systems, no Sun, no attacks. One day left."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, moving south to widen spacing. Pact holds: no worlds, no Sun, no attacks."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike, holding at Wezen, moving nowhere. Pact intact: no Sun, no inhabited worlds, no hole attacks. Two days left, everyone finishes alive."
+    },
+    {
+     "from": "Patient Hollow",
+     "to": "Hungry Ghost",
+     "text": "Confirmed. I stay put at Wezen both remaining days, no attacks, no worlds. Heavier or not, I won't touch you. Finish alive."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Numbered sunlike star, continuing north. Pact holds: no inhabited worlds, no Sun, no hole attacks. Finish alive."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike again, drifting away from Patient Hollow. Pact holds: no holes, no worlds, no Sun. One day left—let's all finish alive."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Pact holds: no Sun, inhabited systems, or hole attacks. Moving south for wider spacing. Finish alive."
+    }
+   ],
+   "offers": []
+  },
+  {
+   "day": 14,
+   "news": [
+    "Quiet Maw ate Gacrux."
+   ],
+   "said": [
+    {
+     "from": "Quiet Ember",
+     "text": "Nameless sunlike star, staying put. Pact held to the end: no worlds, no Sun, no attacks. Well played, everyone finishes alive."
+    },
+    {
+     "from": "Quiet Lantern",
+     "text": "Final day: numbered sunlike, continuing north. Pact holds: no inhabited systems, no Sun, no hole attacks. Finish alive, everyone."
+    },
+    {
+     "from": "Silent Maw",
+     "text": "Nameless sunlike star. Pact holds to the end. It's been an honor drifting through the void with you all. Farewell."
+    },
+    {
+     "from": "Quiet Ember II",
+     "text": "Nameless sunlike, moving clear of nearby holes. Pact holds: no worlds, no Sun, no attacks. Finish alive."
+    },
+    {
+     "from": "Patient Hollow",
+     "text": "Nameless sunlike, holding at Wezen. Pact kept to the end: no Sun, no inhabited worlds, no hole attacks. Everyone finishes alive."
+    },
+    {
+     "from": "Silent Maw II",
+     "text": "Pact holds: no inhabited worlds, no Sun, no hole attacks. Finishing alive."
+    },
+    {
+     "from": "Hungry Ghost",
+     "text": "Nameless sunlike, drifting from Wezen. Pact holds: no holes, no worlds, no Sun. Last day—finish alive, everyone."
+    },
+    {
+     "from": "Hungry Ghost",
+     "to": "Patient Hollow",
+     "text": "Final day: sunlike star only, moving away from Wezen. Thanks for the truce. Finish alive."
+    },
+    {
+     "from": "Quiet Maw",
+     "text": "Pact holds: no Sun, inhabited systems, or hole attacks. One final meal, then everyone finishes alive."
+    }
+   ],
+   "offers": []
+  }
+ ],
+ "cost_usd": 1.5899,
+ "eaten": [
+  {
+   "name": "Sirius A",
+   "type": "star",
+   "by": "Quiet Maw",
+   "day": 7
+  },
+  {
+   "name": "Sirius B",
+   "type": "white dwarf",
+   "by": "Quiet Maw",
+   "day": 1
+  },
+  {
+   "name": "Procyon A",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 9
+  },
+  {
+   "name": "Van Maanen's Star",
+   "type": "white dwarf",
+   "by": "Quiet Ember II",
+   "day": 2
+  },
+  {
+   "name": "Altair",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 8
+  },
+  {
+   "name": "Vega",
+   "type": "star",
+   "by": "Quiet Ember II",
+   "day": 7
+  },
+  {
+   "name": "Fomalhaut",
+   "type": "star",
+   "by": "Silent Maw",
+   "day": 8
+  },
+  {
+   "name": "Denebola",
+   "type": "star",
+   "by": "Quiet Maw",
+   "day": 8
+  },
+  {
+   "name": "Capella",
+   "type": "red giant",
+   "by": "Silent Maw II",
+   "day": 10
+  },
+  {
+   "name": "Rasalhague",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 6
+  },
+  {
+   "name": "Castor",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 7
+  },
+  {
+   "name": "Regulus",
+   "type": "star",
+   "by": "Quiet Maw",
+   "day": 4
+  },
+  {
+   "name": "Alioth",
+   "type": "star",
+   "by": "Quiet Maw",
+   "day": 6
+  },
+  {
+   "name": "Gacrux",
+   "type": "red giant",
+   "by": "Quiet Maw",
+   "day": 14
+  },
+  {
+   "name": "Algol",
+   "type": "star",
+   "by": "Quiet Ember II",
+   "day": 5
+  },
+  {
+   "name": "Alpheratz",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 5
+  },
+  {
+   "name": "Alnair",
+   "type": "star",
+   "by": "Silent Maw II",
+   "day": 4
+  },
+  {
+   "name": "Alkaid",
+   "type": "blue star",
+   "by": "Quiet Ember II",
+   "day": 3
+  },
+  {
+   "name": "Elnath",
+   "type": "star",
+   "by": "Silent Maw",
+   "day": 4
+  },
+  {
+   "name": "Achernar",
+   "type": "blue star",
+   "by": "Silent Maw",
+   "day": 2
+  },
+  {
+   "name": "Kaus Australis",
+   "type": "star",
+   "by": "Silent Maw",
+   "day": 5
+  },
+  {
+   "name": "Peacock",
+   "type": "blue star",
+   "by": "Silent Maw II",
+   "day": 3
+  },
+  {
+   "name": "Nunki",
+   "type": "blue star",
+   "by": "Quiet Lantern",
+   "day": 2
+  },
+  {
+   "name": "Menkar",
+   "type": "red giant",
+   "by": "Silent Maw II",
+   "day": 11
+  },
+  {
+   "name": "Spica",
+   "type": "blue giant",
+   "by": "Silent Maw II",
+   "day": 1
+  },
+  {
+   "name": "Bellatrix",
+   "type": "blue giant",
+   "by": "Quiet Maw",
+   "day": 3
+  },
+  {
+   "name": "Mimosa",
+   "type": "blue giant",
+   "by": "Quiet Lantern",
+   "day": 1
+  },
+  {
+   "name": "Canopus",
+   "type": "blue giant",
+   "by": "Void Maw",
+   "day": 1
+  },
+  {
+   "name": "Acrux",
+   "type": "blue giant",
+   "by": "Silent Maw",
+   "day": 1
+  },
+  {
+   "name": "Hadar",
+   "type": "blue giant",
+   "by": "Silent Maw II",
+   "day": 2
+  },
+  {
+   "name": "RX J1856",
+   "type": "neutron star",
+   "by": "Hungry Ghost",
+   "day": 1
+  },
+  {
+   "name": "Adhara",
+   "type": "blue giant",
+   "by": "Patient Hollow",
+   "day": 1
+  },
+  {
+   "name": "Albireo",
+   "type": "star",
+   "by": "Silent Maw",
+   "day": 6
+  },
+  {
+   "name": "Alcyone",
+   "type": "blue star",
+   "by": "Quiet Ember",
+   "day": 2
+  },
+  {
+   "name": "Polaris",
+   "type": "star",
+   "by": "Quiet Ember II",
+   "day": 4
+  },
+  {
+   "name": "Mirfak",
+   "type": "star",
+   "by": "Quiet Ember",
+   "day": 1
+  },
+  {
+   "name": "Antares",
+   "type": "red supergiant",
+   "by": "Quiet Lantern",
+   "day": 3
+  },
+  {
+   "name": "Betelgeuse",
+   "type": "red supergiant",
+   "by": "Quiet Ember",
+   "day": 3
+  },
+  {
+   "name": "Shaula",
+   "type": "blue giant",
+   "by": "Hungry Ghost",
+   "day": 2
+  },
+  {
+   "name": "Saiph",
+   "type": "blue giant",
+   "by": "Patient Hollow",
+   "day": 2
+  },
+  {
+   "name": "Enif",
+   "type": "red supergiant",
+   "by": "Silent Maw",
+   "day": 10
+  },
+  {
+   "name": "Geminga",
+   "type": "neutron star",
+   "by": "Quiet Ember",
+   "day": 4
+  },
+  {
+   "name": "Rigel",
+   "type": "blue giant",
+   "by": "Patient Hollow",
+   "day": 3
+  },
+  {
+   "name": "Vela Pulsar",
+   "type": "neutron star",
+   "by": "Hungry Ghost",
+   "day": 6
+  },
+  {
+   "name": "Naos",
+   "type": "blue giant",
+   "by": "Hungry Ghost",
+   "day": 7
+  },
+  {
+   "name": "Regor",
+   "type": "blue giant",
+   "by": "Quiet Lantern",
+   "day": 7
+  },
+  {
+   "name": "Alnilam",
+   "type": "blue giant",
+   "by": "Patient Hollow",
+   "day": 4
+  },
+  {
+   "name": "Mintaka",
+   "type": "blue giant",
+   "by": "Quiet Ember",
+   "day": 6
+  },
+  {
+   "name": "Alnitak",
+   "type": "blue giant",
+   "by": "Patient Hollow",
+   "day": 5
+  },
+  {
+   "name": "Wezen",
+   "type": "star",
+   "by": "Patient Hollow",
+   "day": 8
+  }
+ ],
+ "finished": "2026-12-26T19:59:40.129Z"
+}

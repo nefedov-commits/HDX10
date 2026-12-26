@@ -237,7 +237,7 @@
     8
    ],
    "pause": 4,
-   "labor": 2054,
+   "labor": 2053,
    "pick": "Google",
    "own": 3,
    "trust": 30,
@@ -250,11 +250,11 @@
    "mergep": 80,
    "cult": 2075,
    "cultp": 65,
-   "h": 27.3,
-   "d": 16.1,
-   "t": "2026-12-25T17:01:10.782Z",
-   "model": "moonshotai/kimi-k3.1-pro",
-   "date": "2026-12-25"
+   "h": 27,
+   "d": 16.5,
+   "t": "2026-12-26T11:01:09.807Z",
+   "model": "moonshotai/kimi-k3.2-flash",
+   "date": "2026-12-26"
   },
   "GLM": {
    "asi": 2033,
@@ -343,7 +343,7 @@
  ],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-26T10:35:16.177Z",
+ "updated": "2026-12-26T11:01:09.807Z",
  "status": "open",
  "day": "2026-12-26"
 }

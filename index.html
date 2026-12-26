@@ -79,6 +79,13 @@ p.lead{color:var(--dim);margin:0 0 20px;max-width:72ch}
 .board .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
 .board .name{font:600 15px var(--cond);color:var(--dim)}
 .board .name b{color:var(--ink);font-size:18px;margin-right:8px}
+.board .name a.ixl{color:inherit;text-decoration:none;border-bottom:1px dotted var(--dim)}.board .name a.ixl:hover{border-bottom-color:var(--ink)}
+.hd2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:16px 0}
+.mini{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:2px 14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 18px;color:inherit;text-decoration:none}
+.mini:hover{border-color:var(--dim)}
+.mini .mn{grid-column:1/-1;font:600 15px var(--cond);color:var(--dim)}.mini .mn b{color:var(--ink);font-size:18px;margin-right:8px}
+.mini .mv{font:500 36px/1.1 var(--mono)}.mini .mc{font:500 15px var(--mono)}
+.mini .mx{grid-column:1/-1;font-size:13px;color:var(--dim);margin-top:4px}
 .board .val{font:500 clamp(40px,6vw,60px)/1.05 var(--mono);margin:6px 0 2px}
 .board .chg{font:500 17px var(--mono)}
 .board svg{display:block;width:100%;height:240px;margin-top:10px;}
@@ -215,6 +222,10 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
         <div id="doom-box"></div>
         <dl><div><dt>Prev. close</dt><dd id="doom-prev">—</dd></div><div><dt class="hi-lbl">High since launch</dt><dd id="doom-hi">—</dd></div><div><dt class="lo-lbl">Low since launch</dt><dd id="doom-lo">—</dd></div></dl>
       </article>
+    </div>
+    <div class="hd2">
+      <a class="mini" href="/hope/"><span class="mn"><b>HOPE</b>Heaven minus doom</span><span class="mv" id="hope-val">—</span><span class="mc" id="hope-chg"></span><span class="mx">How much more likely the machines rate heaven than doom. Below zero, doom leads.</span></a>
+      <a class="mini" href="/disagreement/"><span class="mn"><b>DISAGREEMENT</b>How far apart the ten are</span><span class="mv" id="dis-val">—</span><span class="mc" id="dis-chg"></span><span class="mx">Average spread of the ten models' HEAVEN and DOOM quotes, in points.</span></a>
     </div>
     <article class="board pboard" id="trustb">
       <div class="top"><div class="name"><b>TRUST</b>How much the machines say you should rely on their numbers, average of ten</div><div class="chg" id="trust-chg"></div></div>
@@ -445,7 +456,7 @@ Reply in exactly this form:
 <footer class="band">
   <div class="wrap">
     <p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p>
-    <p>hdx10.com · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://x.com/hdx10index" target="_blank" rel="noopener">X @hdx10index</a> · <a href="mailto:praytoasi@gmail.com">praytoasi@gmail.com</a></p>
+    <p>hdx10.com · <a href="/press/">Press</a> · <a href="/weekly/">Weekly</a> · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://x.com/hdx10index" target="_blank" rel="noopener">X @hdx10index</a> · <a href="mailto:praytoasi@gmail.com">praytoasi@gmail.com</a></p>
   </div>
 </footer>
 
@@ -539,7 +550,7 @@ function render() {
     $('headline').textContent = 'Opening auction';
     $('sub').textContent = `The composite index starts once all ten machines have quoted. ${n} of 10 so far.`;
   }
-  board('hvn', 1, pH, last); board('doom', 2, pD, last); trustBoard(prevRow); simBoard(prevRow); builtBoard(prevRow); contactChart(prevRow); yrChart2('qday', 15, 'Q-DAY ETA', prevRow); yrChart2('peace', 16, 'PEACE ETA', prevRow); yrChart2('merge', 17, 'MERGE ETA', prevRow); mergeP(prevRow); yrChart2('cult', 19, 'CULT ETA', prevRow); probEver('cult', prevRow); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
+  board('hvn', 1, pH, last); board('doom', 2, pD, last); hopeStrip(prevRow, last, pH, pD); trustBoard(prevRow); simBoard(prevRow); builtBoard(prevRow); contactChart(prevRow); yrChart2('qday', 15, 'Q-DAY ETA', prevRow); yrChart2('peace', 16, 'PEACE ETA', prevRow); yrChart2('merge', 17, 'MERGE ETA', prevRow); mergeP(prevRow); yrChart2('cult', 19, 'CULT ETA', prevRow); probEver('cult', prevRow); etaBoard(prevRow); raceBoard(prevRow); labOdds(); pctChart('pause', 'pause', 8, 'P(PAUSE)', prevRow); yearChart('labor', 'labor', 9, 'LABOR ETA', prevRow);
   const shText = last ? `Ten AIs put the odds of heaven at ${f2(last[1])}% and of doom at ${f2(last[2])}% by 2100.` : 'Ten AIs trade the odds of heaven and doom.';
   const shUrl = 'https://hdx10.com';
   $('sh-x').href = xIntent(shText);
@@ -549,6 +560,23 @@ function render() {
 
   events(); constituents(); tradingLog(); archive(); question();
 }
+
+function sdv(a) { if (a.length < 2) return null; const m = a.reduce((x, y) => x + y, 0) / a.length; return Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / a.length); }
+function disOf(pairs) { const h = pairs.map(p => p[0]).filter(v => v != null), d = pairs.map(p => p[1]).filter(v => v != null); const a = sdv(h), b = sdv(d); return a == null || b == null ? null : (a + b) / 2; }
+function hopeStrip(prevRow, last, pH, pD) {
+  if (!last) { $('hope-val').textContent = '—'; $('dis-val').textContent = '—'; return; }
+  const hp = last[1] - last[2], hpPrev = pH != null && pD != null ? pH - pD : null, ch = hpPrev != null ? hp - hpPrev : 0;
+  $('hope-val').textContent = (hp > 0 ? '+' : '') + hp.toFixed(2);
+  const c = $('hope-chg'); c.className = 'mc ' + cls(ch); c.textContent = Math.abs(ch) < .005 ? '' : `${arrow(ch)} ${sg(ch)}`;
+  const dis = disOf(TKS.map(tk => LAST[tk] ? [LAST[tk].h, LAST[tk].d] : [null, null]));
+  const disP = prevRow?.per ? disOf(TKS.map(tk => prevRow.per[tk] ? [prevRow.per[tk][0], prevRow.per[tk][1]] : [null, null])) : null;
+  $('dis-val').textContent = dis == null ? '—' : dis.toFixed(1) + ' pts';
+  const dc = dis != null && disP != null ? dis - disP : 0, e = $('dis-chg');
+  e.className = 'mc ' + (Math.abs(dc) < .05 ? '' : dc > 0 ? 'down' : 'up'); e.textContent = Math.abs(dc) < .05 ? '' : `${dc > 0 ? '▲' : '▼'} ${Math.abs(dc).toFixed(1)}`;
+}
+// every board's ticker links to its permanent index page
+const IXL = { 'HVN': 'heaven', 'DOOM': 'doom', 'TRUST': 'trust', 'P(ASI)': 'asi', 'P(AGI)': 'agi', 'RACE': 'race', 'P(PAUSE)': 'pause', 'LABOR ETA': 'labor', 'SIMULATION': 'simulation', 'BUILT TO BUILD': 'built', 'Q-DAY ETA': 'qday', 'PEACE ETA': 'peace', 'MERGE ETA': 'merge', 'CULT ETA': 'cult', 'CONTACT ETA': 'contact', 'ASI ETA': 'asi' };
+for (const b of document.querySelectorAll('.board .name > b, .lbl > b')) { const sl = IXL[b.textContent.trim()]; if (!sl || b.querySelector('a')) continue; b.innerHTML = `<a class="ixl" href="/${sl}/" title="Index page, chart, embed code">${b.innerHTML}</a>`; }
 
 const PY = Math.max(2027, new Date().getUTCFullYear());
 function pBoard() {

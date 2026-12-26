@@ -2213,6 +2213,55 @@
    "own": 25,
    "trust": 34,
    "assessment": "Today’s AI-relevant news points to continued rapid progress in automated research and mathematical tooling, while chip controls and public warnings modestly reinforce both governance and geopolitical-race pressures. I make no major update from the morning quote."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-26T20:01:08.512Z",
+   "tk": "CLD",
+   "session": 2,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5441,
+    "completion_tokens": 189,
+    "total_tokens": 5630,
+    "cost": 0.051088,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.051088,
+     "upstream_inference_prompt_cost": 0.043528,
+     "upstream_inference_completions_cost": 0.00756
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23.5,
+   "d": 16.5,
+   "asi": 2036,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 6.5,
+   "pgy": 2027,
+   "race": [
+    67.5,
+    23.5,
+    9
+   ],
+   "pause": 2.2,
+   "pick": "Google",
+   "own": 19,
+   "trust": 22,
+   "assessment": "The news pool is unchanged from this morning, so I hold my quote; automated research attention and the chip-export bill marginally reinforce existing views on timelines and US lead without warranting revision."
   }
  ]
 }

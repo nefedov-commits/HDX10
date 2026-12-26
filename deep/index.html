@@ -84,7 +84,8 @@ Promise.all([
 ]).then(([rows, st, D, DS]) => {
   const DKEY = { contact: 'contact', peace: 'peace', labor: 'labor', qday: 'qday', merge: 'merge', cult: 'cult', sim: 'sim', built: 'built' };
   rows = rows.rows || rows;
-  const html = IX.map(ix => {
+  // an index that is moving lives on the main exchange, not here
+  const html = IX.filter(ix => !(D?.promoted && D.promoted[ix.deep || DKEY[ix.id]])).map(ix => {
     // history: the exchange's own series (quotes from 22-24 Dec on), then one point a day from Deep Time
     let col, stamps;
     if (ix.deep) { col = DS.map(r => r.c?.[ix.deep] ?? null); stamps = DS.map(r => r.date + 'T06:00:00Z'); }

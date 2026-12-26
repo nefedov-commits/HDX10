@@ -2311,6 +2311,55 @@
    "own": 6.5,
    "trust": 60.5,
    "assessment": "The Trump administration's planned curbs on advanced chip exports to China slightly widen the US edge in the ASI race, while the focus on automated research at this year's top AI conference nudges capability timelines marginally earlier. Christmas warnings from the Pope and King Charles about AI eclipsing humanity marginally lift the perceived risk of misalignment and the chance of a policy pause."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-26T22:01:09.831Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3373,
+    "completion_tokens": 2840,
+    "total_tokens": 6213,
+    "cost": 0.007281566,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.007281566,
+     "upstream_inference_prompt_cost": 0.00300197,
+     "upstream_inference_completions_cost": 0.004279596
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2692,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 26,
+   "d": 25.5,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 25.5,
+   "pgy": 2027,
+   "race": [
+    60,
+    28.5,
+    11.5
+   ],
+   "pause": 4.5,
+   "pick": "OpenAI",
+   "own": 13,
+   "trust": 23.5,
+   "assessment": "Today's news on automated AI research suggests timelines may slightly accelerate, increasing both heaven and doom probabilities marginally. The US chip bill against China and ongoing geopolitical tensions further reduce the likelihood of a binding AI pause and shift ASI race advantage toward the US."
   }
  ]
 }

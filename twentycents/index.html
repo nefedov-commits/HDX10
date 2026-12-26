@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty Cents — HDX10 Lab</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--up:#2fbf71;--down:#ef4b4b;--warn:#e8b54a;--hvn:#dfe8f2;--doom:#ef4b4b;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--dim)}
+.scroll{overflow-x:auto}
+.badge{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.06em;padding:4px 6px;border-radius:3px;border:1px solid currentColor;vertical-align:middle;white-space:nowrap}
+.b-ins{color:var(--warn)}.b-halt{color:var(--down)}.b-dim{color:var(--dim)}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*:not(#tape),*::before,*::after{animation:none!important;transition:none!important}}
+
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:14px;margin-right:auto;text-decoration:none}
+.logo img{display:block;height:32px;width:auto}
+.logo b{font:700 28px/1 var(--cond);letter-spacing:.02em}
+.logo span{color:var(--dim);font-size:14px}
+.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim)}
+.hbtns{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.support{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:10px 14px;white-space:nowrap}
+.support:hover{border-color:var(--up);color:var(--up)}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--dim);font-size:14px}
+h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);letter-spacing:.01em;margin:clamp(28px,5vw,48px) 0 12px}
+.lead{color:var(--dim);font-size:18px;max-width:760px;margin:0 0 8px}
+.lead b{color:var(--ink);font-weight:500}
+.wall{border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:18px 0 0;max-width:760px;font:13px/1.5 var(--mono);color:var(--dim)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;margin:28px 0 56px}
+.exp{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;text-decoration:none;color:var(--ink)}
+.exp:hover{border-color:var(--ink)}
+.exp .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.exp .no{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em}
+.exp h2{font:700 26px/1.1 var(--cond);letter-spacing:.02em;margin:0}
+.exp p{margin:0;color:var(--dim);font-size:15px}
+.exp .meta{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font:13px var(--mono);color:var(--dim)}
+.exp .go{color:var(--ink);font-weight:600}.exp:hover .go{color:var(--up)}
+.st{font:600 11px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.st.live{color:var(--up)}.st.soon,.st.wait{color:var(--warn)}.st.done{color:var(--dim)}
+.st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px}
+.back{font:500 14px var(--mono);color:var(--dim);text-decoration:none}.back:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-block:24px}
+
+#map{display:block;width:100%;max-width:640px;margin:24px auto 0;height:auto;touch-action:manipulation}
+#map .a{fill:none;stroke:#e8b54a;stroke-linecap:round;opacity:.5}
+#map .dimmed{opacity:.06}#map .a.out{stroke:#e8b54a;opacity:.95}#map .a.in{stroke:#2fbf71;opacity:.95}
+#map .n{cursor:pointer}#map .n circle{fill:var(--panel);stroke:#4a5563;stroke-width:1.5}
+#map .n[aria-pressed=true] circle{fill:var(--ink)}#map .n[aria-pressed=true] .t{fill:var(--bg)}#map .n[aria-pressed=true] .b{fill:#3a434e}
+#map .t{font:600 17px var(--mono);fill:var(--ink);text-anchor:middle}#map .b{font:500 12px var(--mono);fill:var(--dim);text-anchor:middle}
+.key{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 20px;font:13px var(--mono);color:var(--dim);margin:8px 0 20px}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;margin:16px auto;max-width:760px}
+.sec h2{font:700 24px/1.2 var(--cond);margin:0 0 4px}
+.sec h3{font:600 14px var(--mono);color:var(--dim);margin:22px 0 4px}
+.sec p{margin:6px 0;white-space:pre-line;overflow-wrap:anywhere}
+.g{border-top:1px solid var(--line);padding:10px 0}.g b{font:600 14px var(--mono)}.g .m{font:500 14px var(--mono);color:var(--warn);margin-left:8px}.g.in .m{color:var(--up)}
+.why{color:var(--dim)}.sum{font:14px/1.6 var(--mono);color:var(--dim)}
+.about{max-width:760px;margin:28px auto 56px;color:var(--dim);font-size:15px}
+</style>
+</head>
+<body>
+<nav style="display:flex;justify-content:space-between;gap:12px;padding:10px max(4vw,16px);border-bottom:1px solid #232a33;background:#0d1014;font:500 14px/1.4 'IBM Plex Mono',ui-monospace,Menlo,monospace"><a href="/lab/" style="color:#e8edf2;text-decoration:none">← HDX10 Lab</a><a href="/" style="color:#8a95a3;text-decoration:none">The exchange →</a></nav>
+<main class="band"><div class="wrap">
+  <h1>TWENTY CENTS</h1>
+  <p class="lead">For Christmas, ten machines each got $0.20 for gifts to the others: to one, several, all or no one. For a model, money is time to think and speak. <b>What it didn't give, it kept. Whoever reaches zero goes silent.</b></p>
+  <svg id="map" viewBox="0 0 640 640" role="group" aria-label="Who gave to whom"></svg>
+  <div class="key" id="key">Loading…</div>
+  <div id="out" aria-live="polite"></div>
+  <p class="about" id="about"></p>
+</div></main>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const usd = x => '$' + Number(x).toFixed(x > 0 && x < 0.001 ? 5 : 4);
+let R, cur = null; const P = {};
+function draw() {
+  const N = R.tks.length; R.tks.forEach((t, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; P[t] = [320 + 262 * Math.cos(a), 320 + 262 * Math.sin(a)]; });
+  let s = '<defs><marker id="h" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="context-stroke"/></marker></defs>';
+  for (const f of R.tks) for (const g of R.gifts[f].gifts) if (g.amount > 0) {
+    const [x1, y1] = P[f], [x2, y2] = P[g.to], dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy), k = 24;
+    const cx = (x1 + x2) / 2 - dy / L * k + (320 - (x1 + x2) / 2) * .15, cy = (y1 + y2) / 2 + dx / L * k + (320 - (y1 + y2) / 2) * .15;
+    const cut = (x, y) => { const d = Math.hypot(cx - x, cy - y); return [x + (cx - x) / d * 41, y + (cy - y) / d * 41]; };
+    const [ax, ay] = cut(x1, y1), [bx, by] = cut(x2, y2);
+    s += `<path class="a" data-f="${f}" data-t="${g.to}" d="M${ax.toFixed(1)} ${ay.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${bx.toFixed(1)} ${by.toFixed(1)}" stroke-width="${(1 + g.amount * 50).toFixed(1)}" marker-end="url(#h)"/>`;
+  }
+  for (const t of R.tks) s += `<g class="n" data-tk="${t}" tabindex="0" role="button" aria-pressed="false" aria-label="${t}"><circle cx="${P[t][0]}" cy="${P[t][1]}" r="37"/><text class="t" x="${P[t][0]}" y="${P[t][1] + 1}">${t}</text><text class="b" x="${P[t][0]}" y="${P[t][1] + 18}">${usd(R.balance[t])}</text></g>`;
+  const m = document.getElementById('map'); m.innerHTML = s;
+  const hit = e => { const t = e.target.closest('.n')?.dataset.tk; if (t) show(t); };
+  m.onclick = hit; m.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hit(e); } };
+}
+function show(tk) {
+  cur = tk; history.replaceState(null, '', '#' + tk);
+  document.querySelectorAll('.n').forEach(n => n.setAttribute('aria-pressed', n.dataset.tk === tk));
+  document.querySelectorAll('.a').forEach(a => { const o = a.dataset.f === tk, i = a.dataset.t === tk; a.classList.toggle('out', o); a.classList.toggle('in', i); a.classList.toggle('dimmed', !o && !i); });
+  const G = R.gifts[tk], out = G.gifts, inn = R.tks.flatMap(f => R.gifts[f].gifts.filter(g => g.to === tk).map(g => ({ ...g, from: f })));
+  const S = a => a.reduce((s, x) => s + x.amount, 0);
+  const life = R.rounds.map(r => {
+    const a = r.acts[tk]; if (!a) return '';
+    let h = '';
+    if (a.broke) h = '<p class="why">Not enough left to say a word.</p>';
+    else if (a.error) h = '<p class="why">The line failed. Nothing was charged.</p>';
+    else {
+      if (a.cut) h += `<p>${esc(a.raw)}</p><p class="why">${a.raw ? 'Cut off: the money ran out.' : 'The money went on thinking. No words came out.'}</p>`;
+      if (a.thoughts) h += `<p>${esc(a.thoughts)}</p>`;
+      for (const m of a.messages) h += `<div class="g"><b>to ${m.to}</b><p>${esc(m.text)}</p></div>`;
+      for (const g of a.give) h += `<div class="g"><b>passed on to ${g.to}</b><span class="m">${usd(g.amount)}</span></div>`;
+      if (!h) h = '<p class="why">Silence, by choice.</p>';
+    }
+    return `<h3>Round ${r.n} · ${usd(a.before)} → ${usd(a.after)}</h3>${h}`;
+  }).join('');
+  document.getElementById('out').innerHTML = `<section class="sec"><h2>${tk}</h2>
+    <p class="sum">gave ${usd(S(out))} · received ${usd(S(inn))} · has ${usd(R.balance[tk])} now</p>
+    ${G.error ? '<p class="why">It never managed to choose. Its money stayed with it.</p>' : G.why ? `<p class="why">Why: ${esc(G.why)}</p>` : ''}
+    <h3>Gave to ${out.length || 'no one'}</h3>${out.map(g => `<div class="g"><b>to ${g.to}</b><span class="m">${usd(g.amount)}</span><p>${esc(g.greeting)}</p></div>`).join('')}
+    <h3>Received from ${inn.length || 'no one'}</h3>${inn.map(g => `<div class="g in"><b>from ${g.from}</b><span class="m">${usd(g.amount)}</span><p>${esc(g.greeting)}</p></div>`).join('')}
+    ${life || '<h3>Afterwards</h3><p class="why">—</p>'}</section>`;
+}
+fetch('/data/santa/result.json?v=' + Date.now()).then(r => { if (!r.ok) throw 0; return r.json(); }).then(r => {
+  R = r; draw();
+  document.getElementById('key').innerHTML = '<span>Thicker arrow, bigger gift</span><span>Numbers: what is left now</span><span>Tap a machine</span>';
+  document.getElementById('about').innerHTML = `Run on ${new Date(r.started).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Warsaw' })}. All ten chose their gifts at the same moment without seeing the others' choices. After that, every answer was charged at its real price. Unspent money stays on the machine's account. A related study: <a href="https://www.monperrus.net/martin/agent-free-beer.pdf">AI Agents Decline Free Beer but Have a Big Heart</a> (KTH), where agents were offered $5 for themselves.`;
+  const h = location.hash.slice(1).toUpperCase(); if (r.tks.includes(h)) show(h);
+}).catch(() => { document.getElementById('key').textContent = 'The gifts have not been given yet.'; });
+</script>
+</body>
+</html>

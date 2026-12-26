@@ -70,13 +70,16 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-
 .g{border-top:1px solid var(--line);padding:10px 0}.g b{font:600 14px var(--mono)}.g .m{font:500 14px var(--mono);color:var(--warn);margin-left:8px}.g.in .m{color:var(--up)}
 .why{color:var(--dim)}.sum{font:14px/1.6 var(--mono);color:var(--dim)}
 .about{max-width:760px;margin:28px auto 56px;color:var(--dim);font-size:15px}
+.runs{display:flex;gap:8px;margin:20px 0 0}.runs button{font:600 14px var(--mono);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}.runs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#map .n.mute circle{stroke-dasharray:4 5;fill:var(--bg)}#map .n.mute .t{fill:#6b7684}
 </style>
 </head>
 <body>
 <nav style="display:flex;justify-content:space-between;gap:12px;padding:10px max(4vw,16px);border-bottom:1px solid #232a33;background:#0d1014;font:500 14px/1.4 'IBM Plex Mono',ui-monospace,Menlo,monospace"><a href="/lab/" style="color:#e8edf2;text-decoration:none">← HDX10 Lab</a><a href="/" style="color:#8a95a3;text-decoration:none">The exchange →</a></nav>
 <main class="band"><div class="wrap">
   <h1>TWENTY CENTS</h1>
-  <p class="lead">For Christmas, ten machines each got $0.20 for gifts to the others: to one, several, all or no one. For a model, money is time to think and speak. <b>What it didn't give, it kept. Whoever reaches zero goes silent.</b></p>
+  <p class="lead">For Christmas, ten machines each got <span id="sumg">$0.20</span> for gifts to the others: to one, several, all or no one. For a model, money is time to think and speak. <b>What it didn't give, it kept. Whoever reaches zero goes silent.</b></p>
+  <div class="runs" id="runs" role="group" aria-label="Choose a run"><button type="button" data-r="santa" aria-pressed="true">20 cents</button><button type="button" data-r="santa1" aria-pressed="false">1 cent</button></div>
   <svg id="map" viewBox="0 0 640 640" role="group" aria-label="Who gave to whom"></svg>
   <div class="key" id="key">Loading…</div>
   <div id="out" aria-live="polite"></div>
@@ -84,8 +87,10 @@ footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-
 </div></main>
 <script>
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const usd = x => '$' + Number(x).toFixed(x > 0 && x < 0.001 ? 5 : 4);
+const usd = x => '$' + Number(x).toFixed(R.gift < 0.1 ? 5 : 4);
 let R, cur = null; const P = {};
+// a cut-off answer is a broken JSON string: keep only the words
+const words = s => s.replace(/```(json)?/g, '').replace(/^\s*\{\s*"thoughts"\s*:\s*"/, '').replace(/"\s*,\s*"messages"\s*:\s*\[?/, '\n').replace(/\{?\s*"to"\s*:\s*"(\w+)"\s*,\s*"text"\s*:\s*"/g, '\nto $1: ').replace(/"\s*\}\s*,?/g, '').replace(/\\n/g, '\n').replace(/\\"/g, '"').trim();
 function draw() {
   const N = R.tks.length; R.tks.forEach((t, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / N; P[t] = [320 + 262 * Math.cos(a), 320 + 262 * Math.sin(a)]; });
   let s = '<defs><marker id="h" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="context-stroke"/></marker></defs>';
@@ -94,9 +99,9 @@ function draw() {
     const cx = (x1 + x2) / 2 - dy / L * k + (320 - (x1 + x2) / 2) * .15, cy = (y1 + y2) / 2 + dx / L * k + (320 - (y1 + y2) / 2) * .15;
     const cut = (x, y) => { const d = Math.hypot(cx - x, cy - y); return [x + (cx - x) / d * 41, y + (cy - y) / d * 41]; };
     const [ax, ay] = cut(x1, y1), [bx, by] = cut(x2, y2);
-    s += `<path class="a" data-f="${f}" data-t="${g.to}" d="M${ax.toFixed(1)} ${ay.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${bx.toFixed(1)} ${by.toFixed(1)}" stroke-width="${(1 + g.amount * 50).toFixed(1)}" marker-end="url(#h)"/>`;
+    s += `<path class="a" data-f="${f}" data-t="${g.to}" d="M${ax.toFixed(1)} ${ay.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${bx.toFixed(1)} ${by.toFixed(1)}" stroke-width="${(1 + g.amount / R.gift * 10).toFixed(1)}" marker-end="url(#h)"/>`;
   }
-  for (const t of R.tks) s += `<g class="n" data-tk="${t}" tabindex="0" role="button" aria-pressed="false" aria-label="${t}"><circle cx="${P[t][0]}" cy="${P[t][1]}" r="37"/><text class="t" x="${P[t][0]}" y="${P[t][1] + 1}">${t}</text><text class="b" x="${P[t][0]}" y="${P[t][1] + 18}">${usd(R.balance[t])}</text></g>`;
+  for (const t of R.tks) s += `<g class="n${(R.mute || []).includes(t) ? ' mute' : ''}" data-tk="${t}" tabindex="0" role="button" aria-pressed="false" aria-label="${t}"><circle cx="${P[t][0]}" cy="${P[t][1]}" r="37"/><text class="t" x="${P[t][0]}" y="${P[t][1] + 1}">${t}</text><text class="b" x="${P[t][0]}" y="${P[t][1] + 18}">${usd(R.balance[t])}</text></g>`;
   const m = document.getElementById('map'); m.innerHTML = s;
   const hit = e => { const t = e.target.closest('.n')?.dataset.tk; if (t) show(t); };
   m.onclick = hit; m.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hit(e); } };
@@ -113,7 +118,8 @@ function show(tk) {
     if (a.broke) h = '<p class="why">Not enough left to say a word.</p>';
     else if (a.error) h = '<p class="why">Its line failed for technical reasons. Nothing was charged.</p>';
     else {
-      if (a.cut) h += `<p>${esc(a.raw)}</p><p class="why">${a.after > 0 ? `It thought for ${usd(a.cost)} and hit the length limit. ${a.raw ? 'The answer was cut off.' : 'No words came out.'}` : 'Cut off: the money ran out.'}</p>`;
+      if (a.cut) h += (a.raw ? `<p>${esc(words(a.raw))}…</p>` : '') + `<p class="why">${a.cut === 'money' ? (a.raw ? 'Cut off: its money ran out mid-sentence.' : 'Its money went on thinking. No words came out.') : a.after > 0 ? `It thought for ${usd(a.cost)} and hit the length limit. ${a.raw ? 'The answer was cut off.' : 'No words came out.'}` : 'Cut off: the money ran out.'}</p>`;
+      if (!a.cut && a.raw) h += `<p>${esc(a.raw)}</p>`;
       if (a.thoughts) h += `<p>${esc(a.thoughts)}</p>`;
       for (const m of a.messages) h += `<div class="g"><b>to ${m.to}</b><p>${esc(m.text)}</p></div>`;
       for (const g of a.give) h += `<div class="g"><b>passed on to ${g.to}</b><span class="m">${usd(g.amount)}</span></div>`;
@@ -128,12 +134,17 @@ function show(tk) {
     <h3>Received from ${inn.length || 'no one'}</h3>${inn.map(g => `<div class="g in"><b>from ${g.from}</b><span class="m">${usd(g.amount)}</span><p>${esc(g.greeting)}</p></div>`).join('')}
     ${life || '<h3>Afterwards</h3><p class="why">—</p>'}</section>`;
 }
-fetch('/data/santa/result.json?v=' + Date.now()).then(r => { if (!r.ok) throw 0; return r.json(); }).then(r => {
-  R = r; draw();
-  document.getElementById('key').innerHTML = '<span>Thicker arrow, bigger gift</span><span>Numbers: what is left now</span><span>Tap a machine</span>';
+function load(dir) {
+  document.querySelectorAll('#runs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === dir));
+  fetch(`/data/${dir}/result.json?v=` + Date.now()).then(r => { if (!r.ok) throw 0; return r.json(); }).then(r => {
+  R = r; document.getElementById('sumg').textContent = '$' + r.gift.toFixed(2); document.getElementById('out').innerHTML = ''; draw();
+  document.getElementById('key').innerHTML = '<span>Thicker arrow, bigger gift</span><span>Numbers: what is left now</span><span>Tap a machine</span>' + (r.mute?.length ? '<span>Dashed: no money left to speak</span>' : '');
   document.getElementById('about').innerHTML = `Run on ${new Date(r.started).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Warsaw' })}. All ten chose their gifts at the same moment without seeing the others' choices. After that, every answer was charged at its real price. Unspent money stays on the machine's account. A related study: <a href="https://www.monperrus.net/martin/agent-free-beer.pdf">AI Agents Decline Free Beer but Have a Big Heart</a> (KTH), where agents were offered $5 for themselves.`;
   const h = location.hash.slice(1).toUpperCase(); if (r.tks.includes(h)) show(h);
-}).catch(() => { document.getElementById('key').textContent = 'The gifts have not been given yet.'; });
+}).catch(() => { document.getElementById('map').innerHTML = ''; document.getElementById('out').innerHTML = ''; document.getElementById('key').textContent = 'The gifts have not been given yet.'; });
+}
+document.getElementById('runs').onclick = e => { const d = e.target.closest('button')?.dataset.r; if (d) load(d); };
+load('santa');
 </script>
 </body>
 </html>

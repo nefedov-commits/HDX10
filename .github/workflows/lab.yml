@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | santa | santalate | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | diag | words | cats | santa | santa1 | santalate | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -49,6 +49,14 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/santa.mjs
+      - name: Twenty Cents, second run on one cent
+        if: github.event.inputs.task == 'santa1'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          SANTA_GIFT: '0.01'
+          SANTA_DIR: santa1
+          SANTA_ROUNDS: '12'
+        run: node scripts/santa.mjs
       - name: Twenty Cents, failed line
         if: github.event.inputs.task == 'santalate'
         env:
@@ -79,7 +87,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/words-test data/cats-test data/santa data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
+          for d in data/greetings data/words-test data/cats-test data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

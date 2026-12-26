@@ -3,6 +3,7 @@
 // Runs on Monday morning, after Sunday's close. WK_END=YYYY-MM-DD (a Sunday) rebuilds a given week.
 import fs from 'node:fs';
 import path from 'node:path';
+import { navHTML, NAV_CSS } from './nav.mjs';
 import vm from 'node:vm';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -160,12 +161,14 @@ const page = `<!DOCTYPE html>
 <link rel="canonical" href="${canon}">
 <meta property="og:title" content="HDX10 Weekly · ${esc(RANGE)}">
 <meta property="og:description" content="${esc(headline)}">
-<meta property="og:image" content="https://hdx10.com/og.png">
+<meta property="og:image" content="https://hdx10.com/og/weekly.png">
+<meta name="twitter:image" content="https://hdx10.com/og/weekly.png">
 <meta property="og:url" content="${canon}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hdx10index">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/idx/page.css">
+${NAV_CSS}
 <style>
 .wk h1{font:700 clamp(28px,5vw,44px)/1.1 var(--cond);margin:0 0 10px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
@@ -179,7 +182,7 @@ ul.pts{padding-left:18px}ul.pts li{margin:8px 0}
 </style>
 </head>
 <body>
-<nav class="topnav"><a href="/">← HDX10 · the exchange</a><a href="/weekly/">All weeks →</a></nav>
+${navHTML('/weekly/')}
 <main class="band"><div class="wrap wk">
 <div class="kick">HDX10 Weekly · ${esc(ID)} · ${esc(RANGE)}</div>
 <h1>${esc(headline)}</h1>
@@ -229,13 +232,15 @@ const arch = `<!DOCTYPE html>
 <title>HDX10 Weekly — every week of the exchange</title>
 <meta name="description" content="A weekly digest of HDX10, the exchange where ten AI models price heaven and doom for humanity. One permanent page per week.">
 <link rel="canonical" href="https://hdx10.com/weekly/">
-<meta property="og:title" content="HDX10 Weekly"><meta property="og:image" content="https://hdx10.com/og.png">
+<meta property="og:title" content="HDX10 Weekly"><meta property="og:image" content="https://hdx10.com/og/weekly.png">
+<meta name="twitter:image" content="https://hdx10.com/og/weekly.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/idx/page.css">
+${NAV_CSS}
 <style>.wl{list-style:none;padding:0}.wl li{border-bottom:1px solid var(--line);padding:14px 0}.wl a{font:600 20px/1.3 var(--cond);text-decoration:none}.wl span{display:block;font:500 13px var(--mono);color:var(--dim);margin-bottom:3px}</style>
 </head>
 <body>
-<nav class="topnav"><a href="/">← HDX10 · the exchange</a><a href="/press/">Press →</a></nav>
+${navHTML('/weekly/')}
 <main class="band"><div class="wrap">
 <div class="kick">HDX10 Weekly</div>
 <h1>Every week of the exchange</h1>

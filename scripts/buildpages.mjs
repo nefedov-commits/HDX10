@@ -2,6 +2,7 @@
 // The pages fetch live data in the browser; run this again only when an index is added or renamed.
 import fs from 'node:fs';
 import path from 'node:path';
+import { navHTML, NAV_CSS } from './nav.mjs';
 import vm from 'node:vm';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'idx/indices.js'), 'utf8'), ctx);
@@ -26,9 +27,10 @@ for (const ix of I) {
 <meta name="twitter:site" content="@hdx10index">
 ${FONTS}
 <link rel="stylesheet" href="/idx/page.css">
+${NAV_CSS}
 </head>
 <body>
-<nav class="topnav"><a href="/">← HDX10 · the exchange</a><a href="/lab/">HDX10 Lab →</a></nav>
+${navHTML()}
 <main class="band"><div class="wrap" id="app"><div class="kick">HDX10 index</div><h1>${esc(ix.name)}</h1><p class="sub">${esc(ix.sub)}</p></div></main>
 <script>window.HDX_SLUG = '${ix.slug}';</script>
 <script src="/idx/indices.js"></script>

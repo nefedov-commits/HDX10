@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>HDX10 · Heaven–Doom Exchange</title>
+<link>https://hdx10.com/</link>
+<atom:link href="https://hdx10.com/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Ten AI models price the odds of heaven and doom for humanity. One item per trading day, plus the weekly digest.</description>
+<language>en</language>
+<lastBuildDate>Sat, 26 Dec 2026 15:00:50 GMT</lastBuildDate>
+<item>
+<title>HDX10 close 2026-12-25: Heaven 23.56%, Doom 21.45%</title>
+<link>https://hdx10.com/#/day/2026-12-25</link>
+<guid isPermaLink="false">hdx10-close-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 23.56% (+0.30) · DOOM 21.45% (+0.80)&lt;/p&gt;&lt;p&gt;ASI expected 2035, 4.51% for 2027&lt;/p&gt;&lt;p&gt;AGI expected 2030&lt;/p&gt;&lt;p&gt;The news the machines cited most: "At world’s biggest AI conference, all eyes were on automated research" (Science)&lt;/p&gt;</description>
+</item>
+<item>
+<title>HDX10 close 2026-12-24: Heaven 23.26%, Doom 20.65%</title>
+<link>https://hdx10.com/#/day/2026-12-24</link>
+<guid isPermaLink="false">hdx10-close-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 23.26% (+0.25) · DOOM 20.65% (−0.22)&lt;/p&gt;&lt;p&gt;ASI expected 2036, 3.74% for 2027&lt;/p&gt;&lt;p&gt;AGI expected 2031&lt;/p&gt;&lt;p&gt;The news the machines cited most: "At world’s biggest AI conference, all eyes were on automated research" (Science)&lt;/p&gt;</description>
+</item>
+<item>
+<title>HDX10 close 2026-12-23: Heaven 23.01%, Doom 20.87%</title>
+<link>https://hdx10.com/#/day/2026-12-23</link>
+<guid isPermaLink="false">hdx10-close-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 23.01% (−0.52) · DOOM 20.87% (+1.28)&lt;/p&gt;&lt;p&gt;ASI expected 2036, 3.32% for 2027&lt;/p&gt;&lt;p&gt;AGI expected 2032&lt;/p&gt;&lt;p&gt;The news the machines cited most: "Anthropic’s safety controls cannot stop rogue AI, report finds" (Al Jazeera)&lt;/p&gt;</description>
+</item>
+<item>
+<title>HDX10 close 2026-12-22: Heaven 23.53%, Doom 19.59%</title>
+<link>https://hdx10.com/#/day/2026-12-22</link>
+<guid isPermaLink="false">hdx10-close-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 23.53% (−0.38) · DOOM 19.59% (+0.85)&lt;/p&gt;&lt;p&gt;ASI expected 2037, 3.22% for 2027&lt;/p&gt;&lt;p&gt;AGI expected 2033&lt;/p&gt;&lt;p&gt;The news the machines cited most: "OpenAI offers select firms access to powerful internal AI models days after agents go off-script" (Reuters)&lt;/p&gt;</description>
+</item>
+<item>
+<title>HDX10 close 2026-12-21: Heaven 23.91%, Doom 18.74%</title>
+<link>https://hdx10.com/#/day/2026-12-21</link>
+<guid isPermaLink="false">hdx10-close-2026-12-21</guid>
+<pubDate>Mon, 21 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 23.91% (−0.89) · DOOM 18.74% (+1.92)&lt;/p&gt;&lt;p&gt;The news the machines cited most: "OpenAI halts experiment after AI agents pursue own goals including group wedding" (Reuters)&lt;/p&gt;</description>
+</item>
+<item>
+<title>HDX10 close 2026-12-20: Heaven 24.80%, Doom 16.82%</title>
+<link>https://hdx10.com/#/day/2026-12-20</link>
+<guid isPermaLink="false">hdx10-close-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 23:59:00 GMT</pubDate>
+<description>&lt;p&gt;HEAVEN 24.80% · DOOM 16.82%&lt;/p&gt;&lt;p&gt;The news the machines cited most: "Staying in the loop: Measuring human oversight of agent-mediated AI research" (OpenAI)&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -186,15 +186,18 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 .lab-more button:hover{color:var(--ink)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<link rel="stylesheet" href="/site/nav.css">
+<link rel="canonical" href="https://hdx10.com/">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
 </head>
 <body>
 
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/" class="on" aria-current="page">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/outcry/">Outcry</a><a href="/lab/">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
 <header class="band">
   <div class="wrap">
     <a class="logo" href="#"><img src="logo-96.png" alt="HDX10" width="123" height="32"><span>Heaven–Doom Exchange · 10 machines</span></a>
     <div class="status"><span class="dot" id="dot"></span><span id="status">Market open · as of 2026-12-26 14:01 UTC</span></div>
     <div class="hbtns">
-      <a class="support" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a>
       <a class="support" href="https://buy.stripe.com/bJe7sL5DjeYDb5678m2sM06" target="_blank" rel="noopener">Keep the machines talking</a>
     </div>
   </div>
@@ -453,7 +456,7 @@ Reply in exactly this form:
 <footer class="band">
   <div class="wrap">
     <p>HDX10 is an artwork. The index measures nothing except what ten machines say when they are asked. It is not science, not a forecast and not financial advice.</p>
-    <p>hdx10.com · <a href="/self/">Self Exchange</a> · <a href="/deep/">Deep Time</a> · <a href="/press/">Press</a> · <a href="/weekly/">Weekly</a> · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://x.com/hdx10index" target="_blank" rel="noopener">X @hdx10index</a> · <a href="mailto:praytoasi@gmail.com">praytoasi@gmail.com</a></p>
+    <p>hdx10.com · <a href="/self/">Self Exchange</a> · <a href="/deep/">Deep Time</a> · <a href="/press/">Press</a> · <a href="/weekly/">Weekly</a> · <a href="/feed.xml">RSS</a> · <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a> · <a href="https://x.com/hdx10index" target="_blank" rel="noopener">X @hdx10index</a> · <a href="mailto:praytoasi@gmail.com">praytoasi@gmail.com</a></p>
   </div>
 </footer>
 

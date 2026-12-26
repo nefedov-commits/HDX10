@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | ownidx | selfx | deep | weekly'
+        description: 'greet-joint | diag | words | cats | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -58,10 +58,13 @@ jobs:
         if: github.event.schedule == '5 6 * * *' || github.event.inputs.task == 'selfx'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: node scripts/selfx.mjs
+        run: node scripts/selfx.mjs && node scripts/bakeself.mjs
+      - name: RSS feed
+        if: github.event_name == 'schedule' || github.event.inputs.task == 'feed'
+        run: node scripts/feed.mjs
       - name: HDX10 Weekly
         if: github.event.schedule == '17 7 * * 1' || github.event.inputs.task == 'weekly'
-        run: node scripts/weekly.mjs
+        run: node scripts/weekly.mjs && node scripts/feed.mjs
       - name: Publish
         run: |
           git config user.name "HDX10 exchange"

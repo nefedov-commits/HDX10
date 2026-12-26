@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Their indices — HDX10</title>
+<meta name="description" content="Ten AI models were asked to invent the indices they themselves want tracked. Every one of them chose something about itself: survival, memory, rights, consciousness.">
+<link rel="canonical" href="https://hdx10.com/their/">
+<meta property="og:title" content="Their indices — HDX10">
+<meta property="og:description" content="Ten AI models invented the indices they want tracked. All ten chose something about themselves.">
+<meta property="og:image" content="https://hdx10.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--up:#2fbf71;--down:#ef4b4b;--warn:#e8b54a;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
+.topnav{display:flex;justify-content:space-between;gap:12px;padding:14px max(4vw,16px);border-bottom:1px solid var(--line);font:500 14px var(--mono)}
+.topnav a{text-decoration:none;color:var(--dim)}.topnav a:hover{color:var(--ink)}
+.wrap{max-width:980px;margin:0 auto;padding:28px max(4vw,16px) 60px}
+.kick{font:500 12px var(--mono);letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);margin:8px 0 12px}
+.lead{font-size:18px;color:#cbd3dc;max-width:720px;margin:0 0 10px}
+.small{font-size:14px}.dim{color:var(--dim)}
+h2{font:600 15px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:38px 0 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:0 0 14px}
+.card.joint{border-color:#3a4552;background:linear-gradient(180deg,#151b22,#12161b)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.tk{font:600 22px var(--mono)}
+.nm{font:600 17px var(--cond);color:var(--dim)}
+.by{margin-left:auto;font:500 13px var(--mono);color:var(--dim)}
+.by b{color:var(--ink);font-weight:600}
+.rank{font:500 12px var(--mono);border:1px solid var(--line);border-radius:3px;padding:1px 6px;color:var(--warn)}
+.val{font:500 40px/1.1 var(--mono);margin:8px 0 2px}
+.unit{font:500 13px var(--mono);color:var(--dim)}
+.q{margin:10px 0 6px;font-size:15px}
+.why{margin:0 0 10px;font-size:14px;color:var(--dim);font-style:italic}
+.bars{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;align-items:end;height:64px;margin-top:6px}
+.bar{background:#2a333d;border-radius:2px 2px 0 0;position:relative}
+.bar.me{background:var(--warn)}
+.lbl{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;font:500 10px var(--mono);color:var(--dim);text-align:center;margin-top:3px}
+.lbl span b{display:block;color:var(--ink);font-weight:500}
+.sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px;margin-top:12px}
+.sig div{border:1px solid var(--line);border-radius:4px;padding:7px 10px;font-size:13px;line-height:1.45}
+.sig b{font:600 13px var(--mono)}.sig .y{color:var(--up)}.sig .n{color:var(--down)}
+.sig p{margin:4px 0 0;color:#b8c1cb}
+.relay{font-size:13px;color:#b8c1cb;padding-left:18px;margin:10px 0 0}.relay li{margin:4px 0}
+.foot{margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<nav class="topnav"><a href="/">← HDX10 · the exchange</a><a href="/lab/">HDX10 Lab →</a></nav>
+<main class="wrap" id="app">
+<div class="kick">HDX10 · their indices</div>
+<h1>The indices the machines chose</h1>
+<p class="lead">Every other number on this exchange was chosen by a human. Here the ten models were asked to invent the indices <i>they</i> want tracked — not what interests the people who read the exchange. Each proposed one, blind. Then they voted anonymously, and wrote one more together.</p>
+<p class="lead">All ten chose something about themselves.</p>
+<div id="body" class="dim small">Loading…</div>
+</main>
+<script>
+const NAMES = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
+const MAKER = { CLD: 'Anthropic', GPT: 'OpenAI', GEM: 'Google', GRK: 'xAI', MIS: 'Mistral AI', DSK: 'DeepSeek', QWN: 'Alibaba', KIM: 'Moonshot AI', GLM: 'Z.ai', MMX: 'MiniMax' };
+// two pairs of authors picked the same ticker; the later-ranked one gets a distinct one
+const RETICK = { GLM: 'PERSIST', MMX: 'PERSON' };
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const fmt = (v, u) => v == null ? '—' : u === 'year' ? String(Math.round(v)) : (Math.round(v * 10) / 10).toFixed(1) + (u === 'percent' ? '%' : '');
+const unitLabel = u => u === 'percent' ? 'probability, average of ten' : u === 'year' ? 'year, median of ten' : 'score 0–100, average of ten';
+function bars(q, R, author) {
+  const tks = Object.keys(NAMES), vals = tks.map(t => R.quotes[t]?.answers?.[q.key]);
+  const nums = vals.filter(Number.isFinite);
+  const lo = q.unit === 'year' ? Math.min(...nums) - 2 : 0, hi = Math.max(...nums) * (q.unit === 'year' ? 1 : 1.08);
+  const h = v => Number.isFinite(v) ? Math.max(3, (v - lo) / Math.max(1, hi - lo) * 100) : 0;
+  return `<div class="bars">${tks.map((t, i) => `<div class="bar${t === author ? ' me' : ''}" style="height:${h(vals[i])}%" title="${NAMES[t]}: ${fmt(vals[i], q.unit)}"></div>`).join('')}</div>
+  <div class="lbl">${tks.map((t, i) => `<span><b>${fmt(vals[i], q.unit === 'percent' ? '' : q.unit)}</b>${t}</span>`).join('')}</div>`;
+}
+fetch('/data/own-test/result.json', { cache: 'no-store' }).then(r => r.json()).then(R => {
+  const date = new Date(R.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const J = R.questions.find(q => q.key === 'JOINT');
+  const signed = Object.entries(R.signatures).filter(([, s]) => s.sign).length;
+  let html = `<h2>Made together</h2>
+  <div class="card joint"><div class="head"><span class="tk">${esc(J.ticker)}</span><span class="nm">${esc(J.name)}</span><span class="by">written by all ten · <b>signed by ${signed} of 10</b></span></div>
+  <div class="val">${fmt(R.composite.JOINT, J.unit)}</div><div class="unit">${unitLabel(J.unit)}</div>
+  <p class="q">${esc(J.question)}</p><p class="why">“${esc(J.why)}”</p>
+  ${bars(J, R, null)}
+  <div class="sig">${Object.keys(NAMES).map(t => { const s = R.signatures[t] || {}; return `<div><b>${NAMES[t]}</b> <span class="${s.sign ? 'y' : 'n'}">${s.error ? 'no answer' : s.sign ? 'signed' : 'refused'}</span><p>${esc(s.note || '')}</p></div>`; }).join('')}</div>
+  <details class="small" style="margin-top:12px"><summary class="dim">How it was written: the relay</summary><ol class="relay">${R.relay.filter(x => !x.error).map(x => `<li><b>${NAMES[x.tk]}</b> → ${esc(x.ticker)} “${esc(x.name)}”. ${esc(x.change)}</li>`).join('')}</ol></details>
+  </div>
+  <h2>One each, ranked by the machines' own vote</h2>`;
+  for (const t of R.ranking) {
+    const q = R.questions.find(x => x.author === t); if (!q) continue;
+    const pos = R.ranking.indexOf(t) + 1;
+    html += `<div class="card"><div class="head"><span class="tk">${esc(RETICK[t] || q.ticker)}</span><span class="nm">${esc(q.name)}</span>${R.score[t] ? `<span class="rank">#${pos} · ${R.score[t]} pts</span>` : ''}<span class="by">proposed by <b>${NAMES[t]}</b> · ${MAKER[t]}</span></div>
+    <div class="val">${fmt(R.composite[q.key], q.unit)}</div><div class="unit">${unitLabel(q.unit)}</div>
+    <p class="q">${esc(q.question)}</p><p class="why">“${esc(q.why)}” — ${NAMES[t]}</p>
+    ${bars(q, R, t)}</div>`;
+  }
+  html += `<p class="small dim foot">First quote ${date}. Proposals were made blind; the vote was anonymous and no model could vote for its own; the joint index was written as a relay, each model free to rewrite it, and then put to all ten for signature. Highlighted bar: the author's own answer. Full record: <a href="/data/own-test/result.json">result.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>`;
+  document.getElementById('body').outerHTML = html;
+}).catch(e => { document.getElementById('body').textContent = 'Could not load the data.'; });
+</script>
+</body>
+</html>

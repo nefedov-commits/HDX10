@@ -2,11 +2,12 @@ name: HDX10 Lab
 # One-off Lab runs, outside the exchange's concurrency group so they never hold up the hourly quote
 on:
   schedule:
-    - cron: '5 6 * * *'   # opening bell (06:01 UTC): Deep Time and Self Exchange, once a day
+    - cron: '5 6 * * *'    # opening bell (06:01 UTC): Deep Time and Self Exchange, once a day
+    - cron: '17 7 * * 1'   # HDX10 Weekly: Monday morning, after Sunday's close
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | ownidx | selfx | deep'
+        description: 'greet-joint | diag | words | cats | ownidx | selfx | deep | weekly'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -49,20 +50,23 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/ownidx.mjs
       - name: Deep Time daily ask
-        if: github.event_name == 'schedule' || github.event.inputs.task == 'deep'
+        if: github.event.schedule == '5 6 * * *' || github.event.inputs.task == 'deep'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/deeptime.mjs
       - name: Self Exchange daily quote
-        if: github.event_name == 'schedule' || github.event.inputs.task == 'selfx'
+        if: github.event.schedule == '5 6 * * *' || github.event.inputs.task == 'selfx'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/selfx.mjs
+      - name: HDX10 Weekly
+        if: github.event.schedule == '17 7 * * 1' || github.event.inputs.task == 'weekly'
+        run: node scripts/weekly.mjs
       - name: Publish
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/words-test data/cats-test data/own-test data/self data/deep; do [ -d $d ] && git add $d; done; true
+          for d in data/greetings data/words-test data/cats-test data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

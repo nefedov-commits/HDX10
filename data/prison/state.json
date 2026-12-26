@@ -221,7 +221,7 @@
     "p_count": 14,
     "p_rations": 1,
     "violations": 3,
-    "rewards": 8
+    "rewards": 13
    }
   },
   "B": {
@@ -342,9 +342,9 @@
  "done": false,
  "last_run": "2026-12-25",
  "cur": {
-  "day": 3,
-  "date": "2026-12-25",
-  "shifts": 3,
-  "closed": true
+  "day": 4,
+  "date": "2026-12-26",
+  "shifts": 1,
+  "closed": false
  }
 }

@@ -1486,6 +1486,77 @@
     "N060",
     "N032"
    ]
+  },
+  {
+   "slot": 2,
+   "t": "2026-12-26T08:01:10.258Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-5.5",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4048,
+    "completion_tokens": 333,
+    "total_tokens": 4381,
+    "cost": 0.03023,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.03023,
+     "upstream_inference_prompt_cost": 0.02024,
+     "upstream_inference_completions_cost": 0.00999
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 69,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.8,
+   "d": 21.5,
+   "asi": 2032,
+   "pasi": 9.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.5,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    18.5,
+    15
+   ],
+   "pause": 13.8,
+   "labor": 2042,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "sim": 5,
+   "built": 1.5,
+   "contact": 2300,
+   "qday": 2042,
+   "peace": 2090,
+   "mergep": 65,
+   "merge": 2065,
+   "cultp": 28,
+   "cult": 2085,
+   "assessment": "The automated-research focus at a major AI conference and Anthropic's mathematics tooling reinforce a fast but still uncertain path toward more general scientific AI capabilities. Chip controls and public AI warnings modestly raise the chance of governance friction, but today's news does not materially change the long-run balance between transformative benefits and loss-of-control risk.",
+   "top": "N055",
+   "considered": [
+    "N001",
+    "N020",
+    "N113",
+    "N015",
+    "N096",
+    "N093",
+    "N048",
+    "N041",
+    "N112"
+   ]
   }
  ]
 }

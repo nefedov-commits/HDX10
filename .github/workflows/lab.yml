@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats'
+        description: 'greet-joint | diag | words | cats | ownidx'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -41,11 +41,16 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/cats.mjs
+      - name: Their own indices
+        if: github.event.inputs.task == 'ownidx'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/ownidx.mjs
       - name: Publish
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/words-test data/cats-test; do [ -d $d ] && git add $d; done; true
+          for d in data/greetings data/words-test data/cats-test data/own-test; do [ -d $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

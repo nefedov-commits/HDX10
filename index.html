@@ -329,6 +329,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       <dl><div><dt>Prev. close</dt><dd id="contact-prev">—</dd></div><div><dt>Earliest</dt><dd id="contact-lo">—</dd></div><div><dt>Latest</dt><dd id="contact-hi">—</dd></div></dl>
     </article>
     </div>
+    <div id="deep-up" class="boards"></div>
     <a class="outcry-link deep-link" href="/deep/"><span>Contact, peace, labor, Q-day, merge, AI religion, simulation: the questions a century does not change</span><b>Deep Time →</b></a>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
@@ -990,5 +991,17 @@ load();
 })();
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+// Deep Time indices that started moving come back on the main exchange (rule on /deep/)
+(() => {
+  const L = { labor: ['LABOR ETA', 'Year AI does half of all paid work', 'year'], contact: ['CONTACT ETA', 'Year science confirms an extraterrestrial civilization', 'year'], qday: ['Q-DAY ETA', 'Year a quantum computer breaks RSA-2048', 'year'], peace: ['PEACE ETA', 'First year with no war on Earth', 'year'], merge: ['MERGE ETA', 'Year a human and an AI become one organism', 'year'], cult: ['CULT ETA', 'Year a religion around an AI reaches 20 million followers', 'year'], birth: ['BIRTH ETA', 'Year the first human is born outside Earth', 'year'], sim: ['SIMULATION', 'Probability our universe is a simulation', 'pct'], built: ['BUILT TO BUILD', 'Probability humanity exists in order to create AI', 'pct'], mergep: ['MERGE odds', 'Probability a human and an AI ever become one organism', 'pct'], cultp: ['AI CULT odds', 'Probability of an AI religion with 20 million followers', 'pct'], birthp: ['BIRTH odds', 'Probability a human is ever born outside Earth', 'pct'], origin_bio: ['ORIGIN · bio', 'If contact comes: probability they seeded life on Earth', 'pct'], origin_dig: ['ORIGIN · digital', 'If contact comes: probability we are their simulation', 'pct'] };
+  fetch('/data/deep/latest.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(D => {
+    if (!D?.promoted) return;
+    const keys = Object.keys(D.promoted).filter(k => L[k]); if (!keys.length) return;
+    document.getElementById('deep-up').innerHTML = keys.map(k => { const [n, sub, kind] = L[k], v = D.composite?.[k], m = D.moves?.[k];
+      return `<a class="board" href="/deep/" style="text-decoration:none;color:inherit"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div><p style="font:13px var(--mono);color:var(--warn);margin:6px 0 0">Back from Deep Time: moving again</p></a>`; }).join('');
+  }).catch(() => {});
+})();
+</script>
 </body>
 </html>

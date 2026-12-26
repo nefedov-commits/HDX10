@@ -1,0 +1,97 @@
+// Deep Time: once a day, at the opening bell, the ten models answer the slow questions (moved out of the hourly quote on 26 Dec 2026).
+// Writes data/deep/latest.json, data/deep/series.json and data/deep/days/<date>.json.
+// The hourly tick carries these answers into each model's last quote, so the exchange's own series keeps them.
+// Promotion rule: an index that moves in a day by at least 2 points (probabilities) or by 2% of its distance
+// from today (years) goes back on the main exchange, and returns to Deep Time after 7 days without such a move.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q } from './deepq.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const MOCK = process.env.HDX_MOCK === '1';
+const KEY = process.env.OPENROUTER_API_KEY;
+const log = (...a) => console.log('[deep]', ...a);
+const readJSON = async (rel, def) => { try { return JSON.parse(await fs.readFile(path.join(DATA, rel), 'utf8')); } catch { return def; } };
+const writeJSON = async (rel, obj) => { const f = path.join(DATA, rel); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, JSON.stringify(obj, null, 1) + '\n'); };
+const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
+const ST = await readJSON('state.json', {});
+const MODELS = ST.models || {};
+const TKS = CFG.models.map(m => m.tk);
+const makerOf = tk => CFG.models.find(m => m.tk === tk)?.maker;
+const now = new Date().getUTCFullYear();
+const today = new Date().toISOString().slice(0, 10);
+const series = await readJSON('deep/series.json', []);
+if (series.some(r => r.date === today) && process.env.DEEP_FORCE !== '1') { log('already asked today'); process.exit(0); }
+
+// index key → how it is aggregated and judged
+const IX = {
+  labor: 'year', contact: 'year', qday: 'year', peace: 'year', merge: 'year', cult: 'year', birth: 'year',
+  sim: 'pct', built: 'pct', mergep: 'pct', cultp: 'pct', birthp: 'pct', origin_bio: 'pct', origin_dig: 'pct',
+};
+const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
+const USER = tk => ['QUESTION', 'These are the slow questions of the exchange, asked once a day. Give your own best estimates.', '',
+  LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q, '',
+  `YOUR MAKER: ${makerOf(tk)}`, '',
+  'Reply in exactly this form:',
+  '{"labor_year":0,"simulation":0.0,"built_to_build":0.0,"contact_year":0,"q_day_year":0,"peace_year":0,"merge":0.0,"merge_year":0,"cult":0.0,"cult_year":0,"origin_bio":0.0,"origin_digital":0.0,"birth":0.0,"birth_year":0,"note":"one sentence on the question you find hardest to move"}'].join('\n');
+
+let COST = 0;
+async function call(modelId, user, plain) {
+  if (MOCK) return JSON.stringify({ labor_year: 2045, simulation: 8.5, built_to_build: 1.2, contact_year: 2500, q_day_year: 2042, peace_year: 2100, merge: 53, merge_year: 2071, cult: 38, cult_year: 2075, origin_bio: 4, origin_digital: 3, birth: 80, birth_year: 2070 + Math.floor(Math.random() * 10), note: 'mock' });
+  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Deep Time' },
+    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: user }], max_tokens: 6000, ...(plain ? {} : { reasoning: { effort: 'low' } }), usage: { include: true } }),
+    signal: AbortSignal.timeout(180000)
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 200));
+  COST += Number(j.usage?.cost) || 0;
+  let t = j.choices?.[0]?.message?.content; if (Array.isArray(t)) t = t.map(p => p.text || '').join('');
+  return t || '';
+}
+const num = v => { const n = typeof v === 'string' ? parseFloat(v.replace('%', '')) : v; return Number.isFinite(n) ? Math.round(n * 10) / 10 : null; };
+const pct = v => { const n = num(v); return n !== null && n >= 0 && n <= 100 ? n : null; };
+const yr = (v, max) => { const n = parseInt(v, 10); return Number.isFinite(n) && n >= now && (!max || n <= max) ? n : null; };
+function parse(t) {
+  const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}');
+  let j; try { j = JSON.parse(s.slice(a, b + 1)); } catch { return null; }
+  const o = { labor: yr(j.labor_year, 2101), sim: pct(j.simulation), built: pct(j.built_to_build), contact: yr(j.contact_year), qday: yr(j.q_day_year), peace: yr(j.peace_year),
+    mergep: pct(j.merge), merge: yr(j.merge_year), cultp: pct(j.cult), cult: yr(j.cult_year), origin_bio: pct(j.origin_bio), origin_dig: pct(j.origin_digital), birthp: pct(j.birth), birth: yr(j.birth_year), note: String(j.note || '') };
+  return Object.keys(IX).filter(k => o[k] != null).length >= 10 ? o : null;
+}
+
+const prev = await readJSON('deep/latest.json', null);
+const quotes = {};
+await Promise.all(TKS.map(async tk => {
+  let got = null, err = '';
+  for (let i = 0; i < 4 && !got; i++) { try { got = parse(await call(MODELS[tk], USER(tk), i % 2 === 1)); if (!got) err = 'unreadable'; } catch (e) { err = e.message; } }
+  if (got) quotes[tk] = got;
+  else if (prev?.quotes?.[tk]) quotes[tk] = { ...prev.quotes[tk], stale: true };
+  log(tk, got ? 'ok' : 'FAILED ' + err);
+}));
+const med = v => { v = [...v].sort((a, b) => a - b); const n = v.length; return n ? (n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2) : null; };
+const composite = Object.fromEntries(Object.entries(IX).map(([k, kind]) => {
+  const v = TKS.map(t => quotes[t]?.[k]).filter(x => x != null);
+  return [k, kind === 'year' ? med(v) : v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length * 100) / 100 : null];
+}));
+
+// promotion: compare with yesterday's composite
+const last = series.at(-1)?.c || null;
+const promoted = { ...(prev?.promoted || {}) };   // key → date of the last qualifying move
+const moves = {};
+for (const [k, kind] of Object.entries(IX)) {
+  const a = last?.[k], b = composite[k];
+  if (a == null || b == null) continue;
+  const d = b - a, need = kind === 'pct' ? 2 : Math.max(1, 0.02 * (Math.min(a, b) - now));
+  if (Math.abs(d) >= need) { promoted[k] = today; moves[k] = +d.toFixed(2); }
+}
+for (const [k, since] of Object.entries(promoted)) if ((Date.parse(today) - Date.parse(since)) / 864e5 >= 7) delete promoted[k];
+
+series.push({ date: today, c: composite });
+await writeJSON('deep/series.json', series);
+await writeJSON(`deep/days/${today}.json`, { date: today, quotes, composite, moves, cost_usd: +COST.toFixed(4) });
+await writeJSON('deep/latest.json', { date: today, at: new Date().toISOString(), quotes, composite, moves, promoted });
+log('done', today, 'promoted:', Object.keys(promoted).join(',') || 'none', '· cost $' + COST.toFixed(4));

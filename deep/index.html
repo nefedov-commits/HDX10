@@ -48,6 +48,7 @@ svg.sp{display:block;width:100%;height:44px;margin:10px 0 6px}
 <div class="kick">HDX10 · the slow board</div>
 <h1>Deep Time</h1>
 <p class="lead">Questions on which a day's news changes nothing: when we meet another civilization, when the last war ends, when a human and a machine become one. Ten AI models answer them once a day. Most of these numbers have not moved since the exchange opened. That is the reading.</p>
+<p class="lead" style="font-size:15px;color:var(--dim)">The rule: any index here that moves in a day by at least 2 points (probabilities) or by 2% of its distance from today (years) goes back on the main exchange. After seven days without such a move it returns to Deep Time.</p>
 <div class="grid" id="grid"><p class="dim">Loading…</p></div>
 <p class="foot" id="foot"></p>
 </main>
@@ -61,6 +62,7 @@ const IX = [
   { id: 'qday', tk: 'Q-DAY', sub: 'Year a quantum computer breaks RSA-2048', s: 15, l: 'qday', kind: 'year' },
   { id: 'merge', tk: 'MERGE', sub: 'Year a human and an AI become one organism', s: 17, l: 'merge', kind: 'year', p: { s: 18, l: 'mergep' } },
   { id: 'cult', tk: 'CULT', sub: 'Year a religion around an AI reaches 20 million followers', s: 19, l: 'cult', kind: 'year', p: { s: 20, l: 'cultp' } },
+  { id: 'birth', tk: 'BIRTH', sub: 'Year the first human is born outside Earth', deep: 'birth', kind: 'year', p: { deep: 'birthp' } },
   { id: 'sim', tk: 'SIMULATION', sub: 'Probability our universe is a simulation', s: 12, l: 'sim', kind: 'pct' },
   { id: 'built', tk: 'BUILT TO BUILD', sub: 'Probability humanity exists in order to create AI', s: 13, l: 'built', kind: 'pct' },
 ];
@@ -75,24 +77,32 @@ function spark(vals) {
 Promise.all([
   fetch('/data/series.json', { cache: 'no-store' }).then(r => r.json()),
   fetch('/data/state.json', { cache: 'no-store' }).then(r => r.json()),
-  fetch('/data/deep/origin.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
-]).then(([rows, st, origin]) => {
+  fetch('/data/deep/latest.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch('/data/deep/series.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : []).catch(() => []),
+]).then(([rows, st, D, DS]) => {
+  const DKEY = { contact: 'contact', peace: 'peace', labor: 'labor', qday: 'qday', merge: 'merge', cult: 'cult', sim: 'sim', built: 'built' };
   rows = rows.rows || rows;
   const html = IX.map(ix => {
-    const col = rows.map(r => r[ix.s] ?? null);
+    // history: the exchange's own series (quotes from 22-24 Dec on), then one point a day from Deep Time
+    let col, stamps;
+    if (ix.deep) { col = DS.map(r => r.c?.[ix.deep] ?? null); stamps = DS.map(r => r.date + 'T06:00:00Z'); }
+    else { col = rows.map(r => r[ix.s] ?? null); stamps = rows.map(r => r[0]); }
     const firstIdx = col.findIndex(x => x != null);
     const vals = col.slice(firstIdx);
-    const cur = vals.at(-1);
-    const since = rows[firstIdx]?.[0];
+    const cur = ix.deep ? (D?.composite?.[ix.deep] ?? null) : vals.at(-1);
+    const since = stamps[firstIdx];
     // how long the number has stood still
     let k = vals.length - 1; while (k > 0 && vals[k - 1] === cur) k--;
-    const stillSince = rows[firstIdx + k]?.[0];
-    const status = k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
-    const p = ix.p ? rows.at(-1)[ix.p.s] : null;
-    const models = Object.keys(NAMES).map(t => [t, st.last?.[t]?.[ix.l]]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
+    const stillSince = stamps[firstIdx + k];
+    const deepKey = ix.deep || DKEY[ix.id];
+    const onMain = D?.promoted && deepKey && D.promoted[deepKey];
+    const status = onMain ? `<span class="frozen" style="color:var(--warn);border-color:#5a4a20">moving · back on the main exchange</span>` : !since ? '<span class="moved">first quote tomorrow at the opening bell</span>' : k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
+    const p = ix.p ? (ix.p.deep ? D?.composite?.[ix.p.deep] ?? null : rows.at(-1)[ix.p.s]) : null;
+    const models = Object.keys(NAMES).map(t => [t, ix.deep ? D?.quotes?.[t]?.[ix.deep] : st.last?.[t]?.[ix.l]]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
     const lo = models[0], hi = models.at(-1);
     let extra = '';
-    if (ix.second === 'origin' && origin) extra = `<div class="sec">If contact comes: they made us ${origin.bio.toFixed(1)}% · we are their simulation ${origin.dig.toFixed(1)}%</div>`;
+    const ob = D?.composite?.origin_bio ?? 4.55, od = D?.composite?.origin_dig ?? 3.9;
+    if (ix.second === 'origin') extra = `<div class="sec">If contact comes — ORIGIN: they made us ${ob.toFixed(1)}% · we are their simulation ${od.toFixed(1)}%</div>`;
     return `<div class="card"><div class="head"><span class="tk">${ix.tk}</span></div><div class="sub">${ix.sub}</div>
       <div class="val">${fmt(cur, ix.kind)}<small>${ix.kind === 'year' ? 'median of ten' : 'average of ten'}</small></div>
       ${p != null ? `<div class="sec">Probability it ever happens: ${p.toFixed(1)}%</div>` : ''}${extra}
@@ -102,7 +112,7 @@ Promise.all([
     </div>`;
   }).join('');
   document.getElementById('grid').innerHTML = html;
-  document.getElementById('foot').innerHTML = `Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
+  document.getElementById('foot').innerHTML = `Asked once a day, at the opening bell. Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
 }).catch(() => { document.getElementById('grid').textContent = 'Could not load the data.'; });
 </script>
 </body>

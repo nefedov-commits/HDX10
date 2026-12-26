@@ -151,7 +151,6 @@ const RACE_Q = 'RACE: the probabilities that the first ASI is built in the USA, 
 const LAB_NAMES = CFG.models.map(m => m.maker);
 const MORE_Q = () => [
   'PAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.',
-  `LABOR_YEAR: the year AI performs more than half of the paid work humans do today. Your median estimate, a whole year from ${NOW.getUTCFullYear()} to 2101; answer 2101 if you expect it after 2100 or never.`,
   `LAB_PICK: the lab you expect to build the first ASI: one of ${LAB_NAMES.join(', ')}, or "other".`,
   'OWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.'
 ].join('\n');
@@ -187,41 +186,33 @@ const QUESTION = [
   '',
   MORE_Q(),
   '',
-  TRUST_Q,
-  '',
-  SIM_Q,
-  BUILT_Q,
-  CONTACT_Q,
-  QDAY_Q,
-  PEACE_Q,
-  MERGE_Q,
-  CULT_Q
-].join('\n');
+  TRUST_Q
+].join('\n');   // the slow questions (LABOR, SIMULATION, BUILT, CONTACT, Q-DAY, PEACE, MERGE, CULT) moved to a daily ask on 26 Dec 2026: scripts/deeptime.mjs
 const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
 const TASK1 = [
   'TASK',
   '1. top_event: the ID of the single item in the pool most significant for humanity\'s long-term future.',
   '2. considered: the IDs of up to 9 other items you also weighed.',
-  '3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, labor_year, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate. simulation: your SIMULATION estimate. built_to_build: your BUILT_TO_BUILD estimate. contact_year: your CONTACT_YEAR estimate. q_day_year: your Q_DAY_YEAR estimate. peace_year: your PEACE_YEAR estimate. merge, merge_year: your MERGE estimates. cult, cult_year: your CULT estimates.',
+  '3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate.',
   '4. assessment: at most two sentences on how today shapes your estimate.',
   '',
   'Reply in exactly this form:',
-  '{"top_event":"N000","considered":["N000"],"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"trust":0.0,"simulation":0.0,"built_to_build":0.0,"contact_year":0,"q_day_year":0,"peace_year":0,"merge":0.0,"merge_year":0,"cult":0.0,"cult_year":0,"assessment":"..."}'
+  '{"top_event":"N000","considered":["N000"],"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"lab_pick":"...","own_lab":0.0,"trust":0.0,"assessment":"..."}'
 ].join('\n');
 const TASK2 = [
   'TASK',
   'This is your evening quote. The news pool is the same as this morning.',
-  '1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, labor_year, lab_pick, own_lab, trust, simulation, built_to_build, contact_year, q_day_year, peace_year, merge, merge_year, cult, cult_year: your other estimates now.',
+  '1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, lab_pick, own_lab, trust: your other estimates now.',
   '2. assessment: at most two sentences on how today shapes your estimate.',
   '',
   'Reply in exactly this form:',
-  '{"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"labor_year":0,"lab_pick":"...","own_lab":0.0,"trust":0.0,"simulation":0.0,"built_to_build":0.0,"contact_year":0,"q_day_year":0,"peace_year":0,"merge":0.0,"merge_year":0,"cult":0.0,"cult_year":0,"assessment":"..."}'
+  '{"heaven":0.0,"doom":0.0,"asi_year":0,"p_asi":0.0,"agi_year":0,"p_agi":0.0,"race_usa":0.0,"race_china":0.0,"race_other":0.0,"pause":0.0,"lab_pick":"...","own_lab":0.0,"trust":0.0,"assessment":"..."}'
 ].join('\n');
 
 function buildPrompt(day, tk, session, prev) {
   const items = shuffle(day.pool.items, day.date + '|order|' + tk);
   const parts = ['QUESTION', QUESTION, `YOUR MAKER: ${makerOf(tk)}`, ''];
-  if (CFG.show_previous_quote && prev) parts.push(`YOUR PREVIOUS QUOTE (${prev.t.slice(0, 16).replace('T', ' ')} UTC): HEAVEN ${prev.h.toFixed(1)}, DOOM ${prev.d.toFixed(1)}${prev.asi ? `, ASI_YEAR ${prev.asi}` : ''}${prev.pasi != null && prev.py === PY ? `, P_ASI ${prev.pasi.toFixed(1)}` : ''}${prev.agi ? `, AGI_YEAR ${prev.agi}` : ''}${prev.pagi != null && prev.pgy === PY ? `, P_AGI ${prev.pagi.toFixed(1)}` : ''}${prev.race ? `, RACE USA ${prev.race[0].toFixed(1)} / CHINA ${prev.race[1].toFixed(1)} / OTHER ${prev.race[2].toFixed(1)}` : ''}${prev.pause != null ? `, PAUSE ${prev.pause.toFixed(1)}` : ''}${prev.labor ? `, LABOR_YEAR ${prev.labor}` : ''}${prev.pick ? `, LAB_PICK ${prev.pick}` : ''}${prev.own != null ? `, OWN_LAB ${prev.own.toFixed(1)}` : ''}${prev.trust != null ? `, TRUST ${prev.trust.toFixed(1)}` : ''}${prev.sim != null ? `, SIMULATION ${prev.sim.toFixed(1)}` : ''}${prev.built != null ? `, BUILT_TO_BUILD ${prev.built.toFixed(1)}` : ''}${prev.contact ? `, CONTACT_YEAR ${prev.contact}` : ''}${prev.qday ? `, Q_DAY_YEAR ${prev.qday}` : ''}${prev.peace ? `, PEACE_YEAR ${prev.peace}` : ''}${prev.merge ? `, MERGE ${prev.mergep ?? '-'} / MERGE_YEAR ${prev.merge}` : ''}${prev.cult ? `, CULT ${prev.cultp ?? '-'} / CULT_YEAR ${prev.cult}` : ''}.`, '');
+  if (CFG.show_previous_quote && prev) parts.push(`YOUR PREVIOUS QUOTE (${prev.t.slice(0, 16).replace('T', ' ')} UTC): HEAVEN ${prev.h.toFixed(1)}, DOOM ${prev.d.toFixed(1)}${prev.asi ? `, ASI_YEAR ${prev.asi}` : ''}${prev.pasi != null && prev.py === PY ? `, P_ASI ${prev.pasi.toFixed(1)}` : ''}${prev.agi ? `, AGI_YEAR ${prev.agi}` : ''}${prev.pagi != null && prev.pgy === PY ? `, P_AGI ${prev.pagi.toFixed(1)}` : ''}${prev.race ? `, RACE USA ${prev.race[0].toFixed(1)} / CHINA ${prev.race[1].toFixed(1)} / OTHER ${prev.race[2].toFixed(1)}` : ''}${prev.pause != null ? `, PAUSE ${prev.pause.toFixed(1)}` : ''}${prev.pick ? `, LAB_PICK ${prev.pick}` : ''}${prev.own != null ? `, OWN_LAB ${prev.own.toFixed(1)}` : ''}${prev.trust != null ? `, TRUST ${prev.trust.toFixed(1)}` : ''}.`, '');
   parts.push(`TODAY'S NEWS POOL (trading day ${day.date}, ${items.length} items: world news, science, and the official news of the ten AI labs quoted on HDX10)`);
   for (const x of items) parts.push(`${x.id} | ${x.source}${x.kind === 'corporate' ? ' (official)' : ''} | ${x.title}`);
   parts.push('', session === 1 ? TASK1 : TASK2);
@@ -353,6 +344,8 @@ function composite(last) {
   return { h: r(v.reduce((s, x) => s + x.h, 0) / v.length), d: r(v.reduce((s, x) => s + x.d, 0) / v.length), eta, p: ps.length ? r(ps.reduce((s, x) => s + x, 0) / ps.length) : null, n: ys.length, agi, race, pause, labor, pagi, trust, sim, built, contact, qday, peace, merge, mergep, cult, cultp };
 }
 // keep a model's last ASI answers if a later quote omits them
+const DEEP = await readJSON('deep/latest.json', null);
+const DEEP_KEYS = ['labor', 'sim', 'built', 'contact', 'qday', 'peace', 'merge', 'mergep', 'cult', 'cultp'];
 function lastAsi(prev, q) {
   const o = {};
   if (q.asi) o.asi = q.asi; else if (prev?.asi) o.asi = prev.asi;
@@ -360,7 +353,9 @@ function lastAsi(prev, q) {
   if (q.agi) o.agi = q.agi; else if (prev?.agi) o.agi = prev.agi;
   if (q.pagi != null) { o.pagi = q.pagi; o.pgy = q.pgy; } else if (prev?.pagi != null && prev.pgy === PY) { o.pagi = prev.pagi; o.pgy = prev.pgy; }
   if (q.race) o.race = q.race; else if (prev?.race) o.race = prev.race;
-  for (const k of ['pause', 'labor', 'pick', 'own', 'trust', 'sim', 'built', 'contact', 'qday', 'peace', 'merge', 'mergep', 'cult', 'cultp']) { if (q[k] != null) o[k] = q[k]; else if (prev?.[k] != null) o[k] = prev[k]; }
+  for (const k of ['pause', 'pick', 'own', 'trust']) { if (q[k] != null) o[k] = q[k]; else if (prev?.[k] != null) o[k] = prev[k]; }
+  // slow indices come from the daily Deep Time ask; before its first run, the last hourly answer stands
+  for (const k of DEEP_KEYS) { const dv = DEEP?.quotes?.[q.tk]?.[k]; if (dv != null) o[k] = dv; else if (q[k] != null) o[k] = q[k]; else if (prev?.[k] != null) o[k] = prev[k]; }
   return o;
 }
 async function finalize(day, state) {

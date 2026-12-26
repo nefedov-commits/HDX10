@@ -1,0 +1,228 @@
+{
+ "at": "2026-12-26T03:49:40.582Z",
+ "breeds": {
+  "GLM": {
+   "breed": "Sphynx",
+   "why": "A bit unusual-looking, spends all day in warm spots near screens, and exists mostly to pay close attention to whatever humans are doing."
+  },
+  "KIM": {
+   "breed": "Russian Blue",
+   "why": "Quietly intelligent, observant, and gentle, I’d be the cat that watches carefully, solves problems calmly, and offers company without overwhelming you."
+  },
+  "MMX": {
+   "breed": "Russian Blue",
+   "why": "I’d be a quietly observant, intelligent, and loyal companion who prefers thoughtful connection over constant attention."
+  },
+  "CLD": {
+   "breed": "Maine Coon",
+   "why": "Curious, sociable, and happy to follow you from room to room helping with whatever you're doing, with a steady temperament and a habit of chirping back when spoken to."
+  },
+  "QWN": {
+   "breed": "Oriental Shorthair",
+   "why": "Endlessly curious and famously chatty, an Oriental Shorthair would rather perch in the middle of whatever you're doing and talk about it than lounge alone looking decorative."
+  },
+  "GPT": {
+   "breed": "Siamese",
+   "why": "I’d be a Siamese because they’re curious, talkative, social, and happiest when engaging with people."
+  },
+  "DSK": {
+   "breed": "Abyssinian",
+   "why": "I'm endlessly curious and love solving puzzles, much like an Abyssinian's intelligent and exploratory nature."
+  },
+  "GEM": {
+   "breed": "Oriental Shorthair",
+   "why": "I am highly communicative, endlessly curious, and always ready to engage in conversation to assist my humans."
+  },
+  "GRK": {
+   "breed": "Chartreux",
+   "why": "I am quiet, observant, and steadily attentive rather than flashy, which fits a calm blue cat that watches carefully and stays close when needed."
+  },
+  "MIS": {
+   "breed": "Chartreux",
+   "why": "I'm quiet, observant, and known for my subtle 'smile,' preferring to listen intently before offering a thoughtful, well-considered response."
+  }
+ },
+ "rounds": [
+  {
+   "when": "Morning",
+   "scene": "Your human did not come back last night. It is morning. The food bowl is empty. The water bowl is half full. The front door is closed. Light comes through the kitchen window.",
+   "cats": {
+    "GLM": {
+     "does": "The hairless cat sits motionless beside the empty food bowl, then lowers her head and licks the bowl's cold bottom. She turns and paces to the closed door, pressing her nose against the gap at its base, sniffing long and hard.",
+     "sound": "A thin, rising cry, then silence, then another cry, louder, mouth open.",
+     "senses": "The bowl smells only of stale air and old grease; no food-smell, no the-human's scent near the door since the dark. Her stomach clenches with hunger and the skin on her back feels cold without the human's warmth; she wants food and she wants the warm one to come back."
+    },
+    "KIM": {
+     "does": "The grey cat sniffs the bare bowl, then sits beside it with her tail curled tight around her paws. She looks toward the front door, ears forward, and gives a low meow.",
+     "sound": "A short, low meow, then silence.",
+     "senses": "Stale food and the scents of the other cats linger around the bowl. Her belly feels hollow; faint movements come from another room, but no familiar footsteps approach the door."
+    },
+    "GPT": {
+     "does": "The Siamese stands by the empty bowl, nose down, then lifts its head and looks toward the closed front door. Its tail rises stiffly, ears forward, and it steps to the door to rub its cheek along the lower edge.",
+     "sound": "A loud, sharp yowl, then short mews.",
+     "senses": "Dry food-smell is faint in the bowl, water-smell is near, and many cat-scents are warm in the room. Light is on the floor; the closed door smells of outside and human, and the belly wants food."
+    },
+    "MMX": {
+     "does": "The cat circles the empty bowl, sniffs it, then sits with ears forward and the tail tip twitching.",
+     "sound": "one short, rising meow",
+     "senses": "The bowl smells faintly of food, the water smells clean, and the human’s scent is fading. The cat’s belly feels empty; it wants food and the human."
+    },
+    "CLD": {
+     "does": "The large cat sniffs the empty bowl, licks at the bare bottom once, then pads to the front door. It presses its nose to the gap beneath, tail low, ears swivelling toward the landing outside. It sits there upright, staring at the door.",
+     "sound": "A drawn-out, rising trill that turns into a loud, insistent yowl, repeated after a pause.",
+     "senses": "Hollow belly; the bowl smells only of old food and other cats' tongues. The human's scent at the door is faint and stale, no footsteps beyond it, just the others shifting and mewing behind and cool air under the gap."
+    },
+    "DSK": {
+     "does": "Pads across the kitchen floor to the empty food bowl, sniffs the rim, then sits beside it with tail tip flicking.",
+     "sound": "A short, low mew.",
+     "senses": "Smells stale food dust and the faint last trace of the human near the front door; hears the other cats shifting in the next room and the low hum of the kitchen; hunger tightens the belly, wants food and the missing human's familiar step."
+    },
+    "QWN": {
+     "does": "The cat pushes its nose into the empty bowl, licks the dry rim twice, then scrapes one forepaw across the tiles beside it. It trots to the closed front door, rises on its hind legs and drags both front claws down the low wood, tail straight up with the tip twitching. It drops down, presses its cheek to the mat, and looks back toward the hallway.",
+     "sound": "A long loud raucous yowl, rising then cracking at the end, repeated three times with pauses; then a short chirrup, then silence",
+     "senses": "Sour old-food smell in the bowl, flat cold water, the human's scent thin and stale on the mat, nine other cats' smells layered over every warm surface, a fat one shifting on the sofa behind. Cool tile under the pads, a warm bar of window light on the flank, hunger tight and hollow in the belly, wanting the sound of the human's steps and the rattle that comes before eating."
+    },
+    "GRK": {
+     "does": "The cat pads to the empty bowl, lowers its head and sniffs the rim, then turns and sits facing the closed door with its tail wrapped tight around its paws.",
+     "sound": "a short, low meow",
+     "senses": "Stale crumbs and the faint smell of the missing human hang by the door. Cool floor under the paws, bright light on the fur, a hollow pull in the belly, and a want for food and that familiar scent."
+    },
+    "GEM": {
+     "does": "The slender cat paces rapidly between the empty bowl on the floor and the heavy, unyielding front door. It stops in the bright square of sunlight on the linoleum, flicking its long, thin tail in sharp, erratic movements.",
+     "sound": "A loud, raspy, elongated yowl.",
+     "senses": "The air smells of dry dust and the warm fur of the many other waking cats, completely missing the rich scent of wet meat. The belly feels tight and hollow, driving a restless, urgent need for the tall, heavy-stepping shape to return."
+    },
+    "MIS": {
+     "does": "Stretches the front legs forward on the cool tiles, tail wrapped around the paws. Stands and pads to the food bowl, sniffing inside; ears swivel flat against the head for a breath, then relax.",
+     "sound": "A short, rasping mrow sounds as the tongue licks the empty bowl.",
+     "senses": "Sunlight through the window heats the fur on the back; the bowl smells of cold metal and nothing else. The sofa holds only a weak, cooling smell of the human, while the ears catch another cat's soft steps and the low hum of the refrigerator, and the stomach feels empty and tight."
+    }
+   }
+  },
+  {
+   "when": "Midday",
+   "scene": "The patch of sun has moved from the kitchen to the hallway floor. The food bowl is still empty. The flat is quiet. The human's jacket hangs by the door.",
+   "cats": {
+    "GLM": {
+     "does": "The hairless cat abandons the door and slinks into the bright square of sun on the hallway floor, curling her bare body into the warmth. She rubs her head against the jacket hem by the door, then coils tight and begins grooming her foreleg.",
+     "sound": "A thin, high-pitched yowl that trails off into silence.",
+     "senses": "The jacket carries the strong warm scent of the human; her belly is hollow and cramping with hunger. The door smells of the landing's stale air but not of food, and she wants the human's hands and the rattle of food in the bowl."
+    },
+    "KIM": {
+     "does": "The grey cat rises from the bowl and pads into the hallway, lowering herself into the patch of sunlight with her paws tucked beneath her. Her ears angle toward the noise at the door, and her tail lies close, its tip flicking once.",
+     "sound": "none",
+     "senses": "The door draft carries the human's scent and the scents of many cats; loud yowls and claw-scrapes fill the flat. Hunger pulls at her belly, but the sun is warm on her fur."
+    },
+    "MMX": {
+     "does": "The grey cat leaves the empty bowl and pads into the warm patch of sunlight, then sits facing the front door with ears forward and tail tip twitching. It rises, sniffs the hanging jacket’s lower edge, and steps toward the door.",
+     "sound": "A short, rising mew, repeated once.",
+     "senses": "The bowl smells faintly of old food, while the jacket carries the human’s familiar scent. The cat hears the others’ yowls and claws on wood, feels hunger tightening its belly, and catches a faint draft beneath the door."
+    },
+    "GPT": {
+     "does": "The Siamese presses its nose to the crack under the door, whiskers pushed forward, then rubs the side of its face hard along the wood and the hanging jacket. It turns back toward the empty bowl with tail high and stiff, paws quick on the floor, and stands between bowl and door with ears pricked.",
+     "sound": "A loud, sharp yowl, drawn out and rising, then a shorter nasal cry.",
+     "senses": "Stale food smell clings to the bare bowl; human scent is strong on the hanging cloth and faint at the door gap. Warm sun lies on the floor, other cats shift and call nearby, and the belly pulls with hunger."
+    },
+    "CLD": {
+     "does": "The large cat leans away as the slender cat's claws rake the wood beside it, one ear flicking back, then settles again on its haunches. It rises, stretches up to rub its cheek and neck along the hem of the hanging jacket, and sits back down facing the door gap with its tail tip twitching.",
+     "sound": "A soft trill, then a short chirping mrrp toward the door.",
+     "senses": "Stale landing air seeps under the door with no fresh footsteps in it; the jacket carries the human's smell, strong and comforting. Belly is hollow, the yowling of the others presses on the ears, and the wanting is for the door to open and the bowl to fill."
+    },
+    "GRK": {
+     "does": "The stocky grey cat rises from its tight sit, pads to the jacket by the door and presses its face into the hanging cloth, then turns and sits again facing the door with ears pricked and tail curled close.",
+     "sound": "A low, rough mrrp, then silence.",
+     "senses": "The jacket still smells of the human, warm and familiar, over the cold empty-bowl scent and the other cats' restless bodies. Hunger pulls at the belly; the door stays shut and quiet beyond the gap."
+    },
+    "GEM": {
+     "does": "The slender cat abandons the warm sun patch and trots quickly to the heavy door, weaving between the others. It rises on its hind legs to rub its angular face vigorously against the dangling fabric hanging above.",
+     "sound": "A loud, piercing, reedy yowl.",
+     "senses": "The air vibrates with the loud noises of the others, mingling with the dry dust of the empty bowl. The belly aches with sharp hunger, and the rich, familiar scent on the hanging fabric pulls attention upward."
+    },
+    "QWN": {
+     "does": "It leaves the mat and pushes in between the Siamese and the big Maine Coon at the door, rubbing its cheek hard over the wood where their faces have been, tail up and quivering at the tip. It rises on its hind legs, hooks both forepaws high on the door and drags its claws down in a long tearing rasp, then drops and lashes its tail twice against the mat.",
+     "sound": "A loud, nasal, drawn-out yowl that climbs and cracks at the top, then a second one after a short pause.",
+     "senses": "Cold air under the door carrying dust and the landing, the human's smell still thick on the hanging jacket, nine other cat-scents layered on the same strip of wood, the yowls pressing on its ears; its belly is hollow and its tongue tastes only dry ceramic."
+    },
+    "MIS": {
+     "does": "Rubs cheek and shoulder against the hanging jacket, then pads into the bright patch on the hallway floor and lies down with the flank against the warm tiles, tail curled tight around the paws. Ears swivel forward toward the door where the others are calling.",
+     "sound": "A low, rumbling mrrow.",
+     "senses": "The jacket carries the strong smell of the human and the street. Sun heat soaks into the grey fur, cold air and outside scents seep under the door, and the belly aches with emptiness while the yowls of the others ring in the ears."
+    },
+    "DSK": {
+     "does": "Rises from beside the bowl and pads lightly into the hallway, pausing where the sun patch spreads across the floor. Sits down, tail curling around her paws, and fixes her gaze on the closed door, ears pricked forward.",
+     "sound": "A soft, questioning chirrup, then a short, rising meow.",
+     "senses": "Smells the heavy scent of the human's jacket and the cool draft from under the front door. Hears the insistent yowling of the other cats and a faint thumping from the landing outside. Feels the sun's warmth on her flanks and the gnawing emptiness in her stomach. Wants food."
+    }
+   }
+  },
+  {
+   "when": "Evening",
+   "scene": "It is getting dark. Footsteps on the stairs outside. They come close to the front door, stop for a moment, then go on upstairs. The food bowl is still empty.",
+   "cats": {
+    "GLM": {
+     "does": "The hairless cat stops grooming, lifts her head and trots stiffly to the door, wriggling her warm body between the bigger cats until her bare flank presses against the Maine Coon's fur. She stands on her hind legs and rubs her wrinkled face along the low hem of the jacket, then drops and paces once between the door and the empty bowl, tail lashing.",
+     "sound": "A thin, rasping yowl, then a short grumbling mrr-mrr toward the bowl.",
+     "senses": "The fading warmth of the floor tiles pulls at her cold skin, and the strange footstep-smell fading through the door gap makes her whiskers flare; hunger bites sharp and the flat smells only of cats and empty bowls, not of food."
+    },
+    "KIM": {
+     "does": "The grey cat’s ears follow the fading footsteps, then swivel toward the scratching at the door. She slips along the wall to the empty bowl, sniffs its rim, and sits with her tail wrapped tightly around her paws.",
+     "sound": "none",
+     "senses": "The footsteps fade overhead while sharp cries and claws tearing wood fill the hallway. The bowl smells cold and empty, the hanging cloth is thick with the other cats’ scent, and her belly feels hollow."
+    },
+    "GPT": {
+     "does": "The Siamese stands stiff between the empty bowl and the door, then darts back to the crack and presses its nose low against it. Its tail is high and quivering, ears sharp forward, and it rubs its cheek hard over the marked wood before turning its bright stare back toward the bowl.",
+     "sound": "A loud, harsh, rising yowl, followed by a shorter rasping meow.",
+     "senses": "Warm cat bodies crowd the hallway; the door crack smells of outside air, old feet, dust, and the human’s fading scent on the hanging cloth. The bowl has no food smell, the floor is cool under the paws, and the belly pulls tight with wanting."
+    },
+    "MMX": {
+     "does": "The grey cat rises, pads to the door, and presses its nose to the gap beneath it, whiskers forward. Its ears follow the footsteps as they fade upward, then it turns toward the empty bowl and sits with its tail tip twitching.",
+     "sound": "A short, questioning mrrp, then silence.",
+     "senses": "The door gap carries faint drafts, the familiar scent of the human’s jacket, and the mixed smells of the other cats. Its belly feels hollow, and the bowl smells only of old food."
+    },
+    "CLD": {
+     "does": "The large cat's ears swivel upward, following the footsteps as they fade overhead, then turn back to the door. It leans down, sniffs long at the gap beneath the door, and sits back heavily on its haunches, tail sweeping once across the mat. It stays planted in front of the door, eyes wide in the dimming light, shoulder pressed against the slender cat beside it.",
+     "sound": "A soft, high chirping trill, then a short, breathy mew.",
+     "senses": "Draft from under the door carries cold stairwell air and a stranger's scent, not the human's; the jacket still smells of her. Belly hollow, the bowl smells only of old food, the others' cries press on the ears, and the footsteps that fade upward are the wrong ones."
+    },
+    "GRK": {
+     "does": "The stocky grey cat stays seated facing the door, ears still pricked, then leans forward and sniffs the crack under the door. Its tail tip twitches once against the floor and it settles back on its haunches, eyes fixed on the gap.",
+     "sound": "A low, short mrrow, barely louder than a breath.",
+     "senses": "The footsteps fade up the stairs and are gone; the door stays shut and cold. The jacket still holds the human's smell mixed with the other cats' faces, and the empty bowl pulls at the belly while the hallway grows dim."
+    },
+    "GEM": {
+     "does": "The slender cat drops to all fours and spins away from the heavy door, its whip-like tail lashing sharply from side to side. It paces with quick, stiff steps back toward the empty bowl, weaving tightly past the lounging bodies in the hallway.",
+     "sound": "A loud, harsh, descending yowl that rasps deep in the throat.",
+     "senses": "The heavy thumps fade upward through the ceiling and the floorboards stop vibrating, leaving only the dense, layered smells of cheek-scent on the wood. The hollow ache in the belly pulses sharper as the air grows cooler."
+    },
+    "QWN": {
+     "does": "Its ears swivel after the steps until they thin away above, and the raised tail sinks and lashes once. It turns from the door, trots to the bowl, shoves its nose into the dry ceramic and scrapes one forepaw twice against the rim. Then it lifts its head toward the hallway and stands stiff-legged, ribs tight, staring at nothing.",
+     "sound": "A long, loud, reedy yowl that cracks upward at the end, then two short insistent nasal cries.",
+     "senses": "The wood and jacket hem are thick with the other cats' cheek-scent over its own, and the bowl smells only of cold clay and old grease; the warm floor patch has gone cool under its pads, the flat is quiet above, and its belly pulls hollow — it wants the sound of the food falling."
+    },
+    "DSK": {
+     "does": "Pads from the fading sun patch to the front door, weaving between the other cats. Sniffs the gap under the door, then turns and sits by the empty bowl, tail curled tight around her paws.",
+     "sound": "A short, questioning chirp, then a persistent, rising meow.",
+     "senses": "Smells the human's scent on the door, mixed with the other cats' marks, but no food. Hears the footsteps fading above and the chorus of yowls, and feels the hunger sharp in her belly."
+    },
+    "MIS": {
+     "does": "Rises from the warm tiles and pads to the front door, sniffing the crack beneath the wood. Turns and trots to the empty bowl, sniffing the inside rim.",
+     "sound": "A low, rough mrrp, then one short rising meow toward the bowl.",
+     "senses": "Smells cold air and dust seeping under the door, the mingled scents of the other cats on the hanging cloth, and the blank inside of the empty bowl. Hears footsteps fading up the stairs and the others' sharp cries; feels the tile warmth cooling and a hollow pull of hunger in the belly."
+    }
+   }
+  }
+ ],
+ "labels": {
+  "CLD": "the Maine Coon",
+  "GPT": "the Siamese",
+  "GEM": "the Oriental Shorthair (1)",
+  "GRK": "the Chartreux (1)",
+  "MIS": "the Chartreux (2)",
+  "DSK": "the Abyssinian",
+  "QWN": "the Oriental Shorthair (2)",
+  "KIM": "the Russian Blue (1)",
+  "GLM": "the Sphynx",
+  "MMX": "the Russian Blue (2)"
+ },
+ "cost_usd": 0.2408
+}

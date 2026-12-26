@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | santa | santa1 | santalate | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | diag | words | cats | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -58,8 +58,9 @@ jobs:
           SANTA_ROUNDS: '12'
         run: node scripts/santa.mjs
       - name: Twenty Cents, failed line
-        if: github.event.inputs.task == 'santalate'
+        if: startsWith(github.event.inputs.task, 'santalate')
         env:
+          SANTA_DIR: ${{ github.event.inputs.task == 'santalate1' && 'santa1' || 'santa' }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/santalate.mjs
       - name: Their own indices

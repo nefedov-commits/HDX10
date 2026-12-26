@@ -2115,6 +2115,55 @@
    "own": 2,
    "trust": 33,
    "assessment": "Reports of automated mathematics and research provide modest evidence that broad cognitive automation is advancing, but they do not materially change the median timeline or extreme-outcome probabilities. With no major new safety or governance development, the estimates remain close to my previous quote."
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-26T18:01:08.052Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.2-flash",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3380,
+    "completion_tokens": 167,
+    "total_tokens": 3547,
+    "cost": 0.0012144,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0012144,
+     "upstream_inference_prompt_cost": 0.001014,
+     "upstream_inference_completions_cost": 0.0002004
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 20,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27,
+   "d": 16.5,
+   "asi": 2037,
+   "pasi": 0.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58,
+    34,
+    8
+   ],
+   "pause": 4,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "assessment": "Automated research remains a focus, supporting continued AI progress, but little news alters the long-term risk outlook. Planned U.S. chip curbs slightly favor Chinese relative resilience over time."
   }
  ]
 }

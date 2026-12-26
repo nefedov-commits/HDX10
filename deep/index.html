@@ -98,7 +98,7 @@ Promise.all([
     const stillSince = stamps[firstIdx + k];
     const deepKey = ix.deep || DKEY[ix.id];
     const onMain = D?.promoted && deepKey && D.promoted[deepKey];
-    const status = onMain ? `<span class="frozen" style="color:var(--warn);border-color:#5a4a20">moving · back on the main exchange</span>` : !since ? '<span class="moved">first quote tomorrow at the opening bell</span>' : k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
+    const status = onMain ? `<span class="frozen" style="color:var(--warn);border-color:#5a4a20">on the main exchange</span>` : !since ? '<span class="moved">first quote tomorrow at the opening bell</span>' : k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
     const p = ix.p ? (ix.p.deep ? D?.composite?.[ix.p.deep] ?? null : rows.at(-1)[ix.p.s]) : null;
     const models = Object.keys(NAMES).map(t => [t, ix.deep ? D?.quotes?.[t]?.[ix.deep] : st.last?.[t]?.[ix.l]]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
     const lo = models[0], hi = models.at(-1);

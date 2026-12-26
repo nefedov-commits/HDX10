@@ -995,12 +995,11 @@ load();
       if (id) {   // the index has a full board: bring it back from the hidden Deep Time block
         if (done.has(id)) continue; done.add(id);
         const el = document.getElementById(id); if (!el) continue;
-        const tag = document.createElement('p'); tag.style.cssText = 'font:13px var(--mono);color:var(--warn);margin:8px 0 0'; tag.innerHTML = 'Back from <a href="/deep/" style="color:inherit">Deep Time</a>: moving again';
-        el.appendChild(tag); up.appendChild(el); continue;
+up.appendChild(el); continue;
       }
       if (!L[k]) continue;
       const [n, sub, kind] = L[k], v = D.composite?.[k], m = D.moves?.[k];
-      up.insertAdjacentHTML('beforeend', `<a class="board" href="/deep/" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div><p style="font:13px var(--mono);color:var(--warn);margin:6px 0 0">Back from Deep Time: moving again</p></a>`);
+      up.insertAdjacentHTML('beforeend', `<a class="board" href="/deep/" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div></a>`);
     }
   }).catch(() => {});
 })();

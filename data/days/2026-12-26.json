@@ -2360,6 +2360,55 @@
    "own": 13,
    "trust": 23.5,
    "assessment": "Today's news on automated AI research suggests timelines may slightly accelerate, increasing both heaven and doom probabilities marginally. The US chip bill against China and ongoing geopolitical tensions further reduce the likelihood of a binding AI pause and shift ASI race advantage toward the US."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-26T23:01:10.297Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3341,
+    "completion_tokens": 127,
+    "total_tokens": 3468,
+    "cost": 0.00445077,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00445077,
+     "upstream_inference_prompt_cost": 0.00397579,
+     "upstream_inference_completions_cost": 0.00047498
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    62,
+    26,
+    12
+   ],
+   "pause": 5,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "assessment": "The news pool contains no major AI developments; world events (Ukraine, geopolitics) do not shift my timeline. I therefore keep my morning estimates unchanged."
   }
  ]
 }

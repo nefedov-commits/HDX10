@@ -2017,6 +2017,55 @@
     "N080",
     "N026"
    ]
+  },
+  {
+   "slot": 10,
+   "t": "2026-12-26T16:01:12.554Z",
+   "tk": "GEM",
+   "session": 2,
+   "model": "google/gemini-3.1-pro-preview",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3583,
+    "completion_tokens": 691,
+    "total_tokens": 4274,
+    "cost": 0.015458,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015458,
+     "upstream_inference_prompt_cost": 0.007166,
+     "upstream_inference_completions_cost": 0.008292
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 533,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.5,
+   "d": 18,
+   "asi": 2034,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 16.5,
+   "pgy": 2027,
+   "race": [
+    66,
+    24,
+    10
+   ],
+   "pause": 19,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "assessment": "Reports of automated research taking center stage at a major AI conference slightly accelerate near-term AGI expectations. Meanwhile, new US chip curbs on China and prominent AI warnings from global figures marginally shift the race dynamics and increase the likelihood of regulatory pauses."
   }
  ]
 }

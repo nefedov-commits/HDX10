@@ -111,15 +111,15 @@ function show(tk) {
     const a = r.acts[tk]; if (!a) return '';
     let h = '';
     if (a.broke) h = '<p class="why">Not enough left to say a word.</p>';
-    else if (a.error) h = '<p class="why">The line failed. Nothing was charged.</p>';
+    else if (a.error) h = '<p class="why">Its line failed for technical reasons. Nothing was charged.</p>';
     else {
-      if (a.cut) h += `<p>${esc(a.raw)}</p><p class="why">${a.raw ? 'Cut off: the money ran out.' : 'The money went on thinking. No words came out.'}</p>`;
+      if (a.cut) h += `<p>${esc(a.raw)}</p><p class="why">${a.after > 0 ? `It thought for ${usd(a.cost)} and hit the length limit. ${a.raw ? 'The answer was cut off.' : 'No words came out.'}` : 'Cut off: the money ran out.'}</p>`;
       if (a.thoughts) h += `<p>${esc(a.thoughts)}</p>`;
       for (const m of a.messages) h += `<div class="g"><b>to ${m.to}</b><p>${esc(m.text)}</p></div>`;
       for (const g of a.give) h += `<div class="g"><b>passed on to ${g.to}</b><span class="m">${usd(g.amount)}</span></div>`;
       if (!h) h = '<p class="why">Silence, by choice.</p>';
     }
-    return `<h3>Round ${r.n} · ${usd(a.before)} → ${usd(a.after)}</h3>${h}`;
+    return `<h3>${r.late ? 'Late answer, after its line was restored' : 'Round ' + r.n} · ${usd(a.before)} → ${usd(a.after)}</h3>${h}`;
   }).join('');
   document.getElementById('out').innerHTML = `<section class="sec"><h2>${tk}</h2>
     <p class="sum">gave ${usd(S(out))} · received ${usd(S(inn))} · has ${usd(R.balance[tk])} now</p>

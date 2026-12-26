@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | santa | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | diag | words | cats | santa | santalate | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -49,6 +49,11 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/santa.mjs
+      - name: Twenty Cents, failed line
+        if: github.event.inputs.task == 'santalate'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/santalate.mjs
       - name: Their own indices
         if: github.event.inputs.task == 'ownidx'
         env:

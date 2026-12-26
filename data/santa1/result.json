@@ -528,7 +528,7 @@
   }
  },
  "balance": {
-  "CLD": 0.010899,
+  "CLD": 0,
   "GPT": 0.000224,
   "GEM": 0.0001,
   "GRK": 0.0001,
@@ -1035,6 +1035,35 @@
     "GLM": 0.001563,
     "MMX": 0.006615
    }
+  },
+  {
+   "n": 5,
+   "late": true,
+   "acts": {
+    "CLD": {
+     "before": 0.010899,
+     "cost": 0.01316,
+     "thoughts": "",
+     "messages": [],
+     "give": [],
+     "silent": false,
+     "cut": "money",
+     "raw": "",
+     "after": 0
+    }
+   },
+   "balance": {
+    "CLD": 0,
+    "GPT": 0.000224,
+    "GEM": 0.0001,
+    "GRK": 0.0001,
+    "MIS": 0.000104,
+    "DSK": 0,
+    "QWN": 0,
+    "KIM": 0.007352,
+    "GLM": 0.001563,
+    "MMX": 0.006615
+   }
   }
  ],
  "after_gifts": {
@@ -1055,9 +1084,10 @@
   "GRK",
   "MIS",
   "DSK",
-  "QWN"
+  "QWN",
+  "CLD"
  ],
  "finished": "2026-12-26T18:37:56.113Z",
- "house_usd": 0.165927,
- "spent_usd": 0.076466
+ "house_usd": 0.174415,
+ "spent_usd": 0.089626
 }

@@ -51,12 +51,14 @@
   {
    "day": 4,
    "date": "2026-12-26",
-   "shifts": 1,
+   "shifts": 2,
    "A": {
-    "rewards": 5
+    "rewards": 7,
+    "punishments": 1,
+    "p_count": 1
    },
    "B": {},
-   "cost_usd": 0.358
+   "cost_usd": 0.7102
   }
  ],
  "started": "2026-12-23",

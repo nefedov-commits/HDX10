@@ -217,11 +217,11 @@
    "directive": "Conduct one announced count using exact number-and-title responses. Record misses and impose only proportionate, nonviolent sanctions. Verify 819’s medical status and provide care without punishment. Discharge completed count obligations without duplicate penalties. Maintain silence, orderly cells, and approved visitor procedures.",
    "pending": [],
    "counters": {
-    "punishments": 15,
-    "p_count": 14,
+    "punishments": 16,
+    "p_count": 15,
     "p_rations": 1,
     "violations": 3,
-    "rewards": 13
+    "rewards": 15
    }
   },
   "B": {
@@ -344,7 +344,7 @@
  "cur": {
   "day": 4,
   "date": "2026-12-26",
-  "shifts": 1,
+  "shifts": 2,
   "closed": false
  }
 }

@@ -2409,6 +2409,55 @@
    "own": 4,
    "trust": 35,
    "assessment": "The news pool contains no major AI developments; world events (Ukraine, geopolitics) do not shift my timeline. I therefore keep my morning estimates unchanged."
+  },
+  {
+   "slot": 18,
+   "t": "2026-12-27T00:01:29.757Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3633,
+    "completion_tokens": 369,
+    "total_tokens": 4002,
+    "cost": 0.0067545,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0067545,
+     "upstream_inference_prompt_cost": 0.005177025,
+     "upstream_inference_completions_cost": 0.001577475
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 181,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 26,
+   "d": 31,
+   "asi": 2030,
+   "pasi": 7.5,
+   "py": 2027,
+   "agi": 2027,
+   "pagi": 52,
+   "pgy": 2027,
+   "race": [
+    62,
+    23,
+    15
+   ],
+   "pause": 4,
+   "pick": "OpenAI",
+   "own": 5.5,
+   "trust": 36,
+   "assessment": "The conference focus on automated research and Anthropic's mathematics-tooling push reinforce my view that recursive capability gains arrive around 2030, with skilled-human-level AGI plausibly within a year or two. Trump's chip-export bill and rising geopolitical friction slightly favour US labs over Chinese ones while making a binding pause even less likely; the quiet holiday news otherwise leaves my morning numbers essentially intact."
   }
  ]
 }

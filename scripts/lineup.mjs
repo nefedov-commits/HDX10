@@ -1,7 +1,7 @@
 // The lineup rule: which model each lab sends to the exchange. No model is called here, only the public catalogue is read.
-// 1. the newest model that fits the lab's name pattern and is not a junior, special-purpose or preview-only one;
-// 2. it must cost about the same as the model the exchange opened with (config "ref", dollars per million tokens in and out);
-// 3. if nothing fits, the trader stays who it is.
+// 1. the newest model that fits the lab's name pattern and is not a junior or special-purpose one (config "exclude_model_words");
+// 2. a newcomer must cost about the same as the model this lab opened the exchange with (config "ref", dollars per million tokens, in and out);
+// 3. a trader is never replaced by an older model, and if nothing fits it stays who it is.
 // Run on its own it prints what would trade at the next opening bell: node scripts/lineup.mjs [--all]
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -20,17 +20,19 @@ export function pickLineup(list, CFG, prev = {}) {
   const out = {}, notes = [];
   for (const m of CFG.models) {
     let pick = null;
-    const fits = x => {
+    const eligible = (x, re) => re.test(x.id) && !x.id.includes(':') && !bad.test(x.id);
+    const price = x => {
       if (!m.ref) return true;
-      const k = quote(perM(x), tok) / quote(m.ref, tok);
-      const ok = k >= band[0] && k <= band[1];
+      const k = quote(perM(x), tok) / quote(m.ref, tok), ok = k >= band[0] && k <= band[1];
       if (!ok) notes.push({ tk: m.tk, id: x.id, price: perM(x), ratio: +k.toFixed(2) });
       return ok;
     };
     for (const p of m.prefer) {
-      const re = new RegExp(p, 'i');
-      const c = list.filter(x => re.test(x.id) && !x.id.includes(':') && !bad.test(x.id)).sort((x, y) => (y.created || 0) - (x.created || 0)).filter(fits);
-      if (c.length) { pick = c[0].id; break; }
+      const re = new RegExp(p, 'i'), now = list.find(x => x.id === prev?.[m.tk] && eligible(x, re));
+      // the sitting trader is not asked about its price again; newcomers are, newest first
+      const c = list.filter(x => eligible(x, re) && (!now || (x.created || 0) > (now.created || 0))).sort((x, y) => (y.created || 0) - (x.created || 0)).filter(price);
+      pick = c[0]?.id || now?.id || null;
+      if (pick) break;
     }
     out[m.tk] = pick || prev?.[m.tk] || m.fallback;
   }

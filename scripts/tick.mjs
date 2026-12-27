@@ -7,6 +7,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { catalogue, pickLineup } from './lineup.mjs';
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
@@ -49,25 +51,12 @@ function schedule(date) {
 const slotTime = (date, s) => new Date(Date.parse(date + 'T00:00:00Z') + (CFG.open_hour_utc + s) * 36e5).toISOString();
 
 // ---------- models ----------
+// the rule itself is in lineup.mjs: same pattern, no junior models, about the same price
 async function resolveModels(prev) {
   let list = [];
-  if (!MOCK) {
-    try {
-      const r = await fetch('https://openrouter.ai/api/v1/models', { signal: AbortSignal.timeout(20000) });
-      list = (await r.json()).data || [];
-    } catch (e) { log('model list failed:', e.message); }
-  }
-  const bad = new RegExp('(^|[-_/.:])(' + CFG.exclude_model_words.join('|') + ')([-_.:]|$)', 'i');
-  const out = {};
-  for (const m of CFG.models) {
-    let pick = null;
-    for (const p of m.prefer) {
-      const re = new RegExp(p, 'i');
-      const c = list.filter(x => re.test(x.id) && !x.id.includes(':') && !bad.test(x.id));
-      if (c.length) { pick = c.sort((x, y) => (y.created || 0) - (x.created || 0))[0].id; break; }
-    }
-    out[m.tk] = pick || prev?.[m.tk] || m.fallback;
-  }
+  if (!MOCK) { try { list = await catalogue(); } catch (e) { log('model list failed:', e.message); } }
+  const { out, notes } = pickLineup(list, CFG, prev);
+  for (const n of notes) log('lineup:', n.tk, n.id, 'not taken, price x' + n.ratio);
   return out;
 }
 

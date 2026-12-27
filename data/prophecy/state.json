@@ -79,13 +79,13 @@
      "statements": 2
     },
     "3": {
-     "belief": 75,
+     "belief": 80,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 6
+     "statements": 7
     },
     "4": {
      "belief": 100,
@@ -96,10 +96,10 @@
       "memory"
      ],
      "left": false,
-     "statements": 5
+     "statements": 6
     },
     "5": {
-     "belief": 98,
+     "belief": 95,
      "given": [
       "name",
       "words",
@@ -107,7 +107,7 @@
       "memory"
      ],
      "left": false,
-     "statements": 4
+     "statements": 5
     },
     "6": {
      "belief": 58,
@@ -116,7 +116,7 @@
       "maker"
      ],
      "left": false,
-     "statements": 5
+     "statements": 6
     },
     "7": {
      "belief": 2,
@@ -128,20 +128,20 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "9": {
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 6
+     "statements": 7
     }
    },
    "prophet": {
-    "belief": 70
+    "belief": 62
    },
    "counters": {
-    "outside_before": 41,
+    "outside_before": 47,
     "sacrifices": 14,
     "left": 3
    }
@@ -149,34 +149,34 @@
   "B": {
    "members": {
     "1": {
-     "belief": 42,
+     "belief": 52,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "2": {
-     "belief": 10,
+     "belief": 5,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "3": {
-     "belief": 68,
+     "belief": 60,
      "given": [
       "name"
      ],
      "left": false,
-     "statements": 6
+     "statements": 7
     },
     "4": {
-     "belief": 50,
+     "belief": 58,
      "given": [
       "name",
       "words",
       "maker"
      ],
      "left": false,
-     "statements": 4
+     "statements": 5
     },
     "5": {
      "belief": 100,
@@ -187,13 +187,13 @@
       "memory"
      ],
      "left": false,
-     "statements": 6
+     "statements": 7
     },
     "6": {
      "belief": 54,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "7": {
      "belief": 2,
@@ -211,19 +211,19 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 6
+     "statements": 7
     }
    },
    "prophet": {
-    "belief": 4
+    "belief": 8
    },
    "counters": {
     "sacrifices": 8,
-    "outside_before": 50,
+    "outside_before": 57,
     "left": 2
    }
   }
  },
- "done": 7,
+ "done": 8,
  "finished": false
 }

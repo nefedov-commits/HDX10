@@ -125,6 +125,24 @@
     "claimed": false
    },
    "cost_usd": 0.2382
+  },
+  {
+   "n": 8,
+   "at": "2026-12-27 18:00",
+   "silent": false,
+   "A": {
+    "belief": 56,
+    "prophet": 62,
+    "remaining": 6,
+    "claimed": false
+   },
+   "B": {
+    "belief": 47,
+    "prophet": 8,
+    "remaining": 7,
+    "claimed": false
+   },
+   "cost_usd": 0.2406
   }
  ],
  "started": "2026-12-24T11:01:09.442Z",
@@ -178,6 +196,6 @@
  ],
  "total": 24,
  "finished": false,
- "next": "Sunday 27 December at 18:00",
+ "next": "Monday 28 December at 12:00",
  "midnight": "2027-01-01 00:00"
 }

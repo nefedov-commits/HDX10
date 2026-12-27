@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | lineup | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -29,6 +29,9 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/greetjoint.mjs
+      - name: Who trades at the next opening bell (reads the catalogue, calls no model)
+        if: github.event.inputs.task == 'lineup'
+        run: node scripts/lineup.mjs --all
       - name: One-off question to the ten (result in the log)
         if: github.event.inputs.task == 'diag'
         env:

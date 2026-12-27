@@ -1548,6 +1548,67 @@
     "N022",
     "N012"
    ]
+  },
+  {
+   "slot": 4,
+   "t": "2026-12-27T10:01:08.131Z",
+   "tk": "MMX",
+   "session": 1,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3313,
+    "completion_tokens": 337,
+    "total_tokens": 3650,
+    "cost": 0.0035991,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0035991,
+     "upstream_inference_prompt_cost": 0.0025544,
+     "upstream_inference_completions_cost": 0.0010447
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 157,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.7,
+   "d": 23.7,
+   "asi": 2034,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 35,
+   "pgy": 2027,
+   "race": [
+    50,
+    34,
+    16
+   ],
+   "pause": 7.5,
+   "pick": "Google",
+   "own": 2,
+   "trust": 33,
+   "assessment": "Growing emphasis on automated research and Mistral’s physics foundation model slightly strengthen the case for rapid capability gains, while geopolitical conflict and military AI deployment keep catastrophic-risk concerns elevated. The news provides little evidence for an international frontier-AI pause.",
+   "top": "N051",
+   "considered": [
+    "N001",
+    "N015",
+    "N002",
+    "N103",
+    "N070",
+    "N093",
+    "N017",
+    "N110",
+    "N072"
+   ]
   }
  ]
 }

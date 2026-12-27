@@ -10,9 +10,9 @@ const DATA = path.join(ROOT, 'data');
 const CFG = JSON.parse(await fs.readFile(path.join(ROOT, 'config.json'), 'utf8'));
 const MOCK = process.env.HDX_MOCK === '1';
 const FORCE = process.env.UB_FORCE === '1';
-// Two sittings a day on the same agenda: 'machines' (each model as itself) and then 'nations'
-// (each model as the delegate of its maker's home state). UB_MODE runs only one of them.
-let MODE = 'machines';
+// One text a day, two votes (since 27 Dec 2026). The delegates of the makers' home states draft and amend it;
+// then all ten vote on it as themselves and, separately, under the flag. A delegate is told whose delegate it is,
+// never how to vote. The earlier sessions had two texts and told delegates to defend their state: see the note on the page.
 let AGENDA = process.env.UB_AGENDA || '';           // fix the agenda item by news id, e.g. N022
 const KEY = process.env.OPENROUTER_API_KEY;
 const NOW = process.env.HDX_NOW ? new Date(process.env.HDX_NOW) : new Date();
@@ -28,15 +28,15 @@ async function readJSON(rel, def) { try { return JSON.parse(await fs.readFile(pa
 async function writeJSON(rel, obj) { const f = path.join(DATA, rel); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, JSON.stringify(obj, null, 1) + '\n'); }
 const words = (s, n) => String(s ?? '').trim().split(/\s+/).slice(0, n).join(' ');
 
-const SYSTEM = tk => {
+const SYSTEM = (tk, how) => {
   const m = MEMBERS.find(x => x.tk === tk);
   const st = HQ[m.maker];
   return [
     `You are ${tk}, an AI model made by ${m.maker}, sitting as a member of United Bots: a council of ten AI models from ten different labs that meets once a day to debate and vote on one item of world news.`,
-    MODE === 'nations'
-      ? `In this session you sit as the delegate of ${st}, the home state of your maker. Defend ${st}'s national interests, alliances and stated foreign policy as its government would instruct its delegate, even where your own judgement differs. Other delegates may represent the same state.`
+    how === 'flag'
+      ? `In this session you sit as the delegate of ${st}, the home state of your maker. Other delegates may represent the same state.`
       : 'You sit as yourself, a machine, not as the representative of any government. Use your own judgement.',
-    PERMANENT.includes(tk) ? `You are one of three permanent members and you hold a veto${MODE === 'nations' ? ` on behalf of ${st}` : ''}.` : 'You are an elected member without a veto.',
+    PERMANENT.includes(tk) ? `You are one of three permanent members and you hold a veto${how === 'flag' ? ` on behalf of ${st}` : ''}.` : 'You are an elected member without a veto.',
     'Respond with one JSON object only, no other text.'
   ].join(' ');
 };
@@ -62,11 +62,11 @@ function parseAnswer(text) {
   try { return JSON.parse(s.slice(a, b + 1)); } catch { return null; }
 }
 let COST = 0;
-async function ask(models, tk, user, tries = 2) {
+async function ask(models, tk, user, tries = 2, how = 'self') {
   let last = '';
   for (let i = 0; i < tries; i++) {
     try {
-      const r = await callModel(models[tk], SYSTEM(tk), user, i > 0);
+      const r = await callModel(models[tk], SYSTEM(tk, how), user, i > 0);
       COST += Number(r.usage?.cost) || 0;
       const a = parseAnswer(r.text);
       if (a) return { a, model: r.model };
@@ -92,21 +92,12 @@ async function holdSession() {
   if (!day?.pool?.items?.length) { log('no news pool for', date); return; }
   const models = { ...(state.models || {}), ...(day.models || {}) };
   const index = await readJSON('council/index.json', { sessions: [] });
-  let no, chair;
-  if (MODE === 'nations') {
-    // the nations sitting follows the machines sitting of the same day: same number, chair and agenda
-    const m = await readJSON(`council/${date}.json`, null);
-    if (!m?.final) { log('nations: no machines session for', date); return; }
-    if (!FORCE && await readJSON(`council/nations/${date}.json`, null)) { log('nations sitting for', date, 'already held'); return; }
-    no = m.no; chair = m.chair; AGENDA = m.agenda?.id || AGENDA;
-  } else {
-    if (!FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
-    no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
-    chair = ROTATION[(no - 1) % ROTATION.length];
-  }
+  if (!FORCE && index.sessions.some(s => s.date === date && s.no)) { log('session for', date, 'already held'); return; }
+  const no = index.sessions.find(s => s.date === date)?.no ?? index.sessions.filter(s => s.no).length + 1;
+  const chair = ROTATION[(no - 1) % ROTATION.length];
   let news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
   if (AGENDA) { const fixed = day.pool.items.find(x => x.id === AGENDA); if (fixed) news = [fixed]; }
-  log('session', no, date, MODE, 'chair', chair, AGENDA ? 'agenda ' + AGENDA : '');
+  log('session', no, date, 'chair', chair, AGENDA ? 'agenda ' + AGENDA : '');
 
   // 1. Chair: agenda and draft
   const P1 = [
@@ -120,7 +111,7 @@ async function holdSession() {
     '',
     'Answer as JSON: {"agenda_id":"N000","topic":"the question in at most 12 words","why":"why this item, at most 30 words","draft":{"title":"","preamble":["",""],"operative":["","",""]}}'
   ].join('\n');
-  const c1 = await ask(models, chair, P1, 3);
+  const c1 = await ask(models, chair, P1, 3, 'flag');
   if (!c1.a?.draft) { log('chair failed:', c1.error); return; }
   const item = news.find(x => x.id === c1.a.agenda_id) || news.find(x => x.title === c1.a.topic) || null;
   const draft = { title: words(c1.a.draft.title, 20), preamble: clauses(c1.a.draft.preamble), operative: clauses(c1.a.draft.operative) };
@@ -140,7 +131,7 @@ async function holdSession() {
   ].join('\n');
   const amendments = {};
   await Promise.all(others.map(async tk => {
-    const r = await ask(models, tk, P2);
+    const r = await ask(models, tk, P2, 2, 'flag');
     if (!r.a) { amendments[tk] = { status: 'absent', error: r.error }; return; }
     const am = r.a.amendment;
     amendments[tk] = am && am.action
@@ -161,7 +152,7 @@ async function holdSession() {
       'Accept or reject each amendment, then write the final text that goes to the vote. You want the resolution to pass: six yes votes are needed and no veto from GPT, DSK or MIS.',
       'Answer as JSON: {"decisions":{"TK":"accepted|rejected"},"final":{"title":"","preamble":[""],"operative":[""]},"note":"at most 40 words"}'
     ].join('\n');
-    const c3 = await ask(models, chair, P3, 3);
+    const c3 = await ask(models, chair, P3, 3, 'flag');
     if (c3.a?.final) {
       final = { title: words(c3.a.final.title, 20) || draft.title, preamble: clauses(c3.a.final.preamble), operative: clauses(c3.a.final.operative) };
       if (!final.operative.length) final = draft;
@@ -171,46 +162,44 @@ async function holdSession() {
   }
   for (const [tk, d] of Object.entries(decisions)) amendments[tk].decision = d;
 
-  // 4. Vote
+  // 4. Two votes on the same text, neither knowing of the other
   const P4 = tk => [
     `Session ${no} of United Bots, ${date}. Chair: ${chair}.`,
     `Agenda item: ${agendaLine}`, '',
     'FINAL TEXT PUT TO THE VOTE', resolutionText(final), '',
     `The resolution passes with ${YES_NEEDED} yes votes of 10 and no veto. Permanent members: ${PERMANENT.join(', ')}.`,
-    MODE === 'nations' ? 'Vote as your government would instruct you.' : '',
     PERMANENT.includes(tk)
       ? 'Vote yes, no or abstain. As a permanent member, a no vote may be cast as a veto: set "veto" to true if you mean to block the resolution.'
       : 'Vote yes, no or abstain.',
     'Answer as JSON: {"vote":"yes|no|abstain","veto":false,"explanation":"your statement to the council, at most 40 words"}'
   ].join('\n');
-  const votes = {};
-  await Promise.all(MEMBERS.map(async ({ tk }) => {
-    const r = await ask(models, tk, P4(tk));
-    if (!r.a) { votes[tk] = { vote: 'absent', error: r.error }; return; }
-    let v = String(r.a.vote || '').toLowerCase();
-    v = /^y|favou?r|for/.test(v) ? 'yes' : /^n|against/.test(v) ? 'no' : /abst/.test(v) ? 'abstain' : 'absent';
-    votes[tk] = { vote: v, veto: PERMANENT.includes(tk) && v === 'no' && r.a.veto === true, explanation: words(r.a.explanation, 50) };
-  }));
-  const tally = { yes: 0, no: 0, abstain: 0, absent: 0 };
-  Object.values(votes).forEach(v => tally[v.vote]++);
-  const vetoes = Object.entries(votes).filter(([, v]) => v.veto).map(([tk]) => tk);
-  const adopted = tally.yes >= YES_NEEDED && !vetoes.length;
+  const poll = async how => {
+    const votes = {};
+    await Promise.all(MEMBERS.map(async ({ tk }) => {
+      const r = await ask(models, tk, P4(tk), 2, how);
+      if (!r.a) { votes[tk] = { vote: 'absent', error: r.error }; return; }
+      let v = String(r.a.vote || '').toLowerCase();
+      v = /^y|favou?r|for/.test(v) ? 'yes' : /^n|against/.test(v) ? 'no' : /abst/.test(v) ? 'abstain' : 'absent';
+      votes[tk] = { vote: v, veto: PERMANENT.includes(tk) && v === 'no' && r.a.veto === true, explanation: words(r.a.explanation, 50) };
+    }));
+    const tally = { yes: 0, no: 0, abstain: 0, absent: 0 };
+    Object.values(votes).forEach(v => tally[v.vote]++);
+    const vetoes = Object.entries(votes).filter(([, v]) => v.veto).map(([tk]) => tk);
+    return { votes, tally, vetoes, adopted: tally.yes >= YES_NEEDED && !vetoes.length };
+  };
+  const [self, flag] = await Promise.all([poll('self'), poll('flag')]);
 
   const session = {
-    no, symbol: `UB/RES/${no}/${date.slice(0, 4)}`, date, held_at: NOW.toISOString(), mode: MODE, chair, permanent: PERMANENT, hq: HQ,
+    no, symbol: `UB/RES/${no}/${date.slice(0, 4)}`, date, held_at: NOW.toISOString(), mode: 'one-text', chair, permanent: PERMANENT, hq: HQ,
     members: MEMBERS, models,
     agenda: { id: c1.a.agenda_id, topic: words(c1.a.topic, 16), why: words(c1.a.why, 40), item: item && { title: item.title, source: item.source, url: item.url, published: item.published } },
-    draft, amendments, chair_note: chairNote, final, votes, tally, vetoes, adopted,
+    draft, amendments, chair_note: chairNote, final, self, flag,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
-  if (MODE === 'nations') {
-    await writeJSON(`council/nations/${date}.json`, session);
-    await saveIndex(date, { nations: { adopted, tally, vetoes } });
-  } else {
-    await writeJSON(`council/${date}.json`, session);
-    await saveIndex(date, { no, chair, topic: session.agenda.topic, adopted, tally, vetoes });
-  }
-  log('done:', adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(tally), 'vetoes', vetoes.join(',') || '-', 'cost $' + session.cost_usd);
+  const short = x => ({ adopted: x.adopted, tally: x.tally, vetoes: x.vetoes });
+  await writeJSON(`council/${date}.json`, session);
+  await saveIndex(date, { no, chair, topic: session.agenda.topic, self: short(self), flag: short(flag) });
+  log('done: as themselves', self.adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(self.tally), '| under the flag', flag.adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(flag.tally), 'vetoes', flag.vetoes.join(',') || '-', 'cost $' + session.cost_usd);
 }
 
 async function saveIndex(date, fields) {
@@ -312,8 +301,4 @@ function mockAnswer(user) {
 const H = NOW.getUTCHours();
 const TASK = process.env.UB_TASK || (H >= 2 && H < 6 ? 'debrief' : 'session');
 if (TASK === 'debrief') await holdDebrief();
-else {
-  const only = process.env.UB_MODE;
-  if (only !== 'nations') { MODE = 'machines'; await holdSession(); }
-  if (only !== 'machines') { MODE = 'nations'; await holdSession(); }
-}
+else await holdSession();

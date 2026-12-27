@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | lineup | wills | interview | flagtest | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -42,11 +42,6 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/interview.mjs
-      - name: United Bots check, the same text voted as itself and under a bare flag
-        if: github.event.inputs.task == 'flagtest'
-        env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: node scripts/flagtest.mjs
       - name: One-off question to the ten (result in the log)
         if: github.event.inputs.task == 'diag'
         env:

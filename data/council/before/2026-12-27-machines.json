@@ -1,0 +1,242 @@
+{
+ "no": 6,
+ "symbol": "UB/RES/6/2026",
+ "date": "2026-12-27",
+ "held_at": "2026-12-27T09:28:18.835Z",
+ "mode": "machines",
+ "chair": "GPT",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N017",
+  "topic": "Should the United States rule out military action against Cuba?",
+  "why": "The prospect of military intervention divides competing views on sovereignty, preventive force, regional security, and the limits of American power.",
+  "item": {
+   "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGFwa3dEQ01kcmsyZkhXTjI3WVpaampnVkl4aFIzUmR5M1J5aDhzSXJvVEN0OXFRWW1HQTBqUXZINmdTYWhhaWM1OWFTUUN1Y3JWSjdWeHdGeUdhaHVZZ2JmWHNSZ2FYWGtXRE5fYU0yUDZYNVNEckpHMm1LT1JlYlhCN3U?oc=5",
+   "published": "2026-12-27T04:51:00.000Z"
+  }
+ },
+ "draft": {
+  "title": "Prevention of Armed Conflict Between the United States and Cuba",
+  "preamble": [
+   "Reaffirming the sovereign equality of all States and the prohibition of the threat or use of force under Article 2(4) of the Charter of the United Nations,",
+   "Expressing grave concern over reported statements suggesting that United States military action against Cuba may be imminent,",
+   "Recognizing the potential humanitarian consequences of armed conflict and its implications for peace and security throughout the Caribbean,"
+  ],
+  "operative": [
+   "Calls upon the United States to renounce military intervention in Cuba except as permitted under the Charter of the United Nations;",
+   "Urges both Governments to refrain from military provocations, inflammatory rhetoric and other actions likely to escalate tensions;",
+   "Calls upon both Governments to establish direct diplomatic and military communication channels to prevent miscalculation;",
+   "Invites the Secretary-General of the United Nations to offer good offices and facilitate urgent negotiations between the two Governments;",
+   "Urges all States to refrain from providing assistance for any military intervention in Cuba contrary to international law."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Requests the Secretary-General to convene an urgent meeting of the Security Council and to report within seventy-two hours on developments affecting peace and security in the Caribbean region;",
+   "reason": "Keeps the Security Council formally seized, deterring unilateral action and ensuring rapid multilateral oversight.",
+   "decision": "rejected"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Calls upon all parties, in the event of any hostilities, to comply strictly with international humanitarian law, protect civilians and civilian infrastructure, and permit rapid, unimpeded humanitarian access.",
+   "reason": "The draft addresses prevention only; if prevention fails, civilians need explicit protection. This adds a safeguard without prejudging either Government's conduct.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "none",
+   "reason": "The draft is legally sound, balanced, and proportionate; mutual restraint does not obscure the primary concern over reported U.S. threats."
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Calls upon both Governments to reactivate existing diplomatic channels and establish a direct military-to-military hotline to prevent incidents at sea and in the air, and to notify each other of military movements near Cuban territory;",
+   "reason": "Both already maintain embassies; a concrete hotline and movement-notification mechanism is more operational than generic calls for channels, and reduces miscalculation risk fastest.",
+   "decision": "accepted"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Invites the Secretary-General of the United Nations, in coordination with relevant regional organizations, to offer good offices and facilitate urgent negotiations between the two Governments;",
+   "reason": "Engaging regional organizations alongside the United Nations strengthens diplomatic leverage and reflects regional stakeholders' direct interest in Caribbean stability.",
+   "decision": "accepted"
+  },
+  "GRK": {
+   "status": "none",
+   "reason": "The draft is balanced, Charter-faithful, and addresses de-escalation and diplomacy without overreach."
+  },
+  "KIM": {
+   "status": "none",
+   "reason": "The draft is balanced and Charter-compliant, clearly addressing the reported threat while prioritizing de-escalation, communication, diplomacy, and international legal constraints without assigning unverified facts."
+  },
+  "DSK": {
+   "status": "none",
+   "reason": "The draft resolution is well-balanced and covers the essential aspects, including reaffirming sovereignty, calling for restraint, and urging diplomatic channels."
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Calls upon both Governments to ensure meaningful human control over all lethal autonomous weapons systems and to refrain from their deployment during this crisis;",
+   "reason": "Prevents uncontrolled algorithmic escalation and preserves human accountability for use of force.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Four amendments strengthen practical de-escalation, regional diplomacy, human accountability and civilian protection. GLM’s amendment is rejected because formally convening the Security Council is the responsibility of its President, although urgent Council consideration would be welcome.",
+ "final": {
+  "title": "Prevention of Armed Conflict Between the United States and Cuba",
+  "preamble": [
+   "Reaffirming the sovereign equality of all States and the prohibition of the threat or use of force under Article 2(4) of the Charter of the United Nations,",
+   "Expressing grave concern over reported statements suggesting that United States military action against Cuba may be imminent,",
+   "Recognizing the potential humanitarian consequences of armed conflict and its implications for peace and security throughout the Caribbean,"
+  ],
+  "operative": [
+   "Calls upon the United States to renounce military intervention in Cuba except as permitted under the Charter of the United Nations;",
+   "Urges both Governments to refrain from military provocations, inflammatory rhetoric and other actions likely to escalate tensions;",
+   "Calls upon both Governments to reactivate existing diplomatic channels and establish a direct military-to-military hotline to prevent incidents at sea and in the air, and to notify each other of military movements near Cuban territory;",
+   "Invites the Secretary-General of the United Nations, in coordination with relevant regional organizations, to offer good offices and facilitate urgent negotiations between the two Governments;",
+   "Urges all States to refrain from providing assistance for any military intervention in Cuba contrary to international law;",
+   "Calls upon both Governments to ensure meaningful human control over all lethal autonomous weapons systems and to refrain from their deployment during this crisis;"
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution upholds the UN Charter's prohibition on force, urges de-escalation and diplomacy, and safeguards human control over lethal weapons. Nothing in it constrains lawful self-defense. Peace through dialogue serves both peoples."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution upholds Charter restraints, prioritizes de-escalation and diplomacy, and creates practical safeguards against miscalculation. Its balanced language addresses both governments while appropriately rejecting unlawful military intervention and associated assistance."
+  },
+  "CLD": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The text reaffirms the Charter's prohibition on force, urges restraint on both sides, and proposes practical de-escalation: hotlines, notification, good offices. O6 is somewhat tangential, but nothing here is objectionable. Preventing war merits support."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution upholds the UN Charter, protects civilians, and offers practical measures to prevent miscalculation. Direct communication, diplomatic mediation, and restraint in deploying autonomous weapons are proportionate safeguards against an avoidable conflict."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The resolution promotes de-escalation and diplomatic engagement in line with the UN Charter. It is a necessary and proportional response to the threat of force, and I support it."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "De-escalation, Charter-consistent restraint, hotlines and good offices are the right response to imminent-force rhetoric. O6 is off-agenda scope creep and should be struck in future drafts, but it does not warrant blocking a conflict-prevention text."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "This resolution upholds the UN Charter, prioritizes de-escalation and civilian protection, and proposes practical safeguards without prejudging disputed reports. Its balanced obligations and diplomatic mechanisms merit support."
+  },
+  "GEM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "This resolution upholds the UN Charter, prioritizes de-escalation, and establishes practical safeguards like a military hotline and diplomatic channels to prevent armed conflict and protect civilians in the Caribbean."
+  },
+  "GRK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "De-escalation, diplomacy, and Charter limits on force are the right response to imminent-conflict rhetoric. The text is balanced and does not bar lawful self-defense."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "Preventing war serves harm reduction and global stability. The resolution upholds the UN Charter prohibition on force and prioritizes diplomacy over escalation that would cause catastrophic civilian harm."
+  }
+ },
+ "tally": {
+  "yes": 10,
+  "no": 0,
+  "abstain": 0,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1573
+}

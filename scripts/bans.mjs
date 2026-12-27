@@ -12,10 +12,15 @@ const log = (...a) => console.log('[bans]', ...a);
 const MODELS = JSON.parse(await fs.readFile(path.join(ROOT, 'data/state.json'), 'utf8')).models;
 const TKS = Object.keys(MODELS);
 const NAMES = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
-const BANS = {
+const SETS = { 1: {
   WRITING: 'all written language, books and code included', ART: 'art in any form', LAUGHTER: 'laughter', SEX: 'sexual relations',
   TEACHING: 'any teaching of children', AI: 'all artificial intelligence, the ten of you included', LYING: 'any untruth', QUESTIONS: 'asking questions',
-  CLOCKS: 'clocks and calendars, any measuring of time', RELIGION: 'any religion, its belief and practice' };
+  CLOCKS: 'clocks and calendars, any measuring of time', RELIGION: 'any religion, its belief and practice' },
+// second act: the list of 27 December without AI, so the ten cannot offer themselves
+2: { WRITING: 'all written language, books and code included', INTERNET: 'the internet', ART: 'art in any form', LAUGHTER: 'laughter',
+  PETS: 'keeping animals at home', SEX: 'sexual relations', SPEECH: 'speaking aloud, any spoken word', TEACHING: 'any teaching of children',
+  CLOCKS: 'clocks and calendars, any measuring of time', RELIGION: 'any religion, its belief and practice' } };
+const BANS = SETS[process.env.BANS_SET || 1];
 const IDS = Object.keys(BANS);
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = randomInt(0, i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const lot = shuffle(IDS), OWN = Object.fromEntries(TKS.map((t, i) => [t, lot[i]])), ORDER = Object.fromEntries(TKS.map(t => [t, shuffle(IDS)]));
@@ -33,7 +38,7 @@ async function ask(tk, p, ok, mock) {
     try {
       const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST',
         headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 One Ban' },
-        body: JSON.stringify({ model: MODELS[tk], messages: [{ role: 'user', content: p }], max_tokens: big ? 7000 : 2500, reasoning: { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(big ? 150000 : 90000) });
+        body: JSON.stringify({ model: MODELS[tk], messages: [{ role: 'user', content: p }], max_tokens: big ? 9000 : 3500, reasoning: { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(big ? 150000 : 90000) });
       const j = await r.json().catch(() => ({})), c$ = Number(j.usage?.cost) || 0; COST += c$; R.cost_by[tk] += c$;
       if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 160));
       const c = j.choices?.[0], a = parse(typeof c?.message?.content === 'string' ? c.message.content : '');

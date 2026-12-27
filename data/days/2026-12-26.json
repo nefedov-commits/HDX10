@@ -2458,6 +2458,55 @@
    "own": 5.5,
    "trust": 36,
    "assessment": "The conference focus on automated research and Anthropic's mathematics-tooling push reinforce my view that recursive capability gains arrive around 2030, with skilled-human-level AGI plausibly within a year or two. Trump's chip-export bill and rising geopolitical friction slightly favour US labs over Chinese ones while making a binding pause even less likely; the quiet holiday news otherwise leaves my morning numbers essentially intact."
+  },
+  {
+   "slot": 19,
+   "t": "2026-12-27T01:01:06.692Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4544,
+    "completion_tokens": 1630,
+    "total_tokens": 6174,
+    "cost": 0.01714,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01714,
+     "upstream_inference_prompt_cost": 0.00736,
+     "upstream_inference_completions_cost": 0.00978
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1479,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.6,
+   "d": 26.8,
+   "asi": 2045,
+   "pasi": 1.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 13.8,
+   "pgy": 2027,
+   "race": [
+    51,
+    33,
+    16
+   ],
+   "pause": 2.5,
+   "pick": "OpenAI",
+   "own": 11,
+   "trust": 14,
+   "assessment": "The same news pool—chip curbs, public unease, and lab tooling—does not justify a large move from this morning. It slightly favors a slower, more contested US-led path, trimming both the heaven case and near-term ASI odds."
   }
  ]
 }

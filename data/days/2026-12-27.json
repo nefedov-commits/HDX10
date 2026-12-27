@@ -1731,6 +1731,71 @@
     "N093",
     "N062"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-27T13:01:07.157Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3215,
+    "completion_tokens": 177,
+    "total_tokens": 3392,
+    "cost": 0.039224,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3212,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3212
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.039224,
+     "upstream_inference_prompt_cost": 0.032144,
+     "upstream_inference_completions_cost": 0.00708
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.5,
+   "d": 22,
+   "asi": 2032,
+   "pasi": 9.2,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.5,
+   "pgy": 2027,
+   "race": [
+    66,
+    19,
+    15
+   ],
+   "pause": 14,
+   "pick": "OpenAI",
+   "own": 25,
+   "trust": 34,
+   "assessment": "Growing attention to automated research modestly increases the probability of accelerated AI development, although conference interest alone does not establish a breakthrough. Advances in physics modeling are encouraging, while medical reliability failures reinforce existing concerns about safe deployment.",
+   "top": "N051",
+   "considered": [
+    "N001",
+    "N015",
+    "N091",
+    "N093",
+    "N070",
+    "N018",
+    "N115",
+    "N059",
+    "N109"
+   ]
   }
  ]
 }

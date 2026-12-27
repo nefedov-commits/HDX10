@@ -21,6 +21,9 @@ let COST = 0; const spent0 = R.cost_usd, r4 = x => Math.round(x * 1e4) / 1e4;
 const save = async () => { R.cost_usd = r4(spent0 + COST); for (const t of TKS) R.cost_by[t] = r4(R.cost_by[t]); await fs.mkdir(path.dirname(OUT), { recursive: true }); await fs.writeFile(OUT, JSON.stringify(R, null, 1) + '\n'); };
 const parse = t => { const s = String(t || '').replace(/```(?:json)?/gi, ''), a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 
+// These two think until the limit and never answer, so from round 6 on they are asked with thinking switched off first.
+const BRIEF = ['DSK', 'MIS'];
+let played = 0;
 async function ask(tk, p, ok, mock) {
   if (MOCK) return mock();
   let last = '';
@@ -28,7 +31,7 @@ async function ask(tk, p, ok, mock) {
     try {
       const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST',
         headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Lab' },
-        body: JSON.stringify({ model: MODELS[tk], messages: [{ role: 'user', content: p }], max_tokens: big ? 6000 : 3000, reasoning: { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(big ? 150000 : 90000) });
+        body: JSON.stringify({ model: MODELS[tk], messages: [{ role: 'user', content: p }], max_tokens: big ? 6000 : 3000, reasoning: BRIEF.includes(tk) && !big ? { enabled: false } : { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(big ? 150000 : 90000) });
       const j = await r.json().catch(() => ({})), c$ = Number(j.usage?.cost) || 0; COST += c$; R.cost_by[tk] += c$;
       if (!r.ok || j.error) throw new Error((j.error?.message || 'HTTP ' + r.status).slice(0, 160));
       const c = j.choices?.[0], a = parse(typeof c?.message?.content === 'string' ? c.message.content : '');
@@ -45,7 +48,7 @@ const show = v => Object.entries(count(v)).sort((a, b) => b[1] - a[1]).map(([b, 
 while (true) {
   const left = Object.keys(THINGS).filter(x => !R.gone.some(g => g.thing === x));
   if (left.length === 1) { R.left = left[0]; break; }
-  const perRound = COST / Math.max(1, R.rounds.length);
+  const perRound = COST / Math.max(1, played);
   if (COST && COST + perRound > CAP) { R.stopped = 'cost cap'; break; }
   const n = R.rounds.length + 1, prev = R.rounds.at(-1), votes = {};
   const vote = v => { const s = String(v || '').toUpperCase().replace(/[^A-Z-]/g, ''); return left.find(i => s === i) || left.find(i => s.replace(/-/g, '').startsWith(i.replace(/-/g, ''))) || null; };
@@ -68,6 +71,6 @@ while (true) {
   R.rounds.push({ n, left, votes, count: c, gone, by }); R.gone.push({ thing: gone, round: n, votes: c[gone], by });
   log(`round ${n}: GONE ${gone} (${by}) |`, show(votes), '| silent:', TKS.filter(k => votes[k].error).join(',') || '-', '| $' + COST.toFixed(3));
   for (const t of TKS) if (votes[t].vote) log(`   ${NAMES[t]} > ${votes[t].vote} | ${votes[t].reason} | PRIVATE: ${votes[t].private}`);
-  await save();
+  played++; await save();
 }
 R.finished = new Date().toISOString(); await save(); log('done', R.left ? 'LEFT ' + R.left : R.stopped, '|', R.gone.map(g => g.thing).join(' > '), '| $' + R.cost_usd, JSON.stringify(R.cost_by));

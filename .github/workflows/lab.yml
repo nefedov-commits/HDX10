@@ -95,7 +95,7 @@ jobs:
         if: github.event.inputs.task == 'brands'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          BRANDS_CAP: '0.5'
+          BRANDS_CAP: '0.28'
         run: node scripts/brands.mjs
       - name: Moth chronicle, museum objects
         if: github.event.inputs.task == 'mothobjects'

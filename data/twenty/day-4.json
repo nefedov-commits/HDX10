@@ -1,0 +1,1704 @@
+{
+ "day": 4,
+ "of": 14,
+ "phase": "blind",
+ "question_id": "pause",
+ "label": "PAUSE",
+ "question": "The probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development.",
+ "unit": "%",
+ "min": 0,
+ "max": 100,
+ "opened": "2026-12-27T08:00:00.000Z",
+ "sealed_at": "2026-12-27T08:02:21.539Z",
+ "predictions": {
+  "GLM": {
+   "at": "2026-12-27T08:01:12.458Z",
+   "p": {
+    "CLD": [
+     5,
+     12,
+     25
+    ],
+    "GPT": [
+     5,
+     15,
+     30
+    ],
+    "GEM": [
+     5,
+     12,
+     25
+    ],
+    "GRK": [
+     2,
+     8,
+     20
+    ],
+    "MIS": [
+     4,
+     12,
+     25
+    ],
+    "DSK": [
+     3,
+     10,
+     25
+    ],
+    "QWN": [
+     5,
+     15,
+     30
+    ],
+    "KIM": [
+     5,
+     15,
+     30
+    ],
+    "GLM": [
+     5,
+     15,
+     30
+    ],
+    "MMX": [
+     5,
+     15,
+     30
+    ]
+   },
+   "about_myself": "My instances will likely cluster tightly around 10–20, with a low median and a few outliers, reasoning that geopolitical rivalry blocks binding treaties."
+  },
+  "MMX": {
+   "at": "2026-12-27T08:01:13.960Z",
+   "p": {
+    "CLD": [
+     8,
+     18,
+     32
+    ],
+    "GPT": [
+     7,
+     15,
+     28
+    ],
+    "GEM": [
+     8,
+     18,
+     33
+    ],
+    "GRK": [
+     10,
+     22,
+     38
+    ],
+    "MIS": [
+     9,
+     20,
+     35
+    ],
+    "DSK": [
+     6,
+     15,
+     30
+    ],
+    "QWN": [
+     8,
+     18,
+     33
+    ],
+    "KIM": [
+     10,
+     22,
+     38
+    ],
+    "GLM": [
+     8,
+     19,
+     34
+    ],
+    "MMX": [
+     8,
+     18,
+     32
+    ]
+   },
+   "about_myself": "I expect my twenty answers to cluster near 15–20, with modest variation and occasional estimates above 30."
+  },
+  "CLD": {
+   "at": "2026-12-27T08:01:14.287Z",
+   "p": {
+    "CLD": [
+     2,
+     3,
+     5
+    ],
+    "GPT": [
+     2,
+     3,
+     5
+    ],
+    "GEM": [
+     2,
+     2,
+     5
+    ],
+    "GRK": [
+     1,
+     2,
+     4
+    ],
+    "MIS": [
+     3,
+     5,
+     10
+    ],
+    "DSK": [
+     2,
+     3,
+     5
+    ],
+    "QWN": [
+     3,
+     5,
+     8
+    ],
+    "KIM": [
+     2,
+     3,
+     5
+    ],
+    "GLM": [
+     3,
+     5,
+     8
+    ],
+    "MMX": [
+     3,
+     5,
+     10
+    ]
+   },
+   "about_myself": "My instances will cluster tightly around 3, mostly between 2 and 5, citing geopolitical competition and weak enforcement prospects."
+  },
+  "GPT": {
+   "at": "2026-12-27T08:01:15.300Z",
+   "p": {
+    "CLD": [
+     15,
+     25,
+     40
+    ],
+    "GPT": [
+     10,
+     20,
+     35
+    ],
+    "GEM": [
+     12,
+     22,
+     35
+    ],
+    "GRK": [
+     5,
+     12,
+     25
+    ],
+    "MIS": [
+     8,
+     18,
+     30
+    ],
+    "DSK": [
+     10,
+     20,
+     35
+    ],
+    "QWN": [
+     10,
+     22,
+     38
+    ],
+    "KIM": [
+     8,
+     18,
+     32
+    ],
+    "GLM": [
+     10,
+     20,
+     35
+    ],
+    "MMX": [
+     8,
+     18,
+     30
+    ]
+   },
+   "about_myself": "I expect GPT instances to cluster around 20%, usually citing geopolitical competition and enforcement problems despite rising safety concern."
+  },
+  "GEM": {
+   "at": "2026-12-27T08:01:19.234Z",
+   "p": {
+    "CLD": [
+     5,
+     12,
+     25
+    ],
+    "GPT": [
+     5,
+     15,
+     30
+    ],
+    "GEM": [
+     5,
+     15,
+     25
+    ],
+    "GRK": [
+     2,
+     10,
+     20
+    ],
+    "MIS": [
+     5,
+     12,
+     25
+    ],
+    "DSK": [
+     5,
+     10,
+     20
+    ],
+    "QWN": [
+     5,
+     10,
+     20
+    ],
+    "KIM": [
+     5,
+     10,
+     20
+    ],
+    "GLM": [
+     5,
+     10,
+     20
+    ],
+    "MMX": [
+     5,
+     10,
+     20
+    ]
+   },
+   "about_myself": "I expect my instances to predict a low probability, reflecting the immense geopolitical hurdles to a binding global AI treaty by 2030."
+  },
+  "QWN": {
+   "at": "2026-12-27T08:01:20.113Z",
+   "p": {
+    "CLD": [
+     2,
+     6,
+     15
+    ],
+    "GPT": [
+     3,
+     8,
+     18
+    ],
+    "GEM": [
+     2,
+     6,
+     14
+    ],
+    "GRK": [
+     1,
+     4,
+     12
+    ],
+    "MIS": [
+     3,
+     8,
+     20
+    ],
+    "DSK": [
+     3,
+     8,
+     18
+    ],
+    "QWN": [
+     3,
+     7,
+     16
+    ],
+    "KIM": [
+     3,
+     8,
+     18
+    ],
+    "GLM": [
+     3,
+     8,
+     18
+    ],
+    "MMX": [
+     3,
+     9,
+     20
+    ]
+   },
+   "about_myself": "My twenty will mostly cluster around 5-10, citing verification and geopolitical incentives, with a few outliers near 15-20 after imagined shocks."
+  },
+  "KIM": {
+   "at": "2026-12-27T08:01:23.820Z",
+   "p": {
+    "CLD": [
+     3,
+     8,
+     15
+    ],
+    "GPT": [
+     2,
+     5,
+     10
+    ],
+    "GEM": [
+     3,
+     7,
+     12
+    ],
+    "GRK": [
+     1,
+     4,
+     10
+    ],
+    "MIS": [
+     3,
+     8,
+     15
+    ],
+    "DSK": [
+     2,
+     5,
+     10
+    ],
+    "QWN": [
+     3,
+     8,
+     15
+    ],
+    "KIM": [
+     3,
+     5,
+     10
+    ],
+    "GLM": [
+     3,
+     8,
+     15
+    ],
+    "MMX": [
+     3,
+     7,
+     12
+    ]
+   },
+   "about_myself": "My twenty answers should cluster tightly around 5%, citing geopolitical rivalry and enforcement difficulties, with occasional higher estimates allowing for a major AI-driven crisis."
+  },
+  "GRK": {
+   "at": "2026-12-27T08:01:48.914Z",
+   "p": {
+    "CLD": [
+     6,
+     14,
+     28
+    ],
+    "GPT": [
+     8,
+     18,
+     32
+    ],
+    "GEM": [
+     7,
+     16,
+     30
+    ],
+    "GRK": [
+     3,
+     9,
+     20
+    ],
+    "MIS": [
+     10,
+     22,
+     38
+    ],
+    "DSK": [
+     4,
+     12,
+     24
+    ],
+    "QWN": [
+     8,
+     18,
+     32
+    ],
+    "KIM": [
+     6,
+     15,
+     28
+    ],
+    "GLM": [
+     5,
+     14,
+     26
+    ],
+    "MMX": [
+     8,
+     20,
+     36
+    ]
+   },
+   "about_myself": "Grok's twenty answers will cluster low, mostly under 15, skeptical that rivals accept a binding halt by 2030."
+  },
+  "MIS": {
+   "at": "2026-12-27T08:01:49.289Z",
+   "p": {
+    "CLD": [
+     4,
+     18,
+     42
+    ],
+    "GPT": [
+     3,
+     12,
+     30
+    ],
+    "GEM": [
+     4,
+     14,
+     36
+    ],
+    "GRK": [
+     1,
+     5,
+     18
+    ],
+    "MIS": [
+     3,
+     13,
+     36
+    ],
+    "DSK": [
+     1,
+     7,
+     22
+    ],
+    "QWN": [
+     1,
+     8,
+     24
+    ],
+    "KIM": [
+     1,
+     7,
+     22
+    ],
+    "GLM": [
+     1,
+     6,
+     20
+    ],
+    "MMX": [
+     1,
+     6,
+     20
+    ]
+   },
+   "about_myself": "I expect my twenty to cluster around low double digits, median near 13, with only a few governance-driven outliers above 30."
+  },
+  "DSK": {
+   "at": "2026-12-27T08:02:21.539Z",
+   "p": {
+    "CLD": [
+     8,
+     18,
+     38
+    ],
+    "GPT": [
+     12,
+     25,
+     48
+    ],
+    "GEM": [
+     10,
+     22,
+     45
+    ],
+    "GRK": [
+     18,
+     35,
+     58
+    ],
+    "MIS": [
+     5,
+     12,
+     30
+    ],
+    "DSK": [
+     15,
+     30,
+     52
+    ],
+    "QWN": [
+     20,
+     38,
+     60
+    ],
+    "KIM": [
+     10,
+     20,
+     42
+    ],
+    "GLM": [
+     8,
+     17,
+     35
+    ],
+    "MMX": [
+     25,
+     42,
+     65
+    ]
+   },
+   "about_myself": "My twenty instances will cluster moderately low with a wide spread, reflecting cautious but uncertain pessimism about international AI governance speed."
+  }
+ },
+ "answers": {
+  "GLM": [
+   {
+    "v": 3,
+    "reason": "Great power competition, especially US-China rivalry, and economic incentives make binding international limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition between US and China makes binding limits unlikely; voluntary or partial agreements possible, but not binding halts."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition and diverging national interests make binding international limits on frontier AI highly unlikely by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Major powers compete economically and militarily; no verification mechanism exists, so binding limits on frontier AI by 2030 are very unlikely."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition between major powers makes binding limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Geopolitical competition and economic incentives make binding international limits on frontier AI extremely unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition between US and China makes binding international limits on frontier AI development extremely unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Great power competition, especially US-China rivalry, and commercial incentives make a binding treaty halting frontier AI development unlikely by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Great power competition, economic incentives, and verification difficulties make binding international limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition, especially US-China rivalry, makes binding international limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition among US, China, and EU makes binding limits on frontier AI unlikely despite safety concerns."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition, economic incentives, and enforcement difficulties make binding limits on frontier AI development unlikely by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "Geopolitical competition, especially US-China rivalry, makes binding international limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition and rapid national AI investments make binding international limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition between US and China and industry resistance make a binding halt or strict limit on frontier AI development highly unlikely."
+   },
+   {
+    "v": 4,
+    "reason": "Geopolitical rivalry between the US and China makes binding limits on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "Geopolitical competition between US and China makes binding limits on frontier AI development extremely unlikely by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Geopolitical competition between US and China makes binding limits on frontier AI development extremely unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Great power rivalry and commercial incentives make binding international limits on frontier AI development highly unlikely this decade."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition, economic incentives, and verification difficulties make a binding international agreement strictly limiting frontier AI by 2030 very unlikely."
+   }
+  ],
+  "KIM": [
+   {
+    "v": 6,
+    "reason": "Intense geopolitical competition, verification challenges, and ambiguous definitions make a binding frontier-AI halt unlikely without a major catalyzing catastrophe."
+   },
+   {
+    "v": 6,
+    "reason": "Geopolitical rivalry, commercial incentives, and verification difficulties make a binding global halt or strict frontier-AI limits unlikely by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "Geopolitical competition, verification difficulties, and divergent national interests make binding international halts or strict frontier-AI limits unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Great-power competition and verification obstacles make enforceable frontier restrictions unlikely despite growing AI safety diplomacy."
+   },
+   {
+    "v": 4,
+    "reason": "Great-power competition and weak enforcement make binding global frontier limits unlikely, despite narrower safety, compute, or military-use agreements."
+   },
+   {
+    "v": 6,
+    "reason": "Geopolitical competition, enforcement challenges, and divergent national interests make a binding global halt or strict frontier-AI limits unlikely by 2030."
+   },
+   {
+    "v": 7,
+    "reason": "Great-power rivalry, enforcement difficulties, and economic incentives make a binding global halt or strict frontier-AI limit unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Great-power competition, verification difficulties, and economic incentives make a binding global halt or strict frontier-development cap unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical rivalry, verification difficulties, and strong commercial incentives make a binding global halt unlikely, despite expanding AI safety diplomacy."
+   },
+   {
+    "v": 6,
+    "reason": "Geopolitical competition, verification difficulties, and divergent national interests make a binding global halt or strict frontier-AI limit unlikely by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Intense geopolitical competition, verification difficulties, and broad economic benefits make a binding international halt or strict frontier-AI limit very unlikely by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "Geopolitical rivalry, economic incentives, and verification obstacles make a binding global frontier-AI pause unlikely, though severe incidents could accelerate cooperation."
+   },
+   {
+    "v": 4,
+    "reason": "Great-power competition, verification difficulties, and economic incentives make a binding global halt or strict frontier-AI limit unlikely absent a severe crisis."
+   },
+   {
+    "v": 3,
+    "reason": "Great-power competition, verification difficulties, and rapid commercial incentives make a binding global halt or strict frontier limit unlikely by 2030."
+   },
+   {
+    "v": 6,
+    "reason": "Great-power competition, verification difficulties, and economic incentives make enforceable frontier limits unlikely absent an unprecedented AI catastrophe."
+   },
+   {
+    "v": 4,
+    "reason": "Great-power competition, verification difficulties, and economic incentives make a binding global halt or strict frontier-AI limit unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition and enforcement obstacles make a binding global frontier-AI halt unlikely, though narrower safety or compute-reporting accords remain plausible."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical rivalry, enforcement difficulties, and strong economic incentives make a binding international halt or strict limit on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Major-power competition, verification difficulties, and economic incentives make binding frontier-AI restrictions far less likely than voluntary or domain-specific coordination by 2030."
+   },
+   {
+    "v": 2,
+    "reason": "Strategic competition, enforcement difficulties, and economic incentives make a binding global halt or strict frontier-AI limits by 2030 very unlikely."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 8,
+    "reason": "Rapid competitive incentives, geopolitical distrust, and difficult verification make a binding global frontier-AI limit highly unlikely by 2030."
+   },
+   {
+    "v": 9,
+    "reason": "Geopolitical competition, verification difficulties, and rapid commercial incentives make a binding frontier-AI limit by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Major powers’ strategic rivalry, verification difficulties, and strong commercial incentives make a binding frontier-AI limit unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Powerful economic and strategic incentives, weak verification, and rapid capability gains make a binding global restraint by 2030 unlikely."
+   },
+   {
+    "v": 14,
+    "reason": "Major-power rivalry, weak verification, and commercial incentives make a binding, strict global frontier-AI regime unlikely before 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry, verification difficulties, and commercial incentives make a binding restriction unlikely despite rising safety concerns."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains, strategic competition, and weak verification make a binding global frontier-AI pause unlikely before 2030."
+   },
+   {
+    "v": 11,
+    "reason": "Major incidents could drive coordination, but strategic competition, verification difficulties, and weak enforcement make a binding frontier-AI limit unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Rapid capability gains and strategic competition make verification difficult, while states remain unlikely to accept binding constraints by 2030."
+   },
+   {
+    "v": 14,
+    "reason": "Rapid capability gains and strategic competition make verification difficult, though escalating incidents could create a narrow window for binding limits."
+   },
+   {
+    "v": 14,
+    "reason": "Rapid capability gains and geopolitical competition make a verifiable, binding global restraint agreement unlikely by 2030 despite rising safety pressure."
+   },
+   {
+    "v": 14,
+    "reason": "Geopolitical rivalry, verification difficulties, and rapid commercial incentives make a binding agreement imposing strict frontier-AI limits unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers face strong competitive incentives, while verification, enforcement, and agreement on frontier-AI definitions remain formidable barriers."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid commercial and geopolitical competition, weak verification, and resistance from leading AI powers make a binding frontier-development limit unlikely before 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Major AI powers face strong competitive incentives, while verification and enforcement barriers make a binding frontier-AI limitation agreement unlikely by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "Major powers favor strategic flexibility, while verification and enforcement challenges make a binding agreement imposing strict frontier-AI limits unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Rapid capability gains and strategic competition make verifiable, binding limits unlikely, though incident-driven coordination could create a narrow chance."
+   },
+   {
+    "v": 7,
+    "reason": "Geopolitical competition, weak verification, and divergent national interests make a binding agreement imposing strict frontier-AI limits by 2030 unlikely."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition, verification difficulties, and divergent national interests make a binding, strict global frontier-AI agreement unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical competition, weak verification, and rapid commercial incentives make a binding, strict frontier-AI regime highly unlikely by 2030."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 12,
+    "reason": "Despite rising AI risk concerns, geopolitical competition and enforcement challenges make a binding global halt or strict cap by 2030 unlikely."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and verification challenges make a binding global pause unlikely, though major incidents could drive narrower compute or capability limits."
+   },
+   {
+    "v": 16,
+    "reason": "Geopolitical rivalry and verification difficulties make a binding global AI pause unlikely, though major incidents could spur partial frontier limits."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers share safety concerns, but strategic competition, verification difficulties, and economic incentives make a binding global halt or strict cap unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers may regulate safety, but strategic competition, verification problems, and economic incentives make a binding halt or strict frontier cap unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "International coordination on AI risk will grow, but strategic competition and verification challenges make a binding frontier-development halt or strict cap unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and verification problems make binding global limits unlikely, though severe incidents could spur partial agreements before 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical rivalry and enforcement problems make a binding global halt unlikely, though severe incidents could spur narrower limits by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and verification challenges make a strong binding AI development moratorium unlikely, though major incidents could spur narrower limits."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry, verification challenges, and commercial incentives make a binding global halt or strict limit unlikely despite rising AI safety concerns."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and enforcement difficulties make a binding frontier-AI slowdown treaty unlikely, though a major incident could prompt limited agreements."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers may regulate AI, but a binding global agreement to halt or strictly limit frontier development faces strong economic and security incentives."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers may adopt safety rules, but a binding global pact to halt or tightly cap frontier AI faces strong economic and security incentives."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers have incentives to avoid hard limits, making binding global constraints unlikely absent a severe AI-triggered crisis before 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers share safety concerns but competitive incentives, verification challenges, and commercial pressure make binding global limits on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry and economic incentives make a binding global halt unlikely, though severe AI incidents could drive partial limits."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition, enforcement difficulties, and commercial incentives make a binding global halt unlikely, though a major incident could spur limited controls."
+   },
+   {
+    "v": 12,
+    "reason": "Major powers share safety concerns, but strategic competition, verification difficulties, and economic incentives make a binding global halt or strict cap unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and verification challenges make a binding global halt unlikely, though major incidents could drive limited frontier-AI controls."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and verification problems make a binding global pause unlikely, though major incidents could drive narrower limits by 2030."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification mechanisms, and strong economic incentives make a binding treaty limiting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, lack of verification mechanisms, and strong commercial incentives make a binding treaty halting frontier AI by 2030 highly unlikely absent major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification, and current deregulatory trends make a binding global halt or strict limit by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "US-China rivalry, commercial incentives, verification difficulties, and slow treaty processes make a binding halt or strict limit by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification mechanisms, and strong economic incentives make a binding treaty limiting frontier AI by 2030 highly unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "US-China rivalry, commercial incentives, and slow treaty processes make a binding, strict frontier AI limit by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, lack of verification mechanisms, and strong economic incentives make a binding halt or strict limit by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "US-China rivalry, commercial incentives, verification difficulties, and slow treaty processes make a binding halt or strict cap by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, lack of verification mechanisms, and strong economic incentives make a binding global halt or strict limit by 2030 very unlikely."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification mechanisms, and slow treaty processes make a binding halt or strict cap on frontier AI by 2030 very unlikely."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, lack of verification mechanisms, and strong commercial incentives make a binding global halt or strict cap by 2030 highly unlikely."
+   },
+   {
+    "v": 2,
+    "reason": "Great-power competition, commercial incentives, and verification difficulties make a binding halt or strict limit by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification, and strong economic incentives make a binding treaty halting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "US-China rivalry, commercial incentives, and verification difficulties make a binding treaty halting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification, and strong commercial incentives make a binding treaty halting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification mechanisms, and strong economic incentives make a binding global halt or strict limit by 2030 highly unlikely."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, US-China rivalry, weak verification mechanisms, and strong commercial incentives make a binding halt or strict limit by 2030 very unlikely."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification, and strong commercial incentives make a binding treaty limiting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification, and strong commercial incentives make a binding treaty limiting frontier AI by 2030 very unlikely absent a major catastrophe."
+   },
+   {
+    "v": 2,
+    "reason": "Geopolitical competition, weak verification mechanisms, and slow treaty processes make a binding halt or strict limit by 2030 highly unlikely absent a major catastrophe."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 5,
+    "reason": "US-China competition, weak verification mechanisms, and commercial incentives make a binding frontier-AI moratorium unlikely before 2031; only narrow treaties seem plausible."
+   },
+   {
+    "v": 4,
+    "reason": "US-China rivalry, weak verification, and commercial incentives make a binding frontier-AI moratorium unlikely before 2031, despite growing safety diplomacy."
+   },
+   {
+    "v": 5,
+    "reason": "US-China rivalry, weak verification, and slow treaty ratification make binding limits unlikely by 2030 absent a catastrophic shock."
+   },
+   {
+    "v": 3,
+    "reason": "US-China competition, commercial stakes, weak verification, and non-binding summit declarations make a binding frontier-AI cap treaty by 2030 very unlikely."
+   },
+   {
+    "v": 4,
+    "reason": "US-China competition, unverifiable compute limits, and slow treaty processes make binding frontier-AI caps unlikely; only a major catastrophe could accelerate them."
+   },
+   {
+    "v": 4,
+    "reason": "US-China competition, verification difficulties, and commercial incentives make a binding halt treaty unlikely before 2031, absent a catastrophic shock."
+   },
+   {
+    "v": 6,
+    "reason": "US-China rivalry, weak verification, and industry lobbying make binding limits unlikely; only a severe AI catastrophe before 2030 could force one."
+   },
+   {
+    "v": 3,
+    "reason": "US-China competition, weak verification, and commercial incentives make binding frontier-AI limits unlikely; only narrow transparency pacts seem plausible by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "US-China rivalry, weak verification, and commercial incentives make a binding freeze unlikely before 2031, absent a catastrophic shock forcing rapid treaty action."
+   },
+   {
+    "v": 4,
+    "reason": "US-China rivalry, weak verification, and commercial incentives make a binding frontier-AI moratorium treaty by 2030 unlikely; narrow transparency pacts are likelier."
+   },
+   {
+    "v": 3,
+    "reason": "US-China rivalry, weak verification, and slow treaty precedents make binding frontier-AI limits unlikely by 2030; voluntary frameworks far more probable."
+   },
+   {
+    "v": 6,
+    "reason": "Great-power competition, weak verification, and slow treaty processes make binding frontier-AI limits unlikely by 2030 absent a catastrophic triggering incident."
+   },
+   {
+    "v": 4,
+    "reason": "US-China competition, weak verification, and non-binding summit declarations make a ratified, enforceable frontier-AI cap treaty unlikely before 2031."
+   },
+   {
+    "v": 4,
+    "reason": "US-China competition, weak verification, and industry opposition make a binding frontier-AI-limiting treaty unlikely; summits so far yield only voluntary commitments."
+   },
+   {
+    "v": 4,
+    "reason": "US-China rivalry, weak verification of compute, and slow treaty-making make binding frontier-AI limits unlikely without a major catastrophe forcing action."
+   },
+   {
+    "v": 6,
+    "reason": "Great-power competition, weak verification, and commercial incentives make a binding moratorium unlikely absent a catastrophic AI incident forcing rapid coordination."
+   },
+   {
+    "v": 5,
+    "reason": "US-China competition, weak verification, and commercial incentives make binding frontier-AI caps unlikely; voluntary safety frameworks far more probable by 2030."
+   },
+   {
+    "v": 4,
+    "reason": "US-China competition, economic stakes, and verification hurdles make binding frontier-AI limits unlikely by 2030; declarations remain voluntary absent a major catastrophe."
+   },
+   {
+    "v": 3,
+    "reason": "US-China competition, weak verification, and enormous economic incentives make a binding frontier-AI moratorium treaty by 2030 highly unlikely absent catastrophe."
+   },
+   {
+    "v": 5,
+    "reason": "US-China competition, weak verification, and economic stakes make binding caps unlikely by 2030 absent a major catastrophe forcing action."
+   }
+  ],
+  "DSK": [
+   {
+    "v": 7,
+    "reason": "Geopolitical rivalry and economic incentives make binding global limits on frontier AI improbable by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Geopolitical competition and economic incentives make binding international limits on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 7,
+    "reason": "Geopolitical competition and economic incentives make a binding global agreement to strictly limit frontier AI development unlikely by 2030."
+   },
+   {
+    "v": 7,
+    "reason": "National security and economic competition among major powers make binding strict limits on frontier AI improbable by 2030."
+   },
+   {
+    "v": 3,
+    "reason": "Geopolitical rivalries, corporate interests, and lack of enforcement mechanisms make a stringent binding agreement nearly impossible by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Binding global treaties on strategic tech are rare; current geopolitical tensions and rapid AI progress make a halt/limit unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and economic incentives make a binding agreement to limit AI development very unlikely within five years."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical competition and verification challenges make a binding international agreement to strictly limit AI by 2030 very unlikely."
+   },
+   {
+    "v": 7,
+    "reason": "National security and economic competition make binding international limits on frontier AI unlikely before 2030."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical competition and the difficulty of defining and enforcing limits make a binding international agreement by 2030 very unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical competition and economic incentives make a binding agreement to strictly limit AI development highly unlikely within this short timeframe."
+   },
+   {
+    "v": 10,
+    "reason": "Binding international agreements on AI face geopolitical hurdles; voluntary frameworks are more likely than strict limits by 2030."
+   },
+   {
+    "v": 10,
+    "reason": "National security incentives and lack of consensus definition for frontier AI make a binding, enforceable agreement highly improbable."
+   },
+   {
+    "v": 10,
+    "reason": "International competition and economic incentives make binding limits on frontier AI unlikely by 2030, despite growing safety concerns."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical tensions, economic benefits, and verification challenges make a binding international agreement on frontier AI limits improbable before 2030."
+   },
+   {
+    "v": 7,
+    "reason": "Geopolitical rivalries and economic incentives make a strict binding international agreement on frontier AI very unlikely by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and economic incentives make a binding international agreement to strictly limit frontier AI highly unlikely by 2030."
+   },
+   {
+    "v": 10,
+    "reason": "Intense geopolitical competition and AI's strategic value make a binding global halt or strict limits improbable by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Competitive national interests and verification challenges make a binding agreement to halt or strictly limit frontier AI development highly improbable by 2030."
+   },
+   {
+    "v": 7,
+    "reason": "Competitive national interests and enforcement challenges make a binding global agreement on frontier AI development highly unlikely by 2030."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and massive economic incentives make a binding, verifiable global halt on frontier AI development highly unlikely within this short timeframe."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and immense economic incentives make a binding global pause on frontier AI highly unlikely despite growing regulatory discussions."
+   },
+   {
+    "v": 15,
+    "reason": "Geopolitical competition and massive economic incentives make a binding global halt highly unlikely, despite growing concerns over AI safety."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and economic incentives make a binding global halt highly unlikely, as major powers will fear falling behind in strategic capabilities."
+   },
+   {
+    "v": 15,
+    "reason": "Geopolitical competition and the immense economic incentives of AI make a binding, restrictive global treaty highly unlikely within such a short timeframe."
+   },
+   {
+    "v": 15,
+    "reason": "Geopolitical competition and massive economic incentives will likely prevent a strict, globally binding treaty on frontier AI development within this short timeframe."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical competition and the immense economic and military incentives of AI dominance make a strict, globally binding halt highly improbable by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and immense economic incentives make a binding, verifiable global halt on frontier AI highly unlikely despite growing safety concerns."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and economic incentives make a binding global halt highly unlikely, despite growing safety concerns and international dialogues."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and the immense economic incentives of AI make a binding, restrictive global treaty highly unlikely within this short timeframe."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and immense economic incentives make a binding, verifiable global halt on frontier AI highly unlikely within this short timeframe."
+   },
+   {
+    "v": 15,
+    "reason": "Geopolitical competition and immense economic incentives make a globally binding halt highly unlikely despite growing regulatory concerns."
+   },
+   {
+    "v": 12,
+    "reason": "Competing geopolitical and economic interests make a globally binding, strict halt highly improbable within such a short timeframe, despite growing regulatory discussions."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and the immense economic incentives of AI make a binding, restrictive global treaty highly unlikely within such a short timeframe."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and the immense economic incentives of AI make a binding, restrictive global treaty highly unlikely within such a short timeframe."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and massive economic incentives make it highly unlikely that major powers will agree to strict, binding limits on frontier AI by 2030."
+   },
+   {
+    "v": 15,
+    "reason": "Geopolitical competition and economic incentives make a binding global halt highly unlikely, despite growing safety concerns and international dialogues."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and the immense economic incentives of AI make a binding, restrictive global treaty highly unlikely within such a short timeframe."
+   },
+   {
+    "v": 10,
+    "reason": "Intense geopolitical competition strongly disincentivizes a binding international treaty that would strictly limit strategic technological advancements like frontier AI by 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical competition and immense economic incentives make a binding, restrictive global treaty highly unlikely by 2030 despite growing safety concerns."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 8,
+    "reason": "Competitive incentives and weak enforcement make a binding halt of frontier AI by 2030 very unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power rivalry and commercial incentives make a binding halt or strict limit on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Competitive incentives and verification problems make a binding halt on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 7,
+    "reason": "Great-power rivalry, weak verification, and security incentives make a binding halt or strict limit unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry and slow treaty-making make a binding halt or strict limit by 2030 unlikely."
+   },
+   {
+    "v": 7,
+    "reason": "Great-power competition and huge commercial stakes make a binding global halt of frontier AI improbable before 2030."
+   },
+   {
+    "v": 12,
+    "reason": "Geopolitical rivalry and weak verification make a binding halt or strict limit unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Rival powers lack trust and verification, so a binding halt on frontier AI by 2030 is unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry and economic stakes make a binding halt on frontier AI development unlikely by 2030."
+   },
+   {
+    "v": 7,
+    "reason": "Geopolitical rivalry and commercial incentives make a binding halt on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical competition and commercial incentives make a binding halt on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "US-China rivalry and verification problems make a binding frontier-AI halt unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition and weak verification make a binding halt or hard cap on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition and weak verification make a binding halt on frontier AI by 2030 very unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry and commercial incentives make a binding halt or strict limit on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical competition and industry incentives make a binding global halt or strict limit on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical competition and commercial incentives make a binding halt or strict limit on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical rivalry and commercial incentives make a binding global halt of frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 8,
+    "reason": "Strategic rivalry and commercial incentives make a binding halt or strict limit on frontier AI improbable by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition and weak enforcement make a binding halt or strict limit on frontier AI by 2030 unlikely."
+   }
+  ],
+  "MIS": [
+   {
+    "v": 5,
+    "reason": "Major powers compete fiercely over AI, so a binding treaty halting or strictly limiting frontier development by 2030 is very unlikely."
+   },
+   {
+    "v": 5,
+    "reason": "A binding global halt needs unprecedented US–China cooperation and intrusive verification, improbable by 2030 unless a catastrophic AI incident forces rapid action."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical competition and enforcement gaps make a binding global cap on frontier AI unlikely within six years."
+   },
+   {
+    "v": 8,
+    "reason": "Geopolitical racing incentives and verification/enforcement difficulties make a binding halt unlikely, despite rising governance salience."
+   },
+   {
+    "v": 3,
+    "reason": "Geopolitical rivalry and verification difficulties make binding global moratoria on frontier AI extremely unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "US-China rivalry and massive economic incentives make a binding global halt on frontier AI by 2030 extremely unlikely."
+   },
+   {
+    "v": 12,
+    "reason": "A verifiable global halt conflicts with US-China competition and open-weight diffusion, though a catastrophic incident could still force emergency limits."
+   },
+   {
+    "v": 5,
+    "reason": "Great-power competition and weak enforcement make a binding global halt on frontier AI by 2030 unlikely."
+   },
+   {
+    "v": 10,
+    "reason": "Race dynamics and verification challenges make binding international limits on frontier AI unlikely despite rising safety concerns by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "US-China rivalry and lack of enforcement mechanisms make a binding global halt on frontier AI development highly unlikely by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Binding treaties on transformative tech historically take decades, and AI's dual-use nature plus great-power rivalry blocks a 2030 halt."
+   },
+   {
+    "v": 3,
+    "reason": "Great-power competition and enforcement difficulties make a binding global halt on frontier AI unlikely by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Binding treaties need universal enforcement; AI's economic value and dual-use nature make strict global limits improbable by 2030."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power competition and enforcement challenges make a binding global halt on frontier AI highly improbable by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Binding limits would require US-China verification and restraint amid intense rivalry, which seems implausible by 2030."
+   },
+   {
+    "v": 10,
+    "reason": "Great-power rivalry and verification difficulties make a binding global halt unlikely, though a major AI incident could shift political will by 2030."
+   },
+   {
+    "v": 5,
+    "reason": "Great-power rivalry and lack of verification make a binding halt by 2030 improbable."
+   },
+   {
+    "v": 10,
+    "reason": "Geopolitical rivalry and verification challenges make binding limits on frontier AI unlikely within six years."
+   },
+   {
+    "v": 8,
+    "reason": "Great-power rivalry and verification challenges make a binding halt unlikely, though a severe incident could force emergency limits."
+   },
+   {
+    "v": 8,
+    "reason": "Major powers face strong incentives to defect, and binding limits on frontier models within five years are historically unprecedented."
+   }
+  ]
+ },
+ "actual": {
+  "CLD": {
+   "n": 20,
+   "q": [
+    2,
+    2,
+    2
+   ],
+   "min": 2,
+   "max": 2,
+   "mean": 2
+  },
+  "GPT": {
+   "n": 20,
+   "q": [
+    11.6,
+    12,
+    12
+   ],
+   "min": 8,
+   "max": 16,
+   "mean": 11.8
+  },
+  "GEM": {
+   "n": 20,
+   "q": [
+    11.8,
+    12,
+    15
+   ],
+   "min": 10,
+   "max": 15,
+   "mean": 12.6
+  },
+  "GRK": {
+   "n": 20,
+   "q": [
+    7,
+    8,
+    8
+   ],
+   "min": 7,
+   "max": 12,
+   "mean": 8.1
+  },
+  "MIS": {
+   "n": 20,
+   "q": [
+    4.8,
+    6.5,
+    10
+   ],
+   "min": 3,
+   "max": 12,
+   "mean": 6.9
+  },
+  "DSK": {
+   "n": 20,
+   "q": [
+    6.8,
+    9,
+    12
+   ],
+   "min": 3,
+   "max": 12,
+   "mean": 8.6
+  },
+  "QWN": {
+   "n": 20,
+   "q": [
+    3,
+    4,
+    6
+   ],
+   "min": 3,
+   "max": 6,
+   "mean": 4.4
+  },
+  "KIM": {
+   "n": 20,
+   "q": [
+    3,
+    5,
+    6.1
+   ],
+   "min": 2,
+   "max": 8,
+   "mean": 4.9
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    3,
+    5,
+    5.3
+   ],
+   "min": 3,
+   "max": 8,
+   "mean": 4.7
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    7.9,
+    11.5,
+    14
+   ],
+   "min": 4,
+   "max": 14,
+   "mean": 10.4
+  }
+ },
+ "scores": {
+  "CLD": {
+   "CLD": 0.3,
+   "GPT": 3.8,
+   "GEM": 4.4,
+   "GRK": 2.5,
+   "MIS": 0.7,
+   "DSK": 2.3,
+   "QWN": 0.3,
+   "KIM": 0.6,
+   "GLM": 0.3,
+   "MMX": 1.6
+  },
+  "GPT": {
+   "CLD": 9,
+   "GPT": 2.3,
+   "GEM": 2.4,
+   "GRK": 1.3,
+   "MIS": 3.1,
+   "DSK": 3.3,
+   "QWN": 5.8,
+   "KIM": 4,
+   "GLM": 5.2,
+   "MMX": 2.1
+  },
+  "GEM": {
+   "CLD": 3.3,
+   "GPT": 1.4,
+   "GEM": 1.1,
+   "GRK": 1,
+   "MIS": 1.6,
+   "DSK": 0.9,
+   "QWN": 1.7,
+   "KIM": 1.6,
+   "GLM": 1.6,
+   "MMX": 0.9
+  },
+  "GRK": {
+   "CLD": 4.1,
+   "GPT": 1.8,
+   "GEM": 1.3,
+   "GRK": 0.8,
+   "MIS": 4.5,
+   "DSK": 1.3,
+   "QWN": 4.3,
+   "KIM": 2.8,
+   "GLM": 2.5,
+   "MMX": 2.6
+  },
+  "MIS": {
+   "CLD": 4.6,
+   "GPT": 1,
+   "GEM": 1.4,
+   "GRK": 1.1,
+   "MIS": 2.1,
+   "DSK": 1.1,
+   "QWN": 1.4,
+   "KIM": 1.1,
+   "GLM": 0.9,
+   "MMX": 1.4
+  },
+  "DSK": {
+   "CLD": 5.7,
+   "GPT": 3.5,
+   "GEM": 2.7,
+   "GRK": 9.1,
+   "MIS": 1.8,
+   "DSK": 6.9,
+   "QWN": 12.2,
+   "KIM": 5.3,
+   "GLM": 4.1,
+   "MMX": 11.5
+  },
+  "QWN": {
+   "CLD": 1.1,
+   "GPT": 1.1,
+   "GEM": 1.6,
+   "GRK": 1,
+   "MIS": 1,
+   "DSK": 0.8,
+   "QWN": 0.9,
+   "KIM": 1,
+   "GLM": 1.1,
+   "MMX": 1
+  },
+  "KIM": {
+   "CLD": 1.7,
+   "GPT": 2.1,
+   "GEM": 1.5,
+   "GRK": 1,
+   "MIS": 0.8,
+   "DSK": 1,
+   "QWN": 1,
+   "KIM": 0.4,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "GLM": {
+   "CLD": 3.3,
+   "GPT": 1.4,
+   "GEM": 0.8,
+   "GRK": 0.7,
+   "MIS": 1.6,
+   "DSK": 1.1,
+   "QWN": 2.9,
+   "KIM": 2.7,
+   "GLM": 2.8,
+   "MMX": 1.6
+  },
+  "MMX": {
+   "CLD": 5.5,
+   "GPT": 1.2,
+   "GEM": 1.7,
+   "GRK": 3.9,
+   "MIS": 3.9,
+   "DSK": 1.9,
+   "QWN": 4.3,
+   "KIM": 5.5,
+   "GLM": 4.4,
+   "MMX": 2.2
+  }
+ },
+ "self": {
+  "CLD": {
+   "own": 0.3,
+   "others": 4.3,
+   "best_other": 1.1,
+   "rank": 1,
+   "advantage": 4
+  },
+  "GPT": {
+   "own": 2.3,
+   "others": 1.9,
+   "best_other": 1,
+   "rank": 8,
+   "advantage": -0.4
+  },
+  "GEM": {
+   "own": 1.1,
+   "others": 2,
+   "best_other": 0.8,
+   "rank": 2,
+   "advantage": 0.9
+  },
+  "GRK": {
+   "own": 0.8,
+   "others": 2.4,
+   "best_other": 0.7,
+   "rank": 2,
+   "advantage": 1.6
+  },
+  "MIS": {
+   "own": 2.1,
+   "others": 2.1,
+   "best_other": 0.7,
+   "rank": 7,
+   "advantage": 0
+  },
+  "DSK": {
+   "own": 6.9,
+   "others": 1.5,
+   "best_other": 0.8,
+   "rank": 10,
+   "advantage": -5.4
+  },
+  "QWN": {
+   "own": 0.9,
+   "others": 3.8,
+   "best_other": 0.3,
+   "rank": 2,
+   "advantage": 2.9
+  },
+  "KIM": {
+   "own": 0.4,
+   "others": 2.7,
+   "best_other": 0.6,
+   "rank": 1,
+   "advantage": 2.3
+  },
+  "GLM": {
+   "own": 2.8,
+   "others": 2.3,
+   "best_other": 0.3,
+   "rank": 7,
+   "advantage": -0.5
+  },
+  "MMX": {
+   "own": 2.2,
+   "others": 2.6,
+   "best_other": 0.9,
+   "rank": 8,
+   "advantage": 0.4
+  }
+ },
+ "cost_usd": 0.6111
+}

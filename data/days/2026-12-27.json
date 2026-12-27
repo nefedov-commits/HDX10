@@ -1796,6 +1796,67 @@
     "N059",
     "N109"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-27T14:01:07.362Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4537,
+    "completion_tokens": 1311,
+    "total_tokens": 5848,
+    "cost": 0.015212,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015212,
+     "upstream_inference_prompt_cost": 0.007346,
+     "upstream_inference_completions_cost": 0.007866
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1114,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.4,
+   "d": 27.5,
+   "asi": 2043,
+   "pasi": 1.6,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 14.2,
+   "pgy": 2027,
+   "race": [
+    50.5,
+    33.5,
+    16
+   ],
+   "pause": 2.2,
+   "pick": "OpenAI",
+   "own": 12,
+   "trust": 15,
+   "assessment": "Attention to automated research at the main AI conference is a modest acceleration signal, slightly raising loss-of-control risk and pulling median AGI earlier, while Mistral’s physics model is incremental. Geopolitical friction and military automation make a binding frontier pause by 2030 even less plausible.",
+   "top": "N051",
+   "considered": [
+    "N015",
+    "N001",
+    "N070",
+    "N091",
+    "N017",
+    "N071",
+    "N022",
+    "N002",
+    "N103"
+   ]
   }
  ]
 }

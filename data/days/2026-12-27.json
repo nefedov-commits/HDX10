@@ -1366,6 +1366,67 @@
     "N074",
     "N062"
    ]
+  },
+  {
+   "slot": 1,
+   "t": "2026-12-27T07:01:11.032Z",
+   "tk": "MIS",
+   "session": 1,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3365,
+    "completion_tokens": 4737,
+    "total_tokens": 8102,
+    "cost": 0.0123032,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0123032,
+     "upstream_inference_prompt_cost": 0.0023555,
+     "upstream_inference_completions_cost": 0.0099477
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4533,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 34.2,
+   "d": 19.1,
+   "asi": 2034,
+   "pasi": 5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 10.5,
+   "pgy": 2027,
+   "race": [
+    47.5,
+    38.5,
+    14
+   ],
+   "pause": 4,
+   "pick": "OpenAI",
+   "own": 8.5,
+   "trust": 61,
+   "assessment": "Mistral's physics foundation model release (N001) signals concrete progress toward scientific AI, nudging my AGI/ASI timelines slightly earlier. Meanwhile, escalating US-Cuba tensions (N017) and renewed Russia-Ukraine strikes (N065) elevate geopolitical tail risks that could disrupt frontier AI development or alignment efforts.",
+   "top": "N001",
+   "considered": [
+    "N051",
+    "N015",
+    "N017",
+    "N065",
+    "N022",
+    "N115",
+    "N002",
+    "N072",
+    "N059"
+   ]
   }
  ]
 }

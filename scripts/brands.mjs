@@ -22,12 +22,12 @@ const save = async () => { R.cost_usd = r4(spent0 + COST); for (const t of TKS) 
 const parse = t => { const s = String(t || '').replace(/```(?:json)?/gi, ''), a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return a < 0 ? null : JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 
 // These two think until the limit and never answer, so from round 6 on they are asked with thinking switched off first.
-const BRIEF = ['DSK', 'MIS'];
+const BRIEF = ['DSK'], LONG = ['MIS']; // MIS cannot switch thinking off, it gets the long limit at once
 let played = 0;
 async function ask(tk, p, ok, mock) {
   if (MOCK) return mock();
   let last = '';
-  for (const big of [false, true]) {
+  for (const big of LONG.includes(tk) ? [true, true] : tk === 'CLD' ? [false, true, true] : [false, true]) {
     try {
       const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST',
         headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Lab' },

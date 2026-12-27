@@ -1967,6 +1967,55 @@
    "own": 4,
    "trust": 35,
    "assessment": "The news pool is unchanged from this morning and contains no AI developments that would shift timelines or risk estimates. I hold my morning quote: rapid progress on automated research keeps ASI plausible in the early 2030s, with the US still favored over China."
+  },
+  {
+   "slot": 11,
+   "t": "2026-12-27T17:01:10.916Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3546,
+    "completion_tokens": 1063,
+    "total_tokens": 4609,
+    "cost": 0.009597375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.009597375,
+     "upstream_inference_prompt_cost": 0.00505305,
+     "upstream_inference_completions_cost": 0.004544325
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 844,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24,
+   "d": 30,
+   "asi": 2031,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 38,
+   "pgy": 2027,
+   "race": [
+    62,
+    24,
+    14
+   ],
+   "pause": 3,
+   "pick": "OpenAI",
+   "own": 5.5,
+   "trust": 33,
+   "assessment": "The only substantive AI signal today is the shift toward automated research at the big ML conference, which nudges my timelines slightly earlier, while the report of AI medical advice failing under patient pushback is a reminder that benchmark capability still outruns robust, controllable judgment. A world of US–Cuba brinkmanship, resumed strikes in Ukraine and Lebanon, and accelerating military buildups makes a binding frontier-AI pause by 2030 even less likely and adds a modest tail risk of AI being entangled in conflict, so I keep doom above heaven."
   }
  ]
 }

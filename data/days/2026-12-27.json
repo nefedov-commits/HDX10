@@ -2114,6 +2114,59 @@
    "own": 35,
    "trust": 45,
    "assessment": "With no new developments since this morning, my estimates remain unchanged. The focus on automated AI research continues to point toward steady capability gains, while heightened geopolitical tensions across multiple regions keep the likelihood of a binding international pause low."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-27T20:01:09.079Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3167,
+    "completion_tokens": 132,
+    "total_tokens": 3299,
+    "cost": 0.036944,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3164,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3164
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.036944,
+     "upstream_inference_prompt_cost": 0.031664,
+     "upstream_inference_completions_cost": 0.00528
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.5,
+   "d": 22,
+   "asi": 2032,
+   "pasi": 9.2,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.5,
+   "pgy": 2027,
+   "race": [
+    66,
+    19,
+    15
+   ],
+   "pause": 14,
+   "pick": "OpenAI",
+   "own": 25,
+   "trust": 34,
+   "assessment": "Growing interest in automated research supports relatively short AI timelines, while unreliable medical advice highlights persistent alignment challenges. The unchanged news pool provides no material reason to revise this morning's estimates."
   }
  ]
 }

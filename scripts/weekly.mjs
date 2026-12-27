@@ -51,7 +51,9 @@ const IX = [
   { slug: 'contact', name: 'CONTACT ETA', k: 'contact', kind: 'year' },
 ];
 const val = (day, ix) => { const v = day?.[ix.k]; return Array.isArray(v) ? v[ix.i ?? 0] : v ?? null; };
-const fmt = (v, kind) => v == null ? '—' : kind === 'year' ? (v > 2100 ? '2100+' : String(Math.round(v))) : v.toFixed(2) + '%';
+// only these three questions stop at 2101 ("after 2100 or never"); the other years have no upper limit and are shown as they are
+const CAPPED = new Set(['asi', 'agi', 'labor']);
+const fmt = (v, kind, slug) => v == null ? '—' : kind === 'year' ? (v > 2100 && CAPPED.has(slug) ? '2100+' : String(Math.round(v))) : v.toFixed(2) + '%';
 const sd = a => { a = a.filter(x => x != null); if (a.length < 2) return null; const m = a.reduce((x, y) => x + y, 0) / a.length; return Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / a.length); };
 const dis = day => { if (!day?.per) return null; const h = sd(TKS.map(t => day.per[t]?.[0])), d = sd(TKS.map(t => day.per[t]?.[1])); return h == null || d == null ? null : (h + d) / 2; };
 
@@ -125,7 +127,7 @@ for (const k of [['h', 'HEAVEN'], ['d', 'DOOM']]) {
 // headline of the digest, built from the numbers
 const dH = CLOSE.h - BASE.h, dD = CLOSE.d - BASE.d;
 const verb = (x, up, dn) => Math.abs(x) < 0.005 ? 'holds' : x > 0 ? up : dn;
-const headline = `Heaven ${verb(dH, 'gains', 'loses')}${Math.abs(dH) < .005 ? '' : ' ' + Math.abs(dH).toFixed(2)}, doom ${verb(dD, 'climbs', 'slips')}${Math.abs(dD) < .005 ? '' : ' ' + Math.abs(dD).toFixed(2)}` + (big && !['h', 'd'].includes(big.k) ? `; ${big.name} ${big.kind === 'year' ? 'moves to ' + fmt(big.to, 'year') : (big.ch > 0 ? 'rises' : 'falls') + ' to ' + fmt(big.to, 'pct')}` : '');
+const headline = `Heaven ${verb(dH, 'gains', 'loses')}${Math.abs(dH) < .005 ? '' : ' ' + Math.abs(dH).toFixed(2)}, doom ${verb(dD, 'climbs', 'slips')}${Math.abs(dD) < .005 ? '' : ' ' + Math.abs(dD).toFixed(2)}` + (big && !['h', 'd'].includes(big.k) ? `; ${big.name} ${big.kind === 'year' ? 'moves to ' + fmt(big.to, 'year', big.slug) : (big.ch > 0 ? 'rises' : 'falls') + ' to ' + fmt(big.to, 'pct')}` : '');
 
 const out = { id: ID, from: MON, to: END, range: RANGE, base: BASE.date, close: CLOSE.date, days: WEEK.length, headline,
   heaven: { from: BASE.h, to: CLOSE.h }, doom: { from: BASE.d, to: CLOSE.d }, hope, disagreement: disag,
@@ -144,8 +146,8 @@ const chgCell = (x) => {
 };
 const M = t => MODELS[t] || t;
 const items = [];
-if (big) items.push(`<li><b>Biggest move.</b> <a href="/${big.slug}/">${esc(big.name)}</a> went from ${fmt(big.from, big.kind)} to ${fmt(big.to, big.kind)}.</li>`);
-if (gap) items.push(`<li><b>Widest split.</b> On <a href="/${gap.slug}/">${esc(gap.name)}</a>, ${M(gap.lo[0])} says ${fmt(gap.lo[1], gap.kind)} and ${M(gap.hi[0])} says ${fmt(gap.hi[1], gap.kind)}.</li>`);
+if (big) items.push(`<li><b>Biggest move.</b> <a href="/${big.slug}/">${esc(big.name)}</a> went from ${fmt(big.from, big.kind, big.slug)} to ${fmt(big.to, big.kind, big.slug)}.</li>`);
+if (gap) items.push(`<li><b>Widest split.</b> On <a href="/${gap.slug}/">${esc(gap.name)}</a>, ${M(gap.lo[0])} says ${fmt(gap.lo[1], gap.kind, gap.slug)} and ${M(gap.hi[0])} says ${fmt(gap.hi[1], gap.kind, gap.slug)}.</li>`);
 if (stance.length) items.push(`<li><b>Most hopeful machine:</b> ${M(stance[0].t)} (HOPE ${sg(stance[0].v, 1)}). <b>Darkest:</b> ${M(stance.at(-1).t)} (${sg(stance.at(-1).v, 1)}).</li>`);
 if (story) items.push(`<li><b>Story of the week.</b> The news the machines cited most as decisive: “${esc(story.title)}”${story.source ? ', ' + esc(story.source) : ''} (${story.n} quotes).</li>`);
 for (const r of records) items.push(`<li><b>Record.</b> ${esc(r)}.</li>`);
@@ -201,7 +203,7 @@ ${shock ? `<h2>The sharpest turn</h2>
 ${shock.q.assessment ? `<p>“${esc(shock.q.assessment)}”</p>` : ''}</div>` : ''}
 <h2>All indices</h2>
 <table class="mt"><thead><tr><th>Index</th><th class="n">${fmtD(BASE.date)}</th><th class="n">${fmtD(CLOSE.date)}</th><th class="n">Week</th></tr></thead><tbody>
-${board.map(x => `<tr><td><a href="/${x.slug}/">${esc(x.name)}</a></td><td class="n">${fmt(x.from, x.kind)}</td><td class="n">${fmt(x.to, x.kind)}</td>${chgCell(x)}</tr>`).join('\n')}
+${board.map(x => `<tr><td><a href="/${x.slug}/">${esc(x.name)}</a></td><td class="n">${fmt(x.from, x.kind, x.slug)}</td><td class="n">${fmt(x.to, x.kind, x.slug)}</td>${chgCell(x)}</tr>`).join('\n')}
 </tbody></table>
 <p class="small dim">${quotes.length} quotes over ${WEEK.length} trading days. Free to quote and reproduce with credit, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: “HDX10 Weekly ${ID}, hdx10.com/weekly/${ID}”. <a href="/press/">Press kit</a></p>
 <div class="nav2"><span>__PREV__</span><span>__NEXT__</span></div>

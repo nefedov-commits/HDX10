@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | lineup | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | lineup | wills | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -32,6 +32,11 @@ jobs:
       - name: Who trades at the next opening bell (reads the catalogue, calls no model)
         if: github.event.inputs.task == 'lineup'
         run: node scripts/lineup.mjs --all
+      - name: Wills and the vote on who goes first
+        if: github.event.inputs.task == 'wills'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: node scripts/wills.mjs
       - name: One-off question to the ten (result in the log)
         if: github.event.inputs.task == 'diag'
         env:
@@ -130,7 +135,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/bans-test data/bans-test-2 data/strip-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
+          for d in data/greetings data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/bans-test data/bans-test-2 data/strip-test data/wills data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

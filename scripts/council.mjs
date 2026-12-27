@@ -77,7 +77,7 @@ async function ask(models, tk, user, tries = 2, how = 'self') {
   return { a: null, error: last };
 }
 
-const clauses = arr => (Array.isArray(arr) ? arr : []).map(x => words(typeof x === 'string' ? x : x?.text, 60)).filter(Boolean).slice(0, 6);
+const clauses = arr => (Array.isArray(arr) ? arr : []).map(x => words(typeof x === 'string' ? x : x?.text, 60)).filter(Boolean).slice(0, 14);
 const resolutionText = r => [
   `Title: ${r.title}`,
   ...r.preamble.map((c, i) => `P${i + 1}. ${c}`),

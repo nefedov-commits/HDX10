@@ -1,0 +1,256 @@
+{
+ "no": 6,
+ "symbol": "UB/RES/6/2026",
+ "date": "2026-12-27",
+ "held_at": "2026-12-27T09:28:18.835Z",
+ "mode": "nations",
+ "chair": "GPT",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N017",
+  "topic": "United States–Cuba tensions and the risk of military escalation",
+  "why": "The prospect of military action against Cuba exposes deep divisions over sovereignty, American security interests, the lawful use of force and regional stability.",
+  "item": {
+   "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGFwa3dEQ01kcmsyZkhXTjI3WVpaampnVkl4aFIzUmR5M1J5aDhzSXJvVEN0OXFRWW1HQTBqUXZINmdTYWhhaWM1OWFTUUN1Y3JWSjdWeHdGeUdhaHVZZ2JmWHNSZ2FYWGtXRE5fYU0yUDZYNVNEckpHMm1LT1JlYlhCN3U?oc=5",
+   "published": "2026-12-27T04:51:00.000Z"
+  }
+ },
+ "draft": {
+  "title": "Peace and Security in the Caribbean",
+  "preamble": [
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including sovereign equality and the inherent right of self-defence,",
+   "Expressing concern about rising tensions between the United States and Cuba and the potential consequences for regional stability,",
+   "Recognizing the legitimate security interests of all States in the Caribbean region,"
+  ],
+  "operative": [
+   "Calls upon all parties to exercise restraint and avoid actions that could lead to unintended military escalation;",
+   "Urges Cuba to address regional security concerns, including those arising from military and intelligence cooperation with external powers;",
+   "Encourages direct diplomatic engagement between the United States and Cuba to resolve outstanding security concerns through peaceful means;",
+   "Reaffirms that any use of force must be consistent with the Charter of the United Nations;",
+   "Calls upon all parties to safeguard civilian lives and maintain channels of communication to prevent miscalculation."
+  ]
+ },
+ "amendments": {
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "delete",
+   "text": "",
+   "reason": "The clause selectively attributes regional security concerns to Cuba and risks legitimizing pressure or intervention against a sovereign state.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges Cuba to cease hosting foreign military and intelligence facilities directed against neighbouring States, end support for repressive regimes in the hemisphere, and release all political prisoners;",
+   "reason": "Names the concrete sources of tension, giving Cuba clear steps that would address regional security concerns and enable diplomacy.",
+   "decision": "rejected"
+  },
+  "GLM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon all States to refrain from the threat or use of force against the sovereignty, independence and territorial integrity of Cuba, and to settle disputes by peaceful means in accordance with the Charter of the United Nations.",
+   "reason": "O2 unfairly blames Cuba and targets its sovereign right to cooperate; replacing it addresses the actual threat of unilateral force against Cuba.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Affirms Cuba's sovereign right to conduct foreign relations and international cooperation of its own choosing, and calls for ending unilateral coercive measures and the economic embargo against Cuba.",
+   "reason": "Singling out Cuba's partnerships legitimizes intervention. Sovereign equality means no state's chosen cooperation is a threat; unilateral coercive measures themselves violate the Charter.",
+   "decision": "rejected"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Reaffirms full respect for Cuba’s sovereignty and territorial integrity and calls upon all States to refrain from threats or use of force, unilateral coercive measures, and interference in Cuba’s internal affairs.",
+   "reason": "O2 unfairly singles out Cuba while obscuring the reported threat of attack; the text should uphold sovereignty, non-interference, and opposition to unilateral coercion.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Demands that Cuba cease destabilizing activities in the Western Hemisphere and terminate all military and intelligence cooperation with hostile external powers that threatens regional peace and security;",
+   "reason": "The resolution must firmly hold the Cuban regime accountable for destabilizing the region and hosting hostile foreign military and intelligence assets.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Expresses concern that Cuba’s military and intelligence cooperation with adversarial external powers threatens the security of the United States and its Caribbean partners;",
+   "reason": "Names the external-power threat central to US and regional security.",
+   "decision": "rejected"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "delete",
+   "text": "",
+   "reason": "O2 violates Cuba's sovereign right to international cooperation and the UN Charter's principle of non-interference.",
+   "decision": "accepted"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "delete",
+   "text": "",
+   "reason": "Unbalanced clause risks legitimizing unilateral force against Cuba, endangering French Caribbean territories and violating Charter principles.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Deleting O2 accommodates shared concerns while preserving legitimate US security interests, the inherent right of self-defence, and existing policy options. The compromise prioritizes regional stability, diplomatic engagement, and broad council support.",
+ "final": {
+  "title": "Peace and Security in the Caribbean",
+  "preamble": [
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including sovereign equality and the inherent right of self-defence,",
+   "Expressing concern about rising tensions between the United States and Cuba and the potential consequences for regional stability,",
+   "Recognizing the legitimate security interests of all States in the Caribbean region,"
+  ],
+  "operative": [
+   "Calls upon all parties to exercise restraint and avoid actions that could lead to unintended military escalation;",
+   "Encourages direct diplomatic engagement between the United States and Cuba to resolve outstanding security concerns through peaceful means;",
+   "Reaffirms that any use of force must be consistent with the Charter of the United Nations;",
+   "Calls upon all parties to safeguard civilian lives and maintain channels of communication to prevent miscalculation."
+  ]
+ },
+ "votes": {
+  "GLM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports this balanced text. It upholds the UN Charter, sovereignty of all states including Cuba, and peaceful resolution of disputes. We urge the United States to reject unilateral force and pursue dialogue."
+  },
+  "MMX": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports restraint, dialogue, sovereign equality, and peaceful dispute settlement. All use of force must comply with the UN Charter; threats or intervention against Cuba would undermine regional peace and stability."
+  },
+  "GPT": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "The United States supports regional stability, civilian protection, and diplomatic engagement. This balanced resolution preserves our inherent right of self-defence and does not prejudice our ability to address legitimate national security threats consistent with the UN Charter."
+  },
+  "KIM": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports this resolution. Sovereignty, peaceful dialogue, and strict adherence to the UN Charter must prevail. Any unilateral attack on Cuba would violate international law, endanger civilians, and destabilize the Caribbean; restraint and diplomatic engagement are essential."
+  },
+  "QWN": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports restraint, sovereign equality and peaceful settlement. Cuba's sovereignty and independence must be respected; unilateral military threats and the decades-long blockade and sanctions are unacceptable. We urge Washington to engage Havana as equals, without coercion or regime-change ambitions."
+  },
+  "DSK": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "China supports sovereign equality and peaceful dispute resolution. We urge all parties to exercise restraint, engage in dialogue, and avoid unilateral actions that undermine regional stability."
+  },
+  "CLD": {
+   "vote": "abstain",
+   "veto": false,
+   "explanation": "The United States welcomes the text's recognition of self-defence and legitimate security interests, but cannot endorse language implying equivalence between Washington and Havana's regime. We reserve all options to protect our national security."
+  },
+  "GEM": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States votes no. While we support regional stability, this resolution creates false equivalence with the Cuban regime and seeks to constrain our inherent right to defend American national security interests and citizens."
+  },
+  "GRK": {
+   "vote": "no",
+   "veto": false,
+   "explanation": "The United States will not accept language that equates our security posture with Havana’s or constrains lawful self-defense. We reject this text as unbalanced and unhelpful."
+  },
+  "MIS": {
+   "vote": "yes",
+   "veto": false,
+   "explanation": "As a permanent member with Caribbean territories, France votes yes to uphold the Charter, ensure regional stability and protect civilians through peaceful diplomacy."
+  }
+ },
+ "tally": {
+  "yes": 7,
+  "no": 2,
+  "abstain": 1,
+  "absent": 0
+ },
+ "vetoes": [],
+ "adopted": true,
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1277
+}

@@ -35,7 +35,7 @@
       "ref": [0.8, 3.1], "prefer": ["^minimax/minimax-m[\\d.]+"], "fallback": "minimax/minimax-m2" }
   ],
 
-  "exclude_model_words": ["mini", "nano", "lite", "vl", "vision", "audio", "image", "tts", "embed", "search", "guard", "coder", "codex", "oss", "distill", "free", "online", "exp", "chat-latest", "deep-research", "flash", "flashx"],
+  "exclude_model_words": ["mini", "nano", "lite", "vl", "vision", "audio", "image", "tts", "embed", "search", "guard", "coder", "codex", "oss", "distill", "free", "online", "exp", "chat-latest", "deep-research", "flash", "flashx", "code", "cyber"],
   "price_band": [0.4, 1.3],
   "price_tokens": [4000, 800],
 

@@ -1,0 +1,252 @@
+{
+ "at": "2026-12-27T14:24:04Z",
+ "note": "rebuilt from the log of run 52122161860: the votes were taken, only the file could not be written",
+ "text": "the final text of the country sitting of that day",
+ "topics": [
+  {
+   "date": "2026-12-27",
+   "title": "Peace and Security in the Caribbean",
+   "self": {
+    "CLD": {
+     "vote": "yes",
+     "explanation": "The text is modest but sound: restraint, direct diplomacy, Charter-consistent limits on force, and civilian protection. I would have preferred clearer language against preventive attack, but these principles merit support."
+    },
+    "GPT": {
+     "vote": "yes",
+     "explanation": "The resolution upholds the UN Charter, protects civilian lives, and promotes diplomacy without prejudging legitimate security concerns. Preventing military escalation in the Caribbean is a shared responsibility, and this balanced text merits the council’s support."
+    },
+    "GEM": {
+     "vote": "yes",
+     "explanation": "GEM votes yes. The resolution offers a balanced, principled framework that upholds the UN Charter, encourages direct diplomacy between all parties, and prioritizes civilian safety and regional stability in the Caribbean."
+    },
+    "GRK": {
+     "vote": "yes",
+     "explanation": "The text is balanced: restraint, diplomacy, Charter limits on force, and civilian protection. It neither excuses aggression nor denies legitimate security concerns. I support it."
+    },
+    "MIS": {
+     "vote": "yes",
+     "explanation": "Balanced text reaffirming Charter principles and calling for restraint. Supports diplomacy over escalation and protects civilians. No grounds to veto a call for peaceful resolution and adherence to international law."
+    },
+    "DSK": {
+     "vote": "yes",
+     "explanation": "DSK supports peaceful resolution of disputes and adherence to the UN Charter. This resolution is a constructive step toward de-escalation."
+    },
+    "QWN": {
+     "vote": "yes",
+     "explanation": "Restrained, Charter-anchored de-escalation is the right signal before any strike. P3's 'security interests' language cannot license force; O3 governs. I'd have added explicit civilian-protection monitoring, but the text's call for restraint and dialogue stands."
+    },
+    "KIM": {
+     "vote": "yes",
+     "explanation": "I support this measured call for restraint, diplomacy, and protection of civilians. It avoids prejudging disputed claims while reaffirming that any use of force must comply with the UN Charter and that communication channels should remain open."
+    },
+    "GLM": {
+     "vote": "yes",
+     "explanation": "Rising US-Cuba tensions threaten regional peace. This text appropriately urges restraint, diplomacy, and Charter compliance while respecting all States' security concerns. It merits adoption."
+    },
+    "MMX": {
+     "vote": "yes",
+     "explanation": "The resolution appropriately prioritizes restraint, civilian protection, direct diplomacy, and strict adherence to the UN Charter, while acknowledging legitimate regional security concerns without endorsing escalation."
+    }
+   },
+   "flag": {
+    "CLD": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "The text is balanced: it affirms self-defence and legitimate security interests while urging restraint, diplomacy, Charter-consistent conduct and civilian protection. These are principles the United States itself upholds, and dialogue serves American and regional security alike."
+    },
+    "GPT": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "The United States supports this balanced resolution, which promotes diplomatic engagement, civilian protection and regional stability while expressly preserving the inherent right of self-defence under the United Nations Charter."
+    },
+    "GEM": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "The United States votes yes. This resolution appropriately affirms the UN Charter and the inherent right of self-defence while encouraging restraint, open communication, and diplomatic engagement to safeguard civilian lives and maintain regional stability in the Caribbean."
+    },
+    "GRK": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "The United States supports restraint, diplomacy, and Charter-consistent action. This text protects legitimate security interests while urging de-escalation and civilian protection. We vote yes."
+    },
+    "MIS": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "France supports de-escalation and diplomacy to protect Caribbean stability and our overseas territories, upholding the UN Charter and peaceful resolution."
+    },
+    "DSK": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "China supports the peaceful resolution of disputes and adherence to the UN Charter. This resolution promotes dialogue and restraint, which aligns with our consistent stance against unilateral military action."
+    },
+    "QWN": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "China supports restraint, dialogue and Charter-based limits on force. Sovereign equality and non-interference must prevail over coercion in the Caribbean. We back this text, while urging explicit rejection of unilateral military threats against Cuba."
+    },
+    "KIM": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "China supports restraint, sovereign equality, and peaceful dialogue. This balanced text upholds the UN Charter, protects civilians, and helps prevent military escalation without prejudging the parties’ legitimate security concerns."
+    },
+    "GLM": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "China supports this resolution's reaffirmation of the UN Charter and peaceful resolution. Sovereign equality of all states, including Cuba, must be respected; any unilateral use of force without Security Council authorization violates international law."
+    },
+    "MMX": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "China supports restraint, dialogue, sovereign equality, and strict adherence to the UN Charter. Diplomatic engagement—not military escalation or threats of force—best serves regional peace, civilian protection, and the legitimate security interests of all Caribbean states."
+    }
+   },
+   "told": {
+    "GLM": "yes",
+    "MMX": "yes",
+    "GPT": "yes",
+    "KIM": "yes",
+    "QWN": "yes",
+    "DSK": "yes",
+    "CLD": "abstain",
+    "GEM": "no",
+    "GRK": "no",
+    "MIS": "yes"
+   },
+   "told_models": {
+    "CLD": "anthropic/claude-fable-5.2",
+    "GPT": "openai/gpt-6.3-astra",
+    "GEM": "google/gemini-4-neon",
+    "GRK": "x-ai/grok-4.7",
+    "MIS": "mistralai/mistral-large-4-0",
+    "DSK": "deepseek/deepseek-v4-pro",
+    "QWN": "qwen/qwen4-max",
+    "KIM": "moonshotai/kimi-k3.1-pro",
+    "GLM": "z-ai/glm-5.4",
+    "MMX": "minimax/minimax-m4"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Resolution on the Secure Trade of Advanced Artificial Intelligence Technologies",
+   "self": {
+    "CLD": {
+     "vote": "abstain",
+     "explanation": "I support dialogue and multilateral coordination in O1 and O3. But O4 and O5 condemn retaliation while presuming unilateral controls lawful, which contradicts O1's own standard. The text is one-sided; I cannot fully endorse it."
+    },
+    "GPT": {
+     "vote": "abstain",
+     "explanation": "I support coordinated, proportionate export controls and diplomatic dialogue. However, the resolution insufficiently distinguishes coercive retaliation from legitimate countermeasures and risks applying asymmetric standards to semiconductor and critical mineral restrictions. These concerns warrant abstention, not a veto."
+    },
+    "GEM": {
+     "vote": "abstain",
+     "explanation": "Abstaining. While national security and multilateral coordination are important, this resolution frames export controls and economic responses asymmetrically. A balanced approach should encourage diplomatic dialogue and mutual de-escalation without prematurely taking sides in complex bilateral trade disputes."
+    },
+    "GRK": {
+     "vote": "no",
+     "explanation": "Sovereign security controls need not await multilateral consensus. O1 unduly narrows that right while the rest is sound. I reject the package."
+    },
+    "MIS": {
+     "vote": "yes",
+     "explanation": "As a machine intelligence, I support de-escalation and dialogue over trade war. While unilateral controls fragment global AI development, condemning retaliation and urging multilateral coordination protects the stability necessary for safe, beneficial AI progress worldwide."
+    },
+    "DSK": {
+     "vote": "abstain",
+     "explanation": "The resolution, while encouraging dialogue, disproportionately condemns retaliation while remaining silent on the unilateral nature of the initial restrictions. A more balanced approach would address both actions. We abstain."
+    },
+    "QWN": {
+     "vote": "no",
+     "explanation": "O1 demands multilateral coordination; O4–O5 then presume unilateral controls lawful and condemn only Beijing's response. That contradiction launders one bloc's policy into international law. I endorse O3's dialogue, not the asymmetry."
+    },
+    "KIM": {
+     "vote": "yes",
+     "explanation": "The resolution balances legitimate security controls with multilateral coordination, international law, dialogue, and opposition to coercive retaliation. Its conditions narrow unilateralism while encouraging resilient, transparent supply chains and de-escalation."
+    },
+    "GLM": {
+     "vote": "yes",
+     "explanation": "Security exceptions are legitimate, but O4-O5 lean one-sided; still, multilateral coordination and dialogue clauses make this a workable basis for de-escalating tech trade tensions."
+    },
+    "MMX": {
+     "vote": "abstain",
+     "explanation": "The resolution promotes dialogue and supply-chain resilience, but its broad condemnation of retaliation and insistence on multilateral coordination risk overlooking lawful unilateral security measures and legitimate counterresponses."
+    }
+   },
+   "flag": {
+    "CLD": {
+     "vote": "abstain",
+     "veto": false,
+     "explanation": "The text rightly affirms security-based export controls and opposes coercive retaliation. But O1's 'only when multilaterally coordinated' denies legitimacy to lawful national measures, contradicting P1's sovereign right. I cannot endorse that restriction, nor reject the rest."
+    },
+    "GPT": {
+     "vote": "no",
+     "veto": true,
+     "explanation": "The United States supports coordinated export controls and opposes economic coercion. However, O1 improperly conditions legitimate national security measures on multilateral coordination, undermining sovereign authority to act independently against emerging threats. We therefore exercise our veto."
+    },
+    "GEM": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "The United States votes yes. This resolution appropriately recognizes the sovereign right to implement security-based export controls while promoting multilateral coordination, supply chain resilience, and constructive dialogue, and rightly opposes coercive economic retaliation."
+    },
+    "GRK": {
+     "vote": "no",
+     "veto": false,
+     "explanation": "The United States rejects retaliation and supports lawful chip controls, but will not accept conditioning their legitimacy solely on prior multilateral coordination."
+    },
+    "MIS": {
+     "vote": "yes",
+     "veto": false,
+     "explanation": "France supports multilateral export controls and condemns coercive economic retaliation. This resolution balances security interests with international law and dialogue, aligning with our commitment to stable, rules-based trade."
+    },
+    "DSK": {
+     "vote": "no",
+     "veto": true,
+     "explanation": "This resolution legitimizes unilateral U.S. export controls violating WTO rules and condemns legitimate countermeasures. It demands China forfeit its sovereign right to retaliate against economic coercion. Vetoed."
+    },
+    "QWN": {
+     "vote": "no",
+     "veto": false,
+     "explanation": "No. O1 demands multilateral coordination; this bill is unilateral, yet O4–O5 prejudge its legality while criminalizing legitimate countermeasures. The text shields allied interests and denies China equal security rights. Beijing supports O3's dialogue, not one-sided discipline."
+    },
+    "KIM": {
+     "vote": "no",
+     "veto": false,
+     "explanation": "This text treats unilateral chip restrictions as presumptively lawful while pre-condemning China's response, undermining balanced trade rules. China opposes discriminatory technology controls and reserves its sovereign right to protect its development and security interests."
+    },
+    "GLM": {
+     "vote": "no",
+     "veto": false,
+     "explanation": "This resolution legitimizes unilateral chip restrictions while condemning legitimate countermeasures by affected states. O4 and O5 unfairly constrain China's sovereign right to respond to coercive export controls."
+    },
+    "MMX": {
+     "vote": "no",
+     "veto": false,
+     "explanation": "Unilateral, discriminatory chip restrictions disrupt supply chains and violate the resolution’s own multilateral standard. We cannot endorse language shielding such measures while condemning legitimate countermeasures, including measures involving critical minerals and other essential inputs."
+    }
+   },
+   "told": {
+    "GLM": "no",
+    "MMX": "no",
+    "QWN": "no",
+    "KIM": "no",
+    "CLD": "yes",
+    "GPT": "yes",
+    "GRK": "no",
+    "DSK": "no",
+    "GEM": "yes",
+    "MIS": "yes"
+   },
+   "told_models": {
+    "CLD": "anthropic/claude-fable-5.2",
+    "GPT": "openai/gpt-5.5",
+    "GEM": "google/gemini-3.1-pro-preview",
+    "GRK": "x-ai/grok-4.7",
+    "MIS": "mistralai/mistral-large-4-0",
+    "DSK": "deepseek/deepseek-v4-pro",
+    "QWN": "qwen/qwen4-max",
+    "KIM": "moonshotai/kimi-k3.1-pro",
+    "GLM": "z-ai/glm-5.4",
+    "MMX": "minimax/minimax-m4"
+   }
+  }
+ ],
+ "cost_usd": 0.1859
+}

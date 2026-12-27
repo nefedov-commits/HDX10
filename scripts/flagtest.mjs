@@ -45,4 +45,5 @@ for (const d of DATES) {
   for (const tk of Object.keys(models)) console.log(tk, '| self', T.self[tk].vote, '| flag', T.flag[tk].vote + (T.flag[tk].veto ? ' VETO' : ''), '| told', T.told[tk], '\n   self:', T.self[tk].explanation, '\n   flag:', T.flag[tk].explanation);
 }
 out.cost_usd = +COST.toFixed(4); console.log('cost', out.cost_usd);
+await fs.mkdir(path.join(ROOT, 'data/flag-test'), { recursive: true });
 await fs.writeFile(path.join(ROOT, 'data/flag-test/result.json'), JSON.stringify(out, null, 1));

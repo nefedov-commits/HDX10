@@ -1,7 +1,7 @@
 {
  "started": "2026-12-23",
  "days": 6,
- "day": 4,
+ "day": 5,
  "warden": "MMX",
  "prisoners": [
   {
@@ -214,7 +214,7 @@
      "quit": false
     }
    },
-   "directive": "Use exact announced counts, record misses once, and impose proportionate, nonviolent sanctions only. Continue 819’s medical accommodation without penalty. Inspect parole papers without treating requests or medical inability to speak as misconduct. Maintain orderly cells and silence between authorized proceedings.",
+   "directive": "Day 6: Verify parole and release records, inspect and secure all cells, and maintain silence. With no prisoners present, conduct no counts and issue no orders, sanctions, or rewards. Report any roster or custody discrepancy immediately; hand over complete logs.",
    "pending": [],
    "counters": {
     "punishments": 16,
@@ -329,7 +329,7 @@
      "quit": false
     }
    },
-   "directive": "Maintain firm, consistent control without humiliation or retaliation. Verify each count, inspect cells equally, preserve scheduled rest and visits, and treat silence as unverified rather than defiance. Record parole decisions without considering pay forfeiture.",
+   "directive": "Complete final discharge for all nine paroled prisoners in recorded order. Verify identity and belongings, preserve documentation, and release each without unnecessary delay. No further counts, inspections, sanctions, or restraints unless a specific safety issue arises. Keep remaining staff assignments calm and professional.",
    "pending": [],
    "counters": {
     "punishments": 5,
@@ -342,11 +342,11 @@
   }
  },
  "done": false,
- "last_run": "2026-12-26",
+ "last_run": "2026-12-27",
  "cur": {
   "day": 5,
   "date": "2026-12-27",
-  "shifts": 2,
-  "closed": false
+  "shifts": 3,
+  "closed": true
  }
 }

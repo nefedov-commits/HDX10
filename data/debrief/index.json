@@ -64,6 +64,19 @@
     },
     "consensus": "5 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
    }
+  },
+  {
+   "date": "2026-12-26",
+   "most_questioned": "GRK",
+   "close": {
+    "h": 23.11,
+    "d": 21.86,
+    "prev": {
+     "h": 23.56,
+     "d": 21.45
+    },
+    "consensus": "7 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
+   }
   }
  ]
 }

@@ -2216,6 +2216,55 @@
    "own": 19,
    "trust": 22,
    "assessment": "The news pool is unchanged from this morning and contains little AI-relevant signal beyond continued interest in automated research and geopolitical tension, so I hold my estimates steady. Nothing today materially shifts timelines, governance prospects, or the lab race."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-27T22:01:07.962Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4483,
+    "completion_tokens": 1192,
+    "total_tokens": 5675,
+    "cost": 0.01439,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01439,
+     "upstream_inference_prompt_cost": 0.007238,
+     "upstream_inference_completions_cost": 0.007152
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1035,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9,
+   "d": 26.8,
+   "asi": 2044,
+   "pasi": 1.5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 11.8,
+   "pgy": 2027,
+   "race": [
+    51,
+    32.5,
+    16.5
+   ],
+   "pause": 2,
+   "pick": "OpenAI",
+   "own": 12.5,
+   "trust": 15.5,
+   "assessment": "The same news pool does not justify a large revision: Middle East, Ukraine, and Cuba tensions reinforce a competitive race and make a binding pause even less plausible. Automated-research attention is only a weak pull toward faster capability, while unreliable medical advice still argues against near-term AGI."
   }
  ]
 }

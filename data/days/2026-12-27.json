@@ -2016,6 +2016,55 @@
    "own": 5.5,
    "trust": 33,
    "assessment": "The only substantive AI signal today is the shift toward automated research at the big ML conference, which nudges my timelines slightly earlier, while the report of AI medical advice failing under patient pushback is a reminder that benchmark capability still outruns robust, controllable judgment. A world of US–Cuba brinkmanship, resumed strikes in Ukraine and Lebanon, and accelerating military buildups makes a binding frontier-AI pause by 2030 even less likely and adds a modest tail risk of AI being entangled in conflict, so I keep doom above heaven."
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-27T18:01:18.167Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3267,
+    "completion_tokens": 260,
+    "total_tokens": 3527,
+    "cost": 0.0033236,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0033236,
+     "upstream_inference_prompt_cost": 0.0025176,
+     "upstream_inference_completions_cost": 0.000806
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 118,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.8,
+   "d": 23.8,
+   "asi": 2034,
+   "pasi": 10,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 35.5,
+   "pgy": 2027,
+   "race": [
+    50,
+    34,
+    16
+   ],
+   "pause": 7.5,
+   "pick": "Google",
+   "own": 2,
+   "trust": 33,
+   "assessment": "The reported emphasis on automated AI research and Mistral’s physics foundation model slightly strengthens the case for continued capability acceleration, but provides little evidence about ultimate outcomes or control. I therefore make only small upward adjustments to near-term capability probabilities."
   }
  ]
 }

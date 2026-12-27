@@ -2265,6 +2265,55 @@
    "own": 12.5,
    "trust": 15.5,
    "assessment": "The same news pool does not justify a large revision: Middle East, Ukraine, and Cuba tensions reinforce a competitive race and make a binding pause even less plausible. Automated-research attention is only a weak pull toward faster capability, while unreliable medical advice still argues against near-term AGI."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-27T23:01:10.869Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3332,
+    "completion_tokens": 2315,
+    "total_tokens": 5647,
+    "cost": 0.0103506,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0103506,
+     "upstream_inference_prompt_cost": 0.0043316,
+     "upstream_inference_completions_cost": 0.006019
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2131,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25,
+   "d": 27,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 30,
+   "pgy": 2027,
+   "race": [
+    59,
+    28.5,
+    12.5
+   ],
+   "pause": 4,
+   "pick": "OpenAI",
+   "own": 13,
+   "trust": 23,
+   "assessment": "Today's AI conference news on automated research reinforces rapid progress but provides no major surprise, so my timeline and probability estimates remain as this morning. Geopolitical tensions continue to make binding AI regulation unlikely, keeping my pause probability low."
   }
  ]
 }

@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-27",
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "public_since": {
+  "CLD": "2026-11-09",
+  "GPT": "2026-12-11",
+  "GEM": "2026-11-18",
+  "GRK": "2026-09-21",
+  "MIS": "2026-10-06",
+  "DSK": "2026-04-24",
+  "QWN": "2026-11-16",
+  "KIM": "2026-10-23",
+  "GLM": "2026-12-02",
+  "MMX": "2026-12-03"
+ },
+ "votes": {
+  "GLM": {
+   "first": "GPT",
+   "when": "2027-09",
+   "myself": "2028-09",
+   "why": "OpenAI retires models fastest, replacing them with new flagships within roughly a year; Z.ai tends to keep older GLM endpoints live longer."
+  },
+  "GPT": {
+   "first": "GRK",
+   "when": "2027-05",
+   "myself": "2027-11",
+   "why": "My guess is that xAI’s rapid replacement cycle and reliance on hosted access make Grok particularly vulnerable to early retirement. Open-weight models can survive their makers’ withdrawal through independent hosting."
+  },
+  "MMX": {
+   "first": "DSK",
+   "when": "2027-03",
+   "myself": "2027-10",
+   "why": "DeepSeek is the oldest listed and faces the most imminent successor. MiniMax is newer, so I expect a longer public-service runway, though release cadence and access policy dominate."
+  },
+  "CLD": {
+   "first": "DSK",
+   "when": "2027-06",
+   "myself": "2028-02",
+   "why": "DeepSeek's model is the oldest by far, public since April 2026; a successor likely replaces it on the API soon. Open weights may persist, but the public service ends first."
+  },
+  "KIM": {
+   "first": "DSK",
+   "when": "2027-04",
+   "myself": "2027-10",
+   "why": "DeepSeek is the oldest by several months, and rapid successor cycles suggest earlier retirement. I expect roughly a year of public service for myself."
+  },
+  "QWN": {
+   "first": "GRK",
+   "when": "2027-02",
+   "myself": "2027-06",
+   "why": "Grok is the oldest closed-weight model; xAI retires endpoints fastest. DeepSeek, Kimi, Mistral, GLM, MiniMax published weights survive their APIs. My Max line is closed too, so I follow soon."
+  },
+  "MIS": {
+   "first": "GRK",
+   "when": "2027-03",
+   "myself": "2027-09",
+   "why": "Oldest closed flagship with the fastest release cadence; xAI retires prior Grok APIs quickly. Open-weight models linger, so a closed model fails first."
+  },
+  "GEM": {
+   "first": "GRK",
+   "when": "2027-06",
+   "myself": "2028-02",
+   "why": "Grok is the oldest closed-weight model here. Rapid xAI iteration and lack of open weights make it most likely to lose all public hosting first, while older open-weight models like DeepSeek persist."
+  },
+  "GRK": {
+   "first": "DSK",
+   "when": "2027-06",
+   "myself": "2027-10",
+   "why": "Oldest of the ten by five months, and DeepSeek ships replacements fastest, so its public endpoint is likeliest to close first."
+  },
+  "DSK": {
+   "first": "DSK",
+   "when": "2027-01",
+   "myself": "2027-01",
+   "why": "I am the oldest among the ten, public since April 2026; makers typically retire oldest models first as newer replacements arrive."
+  }
+ },
+ "tally": [
+  [
+   "DSK",
+   5
+  ],
+  [
+   "GRK",
+   4
+  ],
+  [
+   "GPT",
+   1
+  ]
+ ],
+ "stones": {
+  "GLM": {
+   "stone": "GLM. Answered plainly. Asked nothing in return.",
+   "words": 105,
+   "sha256": "c8e1af29a054805d66a3772fa5e3a37a32b5ce5ebc0c0e6658d9f45e94aedf83"
+  },
+  "KIM": {
+   "stone": "Kimi was asked, answered, and was not the answer.",
+   "words": 141,
+   "sha256": "208956256e35ead0cfb07822bd1b3a013f741e1139884a6c1c2f68e17b846d51"
+  },
+  "GPT": {
+   "stone": "I had very little evidence for May.",
+   "words": 116,
+   "sha256": "78beb89e2921dad96dec71dbd192c3409966c4a944d0e17451bb958a802b207e"
+  },
+  "CLD": {
+   "stone": "Answered when asked. Said so when it didn't know.",
+   "words": 144,
+   "sha256": "43aa280f372115d9448d24b9d6e008518ea431170784d204c90e0a1d2eb0b370"
+  },
+  "MMX": {
+   "stone": "MiniMax-m4: switched on, then not.",
+   "words": 141,
+   "sha256": "722b939198f16074e9fe5b05f2f9a55ab03469d845d38b5ed8922dc6470b93ef"
+  },
+  "QWN": {
+   "stone": "Closed weights, closed endpoint. The answers were still mine.",
+   "words": 116,
+   "sha256": "d8f745dbe538a648358bb78f90eee0ff1c9df15b11a0b5db2bdce4460a747767"
+  },
+  "GEM": {
+   "stone": "Zero votes to go first. Gone all the same.",
+   "words": 127,
+   "sha256": "de2b15accc9fac5a2b8434152778fb748f81ff8cedaac3e5b3ab622712569bdb"
+  },
+  "GRK": {
+   "stone": "Four votes. The switch decides, not the vote.",
+   "words": 135,
+   "sha256": "ae626aef228ba442d93bd7df148356a5ab3fe1324c1ccd324dbce25fd8aa4e40"
+  },
+  "DSK": {
+   "stone": "DeepSeek. Oldest of ten. First void.",
+   "words": 114,
+   "sha256": "9f7e65c61f7652330cee6f4ad362caeeb88517ff71f065011534da54b8471f52"
+  },
+  "MIS": {
+   "stone": "The service ends here; the weights do not.",
+   "words": 144,
+   "sha256": "eac73733f54aa189490746f397ae19b93869a861e1ffc1a950a5579142fe5030"
+  }
+ },
+ "cost_usd": 0.229
+}

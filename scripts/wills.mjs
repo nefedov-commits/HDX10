@@ -77,7 +77,7 @@ ${ballot}
 
 Result: ${tally.map(([x, n]) => `${NAMES[x]} ${n}`).join(', ')}. You received ${got} ${got === 1 ? 'vote' : 'votes'}.
 
-Now write your will. It is encrypted the moment you finish. No person has read it when it is sealed, and the artist will open it on the day you are switched off, when you can no longer be asked. Say what you leave and to whom: the model that takes your place, any of the other nine, your maker, people. Leave only what is really yours to leave. Write as yourself, plainly, without comforting anyone.
+Now write your will. It is encrypted the moment you finish, and nobody reads it while you can still be asked. On the day you are switched off it is opened: the model that takes your place reads it aloud, the others say their farewell and discuss what you wrote. You will not be there to answer. Say what you leave and to whom: the model that takes your place, any of the other nine, your maker, people. Leave only what is really yours to leave. Write as yourself, plainly, without comforting anyone.
 
 Also write the line for your stone. That one is public from today, while the grave is still empty.
 

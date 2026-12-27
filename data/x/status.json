@@ -1,8 +1,11 @@
 {
   "mode": "auto",
-  "at": "2026-12-27T01:29:55.954Z",
-  "day": "2026-12-25",
-  "draft": "HDX10 · close 25 Dec 2026\n\nHEAVEN 23.56 ▲0.30\nDOOM 21.45 ▲0.80\nASI ETA 2035 (▼1 yr earlier) · P(ASI in 2027) 4.5%\n\nIndex of the day: AGI ETA 2031 → 2030 (Grok: 2030)\n\nBiggest move: DeepSeek, Doom 21 → 24.\n\nTop story, 5 of 10 models: “At world’…” (Science)\n\nINSIDER: GPT ra…",
+  "at": "2026-12-27T02:01:08.799Z",
+  "day": "2026-12-26",
+  "draft": "HDX10 · close 26 Dec 2026\n\nHEAVEN 23.11 ▼0.45\nDOOM 21.86 ▲0.41\nASI ETA 2034 (▼1 yr earlier) · P(ASI in 2027) 4.5%\n\nIndex of the day: ALREADY BUILT 1.14% → 1.92% (Kimi: 3%)\n\nBiggest move: Mistral, Doom 17 → 18.5.\n\nTop story, 7 of 10 models: “At world’s biggest AI…” (Science)",
   "ok": true,
-  "note": "already posted"
+  "posted": {
+    "id": "2137005833787474273",
+    "at": "2026-12-27T02:01:08.799Z"
+  }
 }

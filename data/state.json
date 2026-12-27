@@ -194,20 +194,20 @@
   },
   "QWN": {
    "asi": 2030,
-   "pasi": 7.5,
+   "pasi": 7,
    "py": 2027,
    "agi": 2027,
-   "pagi": 52,
+   "pagi": 50,
    "pgy": 2027,
    "race": [
-    62,
-    23,
+    63,
+    22,
     15
    ],
-   "pause": 4,
+   "pause": 3.5,
    "pick": "OpenAI",
    "own": 5.5,
-   "trust": 36,
+   "trust": 35,
    "labor": 2041,
    "sim": 15,
    "built": 2.5,
@@ -218,11 +218,11 @@
    "mergep": 45,
    "cult": 2070,
    "cultp": 30,
-   "h": 26,
-   "d": 31,
-   "t": "2026-12-27T00:01:29.757Z",
+   "h": 25,
+   "d": 32,
+   "t": "2026-12-27T06:01:16.550Z",
    "model": "qwen/qwen4-max",
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   "KIM": {
    "asi": 2037,
@@ -323,13 +323,13 @@
  },
  "models": {
   "CLD": "anthropic/claude-fable-5.2",
-  "GPT": "openai/gpt-5.5",
-  "GEM": "google/gemini-3.1-pro-preview",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
   "GRK": "x-ai/grok-4.7",
   "MIS": "mistralai/mistral-large-4-0",
   "DSK": "deepseek/deepseek-v4-pro",
   "QWN": "qwen/qwen4-max",
-  "KIM": "moonshotai/kimi-k3.2-flash",
+  "KIM": "moonshotai/kimi-k3.1-pro",
   "GLM": "z-ai/glm-5.4",
   "MMX": "minimax/minimax-m4"
  },
@@ -339,11 +339,29 @@
    "tk": "KIM",
    "from": "moonshotai/kimi-k3.1-pro",
    "to": "moonshotai/kimi-k3.2-flash"
+  },
+  {
+   "t": "2026-12-27T06:01:16.550Z",
+   "tk": "GPT",
+   "from": "openai/gpt-5.5",
+   "to": "openai/gpt-6.3-astra"
+  },
+  {
+   "t": "2026-12-27T06:01:16.550Z",
+   "tk": "GEM",
+   "from": "google/gemini-3.1-pro-preview",
+   "to": "google/gemini-4-neon"
+  },
+  {
+   "t": "2026-12-27T06:01:16.550Z",
+   "tk": "KIM",
+   "from": "moonshotai/kimi-k3.2-flash",
+   "to": "moonshotai/kimi-k3.1-pro"
   }
  ],
  "warm": true,
  "launched": "2026-12-21T00:48:10.828Z",
- "updated": "2026-12-27T05:27:56.599Z",
- "status": "closed",
- "day": "2026-12-26"
+ "updated": "2026-12-27T06:01:16.550Z",
+ "status": "open",
+ "day": "2026-12-27"
 }

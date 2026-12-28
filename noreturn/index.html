@@ -112,7 +112,7 @@ function head(D) {
   return `<section><div class="wrap"><div class="shift">Session ${D.n} · ${esc(D.phase)} · ${esc(fmt(D.at))}</div><div class="clocks">
     <div><b>Aboard since arrival</b><span class="mono">${yrs(D.ship_hours_after)}</span></div>
     <div><b>Earth since arrival</b><span class="mono">${yrs(D.earth_hours_after)}</span></div>
-    ${inside ? `<div><b>Before the singularity</b><span class="mono">≈ ${D.left} s</span></div>` : `<div><b>Distance</b><span class="mono">${D.r < 1.01 ? D.r.toPrecision(13) : D.r} R<sub>s</sub></span></div><div><b>One hour aboard</b><span class="mono">${dl(D.dilation)}</span></div>`}
+    ${inside ? `<div><b>Before the singularity</b><span class="mono">≈ ${D.left} s</span></div>` : `<div><b>Distance</b><span class="mono"${D.r < 1.01 ? ' style="font-size:clamp(17px,1.7vw,22px);line-height:1.7;white-space:nowrap"' : ''}>${D.r < 1.01 ? D.r.toPrecision(13) : D.r} R<sub>s</sub></span></div><div><b>One hour aboard</b><span class="mono">${dl(D.dilation)}</span></div>`}
   </div></div></section>`;
 }
 

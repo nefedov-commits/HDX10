@@ -8,4 +8,4 @@
 .sitenav .links a,.sitenav .fx,.sitenav .brand{flex:none}
 .sitenav .fx{border:1px solid #3a4552;border-radius:4px;padding:3px 9px;color:#e8edf2}
 .sitenav .fx:hover{border-color:#8a95a3}
-@media (max-width:560px){.sitenav .brand{display:none}.sitenav{gap:10px}.sitenav .fx{font-size:12px;padding:2px 7px}}
+@media (max-width:560px){.sitenav .brand{display:none}.sitenav{gap:8px;font-size:13px}.sitenav .links{gap:12px}.sitenav .fx{font-size:12px;padding:2px 7px}}

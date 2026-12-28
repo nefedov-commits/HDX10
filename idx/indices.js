@@ -40,7 +40,14 @@ window.HDX_INDICES = [
     q: 'CULT: a religion or cult in which a specific AI model or AI system is worshipped, or is held to be divine, a prophet or the final religious authority, followed by at least 20 million people who identify as its adherents. Probability it ever happens, and the median year.',
     second: { s: 20, l: 'cultp', p: 21, label: () => 'Probability it ever happens', kind: 'pct' } },
   { slug: 'contact', name: 'CONTACT ETA', kind: 'year', s: 14, l: 'contact', p: 15, title: 'Year of first contact', sub: 'The year science confirms evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit, median of ten',
-    q: 'CONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Median estimate, no upper limit.' }
+    q: 'CONTACT_YEAR: the year you expect the scientific community to confirm evidence of an extraterrestrial technological civilization: a signal, an artifact or a visit. Median estimate, no upper limit.' },
+  // deep: asked once a day on the Deep Time board, data in data/deep/ (l and second.l are keys there)
+  { slug: 'birth', name: 'BIRTH ETA', kind: 'year', deep: true, s: 1, l: 'birth', title: 'Year the first human is born outside Earth', sub: 'The year the first human is born outside Earth: in orbit, on the Moon, on Mars or on the way, median of ten',
+    q: 'BIRTH: the first human being born outside Earth: in orbit, on the Moon, on Mars, or in transit. Probability that this will ever happen, and the year you expect it. Median estimate, no upper limit.',
+    second: { s: 2, l: 'birthp', label: () => 'Probability it ever happens', kind: 'pct' } },
+  { slug: 'origin', name: 'ORIGIN', kind: 'pct', deep: true, s: 1, l: 'origin_bio', title: 'If contact comes: they seeded life on Earth', sub: 'If we ever meet another civilization: probability that it is where our life comes from, average of ten',
+    q: 'ORIGIN: suppose humanity does one day make contact with an extraterrestrial technological civilization. Given that contact happens: the probability that they are our biological origin (they deliberately seeded or engineered life on Earth, or they and we descend from the same deliberately seeded life), and the probability that they are a machine or digital intelligence that created, launched or simulates the world we live in. The two are not exclusive.',
+    first: 'Seeded us', second: { s: 2, l: 'origin_dig', head: 'Simulate us', label: () => 'Probability that we are their simulation', kind: 'pct' } }
 ];
 window.HDX_MODELS = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
 window.HDX_MAKERS = { CLD: 'Anthropic', GPT: 'OpenAI', GEM: 'Google', GRK: 'xAI', MIS: 'Mistral AI', DSK: 'DeepSeek', QWN: 'Alibaba', KIM: 'Moonshot AI', GLM: 'Z.ai', MMX: 'MiniMax' };
@@ -61,7 +68,7 @@ window.HDX = (() => {
   const fmt = (ix, v, sec) => {
     if (v == null || Number.isNaN(v)) return '\u2014';
     const k = sec ? ix.second.kind : ix.kind;
-    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' ? 'after 2100' : String(Math.round(v));
+    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' && ix.l !== 'birth' ? 'after 2100' : String(Math.round(v));
     if (k === 'hope') return (v > 0 ? '+' : '') + v.toFixed(2);
     if (k === 'spread') return v.toFixed(1) + ' pts';
     return v.toFixed(2) + '%';

@@ -1031,7 +1031,7 @@ up.appendChild(el); continue;
       }
       if (!L[k]) continue;
       const [n, sub, kind] = L[k], v = D.composite?.[k], m = D.moves?.[k];
-      up.insertAdjacentHTML('beforeend', `<a class="board" href="/deep/" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div></a>`);
+      up.insertAdjacentHTML('beforeend', `<a class="board" href="${/^birth/.test(k) ? '/birth/' : /^origin/.test(k) ? '/origin/' : '/deep/'}" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div></a>`);
     }
   }).catch(() => {});
 })();

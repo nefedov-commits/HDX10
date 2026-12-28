@@ -39,7 +39,12 @@
       <text x="8" y="22" class="ax">${f(Math.max(...ys))}</text><text x="8" y="${h - 22}" class="ax">${f(Math.min(...ys))}</text></svg>`;
   }
 
-  Promise.all(['/data/series.json', '/data/state.json', '/data/days.json'].map(u => fetch(u, { cache: 'no-store' }).then(r => r.json()))).then(([ser, st, days]) => {
+  const get = u => fetch(u, { cache: 'no-store' }).then(r => r.json());
+  // Deep Time indices keep their own files; bring them to the same shape: rows, last quotes, earlier days
+  const load = ix.deep
+    ? Promise.all(['/data/deep/series.json', '/data/deep/latest.json'].map(get)).then(([S, D]) => [S.map((r, i) => [i === S.length - 1 && r.date === D.date ? D.at : r.date + 'T06:00:00Z', r.c?.[ix.l] ?? null, r.c?.[ix.second.l] ?? null]), { last: D.quotes }, S.slice(0, -1).map(r => ({ date: r.date, ...r.c }))])
+    : Promise.all(['/data/series.json', '/data/state.json', '/data/days.json'].map(get));
+  load.then(([ser, st, days]) => {
     const rows = ser.rows || ser, L = st.last || {}, D = Array.isArray(days) ? days : days.days || [];
     const last = rows.at(-1), prevDay = D.at(-1);
     const cur = ix.kind === 'spread' ? H.now(ix, L) : H.rowVal(last, ix);
@@ -47,7 +52,7 @@
     const chg = cur != null && prev != null ? (ix.kind === 'year' ? Math.round(cur) - Math.round(prev) : cur - prev) : null;
     const chgTxt = chg == null || Math.abs(chg) < 0.005 || (ix.kind === 'year' && Math.round(Math.abs(chg)) < 1) ? '' : `${chg > 0 ? '▲' : '▼'} ${ix.kind === 'year' ? Math.abs(Math.round(chg)) + ' yr' : Math.abs(chg).toFixed(2)}`;
     const good = ix.slug === 'doom' || ix.slug === 'disagreement' ? chg < 0 : chg > 0;
-    const cls = ix.kind === 'year' ? 'dim' : good ? 'up' : 'down';
+    const cls = ix.kind === 'year' || ix.deep ? 'dim' : good ? 'up' : 'down';
     const pts = ix.kind === 'spread' ? D.map(d => [d.date + 'T22:00:00Z', H.spreadOfDay(d)]).concat([[last[0], cur]]) : rows.map(r => [r[0], H.rowVal(r, ix)]);
     const py = L[Object.keys(L)[0]]?.py || L[Object.keys(L)[0]]?.pgy || new Date().getUTCFullYear() + 1;
     const secNow = ix.second ? last[ix.second.s] : null;
@@ -72,7 +77,7 @@
     const bar = v => ix.kind === 'year' || v == null ? '' : `<span class="bar"><span style="width:${Math.max(2, (Math.abs(v) / Math.max(Math.abs(vmax), Math.abs(vmin), 1e-9)) * 100)}%" class="${v < 0 ? 'neg' : ''}"></span></span>`;
     const table = ix.kind === 'spread'
       ? `<table class="mt hide2"><thead><tr><th>Model</th><th>Maker</th><th class="n">HEAVEN</th><th class="n">DOOM</th></tr></thead><tbody>${tks.map(tk => `<tr><td><b>${tk}</b> ${esc(M[tk] || '')}</td><td class="dim">${esc(MK[tk] || '')}</td><td class="n">${L[tk].h?.toFixed(1) ?? '—'}%</td><td class="n">${L[tk].d?.toFixed(1) ?? '—'}%</td></tr>`).join('')}</tbody></table>`
-      : `<table class="mt hide2"><thead><tr><th>Model</th><th>Maker</th><th class="n">${esc(ix.name)}</th>${ix.second ? '<th class="n">Probability</th>' : ''}</tr></thead><tbody>${rowsM.map(r => `<tr><td><b>${r.tk}</b> ${esc(M[r.tk] || '')}</td><td class="dim">${esc(MK[r.tk] || '')}</td><td class="n">${bar(r.v)}${H.fmt(ix, r.v)}</td>${ix.second ? `<td class="n">${H.fmt(ix, r.v2, true)}</td>` : ''}</tr>`).join('')}</tbody></table>`;
+      : `<table class="mt hide2"><thead><tr><th>Model</th><th>Maker</th><th class="n">${esc(ix.first || ix.name)}</th>${ix.second ? `<th class="n">${esc(ix.second.head || 'Probability')}</th>` : ''}</tr></thead><tbody>${rowsM.map(r => `<tr><td><b>${r.tk}</b> ${esc(M[r.tk] || '')}</td><td class="dim">${esc(MK[r.tk] || '')}</td><td class="n">${bar(r.v)}${H.fmt(ix, r.v)}</td>${ix.second ? `<td class="n">${H.fmt(ix, r.v2, true)}</td>` : ''}</tr>`).join('')}</tbody></table>`;
 
     const others = I.filter(x => x.slug !== ix.slug).map(x => `<a href="/${x.slug}/">${esc(x.name)}</a>`).join('');
     const embed = `<iframe src="https://hdx10.com/embed/?i=${ix.slug}" width="100%" height="300" style="border:0;max-width:640px" title="HDX10 ${ix.name}" loading="lazy"></iframe>`;
@@ -80,12 +85,12 @@
       <div class="kick">HDX10 index · updated ${esc(when)}</div>
       <h1>${esc(ix.name)}</h1>
       <p class="sub">${esc(ix.sub)}</p>
-      <div class="big"><span class="num">${H.fmt(ix, cur)}</span>${chgTxt ? `<i class="${cls}">${chgTxt} since the last close</i>` : ''}</div>
+      <div class="big"><span class="num">${H.fmt(ix, cur)}</span>${chgTxt ? `<i class="${cls}">${chgTxt} since ${ix.deep ? 'the day before' : 'the last close'}</i>` : ''}</div>
       ${ix.second ? `<p class="sec">${esc(ix.second.label(py))}: <b class="num">${H.fmt(ix, secNow, true)}</b></p>` : ''}
       <div class="chwrap">${chart(pts, Math.max(260, Math.min(882, $('app').clientWidth - 18)), 240)}</div>
       <h2>The ten machines</h2>${table}
       <h2>The question</h2><p class="q">${esc(ix.q)}</p>
-      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked about twice a day. Full prompts and method on <a href="/#how">the exchange</a>.</p>
+      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked ${ix.deep ? 'once' : 'about twice'} a day. Full prompts and method on <a href="/#how">the exchange</a>.</p>
       <h2>Use this index</h2>
       <p class="small">Free to quote and reproduce with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Please cite as:</p>
       <pre class="cite" id="cite">HDX10 ${esc(ix.name)}, ${esc(when)}. hdx10.com/${ix.slug}</pre>

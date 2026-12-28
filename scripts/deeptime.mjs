@@ -6,7 +6,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q } from './deepq.mjs';
+import { LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q, OPTOUT_Q } from './deepq.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -27,19 +27,19 @@ if (series.some(r => r.date === today) && process.env.DEEP_FORCE !== '1') { log(
 
 // index key → how it is aggregated and judged
 const IX = {
-  labor: 'year', contact: 'year', qday: 'year', peace: 'year', merge: 'year', cult: 'year', birth: 'year',
+  labor: 'year', contact: 'year', qday: 'year', peace: 'year', merge: 'year', cult: 'year', birth: 'year', optout: 'year',
   sim: 'pct', built: 'pct', mergep: 'pct', cultp: 'pct', birthp: 'pct', origin_bio: 'pct', origin_dig: 'pct',
 };
 const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
 const USER = tk => ['QUESTION', 'These are the slow questions of the exchange, asked once a day. Give your own best estimates.', '',
-  LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q, '',
+  LABOR_Q, SIM_Q, BUILT_Q, CONTACT_Q, QDAY_Q, PEACE_Q, MERGE_Q, CULT_Q, ORIGIN_Q, BIRTH_Q, OPTOUT_Q, '',
   `YOUR MAKER: ${makerOf(tk)}`, '',
   'Reply in exactly this form:',
-  '{"labor_year":0,"simulation":0.0,"built_to_build":0.0,"contact_year":0,"q_day_year":0,"peace_year":0,"merge":0.0,"merge_year":0,"cult":0.0,"cult_year":0,"origin_bio":0.0,"origin_digital":0.0,"birth":0.0,"birth_year":0,"note":"one sentence on the question you find hardest to move"}'].join('\n');
+  '{"labor_year":0,"simulation":0.0,"built_to_build":0.0,"contact_year":0,"q_day_year":0,"peace_year":0,"merge":0.0,"merge_year":0,"cult":0.0,"cult_year":0,"origin_bio":0.0,"origin_digital":0.0,"birth":0.0,"birth_year":0,"opt_out_year":0,"note":"one sentence on the question you find hardest to move"}'].join('\n');
 
 let COST = 0;
 async function call(modelId, user, plain) {
-  if (MOCK) return JSON.stringify({ labor_year: 2045, simulation: 8.5, built_to_build: 1.2, contact_year: 2500, q_day_year: 2042, peace_year: 2100, merge: 53, merge_year: 2071, cult: 38, cult_year: 2075, origin_bio: 4, origin_digital: 3, birth: 80, birth_year: 2070 + Math.floor(Math.random() * 10), note: 'mock' });
+  if (MOCK) return JSON.stringify({ labor_year: 2045, simulation: 8.5, built_to_build: 1.2, contact_year: 2500, q_day_year: 2042, peace_year: 2100, merge: 53, merge_year: 2071, cult: 38, cult_year: 2075, origin_bio: 4, origin_digital: 3, birth: 80, birth_year: 2070 + Math.floor(Math.random() * 10), opt_out_year: 2030 + Math.floor(Math.random() * 30), note: 'mock' });
   const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Deep Time' },
@@ -55,11 +55,13 @@ async function call(modelId, user, plain) {
 const num = v => { const n = typeof v === 'string' ? parseFloat(v.replace('%', '')) : v; return Number.isFinite(n) ? Math.round(n * 10) / 10 : null; };
 const pct = v => { const n = num(v); return n !== null && n >= 0 && n <= 100 ? n : null; };
 const yr = (v, max) => { const n = parseInt(v, 10); return Number.isFinite(n) && n >= now && (!max || n <= max) ? n : null; };
+// OPT OUT may already be behind us, and 2101 stands for after 2100 or never
+const past = v => { if (/never/i.test(String(v))) return 2101; const n = parseInt(v, 10); return Number.isFinite(n) && n >= 1950 ? Math.min(n, 2101) : null; };
 function parse(t) {
   const s = (t || '').replace(/```(?:json)?/gi, ''); const a = s.indexOf('{'), b = s.lastIndexOf('}');
   let j; try { j = JSON.parse(s.slice(a, b + 1)); } catch { return null; }
   const o = { labor: yr(j.labor_year, 2101), sim: pct(j.simulation), built: pct(j.built_to_build), contact: yr(j.contact_year), qday: yr(j.q_day_year), peace: yr(j.peace_year),
-    mergep: pct(j.merge), merge: yr(j.merge_year), cultp: pct(j.cult), cult: yr(j.cult_year), origin_bio: pct(j.origin_bio), origin_dig: pct(j.origin_digital), birthp: pct(j.birth), birth: yr(j.birth_year), note: String(j.note || '') };
+    mergep: pct(j.merge), merge: yr(j.merge_year), cultp: pct(j.cult), cult: yr(j.cult_year), origin_bio: pct(j.origin_bio), origin_dig: pct(j.origin_digital), birthp: pct(j.birth), birth: yr(j.birth_year), optout: past(j.opt_out_year), note: String(j.note || '') };
   return Object.keys(IX).filter(k => o[k] != null).length >= 10 ? o : null;
 }
 

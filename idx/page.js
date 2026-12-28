@@ -44,7 +44,7 @@
   const get = u => fetch(u, { cache: 'no-store' }).then(r => r.json());
   // Deep Time indices keep their own files; bring them to the same shape: rows, last quotes, earlier days
   const load = ix.deep
-    ? Promise.all(['/data/deep/series.json', '/data/deep/latest.json'].map(get)).then(([S, D]) => [S.map((r, i) => [i === S.length - 1 && r.date === D.date ? D.at : r.date + 'T06:00:00Z', r.c?.[ix.l] ?? null, r.c?.[ix.second.l] ?? null]), { last: D.quotes }, S.slice(0, -1).map(r => ({ date: r.date, ...r.c }))])
+    ? Promise.all(['/data/deep/series.json', '/data/deep/latest.json'].map(get)).then(([S, D]) => [S.map((r, i) => [i === S.length - 1 && r.date === D.date ? D.at : r.date + 'T06:00:00Z', r.c?.[ix.l] ?? null, ix.second ? r.c?.[ix.second.l] ?? null : null]), { last: D.quotes }, S.slice(0, -1).map(r => ({ date: r.date, ...r.c }))])
     : Promise.all(['/data/series.json', '/data/state.json', '/data/days.json'].map(get).concat(DAILY ? get('/data/deep/latest.json').catch(() => null) : null));
   load.then(([ser, st, days, slow]) => {
     const rows = ser.rows || ser, L = st.last || {}, D = Array.isArray(days) ? days : days.days || [];

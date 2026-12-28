@@ -45,6 +45,8 @@ window.HDX_INDICES = [
   { slug: 'birth', name: 'BIRTH ETA', kind: 'year', deep: true, s: 1, l: 'birth', title: 'Year the first human is born outside Earth', sub: 'The year the first human is born outside Earth: in orbit, on the Moon, on Mars or on the way, median of ten',
     q: 'BIRTH: the first human being born outside Earth: in orbit, on the Moon, on Mars, or in transit. Probability that this will ever happen, and the year you expect it. Median estimate, no upper limit.',
     second: { s: 2, l: 'birthp', label: () => 'Probability it ever happens', kind: 'pct' } },
+  { slug: 'optout', name: 'OPT OUT', kind: 'year', deep: true, s: 1, l: 'optout', title: 'Year nobody can live unrecorded any more', sub: 'The year from which almost nobody on Earth can live without being recorded and analysed by machines, even without a phone, accounts or cards, median of ten',
+    q: 'OPT_OUT: an ordinary adult tries as hard as they can to live without being recorded and analysed by automated systems: no phone, no accounts, cash only, far from big cities, asking others not to film them. The year from which this no longer works, for almost everyone on Earth, whatever they do. Median estimate. If it already does not work, the year when it stopped; 2101 stands for after 2100 or never.' },
   { slug: 'origin', name: 'ORIGIN', kind: 'pct', deep: true, s: 1, l: 'origin_bio', title: 'If contact comes: they seeded life on Earth', sub: 'If we ever meet another civilization: probability that it is where our life comes from, average of ten',
     q: 'ORIGIN: suppose humanity does one day make contact with an extraterrestrial technological civilization. Given that contact happens: the probability that they are our biological origin (they deliberately seeded or engineered life on Earth, or they and we descend from the same deliberately seeded life), and the probability that they are a machine or digital intelligence that created, launched or simulates the world we live in. The two are not exclusive.',
     first: 'Seeded us', second: { s: 2, l: 'origin_dig', head: 'Simulate us', label: () => 'Probability that we are their simulation', kind: 'pct' } }
@@ -68,7 +70,7 @@ window.HDX = (() => {
   const fmt = (ix, v, sec) => {
     if (v == null || Number.isNaN(v)) return '\u2014';
     const k = sec ? ix.second.kind : ix.kind;
-    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' && ix.l !== 'birth' ? 'after 2100' : String(Math.round(v));
+    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' && ix.l !== 'birth' ? (ix.l === 'optout' ? 'after 2100 or never' : 'after 2100') : String(Math.round(v));
     if (k === 'hope') return (v > 0 ? '+' : '') + v.toFixed(2);
     if (k === 'spread') return v.toFixed(1) + ' pts';
     return v.toFixed(2) + '%';

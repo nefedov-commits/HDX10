@@ -67,6 +67,7 @@ const IX = [
   { id: 'merge', tk: 'MERGE', sub: 'Year a human and an AI become one organism', s: 17, l: 'merge', kind: 'year', p: { s: 18, l: 'mergep' } },
   { id: 'cult', tk: 'CULT', sub: 'Year a religion around an AI reaches 20 million followers', s: 19, l: 'cult', kind: 'year', p: { s: 20, l: 'cultp' } },
   { id: 'birth', tk: 'BIRTH', sub: 'Year the first human is born outside Earth', deep: 'birth', kind: 'year', p: { deep: 'birthp' } },
+  { id: 'optout', tk: 'OPT OUT', sub: 'Year nobody can live unrecorded any more, even without a phone, accounts or cards', deep: 'optout', kind: 'year', cap: 2100 },
   { id: 'sim', tk: 'SIMULATION', sub: 'Probability our universe is a simulation', s: 12, l: 'sim', kind: 'pct' },
   { id: 'built', tk: 'BUILT TO BUILD', sub: 'Probability humanity exists in order to create AI', s: 13, l: 'built', kind: 'pct' },
 ];
@@ -103,7 +104,7 @@ Promise.all([
     const stillSince = stamps[firstIdx + k];
     const deepKey = ix.deep || DKEY[ix.id];
     const onMain = D?.promoted && deepKey && D.promoted[deepKey];
-    const status = onMain ? `<span class="frozen" style="color:var(--warn);border-color:#5a4a20">on the main exchange</span>` : !since ? '<span class="moved">first quote tomorrow at the opening bell</span>' : k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
+    const status = onMain ? `<span class="frozen" style="color:var(--warn);border-color:#5a4a20">on the main exchange</span>` : !since ? '<span class="moved">first quote at the next opening bell</span>' : k === 0 ? `<span class="frozen">unmoved since ${dd(since)}</span>` : `<span class="moved">last moved ${dd(stillSince)}</span>`;
     const p = ix.p ? (ix.p.deep ? D?.composite?.[ix.p.deep] ?? null : rows.at(-1)[ix.p.s]) : null;
     const models = Object.keys(NAMES).map(t => [t, ix.deep ? D?.quotes?.[t]?.[ix.deep] : st.last?.[t]?.[ix.l]]).filter(x => x[1] != null).sort((a, b) => a[1] - b[1]);
     const lo = models[0], hi = models.at(-1);
@@ -115,7 +116,7 @@ Promise.all([
       ${p != null ? `<div class="sec">Probability it ever happens: ${p.toFixed(1)}%</div>` : ''}${extra}
       ${status}
       ${spark(vals, ix.kind)}
-      <div class="who">${models.map(([t, v]) => `<span>${NAMES[t]}</span><span${t === lo[0] || t === hi[0] ? ' class="mx"' : ''}>${fmt(v, ix.kind)}</span>`).join('')}</div>
+      <div class="who">${models.map(([t, v]) => `<span>${NAMES[t]}</span><span${t === lo[0] || t === hi[0] ? ' class="mx"' : ''}>${ix.cap && v > ix.cap ? 'after 2100 or never' : fmt(v, ix.kind)}</span>`).join('')}</div>
     </div>`;
   }).join('');
   document.getElementById('grid').innerHTML = html;

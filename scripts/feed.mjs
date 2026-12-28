@@ -30,7 +30,7 @@ for (const f of weeks) {
 }
 
 const deep = rd('data/deep/series.json', []);
-const NAMES = { labor: 'LABOR', contact: 'CONTACT', qday: 'Q-DAY', peace: 'PEACE', merge: 'MERGE', cult: 'CULT', birth: 'BIRTH', sim: 'SIMULATION', built: 'BUILT TO BUILD', mergep: 'MERGE odds', cultp: 'AI CULT odds', birthp: 'BIRTH odds', origin_bio: 'ORIGIN bio', origin_dig: 'ORIGIN digital' };
+const NAMES = { labor: 'LABOR', contact: 'CONTACT', qday: 'Q-DAY', peace: 'PEACE', merge: 'MERGE', cult: 'CULT', birth: 'BIRTH', optout: 'OPT OUT', sim: 'SIMULATION', built: 'BUILT TO BUILD', mergep: 'MERGE odds', cultp: 'AI CULT odds', birthp: 'BIRTH odds', origin_bio: 'ORIGIN bio', origin_dig: 'ORIGIN digital' };
 for (const day of fs.existsSync(path.join(ROOT, 'data/deep/days')) ? fs.readdirSync(path.join(ROOT, 'data/deep/days')) : []) {
   const d = rd('data/deep/days/' + day, null); if (!d || !d.moves || !Object.keys(d.moves).length) continue;
   const list = Object.entries(d.moves).map(([k, v]) => `${NAMES[k] || k} ${v > 0 ? '+' : ''}${v}`).join(', ');

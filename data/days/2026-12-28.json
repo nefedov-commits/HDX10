@@ -1463,6 +1463,67 @@
     "N080",
     "N013"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-28T09:01:22.236Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3637,
+    "completion_tokens": 1221,
+    "total_tokens": 4858,
+    "cost": 0.029226,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.029226,
+     "upstream_inference_prompt_cost": 0.010911,
+     "upstream_inference_completions_cost": 0.018315
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 990,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.6,
+   "d": 18.3,
+   "asi": 2034,
+   "pasi": 5,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 17.5,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    23.5,
+    10
+   ],
+   "pause": 18,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "assessment": "Growing focus on automated AI research slightly accelerates near-term AGI and ASI probabilities, while tightened US chip export controls and Singapore's smuggling crackdown modestly reinforce the US lead. Domestic AI governance efforts in China and new cryptanalysis safeguards at DeepMind are encouraging, though a weaker UN and military robotics competition weigh against a binding international pause.",
+   "top": "N048",
+   "considered": [
+    "N063",
+    "N018",
+    "N091",
+    "N014",
+    "N001",
+    "N080",
+    "N013",
+    "N110",
+    "N045"
+   ]
   }
  ]
 }

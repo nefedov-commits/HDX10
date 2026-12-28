@@ -23,10 +23,17 @@ a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
 .wrap{max-width:1100px;margin:0 auto;padding:34px max(4vw,16px) 60px}
 h1{font:700 clamp(46px,11vw,104px)/.95 var(--cond);margin:0 0 16px;letter-spacing:-.01em}
 .lead{font:500 clamp(18px,3.4vw,24px)/1.4 var(--mono);margin:0;color:#cbd3dc}.lead b{font-weight:500;color:var(--ink);display:block}
+.you{margin-top:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0 14px}
+.ask{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 clamp(18px,3vw,22px) var(--mono)}.ask label{color:var(--dim);flex-basis:auto}
+.ask input,.ask select{font:500 clamp(18px,3vw,22px) var(--mono);color:var(--ink);background:var(--panel);border:1px solid #3a4552;border-radius:4px;padding:8px 10px;height:46px}.ask input{width:7.5em}.ask input::placeholder{color:#55606d}
+.ask input:focus-visible,.ask select:focus-visible{outline:2px solid var(--warn);outline-offset:1px}
+#worth{display:block;font:500 clamp(18px,3.4vw,24px)/1.4 var(--mono);color:#cbd3dc}#worth:not(:empty){margin-top:16px}#worth b{display:block;font:500 clamp(42px,9vw,76px)/1.05 var(--mono);color:var(--warn)}
+.hint{color:var(--dim);font-size:13px;margin:12px 0 0}
+.r.me .n b,.r.me .v{color:var(--warn)}.r.me .bar i{background:var(--warn)}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-top:34px;align-items:start}
 .board{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 18px 14px}
 .name{font:600 15px/1.35 var(--cond);color:var(--dim)}.name b{display:block;color:var(--ink);font-size:20px}
-.r{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0 11px;border-top:1px solid var(--line)}.name+.r{margin-top:12px}
+.r{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0 11px;border-top:1px solid var(--line)}#list{margin-top:12px}
 .n b{display:block;font:600 16px var(--cond);letter-spacing:.03em}.n span,.t{color:var(--dim);font-size:13px}
 .v{font:500 32px/1.1 var(--mono);text-align:right;align-self:center}
 .bar{grid-column:1/-1;height:5px;background:#1a2027;border-radius:3px;margin-top:5px}.bar i{display:block;height:5px;background:#dfe8f2;border-radius:3px;min-width:3px}
@@ -52,6 +59,11 @@ h2{font:700 clamp(26px,5vw,38px)/1.1 var(--cond);margin:52px 0 6px}.sub{color:va
 <main class="wrap">
 <h1>Not for you</h1>
 <p class="lead">The water runs. The lights are on. <b>Not for you.</b></p>
+<form class="you" id="you" autocomplete="off" hidden>
+<div class="ask"><label for="amt">My work costs</label><input id="amt" type="text" inputmode="decimal" placeholder="0" maxlength="12"><select id="cur" aria-label="Currency"></select><select id="per" aria-label="Period"><option value="1">an hour</option><option value="173.33">a month</option></select></div>
+<output id="worth" for="amt cur per"></output>
+<p class="hint">Counted in your browser. Nothing is sent or kept. A month is 173 hours.</p>
+</form>
 <div class="two">
 <section class="board"><div class="name"><b>HUMAN/GPU</b>Machine hours that one hour of human work buys</div><div id="rows"><p class="t">Loading…</p></div>
 <p class="w">If the rate goes up, people are not getting dearer. Machines are getting cheaper.</p>
@@ -75,8 +87,29 @@ const NAMES = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mis
 const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const day = d => new Date(d.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 fetch('/data/notforyou/latest.json', { cache: 'no-store' }).then(r => r.json()).then(L => {
-  const top = Math.max(...L.regions.map(r => r.rate));
-  $('rows').outerHTML = L.regions.map(r => `<div class="r"><div class="n"><b>${esc(r.name)}</b><span>$${r.usd.toFixed(2)} an hour · ${esc(r.basis)}</span></div><div class="v">${r.rate.toFixed(2)}</div><div class="bar"><i style="width:${r.rate / top * 100}%"></i></div>${r.rate < 1 ? `<div class="t">${Math.round(r.rate * 60)} machine minutes for a human hour</div>` : ''}</div>`).join('');
+  $('rows').insertAdjacentHTML('beforebegin', '<div id="list"></div>'); $('rows').remove();
+  const list = me => {
+    const R = me ? [...L.regions, me].sort((a, b) => b.rate - a.rate) : L.regions, top = Math.max(...R.map(r => r.rate));
+    $('list').innerHTML = R.map(r => `<div class="r${r === me ? ' me' : ''}"><div class="n"><b>${esc(r.name)}</b><span>$${r.usd.toFixed(2)} an hour · ${esc(r.basis)}</span></div><div class="v">${r.rate.toFixed(r.rate < 100 ? 2 : 0)}</div><div class="bar"><i style="width:${r.rate / top * 100}%"></i></div>${r.rate < 1 ? `<div class="t">${mins(r.rate)} for a human hour</div>` : ''}</div>`).join('');
+  };
+  const mins = x => { const m = x * 60; return m < 1 ? `${Math.max(1, Math.round(m * 60))} machine seconds` : `${Math.round(m)} machine minute${Math.round(m) === 1 ? '' : 's'}`; };
+  list();
+  // your hour
+  const FX = { USD: 1, ...Object.fromEntries(Object.entries(L.fx).filter(([k, v]) => /^[A-Z]{3}$/.test(k) && v > 0)) };
+  const land = (navigator.language || '').split('-')[1] || (navigator.language || '').toUpperCase().slice(0, 2), OWN = { US: 'USD', GB: 'GBP', PL: 'PLN', CH: 'CHF', SE: 'SEK', CZ: 'CZK', CS: 'CZK', TR: 'TRY', IN: 'INR', JP: 'JPY', JA: 'JPY', KR: 'KRW', KO: 'KRW', BR: 'BRL', MX: 'MXN', ZA: 'ZAR', CA: 'CAD', AU: 'AUD', CN: 'CNY', DE: 'EUR', FR: 'EUR', IT: 'EUR', ES: 'EUR', NL: 'EUR', AT: 'EUR', BE: 'EUR', PT: 'EUR', IE: 'EUR', FI: 'EUR', GR: 'EUR' };
+  const first = OWN[land] in FX ? OWN[land] : 'USD';
+  $('cur').innerHTML = Object.keys(FX).sort((a, b) => (b === first) - (a === first) || (b === 'USD') - (a === 'USD') || (b === 'EUR') - (a === 'EUR') || a.localeCompare(b)).map(k => `<option>${k}</option>`).join('');
+  const num = t => { t = t.replace(/[\s\u00a0'’]/g, ''); t = /[.,]\d{3}$/.test(t) && !/^0/.test(t) || /[.,].*[.,]/.test(t) ? t.replace(/[.,](?=\d{3}(\D|$))/g, '').replace(',', '.') : t.replace(',', '.'); return /^\d*\.?\d*$/.test(t) ? parseFloat(t) : NaN; };
+  const tell = () => {
+    const usd = num($('amt').value) / FX[$('cur').value] / +$('per').value;
+    if (!(usd > 0) || usd > 1e7) { $('worth').innerHTML = ''; list(); return; }
+    const me = { name: 'YOU', usd, rate: usd / L.gpu.usd, basis: 'your own figure' };
+    const up = L.regions.filter(r => r.rate > me.rate).at(-1), low = L.regions.find(r => r.rate <= me.rate), T = { usa: 'the USA', europe: 'Europe', china: 'China', india: 'India', africa: 'Africa' };
+    const place = !up ? 'Above the USA. For now.' : !low ? 'Below every region in the table.' : `Between ${T[low.id]} and ${T[up.id]}. For now.`;
+    $('worth').innerHTML = `<b>${me.rate < 1 ? mins(me.rate).replace('machine ', '') : (me.rate < 100 ? me.rate.toFixed(1) : Math.round(me.rate).toLocaleString('en-GB')) + ' hours'}</b>of a machine for one hour of you. ${place}`;
+    list(me);
+  };
+  ['amt', 'cur', 'per'].forEach(i => $(i).addEventListener('input', tell)); $('you').addEventListener('submit', e => { e.preventDefault(); $('amt').blur(); }); $('you').hidden = false;
   $('gpu').textContent = `One hour of an NVIDIA H100: $${L.gpu.usd.toFixed(2)}, on demand, ${L.gpu.providers} providers, ${day(L.updated)}.`;
   const C = L.cut, q = Object.entries(C.quotes).sort((a, b) => b[1].p - a[1].p), tally = k => { const n = {}; q.forEach(([, x]) => n[x[k]] = (n[x[k]] || 0) + 1); return Object.entries(n).sort((a, b) => b[1] - a[1]); };
   const w = Object.fromEntries(tally('what')), mv = C.prev == null ? '' : ` · ${C.avg > C.prev ? '▲' : C.avg < C.prev ? '▼' : '='} ${Math.abs(C.avg - C.prev).toFixed(1)}`;
@@ -84,7 +117,7 @@ fetch('/data/notforyou/latest.json', { cache: 'no-store' }).then(r => r.json()).
   $('models').innerHTML = q.map(([k, x]) => `<div class="m"><span>${NAMES[k]}</span><span class="bar"><i style="width:${x.p}%"></i></span><span>${x.p}%</span></div>`).join('');
   $('facts').innerHTML = `<div><dt>First to go</dt><dd>power ${w.electricity || 0}<br>water ${w.water || 0}</dd></div><div><dt>Where first</dt><dd>${tally('where').slice(0, 3).map(([c, n]) => esc(c.replace('United States', 'USA')) + ' ' + n).join('<br>')}</dd></div><div><dt>Asked</dt><dd>${day(C.date).replace(/ \d{4}$/, '')}</dd></div>`;
   $('notes').innerHTML = q.map(([k, x]) => `<article class="note"><h3>${NAMES[k]}</h3><p class="off"><span class="lbl">The notice</span>${esc(x.announcement)}</p><p class="own"><span class="lbl">Its own words</span>${esc(x.line)}</p></article>`).join('');
-}).catch(() => { $('rows').textContent = 'Could not load the data.'; });
+}).catch(() => { const x = $('rows') || $('list'); if (x) x.textContent = 'Could not load the data.'; });
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

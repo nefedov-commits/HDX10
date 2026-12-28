@@ -18,7 +18,7 @@ const get = async u => { const r = await fetch(u, { headers: { 'User-Agent': 'HD
 try {
   const g = await (await get('https://priceofcompute.com/api/v1/prices/h100-sxm')).json(), p = Number(g.prices?.on_demand?.usd_per_gpu_hr);
   if (!(p > 0.2 && p < 50)) throw new Error('implausible H100 price: ' + p);
-  let fx = L.fx; try { const f = await (await get('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,CNY')).json(); if (f.rates?.EUR && f.rates?.CNY) fx = { date: f.date, ...f.rates }; } catch (e) { log('fx kept:', e.message); }
+  let fx = L.fx; try { const f = await (await get('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,CNY,GBP,PLN,CHF,SEK,CZK,TRY,INR,JPY,KRW,BRL,MXN,ZAR,CAD,AUD')).json(); if (f.rates?.EUR && f.rates?.CNY) fx = { date: f.date, ...f.rates }; } catch (e) { log('fx kept:', e.message); }
   if (!fx) throw new Error('no exchange rates');
   L.gpu = { usd: p, day: g.day, providers: g.prices.on_demand.providers }; L.fx = fx;
   L.regions = W.map(w => { const usd = w.usd ?? w.local / fx[w.cur]; return { id: w.id, name: w.name, usd: +usd.toFixed(2), rate: +(usd / p).toFixed(3), basis: w.basis }; });

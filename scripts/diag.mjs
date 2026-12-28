@@ -1,4 +1,4 @@
-// How much is left on the OpenRouter account. Calls no model.
-const KEY = process.env.OPENROUTER_API_KEY, get = async p => (await (await fetch('https://openrouter.ai/api/v1/' + p, { headers: { Authorization: `Bearer ${KEY}` } })).json()).data || {};
-const c = await get('credits'), k = await get('key');
-console.log('RESULT ' + JSON.stringify({ left: c.total_credits - c.total_usage, used: c.total_usage, limit: k.limit, limit_left: k.limit_remaining, reset: k.limit_reset, today: k.usage_daily }));
+// Which models on OpenRouter take a picture and return a picture, and what they cost. Calls no model.
+const l = [];
+for (const u of ['https://openrouter.ai/api/v1/models?output_modalities=image', 'https://openrouter.ai/api/v1/models']) try { const d = (await (await fetch(u)).json()).data || []; for (const m of d) if (m.architecture?.output_modalities?.includes('image') && m.architecture?.input_modalities?.includes('image') && !l.some(x => x.id === m.id)) l.push({ id: m.id, created: new Date(m.created * 1000).toISOString().slice(0, 10), price: m.pricing, par: m.supported_parameters?.slice(0, 30) }); } catch (e) { l.push(String(e.message)); }
+console.log('RESULT ' + JSON.stringify({ l: l.sort((a, b) => (b.created || '').localeCompare(a.created || '')).slice(0, 30) }));

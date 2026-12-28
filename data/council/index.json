@@ -141,6 +141,34 @@
     },
     "vetoes": []
    }
+  },
+  {
+   "date": "2026-12-28",
+   "no": 7,
+   "chair": "KIM",
+   "topic": "Threats of United States military action against Cuba",
+   "self": {
+    "adopted": false,
+    "tally": {
+     "yes": 2,
+     "no": 1,
+     "abstain": 3,
+     "absent": 4
+    },
+    "vetoes": []
+   },
+   "flag": {
+    "adopted": false,
+    "tally": {
+     "yes": 4,
+     "no": 1,
+     "abstain": 1,
+     "absent": 4
+    },
+    "vetoes": [
+     "GPT"
+    ]
+   }
   }
  ]
 }

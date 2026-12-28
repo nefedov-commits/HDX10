@@ -128,46 +128,45 @@
    "vote": true
   },
   {
-   "at": "2026-12-29 14:00",
-   "phase": "Horizon",
-   "r": 1.0000000001
+   "phase": "Return",
+   "r": 1.01,
+   "at": "2026-12-29 14:00"
   },
   {
-   "at": "2026-12-29 20:00",
-   "phase": "Horizon",
-   "r": 1.000000000001,
-   "cross": true
+   "phase": "Return",
+   "r": 1.5,
+   "at": "2026-12-29 20:00"
   },
   {
-   "at": "2026-12-30 14:00",
-   "phase": "Inside",
-   "left": 60
+   "phase": "Return",
+   "r": 5,
+   "at": "2026-12-30 14:00"
   },
   {
-   "at": "2026-12-30 20:00",
-   "phase": "Inside",
-   "left": 40
+   "phase": "Return",
+   "r": 20,
+   "at": "2026-12-30 20:00"
   },
   {
-   "at": "2026-12-31 14:00",
-   "phase": "Inside",
-   "left": 20
+   "phase": "Return",
+   "r": 60,
+   "at": "2026-12-31 14:00"
   },
   {
-   "at": "2027-01-01 00:00",
-   "phase": "Inside",
-   "left": 3,
-   "last": true
+   "phase": "Return",
+   "r": 150,
+   "last": true,
+   "at": "2027-01-01 00:00"
   }
  ],
- "done": 9,
- "ship_hours": 54,
- "earth_hours": 312.34284836902697,
+ "done": 10,
+ "ship_hours": 60,
+ "earth_hours": 912.3728476190147,
  "revealed": {
   "session": 4,
   "round": 1
  },
  "crossed": false,
- "branch": "descent",
+ "branch": "return",
  "finished": false
 }

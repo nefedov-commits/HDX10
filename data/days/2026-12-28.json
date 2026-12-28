@@ -1888,6 +1888,55 @@
     "N063",
     "N002"
    ]
+  },
+  {
+   "slot": 10,
+   "t": "2026-12-28T16:01:22.360Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3311,
+    "completion_tokens": 277,
+    "total_tokens": 3588,
+    "cost": 0.0034115,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0034115,
+     "upstream_inference_prompt_cost": 0.0025528,
+     "upstream_inference_completions_cost": 0.0008587
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 145,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 11,
+   "d": 24,
+   "asi": 2034,
+   "pasi": 11,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 37,
+   "pgy": 2027,
+   "race": [
+    50,
+    34,
+    16
+   ],
+   "pause": 8,
+   "pick": "Google",
+   "own": 1.5,
+   "trust": 32.5,
+   "assessment": "The emphasis on automated AI research slightly raises my near-term AGI and ASI estimates, while continued US-China competition and weak prospects for binding oversight leave the broader outlook unchanged."
   }
  ]
 }

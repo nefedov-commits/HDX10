@@ -143,6 +143,18 @@
    "ship_hours": 72,
    "decision": null,
    "cost_usd": 0.8119
+  },
+  {
+   "n": 13,
+   "at": "2026-12-28 20:30",
+   "phase": "Inside",
+   "r": null,
+   "dilation": null,
+   "left": 60,
+   "earth_hours": 6600645.664059624,
+   "ship_hours": 72,
+   "decision": null,
+   "cost_usd": 0.7825
   }
  ],
  "started": "2026-12-24T13:01:22.825Z",
@@ -201,7 +213,7 @@
  ],
  "total": 16,
  "finished": false,
- "next": "2026-12-28 20:30",
+ "next": "2026-12-29 20:00",
  "branch": "forced",
  "crossed": true,
  "revealed": {

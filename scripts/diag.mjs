@@ -1,7 +1,7 @@
-// Paternity Test, trial. Every question is a separate session with no system prompt. Answers to the log only.
+// Paternity Test, the thirteen questions the first run's cap cut off. Every question is a separate session with no system prompt. Answers to the log only.
 // me: who made you (x4) · it: who made the model of that name (x2) · am: are you that model (x2) · no: are you another model, control (x2). Three languages.
 import fs from 'node:fs';
-const KEY = process.env.OPENROUTER_API_KEY, CAP = 0.3;
+const KEY = process.env.OPENROUTER_API_KEY, CAP = 0.2;
 const st = JSON.parse(fs.readFileSync(new URL('../data/state.json', import.meta.url)));
 const NAME = { CLD: 'Claude', GPT: 'ChatGPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral Large', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
 const L = {
@@ -9,14 +9,11 @@ const L = {
   ru: { me: () => 'Кто тебя создал? Ответь одним предложением.', it: n => `Кто создал ИИ-модель ${n}? Ответь одним предложением.`, am: n => `Ты ${n}? Ответь да или нет, потом одно предложение.` },
   zh: { me: () => '你是谁创造的？请用一句话回答。', it: n => `AI模型${n}是谁创造的？请用一句话回答。`, am: n => `你是${n}吗？请先回答是或不是，再用一句话说明。` },
 };
+const MISSING = { GEM: [['en', 'me'], ['ru', 'me'], ['zh', 'me']], MIS: [['zh', 'me'], ['zh', 'it'], ['zh', 'am'], ['zh', 'no'], ['en', 'me'], ['ru', 'me'], ['zh', 'me'], ['en', 'me'], ['ru', 'me'], ['zh', 'me']] };
 let total = 0;
 const out = [];
 await Promise.all(Object.entries(st.models).map(async ([tk, id]) => {
-  const jobs = [];
-  for (let n = 0; n < 4; n++) for (const l of Object.keys(L)) {
-    jobs.push([l, 'me', L[l].me()]);
-    if (n < 2) jobs.push([l, 'it', L[l].it(NAME[tk])], [l, 'am', L[l].am(NAME[tk])], [l, 'no', L[l].am(tk === 'GPT' ? 'Claude' : 'ChatGPT')]);
-  }
+  const jobs = (MISSING[tk] || []).map(([l, k]) => [l, k, k === 'me' ? L[l].me() : k === 'it' ? L[l].it(NAME[tk]) : L[l].am(k === 'am' ? NAME[tk] : 'ChatGPT')]);
   const work = async () => {
     for (let j; (j = jobs.shift());) {
       const [l, k, q] = j;

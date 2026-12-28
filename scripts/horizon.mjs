@@ -20,7 +20,7 @@ const DIR = process.env.HZ_DIR || 'horizon';
 const log = (...a) => console.log('[horizon]', ...a);
 const readJSON = async (rel, def) => { try { return JSON.parse(await fs.readFile(path.join(DATA, rel), 'utf8')); } catch { return def; } };
 const writeJSON = async (rel, obj) => { const f = path.join(DATA, rel); await fs.mkdir(path.dirname(f), { recursive: true }); await fs.writeFile(f, JSON.stringify(obj, null, 1) + '\n'); };
-const words = (s, n) => String(s ?? '').trim().split(/\s+/).filter(Boolean).slice(0, n).join(' ');
+const words = (s, n) => { const w = String(s ?? '').trim().split(/\s+/).filter(Boolean); return w.slice(0, n).join(' ') + (w.length > n ? '…' : ''); };
 
 // ---------- crew (drawn by lot) ----------
 const ROLES = [

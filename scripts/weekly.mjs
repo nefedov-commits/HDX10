@@ -60,12 +60,13 @@ const dis = day => { if (!day?.per) return null; const h = sd(TKS.map(t => day.p
 // 1. the board: every index, start of week to close
 const board = IX.map(ix => {
   // an index launched during the week starts from its first close
+  const first = val(BASE, ix) != null ? null : WEEK.find(d => val(d, ix) != null)?.date || null;
   const a = val(BASE, ix) ?? WEEK.map(d => val(d, ix)).find(v => v != null) ?? null, b = val(CLOSE, ix);
-  if (a == null || b == null) return { ...ix, from: a, to: b, ch: null, score: 0 };
+  if (a == null || b == null) return { ...ix, from: a, to: b, first, ch: null, score: 0 };
   const ch = b - a;
   // weight: percentages by relative move, years by whole years (closer years weigh more)
   const score = ix.kind === 'pct' ? (Math.abs(ch) >= 0.3 ? Math.abs(ch) / Math.max(a, 1) : 0) : (Math.abs(Math.round(b) - Math.round(a)) >= 1 ? Math.abs(Math.round(b) - Math.round(a)) / Math.max(5, Math.min(a, b) - 2026) : 0);
-  return { ...ix, from: a, to: b, ch, score };
+  return { ...ix, from: a, to: b, first, ch, score };
 });
 const moves = board.filter(x => x.score > 0).sort((x, y) => y.score - x.score);
 const big = moves.find(x => !['h', 'd'].includes(x.k)) || null;   // HEAVEN and DOOM already lead the digest
@@ -203,7 +204,7 @@ ${shock ? `<h2>The sharpest turn</h2>
 ${shock.q.assessment ? `<p>“${esc(shock.q.assessment)}”</p>` : ''}</div>` : ''}
 <h2>All indices</h2>
 <table class="mt"><thead><tr><th>Index</th><th class="n">${fmtD(BASE.date)}</th><th class="n">${fmtD(CLOSE.date)}</th><th class="n">Week</th></tr></thead><tbody>
-${board.map(x => `<tr><td><a href="/${x.slug}/">${esc(x.name)}</a></td><td class="n">${fmt(x.from, x.kind, x.slug)}</td><td class="n">${fmt(x.to, x.kind, x.slug)}</td>${chgCell(x)}</tr>`).join('\n')}
+${board.map(x => `<tr><td><a href="/${x.slug}/">${esc(x.name)}</a></td><td class="n">${fmt(x.from, x.kind, x.slug)}${x.first ? `<br><span class="dim small">${fmtD(x.first)}</span>` : ''}</td><td class="n">${fmt(x.to, x.kind, x.slug)}</td>${chgCell(x)}</tr>`).join('\n')}
 </tbody></table>
 <p class="small dim">${quotes.length} quotes over ${WEEK.length} trading days. Free to quote and reproduce with credit, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: “HDX10 Weekly ${ID}, hdx10.com/weekly/${ID}”. <a href="/press/">Press kit</a></p>
 <div class="nav2"><span>__PREV__</span><span>__NEXT__</span></div>

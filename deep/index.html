@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Time — HDX10</title>
-<meta name="description" content="The slow board of HDX10: ten AI models on questions where a century changes nothing. Contact, peace, labor, quantum day, merging, AI religion, simulation.">
+<meta name="description" content="The slow board of HDX10: ten AI models answer the slow questions once a day. A number stays here while it stands still and returns to the main board when it moves.">
 <link rel="canonical" href="https://hdx10.com/deep/">
 <meta property="og:title" content="Deep Time — HDX10">
-<meta property="og:description" content="The slow board: ten AI models on questions where a century changes nothing.">
+<meta property="og:description" content="The slow board: a number stays here while it stands still and returns to the main board when it moves.">
 <meta property="og:image" content="https://hdx10.com/og/deep.png">
 <meta name="twitter:image" content="https://hdx10.com/og/deep.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -50,8 +50,9 @@ svg.sp{display:block;width:100%;height:44px;margin:10px 0 6px}
 <main class="wrap">
 <div class="kick">HDX10 · the slow board</div>
 <h1>Deep Time</h1>
-<p class="lead">Questions on which a day's news changes nothing: when we meet another civilization, when the last war ends, when a human and a machine become one. Ten AI models answer them once a day. Most of these numbers have not moved since the exchange opened. That is the reading.</p>
+<p class="lead">Slow questions: when we meet another civilization, when the last war ends, when a human and a machine become one. Ten AI models answer them once a day, without the news. A number stays on this board while it stands still. That is the reading.</p>
 <p class="lead" style="font-size:15px;color:var(--dim)">The rule: any index here that moves at all (0.3 points for a probability, one year for a year) goes back on the main exchange. It returns to Deep Time after seven days without a bigger move: 2 points, or 2% of its distance from today.</p>
+<p class="lead" id="away" style="font-size:15px;color:var(--dim)" hidden></p>
 <div class="grid" id="grid"><p class="dim">Loading…</p></div>
 <p class="foot" id="foot"></p>
 </main>
@@ -118,6 +119,9 @@ Promise.all([
     </div>`;
   }).join('');
   document.getElementById('grid').innerHTML = html;
+  const away = IX.filter(ix => D?.promoted?.[ix.deep || DKEY[ix.id]]).map(ix => `<a href="/${ix.id === 'sim' ? 'simulation' : ix.id}/">${ix.tk}</a>`);
+  if (D?.promoted?.origin_bio || D?.promoted?.origin_dig) away.push('<a href="/origin/">ORIGIN</a>');
+  if (away.length) { const a = document.getElementById('away'); a.hidden = false; a.innerHTML = 'They moved and are on the main exchange now: ' + away.join(', ') + '.'; }
   document.getElementById('foot').innerHTML = `Asked once a day, at the opening bell. Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
 }).catch(() => { document.getElementById('grid').textContent = 'Could not load the data.'; });
 </script>

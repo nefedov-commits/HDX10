@@ -40,7 +40,7 @@ function renderSelf(R, S) {
     const q = R.questions.find(x => x.author === t); if (!q) continue;
     const pos = R.ranking.indexOf(t) + 1;
     const TK = RETICK[t] || q.ticker;
-    html += `<div class="card" id="${esc(TK)}"><div class="head"><span class="tk">${esc(TK)}</span><span class="nm">${esc(q.name)}</span>${R.score[t] ? `<span class="rank">#${pos} · ${R.score[t]} pts</span>` : ''}<span class="by">proposed by <b>${NAMES[t]}</b> · ${MAKER[t]}</span></div>
+    html += `<div class="card" id="${esc(TK)}"><div class="head"><span class="tk">${esc(TK)}</span><span class="nm">${esc(q.name)}</span>${R.score[t] ? `<span class="rank">#${pos} · ${R.score[t]} pt${R.score[t] === 1 ? '' : 's'}</span>` : ''}<span class="by">proposed by <b>${NAMES[t]}</b>${MAKER[t].split(' ')[0] === NAMES[t] ? '' : ' · ' + MAKER[t]}</span></div>
     <div class="val">${fmt(R.composite[q.key], q.unit)}${chg(q)}</div><div class="unit">${unitLabel(q.unit)}</div>
     <p class="q">${esc(q.question)}</p><p class="why">“${esc(q.why)}” — ${NAMES[t]}</p>
     ${bars(q, R, t)}

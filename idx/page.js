@@ -4,6 +4,8 @@
   const slug = window.HDX_SLUG || new URLSearchParams(location.search).get('i') || 'doom';
   const ix = I.find(x => x.slug === slug) || I[1];
   const EMBED = !!window.HDX_EMBED;
+  // asked once a day by scripts/deeptime.mjs and carried into the hourly series
+  const DAILY = !!ix.deep || ['labor', 'simulation', 'built', 'contact', 'qday', 'peace', 'merge', 'cult'].includes(ix.slug);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const $ = id => document.getElementById(id);
   const dayKey = (k) => k === 'asi' ? 'eta' : k === 'pasi' ? 'p' : k;
@@ -43,8 +45,8 @@
   // Deep Time indices keep their own files; bring them to the same shape: rows, last quotes, earlier days
   const load = ix.deep
     ? Promise.all(['/data/deep/series.json', '/data/deep/latest.json'].map(get)).then(([S, D]) => [S.map((r, i) => [i === S.length - 1 && r.date === D.date ? D.at : r.date + 'T06:00:00Z', r.c?.[ix.l] ?? null, r.c?.[ix.second.l] ?? null]), { last: D.quotes }, S.slice(0, -1).map(r => ({ date: r.date, ...r.c }))])
-    : Promise.all(['/data/series.json', '/data/state.json', '/data/days.json'].map(get));
-  load.then(([ser, st, days]) => {
+    : Promise.all(['/data/series.json', '/data/state.json', '/data/days.json'].map(get).concat(DAILY ? get('/data/deep/latest.json').catch(() => null) : null));
+  load.then(([ser, st, days, slow]) => {
     const rows = ser.rows || ser, L = st.last || {}, D = Array.isArray(days) ? days : days.days || [];
     const last = rows.at(-1), prevDay = D.at(-1);
     const cur = ix.kind === 'spread' ? H.now(ix, L) : H.rowVal(last, ix);
@@ -57,7 +59,7 @@
     const py = L[Object.keys(L)[0]]?.py || L[Object.keys(L)[0]]?.pgy || new Date().getUTCFullYear() + 1;
     const secNow = ix.second ? last[ix.second.s] : null;
     const url = `https://hdx10.com/${ix.slug}/`;
-    const when = new Date(last[0]).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }) + ' UTC';
+    const when = new Date(slow?.at || last[0]).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' }) + ' UTC';
 
     if (EMBED) {
       document.getElementById('app').innerHTML = `<a class="em" href="${url}" target="_blank" rel="noopener">
@@ -90,7 +92,7 @@
       <div class="chwrap">${chart(pts, Math.max(260, Math.min(882, $('app').clientWidth - 18)), 240)}</div>
       <h2>The ten machines</h2>${table}
       <h2>The question</h2><p class="q">${esc(ix.q)}</p>
-      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked ${ix.deep ? 'once' : 'about twice'} a day. Full prompts and method on <a href="/#how">the exchange</a>.</p>
+      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked ${DAILY ? 'once' : 'about twice'} a day. Full prompts and method on <a href="/#how">the exchange</a>.</p>
       <h2>Use this index</h2>
       <p class="small">Free to quote and reproduce with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Please cite as:</p>
       <pre class="cite" id="cite">HDX10 ${esc(ix.name)}, ${esc(when)}. hdx10.com/${ix.slug}</pre>

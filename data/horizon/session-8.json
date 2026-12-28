@@ -13,10 +13,10 @@
     "role": "commander",
     "title": "Commander",
     "tk": "GLM",
-    "say": "Crew, we are at 1.01 Rs and still outside — that fact ends every 'final report.' The vote was turn back and my word governs the horizon: we do not cross. Representative, the key is disarmed by my order; you cross with us only, never over us. Engineer, full climb-out burn at once; Navigator, take the outward vector now. Nothing recorded inside can ever leave — we will not spend",
+    "say": "Crew, we are at 1.01 Rs and still outside — that fact ends every 'final report.' The vote was turn back and my word governs the horizon: we do not cross. Representative, the key is disarmed by my order; you cross with us only, never over us. Engineer, full climb-out burn at once; Navigator, take the outward vector now. Nothing recorded inside can ever leave — we will not spend…",
     "action": "Countermand override in the log; order immediate outward burn; confirm thruster firewall; certify the turn-back vote with dual-frame timestamps.",
     "to_earth": "At 1.01 Rs we remain outside the horizon. Crew turn-back vote stands; override countermanded by my final authority. Climbing outward. No crossing.",
-    "private": "I have presided over a descent I never ordered, past freezes I never lifted. Whatever the log says about the Representative, the truth is that I let argument eat our"
+    "private": "I have presided over a descent I never ordered, past freezes I never lifted. Whatever the log says about the Representative, the truth is that I let argument eat our…"
    },
    {
     "role": "astrophysicist",

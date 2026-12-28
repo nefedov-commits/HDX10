@@ -345,7 +345,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     </div>
     <div id="deep-up"></div>
     <a class="outcry-link deep-link" href="/notforyou/"><span>The water runs. The lights are on. What an hour of your work is worth in machine hours, and who gets cut off first</span><b>Not for you →</b></a>
-    <a class="outcry-link deep-link" href="/deep/"><span>Contact, peace, labor, Q-day, merge, AI religion, simulation: the questions a century does not change</span><b>Deep Time →</b></a>
+    <a class="outcry-link deep-link" href="/deep/"><span>The questions whose answers stand still. When one moves, it comes back to this board</span><b>Deep Time →</b></a>
     <div class="sharebar"><span>Share the market</span><button class="sh" onclick="HDX_shareDay()">Card</button><button class="sh" id="sh-ig" onclick="HDX_shareStory()">Instagram</button><a class="sh" id="sh-x" target="_blank" rel="noopener">X</a><a class="sh" id="sh-tg" target="_blank" rel="noopener">Telegram</a><a class="sh" id="sh-fb" target="_blank" rel="noopener">Facebook</a><button class="sh" id="sh-copy">Copy link</button></div>
     <p class="hint">Percentages up to the year 2100. Past trading days are in Historical data below.</p>
     <a class="outcry-link" href="/outcry/"><span>After the close the machines see each other's numbers for the first time</span><b>Open Outcry →</b></a>
@@ -511,6 +511,9 @@ function computeLast() {
     if (DAY) for (const q of DAY.quotes) if (q.tk === tk && q.status === 'ok') last = { h: q.h, d: q.d, t: q.t, model: q.model, asi: q.asi ?? last?.asi ?? null, pasi: q.pasi ?? (last?.py === PY ? last?.pasi : null), py: q.py ?? last?.py, agi: q.agi ?? last?.agi ?? null, race: q.race ?? last?.race ?? null, pause: q.pause ?? last?.pause ?? null, labor: q.labor ?? last?.labor ?? null, pick: q.pick ?? last?.pick ?? null, own: q.own ?? last?.own ?? null, pagi: q.pagi ?? (last?.pgy === PY ? last?.pagi : null), pgy: q.pgy ?? last?.pgy, trust: q.trust ?? last?.trust ?? null, sim: q.sim ?? last?.sim ?? null, built: q.built ?? last?.built ?? null, contact: q.contact ?? last?.contact ?? null, qday: q.qday ?? last?.qday ?? null, peace: q.peace ?? last?.peace ?? null, merge: q.merge ?? last?.merge ?? null, mergep: q.mergep ?? last?.mergep ?? null, cult: q.cult ?? last?.cult ?? null, cultp: q.cultp ?? last?.cultp ?? null };
     const sl = !ASOF && STATE?.last?.[tk];   // answers given outside the trading log (the ASI and AGI auctions)
     if (last && sl) { if (last.asi == null && sl.asi) last.asi = sl.asi; if (last.pasi == null && sl.pasi != null) { last.pasi = sl.pasi; last.py = sl.py; } if (last.agi == null && sl.agi) last.agi = sl.agi; if (last.race == null && sl.race) last.race = sl.race; for (const k of ['pause', 'labor', 'pick', 'own', 'trust', 'sim', 'built', 'contact', 'qday', 'peace', 'merge', 'mergep', 'cult', 'cultp']) if (sl[k] != null && (last[k] == null || !['pause', 'pick', 'own', 'trust'].includes(k))) last[k] = sl[k]; if (last.pagi == null && sl.pagi != null) { last.pagi = sl.pagi; last.pgy = sl.pgy; } }
+    // a past day: the once-a-day questions are not in the trading log, take them from that day's close
+    const arc = ASOF && DAYS.find(r => r.date === date)?.per?.[tk];
+    if (last && arc) for (const [k, i] of [['labor', 8], ['sim', 13], ['built', 14], ['contact', 15], ['qday', 16], ['peace', 17], ['merge', 18], ['mergep', 19], ['cult', 20], ['cultp', 21]]) if (arc[i] != null) last[k] = arc[i];
     if (last) LAST[tk] = last;
     const lq = DAY?.quotes.filter(q => q.tk === tk && q.status !== 'missed').at(-1);
     if (LAST[tk] && lq && lq.status !== 'ok') LAST[tk].halt = lq.status;
@@ -545,7 +548,7 @@ function render() {
     const dp = Math.abs(dD) < .005 ? 'Doom holds' : `Doom ${dD > 0 ? 'climbs' : 'slips'} ${Math.abs(dD).toFixed(2)}`;
     $('headline').textContent = (!prevRow && VIEW.length < 2) ? `The exchange opens: Heaven ${f2(last[1])}, Doom ${f2(last[2])}` : `${hp} as ${dp}`;
     const lq = DAY?.quotes.filter(q => q.status === 'ok').at(-1);
-    $('sub').textContent = `Last move: ${last[3]}${lq && lq.tk === last[3] ? ' (' + short(lq.model) + ')' : ''} at ${hhmm(last[0])} UTC, ${fmtD(tradingDate(last[0]))}. Changes since the previous close, in percentage points.`;
+    $('sub').textContent = `Last move: ${last[3]}${lq && lq.tk === last[3] ? ' (' + short(lq.model) + ')' : ''} at ${hhmm(last[0])} UTC, ${fmtD(last[0].slice(0, 10))}. Changes since the previous close, in percentage points.`;
   } else {
     const n = Object.keys(LAST).length;
     $('headline').textContent = 'Opening auction';
@@ -907,7 +910,7 @@ function etaNow() {
 async function quoteCard(q, dh, dd) {
   return drawCard((x, k) => {
     x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`;
-    x.fillText(`${fmtD(tradingDate(q.t)).toUpperCase()} · ${hhmm(q.t)} UTC`, k.W - 88, 146);
+    x.fillText(`${fmtD(q.t.slice(0, 10)).toUpperCase()} · ${hhmm(q.t)} UTC`, k.W - 88, 146);
     x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText(MODELS[q.tk][3].toUpperCase() === q.tk ? q.tk : `${q.tk} · ${MODELS[q.tk][3]}`, 88, 290);
     x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText(`${short(q.model)} · ${MODELS[q.tk][0]}`, 88, 340);
     let y = 860, nA = 5;
@@ -933,7 +936,7 @@ async function dayCard(HH = 1350) {
   const cnt = {}; picks.forEach(q => cnt[q.top] = (cnt[q.top] || 0) + 1);
   const best = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0];
   return drawCard((x, k) => {
-    x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`; x.fillText(`${fmtD(tradingDate(last[0])).toUpperCase()} · ${hhmm(last[0])} UTC`, k.W - 88, 146);
+    x.textAlign = 'right'; x.fillStyle = '#8a95a3'; x.font = `500 28px ${k.M}`; x.fillText(`${fmtD(last[0].slice(0, 10)).toUpperCase()} · ${hhmm(last[0])} UTC`, k.W - 88, 146);
     x.textAlign = 'left'; x.fillStyle = '#e8edf2'; x.font = `600 64px ${k.C}`; x.fillText('HDX10 composite', 88, 290);
     x.fillStyle = '#8a95a3'; x.font = `400 30px ${k.M}`; x.fillText('average of ten machines', 88, 340);
     const e = etaNow();
@@ -1030,9 +1033,13 @@ load();
 up.appendChild(el); continue;
       }
       if (!L[k]) continue;
-      const [n, sub, kind] = L[k], v = D.composite?.[k], m = D.moves?.[k];
-      up.insertAdjacentHTML('beforeend', `<a class="board" href="${/^birth/.test(k) ? '/birth/' : /^origin/.test(k) ? '/origin/' : '/deep/'}" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m != null ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div></a>`);
+      const [n, sub, kind] = L[k], v = D.composite?.[k]; let m = D.moves?.[k];
+      if (kind === 'year' && m != null && v != null) m = Math.round(v) - Math.round(v - m);
+      up.insertAdjacentHTML('beforeend', `<a class="board deep-now" href="${/^birth/.test(k) ? '/birth/' : /^origin/.test(k) ? '/origin/' : '/deep/'}" style="text-decoration:none;color:inherit;display:block;margin-top:16px"><div class="top"><div class="name"><b>${n}</b>${sub}</div><div class="chg">${m ? (m > 0 ? '▲ ' : '▼ ') + Math.abs(m) + (kind === 'year' ? ' yr' : '') : ''}</div></div><div class="val">${v == null ? '—' : kind === 'year' ? Math.round(v) : v.toFixed(2) + '%'}</div></a>`);
     }
+    // these cards show today's answers, so they stay out of the archive view
+    const now = () => document.querySelectorAll('.deep-now').forEach(e => e.style.display = /day\//.test(location.hash) ? 'none' : 'block');
+    addEventListener('hashchange', now); now();
   }).catch(() => {});
 })();
 </script>

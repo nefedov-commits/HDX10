@@ -1,8 +1,8 @@
 {
   "mode": "auto",
-  "at": "2026-12-28T01:41:17.340Z",
-  "day": "2026-12-26",
-  "draft": "HDX10 · close 26 Dec 2026\n\nHEAVEN 23.11 ▼0.45\nDOOM 21.86 ▲0.41\nASI ETA 2034 (▼1 yr earlier) · P(ASI in 2027) 4.5%\n\nIndex of the day: ALREADY BUILT 1.14% → 1.92% (Kimi: 3%)\n\nBiggest move: Mistral, Doom 17 → 18.5.\n\nTop story, 7 of 10 models: “At world’s biggest AI…” (Science)",
-  "ok": true,
-  "note": "already posted"
+  "at": "2026-12-28T02:34:21.672Z",
+  "day": "2026-12-27",
+  "draft": "HDX10 · close 27 Dec 2026\n\nHEAVEN 22.88 ▼0.23\nDOOM 22.08 ▲0.22\n\nIndex of the day: SIMULATION 10.45% → 9.00% (GLM: 5%)\n\nBiggest move: Qwen, Heaven 26 → 24.\n\nTop story, 9 of 10 models: “At world’s biggest AI conferenc…” (Science)\n\nINSIDER: Mistral rated news about its own lab.",
+  "ok": false,
+  "error": "token refresh: confidential 400 {\"error\":\"invalid_request\",\"error_description\":\"Value passed for the token was invalid.\"}; public 400: {\"error\":\"invalid_request\",\"error_description\":\"Value passed for the token was invalid.\"} [id 34 chars, secret 50 chars, refresh 91 chars]"
 }

@@ -2084,6 +2084,55 @@
    "own": 12.6,
    "trust": 15.8,
    "assessment": "The pool is unchanged from this morning, and the chip-export headlines still conflict on whether tighter US controls will actually bind. I treat that as weak appetite for restriction, a slight lift to diffusion and China’s race share, not a reason to move the AGI median."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-28T20:01:10.927Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3376,
+    "completion_tokens": 4095,
+    "total_tokens": 7471,
+    "cost": 0.0150358,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0150358,
+     "upstream_inference_prompt_cost": 0.0043888,
+     "upstream_inference_completions_cost": 0.010647
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3943,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22,
+   "d": 32,
+   "asi": 2033,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 35,
+   "pgy": 2027,
+   "race": [
+    56,
+    31,
+    13
+   ],
+   "pause": 3,
+   "pick": "OpenAI",
+   "own": 14,
+   "trust": 23,
+   "assessment": "Reports of automated AI research capabilities and continued geopolitical tensions, including mixed signals on US chip export controls, slightly accelerate AGI/ASI timelines, intensify the US-China race, and lower the odds of a binding international pause. These factors marginally increase my probability of DOOM."
   }
  ]
 }

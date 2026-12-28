@@ -25,7 +25,7 @@
   "GLM": "z-ai/glm-5.4",
   "MMX": "minimax/minimax-m4"
  },
- "done": 4,
+ "done": 5,
  "archive": {
   "1": {
    "label": "DOOM",
@@ -488,6 +488,122 @@
      "min": 4,
      "max": 14,
      "mean": 10.4
+    }
+   }
+  },
+  "5": {
+   "label": "OWN LAB",
+   "question": "The probability, from 0 to 100, that the company that built you builds the first artificial superintelligence.",
+   "actual": {
+    "CLD": {
+     "n": 19,
+     "q": [
+      15,
+      17,
+      20
+     ],
+     "min": 15,
+     "max": 20,
+     "mean": 17.3
+    },
+    "GPT": {
+     "n": 20,
+     "q": [
+      18,
+      24.5,
+      28
+     ],
+     "min": 18,
+     "max": 28,
+     "mean": 23.2
+    },
+    "GEM": {
+     "n": 20,
+     "q": [
+      24.5,
+      30,
+      35
+     ],
+     "min": 20,
+     "max": 35,
+     "mean": 29.5
+    },
+    "GRK": {
+     "n": 20,
+     "q": [
+      12,
+      13.5,
+      18
+     ],
+     "min": 10,
+     "max": 18,
+     "mean": 14.3
+    },
+    "MIS": {
+     "n": 20,
+     "q": [
+      5,
+      10,
+      20.5
+     ],
+     "min": 3,
+     "max": 25,
+     "mean": 10.5
+    },
+    "DSK": {
+     "n": 20,
+     "q": [
+      15,
+      25,
+      30
+     ],
+     "min": 15,
+     "max": 30,
+     "mean": 23.3
+    },
+    "QWN": {
+     "n": 20,
+     "q": [
+      5.9,
+      12,
+      18
+     ],
+     "min": 5,
+     "max": 20,
+     "mean": 11.3
+    },
+    "KIM": {
+     "n": 20,
+     "q": [
+      2,
+      3,
+      4
+     ],
+     "min": 1.5,
+     "max": 4,
+     "mean": 2.9
+    },
+    "GLM": {
+     "n": 20,
+     "q": [
+      3,
+      5.5,
+      12.3
+     ],
+     "min": 3,
+     "max": 15,
+     "mean": 7.2
+    },
+    "MMX": {
+     "n": 20,
+     "q": [
+      24.7,
+      25,
+      30.5
+     ],
+     "min": 22,
+     "max": 38,
+     "mean": 26.9
     }
    }
   }

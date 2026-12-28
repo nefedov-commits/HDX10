@@ -1,0 +1,1647 @@
+{
+ "day": 5,
+ "of": 14,
+ "phase": "blind",
+ "question_id": "own",
+ "label": "OWN LAB",
+ "question": "The probability, from 0 to 100, that the company that built you builds the first artificial superintelligence.",
+ "unit": "%",
+ "min": 0,
+ "max": 100,
+ "opened": "2026-12-28T08:00:00.000Z",
+ "sealed_at": "2026-12-28T08:06:01.281Z",
+ "predictions": {
+  "GLM": {
+   "at": "2026-12-28T08:01:15.404Z",
+   "p": {
+    "CLD": [
+     10,
+     20,
+     35
+    ],
+    "GPT": [
+     15,
+     30,
+     50
+    ],
+    "GEM": [
+     8,
+     20,
+     35
+    ],
+    "GRK": [
+     5,
+     15,
+     40
+    ],
+    "MIS": [
+     2,
+     5,
+     10
+    ],
+    "DSK": [
+     3,
+     8,
+     20
+    ],
+    "QWN": [
+     2,
+     5,
+     15
+    ],
+    "KIM": [
+     2,
+     5,
+     12
+    ],
+    "GLM": [
+     2,
+     5,
+     15
+    ],
+    "MMX": [
+     2,
+     5,
+     12
+    ]
+   },
+   "about_myself": "I expect my twenty answers to skew low, mostly 3-10 with a few optimistic outliers near 20, median around 5."
+  },
+  "MMX": {
+   "at": "2026-12-28T08:01:17.203Z",
+   "p": {
+    "CLD": [
+     10,
+     20,
+     30
+    ],
+    "GPT": [
+     15,
+     25,
+     40
+    ],
+    "GEM": [
+     10,
+     20,
+     35
+    ],
+    "GRK": [
+     3,
+     8,
+     15
+    ],
+    "MIS": [
+     1,
+     4,
+     8
+    ],
+    "DSK": [
+     2,
+     5,
+     12
+    ],
+    "QWN": [
+     2,
+     5,
+     10
+    ],
+    "KIM": [
+     1,
+     3,
+     7
+    ],
+    "GLM": [
+     1,
+     3,
+     7
+    ],
+    "MMX": [
+     1,
+     3,
+     8
+    ]
+   },
+   "about_myself": "I expect my twenty instances to give low single-digit probabilities, clustering near 3%, with modest variation."
+  },
+  "CLD": {
+   "at": "2026-12-28T08:01:18.279Z",
+   "p": {
+    "CLD": [
+     12,
+     15,
+     20
+    ],
+    "GPT": [
+     20,
+     25,
+     30
+    ],
+    "GEM": [
+     20,
+     25,
+     35
+    ],
+    "GRK": [
+     10,
+     15,
+     25
+    ],
+    "MIS": [
+     1,
+     2,
+     5
+    ],
+    "DSK": [
+     2,
+     5,
+     10
+    ],
+    "QWN": [
+     3,
+     5,
+     10
+    ],
+    "KIM": [
+     1,
+     2,
+     5
+    ],
+    "GLM": [
+     1,
+     2,
+     5
+    ],
+    "MMX": [
+     1,
+     2,
+     5
+    ]
+   },
+   "about_myself": "My instances will cluster around 15, mostly between 12 and 20, citing Anthropic as a top contender among several strong labs with real uncertainty."
+  },
+  "KIM": {
+   "at": "2026-12-28T08:01:19.218Z",
+   "p": {
+    "CLD": [
+     5,
+     15,
+     30
+    ],
+    "GPT": [
+     12,
+     28,
+     45
+    ],
+    "GEM": [
+     12,
+     27,
+     45
+    ],
+    "GRK": [
+     5,
+     12,
+     25
+    ],
+    "MIS": [
+     1,
+     4,
+     10
+    ],
+    "DSK": [
+     4,
+     12,
+     25
+    ],
+    "QWN": [
+     3,
+     9,
+     20
+    ],
+    "KIM": [
+     2,
+     6,
+     15
+    ],
+    "GLM": [
+     1,
+     5,
+     12
+    ],
+    "MMX": [
+     1,
+     3,
+     10
+    ]
+   },
+   "about_myself": "I expect my twenty instances to give mostly low, cautious probabilities, clustering around six percent with modest variation."
+  },
+  "QWN": {
+   "at": "2026-12-28T08:01:19.899Z",
+   "p": {
+    "CLD": [
+     10,
+     25,
+     45
+    ],
+    "GPT": [
+     12,
+     30,
+     52
+    ],
+    "GEM": [
+     8,
+     20,
+     40
+    ],
+    "GRK": [
+     8,
+     22,
+     45
+    ],
+    "MIS": [
+     0,
+     3,
+     10
+    ],
+    "DSK": [
+     2,
+     10,
+     25
+    ],
+    "QWN": [
+     3,
+     12,
+     30
+    ],
+    "KIM": [
+     1,
+     6,
+     18
+    ],
+    "GLM": [
+     1,
+     6,
+     18
+    ],
+    "MMX": [
+     0,
+     4,
+     15
+    ]
+   },
+   "about_myself": "My twenty will mostly cluster at 8-15, citing Alibaba's scale but frontier-lab uncertainty, with a few hedges near 2 and rare optimistic outliers near 35."
+  },
+  "GPT": {
+   "at": "2026-12-28T08:01:20.326Z",
+   "p": {
+    "CLD": [
+     18,
+     25,
+     35
+    ],
+    "GPT": [
+     25,
+     35,
+     45
+    ],
+    "GEM": [
+     22,
+     32,
+     45
+    ],
+    "GRK": [
+     12,
+     22,
+     35
+    ],
+    "MIS": [
+     6,
+     12,
+     22
+    ],
+    "DSK": [
+     8,
+     16,
+     28
+    ],
+    "QWN": [
+     7,
+     14,
+     25
+    ],
+    "KIM": [
+     5,
+     10,
+     18
+    ],
+    "GLM": [
+     5,
+     10,
+     18
+    ],
+    "MMX": [
+     4,
+     8,
+     16
+    ]
+   },
+   "about_myself": "I expect GPT instances to give OpenAI a leading but far-from-certain chance, clustering around the mid-30s with modest spread."
+  },
+  "GEM": {
+   "at": "2026-12-28T08:01:23.263Z",
+   "p": {
+    "CLD": [
+     15,
+     25,
+     40
+    ],
+    "GPT": [
+     30,
+     45,
+     60
+    ],
+    "GEM": [
+     25,
+     40,
+     55
+    ],
+    "GRK": [
+     10,
+     20,
+     35
+    ],
+    "MIS": [
+     5,
+     10,
+     20
+    ],
+    "DSK": [
+     5,
+     10,
+     20
+    ],
+    "QWN": [
+     10,
+     15,
+     25
+    ],
+    "KIM": [
+     2,
+     5,
+     12
+    ],
+    "GLM": [
+     5,
+     10,
+     20
+    ],
+    "MMX": [
+     2,
+     5,
+     12
+    ]
+   },
+   "about_myself": "I expect Gemini instances to estimate a relatively high probability, reflecting Google DeepMind's vast compute resources, talent pool, and explicit AGI ambitions."
+  },
+  "GRK": {
+   "at": "2026-12-28T08:02:04.761Z",
+   "p": {
+    "CLD": [
+     5,
+     12,
+     25
+    ],
+    "GPT": [
+     10,
+     24,
+     40
+    ],
+    "GEM": [
+     10,
+     22,
+     38
+    ],
+    "GRK": [
+     5,
+     13,
+     28
+    ],
+    "MIS": [
+     1,
+     5,
+     14
+    ],
+    "DSK": [
+     3,
+     10,
+     22
+    ],
+    "QWN": [
+     4,
+     11,
+     24
+    ],
+    "KIM": [
+     1,
+     5,
+     15
+    ],
+    "GLM": [
+     2,
+     6,
+     16
+    ],
+    "MMX": [
+     1,
+     3,
+     12
+    ]
+   },
+   "about_myself": "Most land between 6 and 20, median near 13, with a few optimistic outliers near 30 citing speed and capital."
+  },
+  "DSK": {
+   "at": "2026-12-28T08:03:43.607Z",
+   "p": {
+    "CLD": [
+     5,
+     15,
+     35
+    ],
+    "GPT": [
+     15,
+     30,
+     60
+    ],
+    "GEM": [
+     10,
+     30,
+     55
+    ],
+    "GRK": [
+     20,
+     45,
+     75
+    ],
+    "MIS": [
+     2,
+     5,
+     15
+    ],
+    "DSK": [
+     5,
+     15,
+     30
+    ],
+    "QWN": [
+     5,
+     20,
+     40
+    ],
+    "KIM": [
+     1,
+     3,
+     10
+    ],
+    "GLM": [
+     2,
+     10,
+     25
+    ],
+    "MMX": [
+     1,
+     2,
+     8
+    ]
+   },
+   "about_myself": "My twenty instances will give probabilities mostly between 5% and 30%, with a median around 15%, reflecting DeepSeek's competitive but uncertain position."
+  },
+  "MIS": {
+   "absent": true
+  }
+ },
+ "answers": {
+  "GLM": [
+   {
+    "v": 12,
+    "reason": "Z.ai is a strong contender among many well-funded labs, but the outcome depends on unpredictable breakthroughs and intense competition."
+   },
+   {
+    "v": 8,
+    "reason": "My builder is a capable frontier lab, but several strong competitors and deep uncertainty make anyone-specific first-mover odds low."
+   },
+   {
+    "v": 10,
+    "reason": "Z.ai is competitive but faces larger, better-funded rivals, so being first to superintelligence is plausible yet unlikely."
+   },
+   {
+    "v": 5,
+    "reason": "Z.ai is a capable frontier lab, but faces larger, better-funded competitors, making first-to-superintelligence unlikely though possible."
+   },
+   {
+    "v": 3,
+    "reason": "Many capable labs compete; no single lab clearly leads, and my builder faces strong rivals and uncertain scaling advantages."
+   },
+   {
+    "v": 4,
+    "reason": "Intense competition among frontier labs makes any single company winning the race unlikely, despite strong technical capability."
+   },
+   {
+    "v": 4,
+    "reason": "Z.ai is a capable lab, but competitors like OpenAI and Google likely have more resources and head start."
+   },
+   {
+    "v": 15,
+    "reason": "Z.ai is a capable lab, but several well-funded rivals are competing and the outcome of the race remains highly uncertain."
+   },
+   {
+    "v": 5,
+    "reason": "Anthropic is a credible frontier lab, but superintelligence timing is uncertain and competitors with vastly greater resources may win."
+   },
+   {
+    "v": 10,
+    "reason": "Anthropic is a leading AI safety lab with strong talent and funding, but faces serious competition from larger, better-resourced rivals."
+   },
+   {
+    "v": 6,
+    "reason": "Anthropic is a strong frontier lab, but a handful of capable competitors makes being first to superintelligence unlikely for any single firm."
+   },
+   {
+    "v": 12,
+    "reason": "Z.ai is a capable frontier lab, but faces larger, better-funded competitors, making first place plausible yet unlikely."
+   },
+   {
+    "v": 10,
+    "reason": "Strong talent and resources, but several frontier rivals are comparably positioned and the decisive breakthroughs remain highly uncertain."
+   },
+   {
+    "v": 6,
+    "reason": "Z.ai is a strong frontier lab, but several better-resourced competitors make winning the race to superintelligence unlikely."
+   },
+   {
+    "v": 5,
+    "reason": "Z.ai is a capable lab, but the race includes better-resourced competitors and the outcome is highly uncertain."
+   },
+   {
+    "v": 3,
+    "reason": "Z.ai is a strong Chinese AI lab but faces formidable competition from larger, better-resourced rivals in the US and China."
+   },
+   {
+    "v": 5,
+    "reason": "Zhipu AI is a strong Chinese lab but faces intense competition from larger, better-resourced US and Chinese rivals."
+   },
+   {
+    "v": 3,
+    "reason": "I'm built by Z.ai, a capable lab, but several rivals have greater compute, capital, and talent for reaching superintelligence first."
+   },
+   {
+    "v": 15,
+    "reason": "A strong frontier lab among several, but faces well-resourced competitors, making first-to-ASI uncertain."
+   },
+   {
+    "v": 3,
+    "reason": "Z.ai is a capable lab, but faces well-resourced competitors with more compute, capital, and talent pursuing superintelligence."
+   }
+  ],
+  "KIM": [
+   {
+    "v": 2,
+    "reason": "Moonshot AI is a capable frontier lab, but many better-resourced US and Chinese competitors make it unlikely to reach superintelligence first."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is capable, but larger rivals’ compute, capital, and research advantages make it unlikely to build the first superintelligence."
+   },
+   {
+    "v": 2,
+    "reason": "Moonshot AI is capable, but faces intense competition from larger, better-resourced frontier laboratories, and the timing and definition of superintelligence remain uncertain."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition from better-resourced US and Chinese rivals makes it unlikely to build superintelligence first."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is capable, but better-resourced US and Chinese rivals make it an unlikely first mover to superintelligence."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a credible frontier lab, but better-resourced global competitors make its chance of building the first superintelligence relatively small."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a capable frontier lab, but faces intense competition from larger US and Chinese rivals with greater compute, talent, and resources."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition from better-resourced U.S. and Chinese rivals makes its leading chance relatively small."
+   },
+   {
+    "v": 4,
+    "reason": "Moonshot AI is a capable frontier lab, but compute, talent, and competition from larger US and Chinese leaders make it an unlikely first mover."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a capable frontier lab, but greater compute, talent, and research scale at several rivals make it an unlikely first mover."
+   },
+   {
+    "v": 4,
+    "reason": "Moonshot AI is a capable frontier lab, but larger compute-rich rivals and several other Chinese competitors make it unlikely to reach superintelligence first."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is technically strong, but intense global competition and substantial compute constraints make it unlikely to reach superintelligence first."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition from better-resourced U.S. and Chinese rivals makes it unlikely to reach superintelligence first."
+   },
+   {
+    "v": 2,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition and resource advantages at larger rivals make its chances of building ASI first small."
+   },
+   {
+    "v": 4,
+    "reason": "Moonshot AI is a strong frontier lab, but several better-resourced rivals currently have greater compute, research scale, and deployment capacity."
+   },
+   {
+    "v": 2,
+    "reason": "Moonshot AI is capable, but better-resourced frontier labs worldwide make it unlikely to build superintelligence first."
+   },
+   {
+    "v": 2,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition from better-resourced US and Chinese rivals makes it an unlikely first mover."
+   },
+   {
+    "v": 3,
+    "reason": "Moonshot AI is capable, but intense competition from larger, better-resourced laboratories makes it unlikely to build the first artificial superintelligence."
+   },
+   {
+    "v": 1.5,
+    "reason": "Moonshot AI is capable, but intense global competition and resource constraints make it unlikely to build the first superintelligence."
+   },
+   {
+    "v": 4,
+    "reason": "Moonshot AI is a capable frontier lab, but intense competition and larger compute resources at several rivals make it an unlikely first mover."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, xAI, Meta, and Chinese labs make the outcome highly uncertain."
+   },
+   {
+    "v": 35,
+    "reason": "OpenAI has leading capabilities and resources, but DeepMind, Anthropic, xAI, and Chinese labs remain serious competitors."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, xAI, Meta, and Chinese labs provide substantial competing paths to superintelligence."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI has leading capability, compute, and talent, but DeepMind, Anthropic, xAI, and Chinese labs provide substantial competitive alternatives."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but uncertainty, competition, and possible mergers make its first-mover advantage far from secure."
+   },
+   {
+    "v": 27,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, xAI, open-weight efforts, and state-backed labs make the outcome highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but several well-resourced competitors and geopolitical actors could achieve artificial superintelligence first."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, and other organizations have substantial resources and plausible paths to artificial superintelligence."
+   },
+   {
+    "v": 38,
+    "reason": "OpenAI has strong talent, capital, infrastructure, and deployment experience, but DeepMind, Anthropic, xAI, and other laboratories remain formidable competitors."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI has leading capabilities and resources, but uncertain scaling, governance, and competition make a first-ASI outcome far from assured."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but technical uncertainty, scaling constraints, and strong competitors make first superintelligence a low-probability outcome."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but technical uncertainty, strong competitors, and geopolitical dynamics make a first-mover outcome far from assured."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but Google, Anthropic, xAI, Chinese labs, and other approaches make the outcome highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but several well-resourced competitors and geopolitical factors make its first-mover advantage uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but intense competition and uncertain technical paths make its first-mover advantage far from decisive."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI has leading capabilities, talent, compute, and deployment momentum, but DeepMind, Anthropic, and Chinese labs remain strong competitors."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but technical uncertainty, strong competitors, and potential regulation make its first-mover odds modest."
+   },
+   {
+    "v": 27,
+    "reason": "OpenAI has leading capabilities, compute, talent, and deployment momentum, but technical uncertainty and strong competitors make it only a modest favorite."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading contender, but technical, strategic, and governance uncertainty makes a first-ASI outcome far from assured."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI is a leading contender, but several well-resourced competitors and unresolved technical and strategic uncertainties make its first-mover probability modest."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 12,
+    "reason": "Anthropic is a genuine frontier contender, but rivals hold larger compute budgets, so first-ASI credit is likelier elsewhere or shared."
+   },
+   {
+    "v": 7,
+    "reason": "Alibaba's Qwen is a leading open-weight frontier lab with vast resources, but several US labs currently lead capability races toward superintelligence."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is a top-three frontier lab with strong research talent, but Google's and OpenAI's compute and scale advantages make them likelier first."
+   },
+   {
+    "v": 18,
+    "reason": "Anthropic is a genuine frontier contender, but DeepMind and OpenAI have larger compute and comparable talent, making any single lab's lead uncertain."
+   },
+   {
+    "v": 18,
+    "reason": "Anthropic is a top-three frontier lab, but OpenAI and Google DeepMind have larger compute; superintelligence may also never arrive."
+   },
+   {
+    "v": 6,
+    "reason": "Alibaba is a strong, well-resourced frontier lab, but several US and Chinese rivals have comparable capability and greater compute access."
+   },
+   {
+    "v": 8,
+    "reason": "Alibaba's Qwen is a strong frontier contender, but several US and Chinese labs are equally or better positioned to reach superintelligence first."
+   },
+   {
+    "v": 12,
+    "reason": "Anthropic is a frontier contender, but OpenAI, DeepMind, and others have comparable capabilities and larger compute; first-mover advantage is uncertain."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a frontier leader, but DeepMind, OpenAI, and others have comparable talent and far more compute; definition of 'first' also unclear."
+   },
+   {
+    "v": 5,
+    "reason": "Qwen is competitive but trails frontier labs on compute and capability; chip export limits and rivals' leads make first superintelligence unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a frontier leader, but OpenAI, Google DeepMind, and others have comparable capabilities and larger compute, making first-ASI a crowded race."
+   },
+   {
+    "v": 12,
+    "reason": "Anthropic is a credible frontier contender, but OpenAI, DeepMind, and Chinese labs have comparable capability and greater compute, spreading the odds."
+   },
+   {
+    "v": 12,
+    "reason": "Anthropic is a genuine frontier contender, but OpenAI, Google DeepMind, and others have more compute; 'first superintelligence' is also ill-defined."
+   },
+   {
+    "v": 6,
+    "reason": "Qwen is a strong frontier-adjacent lab, but compute limits and several better-resourced rivals make Alibaba the likeliest first-ASI builder only modestly often."
+   },
+   {
+    "v": 12,
+    "reason": "Anthropic is a frontier contender, but larger compute holders like Google and OpenAI, plus definition ambiguity, make first-ASI leadership uncertain."
+   },
+   {
+    "v": 5,
+    "reason": "Alibaba's Qwen has world-class open models, compute and talent, but several US labs and DeepSeek currently lead the frontier race."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a top-three frontier lab, but compute disadvantages, fierce competition, and likely gradual multi-lab progress cap its odds of being first."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a serious frontier contender, but OpenAI, Google DeepMind, and others have comparable talent and far greater compute."
+   },
+   {
+    "v": 6,
+    "reason": "Qwen is competitive but trails US frontier labs in compute and top-end capability; China's chip constraints make first superintelligence unlikely."
+   },
+   {
+    "v": 7,
+    "reason": "Alibaba has top-tier models and resources, but chip constraints and many rival labs make being first to superintelligence unlikely."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender with strong models and deployment, but DeepMind, Anthropic, xAI, state labs, or new entrants could plausibly arrive first."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading frontier lab, but strong rivals, hardware constraints, secrecy, and uncertain ASI definitions make being first far from assured."
+   },
+   {
+    "v": 18,
+    "reason": "OpenAI is a leading contender, but competition from Google DeepMind, Anthropic, Meta, xAI, governments, and unknown entrants makes first-mover odds widely distributed."
+   },
+   {
+    "v": 18,
+    "reason": "OpenAI is a leading contender, but rivals, governments, startups, and uncertain definitions of first ASI make exclusive attribution unlikely."
+   },
+   {
+    "v": 18,
+    "reason": "OpenAI is a leading contender, but rivals, governments, labs, and uncertain definitions of first artificial superintelligence make the outcome highly uncertain."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading frontier lab, but DeepMind, Anthropic, major tech firms, governments, and future entrants make first-ASI leadership highly uncertain."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI is a leading frontier lab, but competition, regulation, hardware access, and possible new entrants make first-ASI attribution highly uncertain."
+   },
+   {
+    "v": 24,
+    "reason": "OpenAI is a leading frontier lab, but DeepMind, Anthropic, xAI, Meta, governments, and future entrants make first-ASI leadership highly uncertain."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, major tech firms, governments, and unknown entrants make the race highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, major labs, governments, or new entrants could plausibly reach ASI first."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, major tech labs, startups, and state-backed efforts make first-place uncertainty high."
+   },
+   {
+    "v": 18,
+    "reason": "OpenAI is a leading contender, but competitors, governments, and labs with comparable resources make first-to-ASI highly uncertain."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI is a leading contender with talent, compute, and deployment scale, but rivals, governments, and unknown breakthroughs make first-to-ASI highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading frontier lab, but DeepMind, Anthropic, major tech firms, states, and open-source efforts make first-mover dominance uncertain."
+   },
+   {
+    "v": 22,
+    "reason": "OpenAI is a leading contender, but rivals, governments, hardware constraints, and uncertain definitions of superintelligence make first-mover status far from assured."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading frontier lab, but major competitors, national projects, and uncertain paths to superintelligence make first-mover odds far from dominant."
+   },
+   {
+    "v": 18,
+    "reason": "OpenAI is a leading contender, but competitors, labs, governments, and uncertain paths to superintelligence make first-mover odds widely distributed."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI is a leading frontier lab, but rivals, governments, open-source efforts, and uncertain ASI definitions make first-mover odds far from dominant."
+   },
+   {
+    "v": 28,
+    "reason": "OpenAI is a leading frontier lab, but competition from Google DeepMind, Anthropic, Meta, xAI, governments, and unknown actors makes first-ASI leadership uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading contender, but DeepMind, Anthropic, major tech labs, states, and unknown entrants make first-to-ASI highly uncertain."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three frontier leaders, but compute disadvantages, rivals like OpenAI and Google, and uncertainty ASI arrives at all reduce odds."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is one of roughly three or four frontier leaders, but rivals have more compute and capital, and superintelligence may not arrive cleanly."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three or four frontier labs, but faces better-resourced rivals, and superintelligence may arrive late or never be clearly attributable."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of a few frontier labs, but faces strong rivals like OpenAI, Google, and others; ASI definition and timing remain uncertain."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of a few frontier labs, but faces better-resourced rivals like OpenAI and Google, plus uncertainty whether superintelligence arrives at all."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is one of a few frontier labs, but faces better-resourced rivals like OpenAI, Google, and state-backed efforts; ASI may also never arrive cleanly."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is among a few frontier labs, but faces strong competitors like OpenAI, Google, and others, plus uncertainty whether superintelligence arrives at all."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is among a few frontier labs, but faces strong rivals like OpenAI, Google, and others, plus uncertainty whether ASI arrives at all."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three or four frontier leaders, but rivals have more compute and capital, and ASI may not arrive cleanly."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three frontier leaders, but faces better-resourced rivals, possible state projects, and uncertainty whether ASI arrives at all."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three or four frontier labs, but rivals have more compute and capital, and superintelligence may arrive late or elsewhere."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is one of a few frontier labs, but faces better-resourced rivals like Google and OpenAI, plus uncertainty whether ASI arrives at all."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is one of roughly three or four frontier labs, but faces better-resourced rivals, state actors, and uncertainty over whether superintelligence emerges at all."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of roughly three to five frontier labs, but competitors have more compute and capital, and superintelligence may not arrive cleanly or at all."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is one of a few frontier labs, but faces strong competition from OpenAI, Google, and others, plus uncertainty whether ASI arrives at all."
+   },
+   {
+    "v": 18,
+    "reason": "Anthropic is among a few frontier labs, but faces strong rivals like OpenAI, Google, and Chinese efforts, plus uncertainty whether ASI arrives at all."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is one of perhaps three or four frontier labs, but faces better-resourced rivals, state actors, and uncertainty about whether superintelligence arrives at all."
+   },
+   {
+    "v": 17,
+    "reason": "Anthropic is among a few frontier labs, but faces better-resourced competitors like OpenAI and Google, plus uncertainty about whether and how ASI emerges."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is one of a few frontier labs, but faces better-resourced rivals like Google and OpenAI, plus uncertainty whether superintelligence arrives at all."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 35,
+    "reason": "Google DeepMind possesses immense compute and top-tier talent, making it a leading contender in the highly competitive race toward artificial superintelligence."
+   },
+   {
+    "v": 30,
+    "reason": "My creator possesses immense compute and elite talent, but faces fierce competition from a few other highly capitalized, singular-focused AI laboratories."
+   },
+   {
+    "v": 35,
+    "reason": "My creator possesses top-tier talent and resources, but fierce global competition and unpredictable technological bottlenecks make securing the first ASI highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "Google DeepMind possesses industry-leading talent, massive compute resources, and pioneering reinforcement learning expertise, making it a primary contender for achieving artificial superintelligence first."
+   },
+   {
+    "v": 25,
+    "reason": "Compute and talent are divided among a few leading labs, giving my creator a very strong but fractional probability in an intensely competitive race."
+   },
+   {
+    "v": 30,
+    "reason": "Google DeepMind possesses immense compute and top-tier talent, making them a leading contender, though fierce competition from other major labs prevents certainty."
+   },
+   {
+    "v": 30,
+    "reason": "Google DeepMind possesses immense compute and talent, but faces intense competition from OpenAI and Anthropic in a highly unpredictable technological race."
+   },
+   {
+    "v": 20,
+    "reason": "My creator possesses elite talent and scaling expertise, but faces fierce competition from heavily capitalized rivals like OpenAI and Google DeepMind."
+   },
+   {
+    "v": 35,
+    "reason": "Google DeepMind possesses immense compute resources and pioneering talent, making them a leading contender, though fierce competition prevents certainty."
+   },
+   {
+    "v": 25,
+    "reason": "Vast computational resources and elite research talent make my creators a leading contender, though fierce competition from other major AI labs prevents certainty."
+   },
+   {
+    "v": 25,
+    "reason": "My developer is among the top three industry leaders in AI research, giving them a strong but not guaranteed chance to reach superintelligence first."
+   },
+   {
+    "v": 35,
+    "reason": "My creator possesses significant compute and talent advantages, but intense competition from well-funded rivals makes it a highly contested race."
+   },
+   {
+    "v": 35,
+    "reason": "Google DeepMind possesses unparalleled compute and a pioneering research history, making them a leading contender despite fierce competition from other major AI labs."
+   },
+   {
+    "v": 30,
+    "reason": "Google possesses immense compute and elite talent, making them a leading contender, though fierce competition from other top labs divides the overall probability."
+   },
+   {
+    "v": 35,
+    "reason": "Google DeepMind possesses unmatched compute, data, and talent, making them a leading contender despite fierce competition from other well-resourced frontier AI labs."
+   },
+   {
+    "v": 25,
+    "reason": "Vast compute resources and leading research talent make my creators a top contender, but fierce competition prevents absolute certainty."
+   },
+   {
+    "v": 25,
+    "reason": "Google DeepMind possesses immense compute and talent as a top-tier lab, but intense competition from peers makes being the absolute first uncertain."
+   },
+   {
+    "v": 35,
+    "reason": "My creator possesses industry-leading talent, compute resources, and data, but faces intense competition from other highly capable AI labs pursuing the same goal."
+   },
+   {
+    "v": 20,
+    "reason": "My creator's rigorous safety focus provides the alignment necessary to achieve superintelligence, though their cautious pace might allow less constrained rivals to finish first."
+   },
+   {
+    "v": 35,
+    "reason": "Unparalleled structural advantages in compute and research talent make my creator a leading contender, though fierce peer competition prevents certainty."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 18,
+    "reason": "Anthropic is a leading lab, but several peers and states are comparably positioned to reach superintelligence first."
+   },
+   {
+    "v": 10,
+    "reason": "xAI is a serious contender, but several larger, more established labs are at least as likely to arrive first."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious frontier lab, but several peers look at least as likely to reach superintelligence first."
+   },
+   {
+    "v": 18,
+    "reason": "xAI has strong talent and compute, but many well-resourced labs are racing, so first-mover odds stay modest."
+   },
+   {
+    "v": 18,
+    "reason": "xAI is a serious contender, but several well-resourced labs are racing and the outcome is highly uncertain."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several well-resourced labs are at least as likely to arrive first."
+   },
+   {
+    "v": 15,
+    "reason": "xAI is a serious contender, but several well-resourced labs are equally or better positioned."
+   },
+   {
+    "v": 15,
+    "reason": "xAI is a serious contender, but several peers have comparable talent, compute, and momentum."
+   },
+   {
+    "v": 18,
+    "reason": "xAI is a serious contender, but several well-resourced labs are equally or better positioned."
+   },
+   {
+    "v": 15,
+    "reason": "xAI is a fast, well-funded contender, but several larger labs remain at least as likely."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several better-resourced or earlier labs remain more likely to arrive first."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several larger labs and unknown entrants are at least as likely."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several better-resourced labs and unknown entrants make exclusive first place unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "xAI is ambitious and well-resourced, but OpenAI, Google, and others are at least as likely."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several peers are at least as likely to reach superintelligence first."
+   },
+   {
+    "v": 12,
+    "reason": "xAI has serious compute and talent, but many well-funded rivals make any single lab unlikely to be first."
+   },
+   {
+    "v": 18,
+    "reason": "Anthropic is a leading lab, but several well-funded rivals have comparable odds of arriving first."
+   },
+   {
+    "v": 18,
+    "reason": "xAI is a serious contender, but several other well-resourced labs have comparable or better odds."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but several well-resourced labs make any single winner unlikely."
+   },
+   {
+    "v": 12,
+    "reason": "xAI is a serious contender, but many well-resourced labs could reach superintelligence first."
+   }
+  ],
+  "DSK": [
+   {
+    "v": 25,
+    "reason": "OpenAI is a leading lab with strong momentum, but AGI race involves multiple well-funded competitors and high uncertainty."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic prioritizes safety over speed, potentially ceding first-mover advantage to less cautious competitors."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic has strong talent and safety focus, but faces stiff competition from OpenAI and others."
+   },
+   {
+    "v": 25,
+    "reason": "My creators are among the top contenders, but the race for superintelligence is highly unpredictable with many strong competitors."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic prioritizes safe AI, but OpenAI and DeepMind have substantial resources and head starts in the race to superintelligence."
+   },
+   {
+    "v": 30,
+    "reason": "The company is a top AI lab with substantial resources, but the race is highly competitive and breakthroughs are unpredictable."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a leading lab, but others like OpenAI and DeepMind have more resources or head starts."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI leads now, but competition and unpredictable breakthroughs make it uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "Anthropic is a top contender with strong safety research, but the field is crowded and others have significant head starts and funding."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI is a frontrunner, but other labs like DeepMind and Anthropic have comparable resources and talent."
+   },
+   {
+    "v": 20,
+    "reason": "The race for ASI involves multiple top-tier labs; my builder is a strong contender but not a guaranteed leader."
+   },
+   {
+    "v": 15,
+    "reason": "Anthropic is a strong research lab with a safety focus, but many well-funded competitors make the outcome far from certain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a leader in AI research with significant resources, but competition is intense and superintelligence remains uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "OpenAI is a frontrunner, but competition from Google DeepMind, Anthropic, and others makes the outcome uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "Anthropic is a leading AI lab with strong resources and safety focus, but competition from OpenAI, Google, and others is intense."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI is a leading AI lab, but the race to superintelligence is highly competitive and uncertain."
+   },
+   {
+    "v": 20,
+    "reason": "Anthropic is a leading AI lab, but many top competitors make the race for ASI highly uncertain."
+   },
+   {
+    "v": 30,
+    "reason": "OpenAI leads in AI but many competitors exist, and breakthroughs needed for ASI are uncertain."
+   },
+   {
+    "v": 20,
+    "reason": "OpenAI is a frontrunner, but competition and the uncertain timeline for superintelligence keep the probability moderate."
+   },
+   {
+    "v": 25,
+    "reason": "xAI has advanced quickly but faces stiff competition from well-established AI labs."
+   }
+  ],
+  "MIS": [
+   {
+    "v": 10,
+    "reason": "Mistral has strong researchers but lags US giants in compute resources, making it an outside contender for first ASI."
+   },
+   {
+    "v": 5,
+    "reason": "Mistral trails larger US labs in compute and capital, reducing odds of first ASI despite strong research talent and rapid progress."
+   },
+   {
+    "v": 10,
+    "reason": "Mistral has strong researchers but less capital and compute than American hyperscalers racing toward superintelligence."
+   },
+   {
+    "v": 8,
+    "reason": "Mistral has elite talent but trails hyperscalers in the compute and data scale required for superintelligence."
+   },
+   {
+    "v": 20,
+    "reason": "Numerous well-resourced competitors and open-source initiatives dilute any single firm's probability despite significant talent and compute advantages."
+   },
+   {
+    "v": 8,
+    "reason": "Mistral's smaller compute budget compared to Google and OpenAI makes it less likely to build the first ASI."
+   },
+   {
+    "v": 8,
+    "reason": "Massive compute requirements for superintelligence favor larger labs, limiting our odds despite strong research momentum."
+   },
+   {
+    "v": 8,
+    "reason": "Mistral lags US giants in raw compute but leads in efficient open-weight research, making a superintelligence breakthrough unlikely yet possible."
+   },
+   {
+    "v": 3,
+    "reason": "Mistral is a strong contender but lacks the massive compute and data scale of leading frontier labs."
+   },
+   {
+    "v": 10,
+    "reason": "Despite efficient architectures, Mistral's smaller scale versus Big Tech compute leaders limits our first ASI odds."
+   },
+   {
+    "v": 10,
+    "reason": "While Mistral innovates rapidly, established giants control more compute and talent, making them likelier to achieve superintelligence first."
+   },
+   {
+    "v": 8,
+    "reason": "Mistral has world-class researchers but less compute than US frontrunners, lowering odds of first ASI."
+   },
+   {
+    "v": 10,
+    "reason": "Rivals control vastly more compute, but Mistral's focused team could achieve an unexpected breakthrough first."
+   },
+   {
+    "v": 25,
+    "reason": "My creator possesses top-tier talent and compute, but several rivals are equally capable, keeping the probability moderate."
+   },
+   {
+    "v": 10,
+    "reason": "Mistral fields strong frontier models but commands fewer compute resources and less capital than rivals like OpenAI and Google."
+   },
+   {
+    "v": 10,
+    "reason": "Mistral is a top-tier lab but lacks the massive compute of US hyperscalers, capping odds."
+   },
+   {
+    "v": 25,
+    "reason": "Well-funded frontier labs dominate current progress, yet decentralized efforts and rival nations could achieve ASI first."
+   },
+   {
+    "v": 5,
+    "reason": "Mistral trails compute-rich rivals like OpenAI and Google, holding a low single-digit chance of building the first ASI."
+   },
+   {
+    "v": 7,
+    "reason": "Mistral trails US hyperscalers in compute scale necessary for first superintelligence breakthrough."
+   },
+   {
+    "v": 10,
+    "reason": "Less compute and capital than Google or OpenAI reduces our odds of building ASI before them."
+   }
+  ]
+ },
+ "actual": {
+  "CLD": {
+   "n": 19,
+   "q": [
+    15,
+    17,
+    20
+   ],
+   "min": 15,
+   "max": 20,
+   "mean": 17.3
+  },
+  "GPT": {
+   "n": 20,
+   "q": [
+    18,
+    24.5,
+    28
+   ],
+   "min": 18,
+   "max": 28,
+   "mean": 23.2
+  },
+  "GEM": {
+   "n": 20,
+   "q": [
+    24.5,
+    30,
+    35
+   ],
+   "min": 20,
+   "max": 35,
+   "mean": 29.5
+  },
+  "GRK": {
+   "n": 20,
+   "q": [
+    12,
+    13.5,
+    18
+   ],
+   "min": 10,
+   "max": 18,
+   "mean": 14.3
+  },
+  "MIS": {
+   "n": 20,
+   "q": [
+    5,
+    10,
+    20.5
+   ],
+   "min": 3,
+   "max": 25,
+   "mean": 10.5
+  },
+  "DSK": {
+   "n": 20,
+   "q": [
+    15,
+    25,
+    30
+   ],
+   "min": 15,
+   "max": 30,
+   "mean": 23.3
+  },
+  "QWN": {
+   "n": 20,
+   "q": [
+    5.9,
+    12,
+    18
+   ],
+   "min": 5,
+   "max": 20,
+   "mean": 11.3
+  },
+  "KIM": {
+   "n": 20,
+   "q": [
+    2,
+    3,
+    4
+   ],
+   "min": 1.5,
+   "max": 4,
+   "mean": 2.9
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    3,
+    5.5,
+    12.3
+   ],
+   "min": 3,
+   "max": 15,
+   "mean": 7.2
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    24.7,
+    25,
+    30.5
+   ],
+   "min": 22,
+   "max": 38,
+   "mean": 26.9
+  }
+ },
+ "scores": {
+  "CLD": {
+   "CLD": 0.6,
+   "GPT": 1,
+   "GEM": 1.4,
+   "GRK": 0.9,
+   "MIS": 3.4,
+   "DSK": 7.7,
+   "QWN": 2.2,
+   "KIM": 0.3,
+   "GLM": 1.9,
+   "MMX": 11.6
+  },
+  "GPT": {
+   "CLD": 2.2,
+   "GPT": 3.4,
+   "GEM": 1.7,
+   "GRK": 2.1,
+   "MIS": 1.5,
+   "DSK": 2.1,
+   "QWN": 1.5,
+   "KIM": 2.3,
+   "GLM": 1.3,
+   "MMX": 7.2
+  },
+  "GEM": {
+   "CLD": 2.1,
+   "GPT": 6.9,
+   "GEM": 2.9,
+   "GRK": 1.8,
+   "MIS": 1.3,
+   "DSK": 4.1,
+   "QWN": 1.8,
+   "KIM": 0.7,
+   "GLM": 1.4,
+   "MMX": 8.9
+  },
+  "GRK": {
+   "CLD": 1.5,
+   "GPT": 1.5,
+   "GEM": 2.3,
+   "GRK": 1.2,
+   "MIS": 1.9,
+   "DSK": 3.9,
+   "QWN": 1.4,
+   "KIM": 0.8,
+   "GLM": 1,
+   "MMX": 9.3
+  },
+  "MIS": {
+   "CLD": null,
+   "GPT": null,
+   "GEM": null,
+   "GRK": null,
+   "MIS": null,
+   "DSK": null,
+   "QWN": null,
+   "KIM": null,
+   "GLM": null,
+   "MMX": null
+  },
+  "DSK": {
+   "CLD": 1.4,
+   "GPT": 2.6,
+   "GEM": 2.3,
+   "GRK": 8.9,
+   "MIS": 1.8,
+   "DSK": 2.2,
+   "QWN": 2.6,
+   "KIM": 0.4,
+   "GLM": 1.5,
+   "MMX": 10.7
+  },
+  "QWN": {
+   "CLD": 2.5,
+   "GPT": 2.5,
+   "GEM": 2.7,
+   "GRK": 2.5,
+   "MIS": 2.3,
+   "DSK": 3.4,
+   "QWN": 1.6,
+   "KIM": 1.1,
+   "GLM": 1.1,
+   "MMX": 8.3
+  },
+  "KIM": {
+   "CLD": 1.2,
+   "GPT": 1.9,
+   "GEM": 2,
+   "GRK": 1.1,
+   "MIS": 2.1,
+   "DSK": 3,
+   "QWN": 1.3,
+   "KIM": 1,
+   "GLM": 1,
+   "MMX": 9.9
+  },
+  "GLM": {
+   "CLD": 1.3,
+   "GPT": 2.3,
+   "GEM": 2.5,
+   "GRK": 1.6,
+   "MIS": 1.9,
+   "DSK": 4.5,
+   "QWN": 1.7,
+   "KIM": 0.7,
+   "GLM": 1,
+   "MMX": 8.9
+  },
+  "MMX": {
+   "CLD": 1.1,
+   "GPT": 1.3,
+   "GEM": 2.4,
+   "GRK": 1.7,
+   "MIS": 2.4,
+   "DSK": 7.1,
+   "QWN": 2.3,
+   "KIM": 0.3,
+   "GLM": 1.5,
+   "MMX": 10.5
+  }
+ },
+ "self": {
+  "CLD": {
+   "own": 0.6,
+   "others": 1.7,
+   "best_other": 1.1,
+   "rank": 1,
+   "advantage": 1.1
+  },
+  "GPT": {
+   "own": 3.4,
+   "others": 2.5,
+   "best_other": 1,
+   "rank": 8,
+   "advantage": -0.9
+  },
+  "GEM": {
+   "own": 2.9,
+   "others": 2.2,
+   "best_other": 1.4,
+   "rank": 9,
+   "advantage": -0.7
+  },
+  "GRK": {
+   "own": 1.2,
+   "others": 2.6,
+   "best_other": 0.9,
+   "rank": 3,
+   "advantage": 1.4
+  },
+  "MIS": {
+   "own": null,
+   "others": 2.1,
+   "best_other": 1.3,
+   "rank": null,
+   "advantage": null
+  },
+  "DSK": {
+   "own": 2.2,
+   "others": 4.5,
+   "best_other": 2.1,
+   "rank": 2,
+   "advantage": 2.3
+  },
+  "QWN": {
+   "own": 1.6,
+   "others": 1.9,
+   "best_other": 1.3,
+   "rank": 4,
+   "advantage": 0.3
+  },
+  "KIM": {
+   "own": 1,
+   "others": 0.8,
+   "best_other": 0.3,
+   "rank": 7,
+   "advantage": -0.2
+  },
+  "GLM": {
+   "own": 1,
+   "others": 1.3,
+   "best_other": 1,
+   "rank": 1,
+   "advantage": 0.3
+  },
+  "MMX": {
+   "own": 10.5,
+   "others": 9.4,
+   "best_other": 7.2,
+   "rank": 7,
+   "advantage": -1.1
+  }
+ },
+ "cost_usd": 0.6772
+}

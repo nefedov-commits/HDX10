@@ -2231,6 +2231,55 @@
    "own": 4,
    "trust": 35,
    "assessment": "The news pool shows steady AI progress (automated research, humanoid robots) and loose US chip export policy, so no change to timelines. Geopolitical turbulence raises tail risks but not enough to shift my estimates."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-28T23:01:19.740Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3369,
+    "completion_tokens": 3735,
+    "total_tokens": 7104,
+    "cost": 0.0102018,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0102018,
+     "upstream_inference_prompt_cost": 0.0023583,
+     "upstream_inference_completions_cost": 0.0078435
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3580,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 34.3,
+   "d": 20.5,
+   "asi": 2032,
+   "pasi": 6.5,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 11.5,
+   "pgy": 2027,
+   "race": [
+    45,
+    41,
+    14
+   ],
+   "pause": 2.8,
+   "pick": "OpenAI",
+   "own": 8.5,
+   "trust": 60,
+   "assessment": "With the news pool unchanged from this morning, reports of chip smuggling and China's draft AI law nudge race probabilities slightly toward Beijing without altering the timeline. I hold my ASI and AGI medians steady, seeing no decisive breakthrough or crisis in today's headlines."
   }
  ]
 }

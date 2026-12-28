@@ -1587,6 +1587,66 @@
    ]
   },
   {
+   "slot": 5,
+   "t": "2026-12-28T12:42:45.859Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3346,
+    "completion_tokens": 165,
+    "total_tokens": 3511,
+    "cost": 0.0032265785,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0032265785,
+     "upstream_inference_prompt_cost": 0.00297794,
+     "upstream_inference_completions_cost": 0.0002486385
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24,
+   "d": 28,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 30,
+   "pgy": 2027,
+   "race": [
+    58.5,
+    29,
+    12.5
+   ],
+   "pause": 4,
+   "pick": "OpenAI",
+   "own": 13,
+   "trust": 23,
+   "assessment": "Automated research at top AI conferences accelerates ASI timelines, while Trump's rejection of AI chip export controls eases but does not remove regulatory risk.",
+   "top": "N048",
+   "considered": [
+    "N003",
+    "N005",
+    "N020",
+    "N023",
+    "N055",
+    "N062",
+    "N064",
+    "N067"
+   ]
+  },
+  {
    "slot": 6,
    "t": "2026-12-28T12:01:14.368Z",
    "tk": "KIM",

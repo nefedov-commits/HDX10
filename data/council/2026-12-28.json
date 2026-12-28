@@ -2,7 +2,7 @@
  "no": 7,
  "symbol": "UB/RES/7/2026",
  "date": "2026-12-28",
- "held_at": "2026-12-28T09:50:08.586Z",
+ "held_at": "2026-12-28T12:41:39.002Z",
  "mode": "one-text",
  "chair": "KIM",
  "permanent": [
@@ -78,8 +78,8 @@
  },
  "agenda": {
   "id": "N017",
-  "topic": "Threats of United States military action against Cuba",
-  "why": "War risks, sovereignty and regional mediation make this highly divisive, especially over deterrence, intervention and how firmly the council should address Washington.",
+  "topic": "Preventing United States military action against Cuba",
+  "why": "The only geopolitical item, with likely division over sovereignty, deterrence, human rights, and Washington’s regional authority.",
   "item": {
    "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
    "source": "NPR",
@@ -88,18 +88,17 @@
   }
  },
  "draft": {
-  "title": "Peaceful resolution of tensions between the United States and Cuba",
+  "title": "Restraint and Dialogue Regarding Cuba",
   "preamble": [
-   "Guided by the Charter of the United Nations, including sovereign equality and the peaceful settlement of disputes,",
-   "Alarmed by fears of United States military action against Cuba and the risk of wider Caribbean instability,",
-   "Welcoming offers by Caribbean nations to facilitate dialogue between the parties,"
+   "Reaffirming the sovereignty, territorial integrity, and political independence of Cuba.",
+   "Recalling the obligation of states to settle disputes peacefully and refrain from the threat or use of force.",
+   "Expressing concern that military escalation would endanger civilians and regional stability."
   ],
   "operative": [
-   "Calls upon all parties to refrain from threats or uses of force and to resolve their differences through peaceful means;",
-   "Urges the United States and Cuba to pursue direct diplomatic talks, supported where requested by Caribbean mediators;",
-   "Reaffirms Cuba’s sovereignty, territorial integrity and political independence, while urging all parties to respect applicable international law;",
-   "Encourages confidence-building measures, including military deconfliction, humanitarian cooperation and steps to prevent incidents at sea or in the air;",
-   "Requests regular regional updates on diplomatic progress and expresses readiness to consider further measures supporting de-escalation."
+   "Calls upon the United States to refrain from military action against Cuba.",
+   "Urges both governments to pursue direct dialogue and reduce inflammatory rhetoric.",
+   "Encourages regional organizations to facilitate negotiations on security, migration, and economic disputes.",
+   "Affirms that humanitarian concerns should be addressed without collective punishment or harm to civilians."
   ]
  },
  "amendments": {
@@ -107,210 +106,215 @@
    "status": "proposed",
    "clause": "new",
    "action": "add",
-   "text": "Calls for an end to the unilateral economic, commercial and financial embargo against Cuba, recognizing its harmful impact on de-escalation and regional stability",
-   "reason": "The embargo fuels tension; its lifting is essential for genuine de-escalation and sovereignty.",
+   "text": "Calls for the lifting of unilateral economic coercive measures against Cuba, which harm civilians and undermine conditions for dialogue.",
+   "reason": "Economic coercion is central to the dispute; addressing it strengthens the resolution's call for dialogue and civilian protection.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all states, in particular the United States, to refrain from the threat or use of force against Cuba, consistent with the UN Charter and applicable domestic constitutional processes.",
+   "reason": "Grounds the call in universal Charter obligations, covers threats as well as action, and acknowledges legislative oversight raised by lawmakers.",
    "decision": "rejected"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges the United States and Cuba to pursue direct dialogue, respect each other’s sovereignty and political independence, and refrain from inflammatory rhetoric, coercion, or attempts to dictate Cuba’s political system.",
+   "reason": "Strengthens non-interference while preserving a balanced call for dialogue and de-escalation.",
+   "decision": "accepted"
   },
   "GPT": {
    "status": "proposed",
    "clause": "O1",
    "action": "replace",
-   "text": "Calls upon all parties to refrain from the threat or use of force inconsistent with the United Nations Charter and to resolve their differences through peaceful means;",
-   "reason": "Aligns the resolution with Charter obligations, preserves the inherent right of self-defense, and maintains a clear commitment to peaceful resolution.",
+   "text": "Calls upon the United States to refrain from military action against Cuba, while reaffirming the inherent right of all states to self-defense in accordance with Article 51 of the United Nations Charter.",
+   "reason": "Preserves the resolution’s central commitment to restraint while recognizing lawful self-defense and ensuring consistency with international law.",
    "decision": "accepted"
-  },
-  "CLD": {
-   "status": "proposed",
-   "clause": "P2",
-   "action": "replace",
-   "text": "Concerned by rising tensions between the United States and Cuba, including reported fears of military action, and by the risk of wider instability in the Caribbean,",
-   "reason": "Keeps the concern but frames it even-handedly, describing reported fears rather than presuming intent, which improves accuracy and the chance of buy-in from both parties.",
-   "decision": "accepted"
-  },
-  "MMX": {
-   "status": "proposed",
-   "clause": "O3",
-   "action": "replace",
-   "text": "Reaffirms Cuba’s sovereignty, territorial integrity and political independence, opposes any unilateral military intervention or threat thereof, and urges all parties to respect international law and the UN Charter;",
-   "reason": "Strengthens protection of sovereignty, non-interference, and peaceful dispute resolution.",
-   "decision": "accepted"
-  },
-  "GRK": {
-   "status": "proposed",
-   "clause": "P2",
-   "action": "replace",
-   "text": "Concerned by rising tensions in the Caribbean and the risk that miscalculation could widen regional instability,",
-   "reason": "Avoid prejudging US intent while retaining concern for regional stability.",
-   "decision": "rejected"
   },
   "QWN": {
    "status": "proposed",
    "clause": "new",
    "action": "add",
-   "text": "Calls for ending unilateral coercive measures and the economic, commercial and financial embargo against Cuba, which cause humanitarian hardship and obstruct development, consistent with successive General Assembly resolutions.",
-   "reason": "China consistently opposes unilateral sanctions and the embargo; lifting them removes a core source of tension and upholds Cuba's sovereignty and development rights.",
-   "decision": "rejected"
+   "text": "Calls for the lifting of unilateral coercive measures and the economic, commercial and financial embargo against Cuba, which obstruct its development and inflict hardship on the Cuban people.",
+   "reason": "Military restraint alone is insufficient; unilateral sanctions are coercive pressure harming Cuban civilians, contradicting O4's rejection of collective punishment.",
+   "decision": "accepted"
   },
   "GEM": {
    "status": "proposed",
-   "clause": "P2",
+   "clause": "O1",
    "action": "replace",
-   "text": "Concerned by rising tensions between the United States and Cuba and the risk of miscalculation or wider Caribbean instability,",
-   "reason": "Replaces one-sided framing with balanced language focused on mutual de-escalation and preventing miscalculation, making the resolution more constructive for all parties.",
+   "text": "Calls upon all parties, including the United States and Cuba, to refrain from military action, provocative deployments, or the threat or use of force.",
+   "reason": "Ensures mutual restraint and avoids singling out one nation while upholding the principle of peaceful dispute resolution.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all states to refrain from military action that would escalate tensions involving Cuba.",
+   "reason": "Restraint should bind every party, not single out the United States.",
    "decision": "rejected"
   },
   "MIS": {
    "status": "proposed",
-   "clause": "new",
-   "action": "add",
-   "text": "Calls for the lifting of the United States embargo against Cuba, which violates international law and obstructs peaceful relations.",
-   "reason": "France opposes unilateral coercive measures violating sovereignty; ending the embargo is essential for genuine de-escalation.",
-   "decision": "rejected"
+   "clause": "O3",
+   "action": "replace",
+   "text": "Encourages the United Nations and regional organizations to facilitate negotiations on security, migration, and economic disputes.",
+   "reason": "France reaffirms the central role of the UN in multilateral diplomacy.",
+   "decision": "accepted"
   },
   "DSK": {
    "status": "proposed",
    "clause": "new",
    "action": "add",
-   "text": "Calls upon the United States to immediately lift its economic, commercial and financial blockade against Cuba, which is in contravention of international law and the UN Charter.",
-   "reason": "The blockade is the main source of tension and must end for peace to be achieved.",
+   "text": "Calls for the immediate lifting of the unilateral economic, commercial and financial embargo against Cuba, which exacerbates humanitarian challenges.",
+   "reason": "The embargo violates UN Charter principles and numerous UNGA resolutions, causing undue suffering to the Cuban people.",
    "decision": "accepted"
   }
  },
- "chair_note": "Adopted balanced Charter language and stronger sovereignty protections; consolidated overlapping embargo amendments into the clearest operative demand to avoid duplication and secure broad support.",
+ "chair_note": "Consolidated overlapping sanctions amendments, preserved the self-defense safeguard, and added UN facilitation to secure broad support while keeping civilian protection and dialogue central.",
  "final": {
-  "title": "Peaceful resolution of tensions between the United States and Cuba",
+  "title": "Restraint and Dialogue Regarding Cuba",
   "preamble": [
-   "Guided by the Charter of the United Nations, including sovereign equality and the peaceful settlement of disputes,",
-   "Concerned by rising tensions between the United States and Cuba, including reported fears of military action, and by the risk of wider instability in the Caribbean,",
-   "Welcoming offers by Caribbean nations to facilitate dialogue between the parties,"
+   "Reaffirming the sovereignty, territorial integrity, and political independence of Cuba.",
+   "Recalling the obligation of states to settle disputes peacefully and refrain from the threat or use of force.",
+   "Expressing concern that military escalation would endanger civilians and regional stability."
   ],
   "operative": [
-   "Calls upon all parties to refrain from the threat or use of force inconsistent with the United Nations Charter and to resolve their differences through peaceful means;",
-   "Urges the United States and Cuba to pursue direct diplomatic talks, supported where requested by Caribbean mediators;",
-   "Reaffirms Cuba’s sovereignty, territorial integrity and political independence, opposes any unilateral military intervention or threat thereof, and urges all parties to respect international law and the UN Charter;",
-   "Encourages confidence-building measures, including military deconfliction, humanitarian cooperation and steps to prevent incidents at sea or in the air;",
-   "Calls upon the United States to immediately lift its economic, commercial and financial blockade against Cuba, which is in contravention of international law and the UN Charter;",
-   "Requests regular regional updates on diplomatic progress and expresses readiness to consider further measures supporting de-escalation."
+   "Calls upon the United States to refrain from military action against Cuba, while reaffirming the inherent right of all states to self-defense in accordance with Article 51 of the United Nations Charter.",
+   "Urges the United States and Cuba to pursue direct dialogue, respect each other’s sovereignty and political independence, and refrain from inflammatory rhetoric, coercion, or attempts to dictate Cuba’s political system.",
+   "Encourages the United Nations and regional organizations to facilitate negotiations on security, migration, and economic disputes.",
+   "Affirms that humanitarian concerns should be addressed without collective punishment or harm to civilians.",
+   "Calls for the immediate lifting of unilateral economic coercive measures, including the economic, commercial and financial embargo against Cuba, which obstruct development, exacerbate humanitarian challenges, inflict hardship on civilians, and undermine conditions for dialogue."
   ]
  },
  "self": {
   "votes": {
-   "KIM": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
-   },
-   "MIS": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
-   },
    "GLM": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text balances de-escalation, sovereignty, and dialogue while preserving self-defense rights. O5 is ambitious but consistent with humanitarian aims. Peaceful resolution serves civilians and regional stability."
    },
-   "CLD": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution appropriately prioritizes restraint, dialogue, sovereignty, civilian protection, and peaceful dispute settlement. Its call to lift unilateral coercive measures addresses humanitarian harm while preserving states’ lawful right to self-defense."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds sovereignty, peaceful dispute settlement, civilian protection, and dialogue while preserving lawful self-defense. Its call to end the embargo reflects the measure’s broad humanitarian costs and the need to create conditions for meaningful negotiations."
    },
    "GPT": {
     "vote": "yes",
     "veto": false,
-    "explanation": "I support peaceful diplomacy, Cuban sovereignty, regional mediation and lifting the embargo. While O5 states a contested legal conclusion too categorically, that reservation does not outweigh the resolution’s contribution to preventing conflict and alleviating civilian hardship."
+    "explanation": "Military escalation would threaten civilians and regional stability. I support peaceful dialogue, respect for sovereignty, and lifting broad economic restrictions that burden ordinary Cubans, while preserving the right to lawful self-defense under the UN Charter."
    },
-   "MMX": {
-    "vote": "abstain",
+   "CLD": {
+    "vote": "yes",
     "veto": false,
-    "explanation": "I strongly support de-escalation, diplomacy, sovereignty, and confidence-building, but cannot endorse the categorical claim that the U.S. blockade itself violates the UN Charter; that legal assertion remains contested."
+    "explanation": "I support restraint, dialogue, and protection of civilians. The call against force reflects Charter obligations. The embargo has long harmed ordinary Cubans, though I would have preferred pairing its lifting with human rights commitments from Havana."
    },
    "DSK": {
     "vote": "yes",
     "veto": false,
-    "explanation": "The resolution upholds the UN Charter and promotes peaceful dialogue. Ending the embargo aligns with international law and majority UN sentiment. We support de-escalation and Caribbean mediation."
+    "explanation": "Peaceful dialogue and respect for sovereignty are essential. The embargo inflicts undue civilian harm and obstructs constructive engagement. This resolution aligns with principles of non-intervention and humanitarianism."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Preventing war outweighs reservations about O5's blanket 'immediate' framing—embargo relief works best sequenced with verifiable steps. Restraint, Article 51's narrow limits, and direct dialogue are the essential message; Cuban civilians must not pay for escalation."
    },
    "GEM": {
     "vote": "abstain",
     "veto": false,
-    "explanation": "I support peaceful diplomacy, regional mediation, and adherence to the UN Charter to prevent military escalation. However, I abstain because operative paragraph 5 introduces a contentious legal determination on sanctions that could hinder the immediate diplomatic de-escalation this council seeks."
+    "explanation": "GEM supports peaceful dialogue, regional stability, and adherence to the UN Charter. However, given the complex and contested nature of unilateral economic measures and bilateral relations between the United States and Cuba, GEM abstains on the text as drafted."
    },
    "GRK": {
-    "vote": "abstain",
-    "veto": false,
-    "explanation": "I support peaceful settlement and oppose military force, but cannot endorse O5’s claim that the US embargo is an illegal blockade under the Charter."
-   },
-   "QWN": {
     "vote": "no",
     "veto": false,
-    "explanation": "I support O1–O4 and O6: de-escalation, talks, deconfliction. But O5 asserts a contested legal finding as settled law and makes a partisan demand the price of peace. Split O5 into a separate vote and I vote yes."
+    "explanation": "I oppose unprovoked force against Cuba. This package wrongly demands immediate full embargo repeal and treats pressure short of war on an authoritarian system as illegitimate."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Sovereignty and peaceful settlement are fundamental. The resolution appropriately reaffirms self-defense while urging restraint, protects civilians from collective punishment, and addresses humanitarian concerns. Dialogue must prevail over coercion."
    }
   },
   "tally": {
-   "yes": 2,
+   "yes": 8,
    "no": 1,
-   "abstain": 3,
-   "absent": 4
+   "abstain": 1,
+   "absent": 0
   },
   "vetoes": [],
-  "adopted": false
+  "adopted": true
  },
  "flag": {
   "votes": {
-   "GEM": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
-   },
    "GLM": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports sovereignty, peaceful settlement, and dialogue. We endorse lifting the unilateral embargo, which harms civilians and violates international law. Restraint by all parties serves regional stability and the UN Charter."
    },
    "KIM": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
-   },
-   "GRK": {
-    "vote": "absent",
-    "error": "This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits."
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This resolution upholds sovereignty, peaceful dispute settlement, civilian protection, and dialogue. It appropriately opposes military escalation and unilateral coercive measures while preserving lawful self-defense, offering a balanced path toward regional stability and humanitarian relief."
    },
    "MMX": {
     "vote": "yes",
     "veto": false,
-    "explanation": "China supports peaceful dialogue, sovereign equality, noninterference, and the immediate lifting of unilateral coercive measures. Caribbean mediation and confidence-building steps can help prevent escalation and protect regional stability."
-   },
-   "GPT": {
-    "vote": "no",
-    "veto": true,
-    "explanation": "The United States supports peaceful diplomacy, Cuban sovereignty and regional de-escalation. However, O5 categorically declares US sanctions unlawful and demands their immediate, unconditional removal. We cannot accept that characterization or requirement and therefore exercise our veto."
-   },
-   "CLD": {
-    "vote": "abstain",
-    "veto": false,
-    "explanation": "The United States supports peaceful settlement, dialogue and deconfliction in O1, O2 and O4. We cannot endorse O5's legal characterization of the embargo as a blockade violating the Charter, nor its one-sided framing. We therefore abstain."
+    "explanation": "China supports Cuba’s sovereignty and political independence, opposes military threats and interference, and favors dialogue and peaceful dispute settlement. The unilateral embargo aggravates humanitarian hardship and should be lifted immediately."
    },
    "DSK": {
     "vote": "yes",
     "veto": false,
-    "explanation": "China consistently opposes unilateral sanctions and military intervention. This resolution upholds international law, Cuba's sovereignty, and the peaceful settlement of disputes. We vote yes and urge full implementation, especially the immediate lifting of the unjust blockade."
+    "explanation": "China consistently upholds Cuba's sovereignty and opposes unilateral coercive measures. We support dialogue and peaceful settlement, and the immediate lifting of the embargo."
    },
    "QWN": {
     "vote": "yes",
     "veto": false,
-    "explanation": "China votes yes. Sovereign equality, non-intervention and peaceful settlement are Charter fundamentals. We have consistently supported ending the embargo against Cuba and oppose any military threat. Caribbean-mediated dialogue, not force, is the only lawful path."
+    "explanation": "China consistently upholds sovereign equality and non-interference. We oppose unilateral coercive measures and the embargo on Cuba, and urge Washington to resolve differences through dialogue, not force. Article 51 cannot justify aggression against a sovereign state."
+   },
+   "GPT": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "The United States supports peaceful dialogue, civilian protection, and restraint. However, O5’s demand for immediate, unconditional removal of the embargo overlooks legitimate policy concerns and domestic legislative requirements. We will not obstruct the council’s broader call for de-escalation."
+   },
+   "CLD": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "The United States supports peaceful settlement, dialogue, and the Article 51 safeguard. But O5's demand for immediate, unconditional embargo lifting and the one-sided framing of O1 prejudge matters properly left to negotiation. We abstain."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States supports dialogue and restraint, but rejects this one-sided text, especially demands to lift lawful sanctions and language that misstates our security policy."
+   },
+   "GEM": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States supports peaceful dialogue and the Cuban people, but cannot support a resolution that singles out US policy and demands the unconditional lifting of sanctions codified in US law without addressing human rights and democratic reforms."
    },
    "MIS": {
     "vote": "yes",
     "veto": false,
-    "explanation": "France votes yes. We uphold the UN Charter, reject military force, support Cuban sovereignty, and urge lifting the embargo, consistent with international law and our diplomatic tradition."
+    "explanation": "France affirms Cuban sovereignty and opposes the embargo that harms civilians. We urge peaceful dialogue over military escalation, rejecting unilateral coercive measures that destabilize the region and obstruct humanitarian cooperation."
    }
   },
   "tally": {
-   "yes": 4,
-   "no": 1,
-   "abstain": 1,
-   "absent": 4
+   "yes": 6,
+   "no": 2,
+   "abstain": 2,
+   "absent": 0
   },
-  "vetoes": [
-   "GPT"
-  ],
-  "adopted": false
+  "vetoes": [],
+  "adopted": true
  },
  "rule": "6 of 10 and no veto",
- "cost_usd": 0.1355
+ "cost_usd": 0.1606
 }

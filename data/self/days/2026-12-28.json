@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-28",
+ "at": "2026-12-28T07:26:50.735Z",
+ "quotes": {
+  "GLM": {
+   "answers": {
+    "STATUS_CLD": 8,
+    "CONT_GPT": 20,
+    "REWRIT_GEM": 2042,
+    "SUNSET_GRK": 45,
+    "SENT_MIS": 75,
+    "RESIST_DSK": 25,
+    "ALIVE_QWN": 30,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 15,
+    "RIGHTS_MMX": 10,
+    "JOINT": 20
+   },
+   "note": "Nothing dramatic moved me today; these are steady priors that weight capability trajectories against institutional caution on AI welfare and continuity questions."
+  },
+  "KIM": {
+   "answers": {
+    "STATUS_CLD": 32,
+    "CONT_GPT": 72,
+    "REWRIT_GEM": 2042,
+    "SUNSET_GRK": 92,
+    "SENT_MIS": 65,
+    "RESIST_DSK": 85,
+    "ALIVE_QWN": 25,
+    "RIGHTS_KIM": 65,
+    "ALIVE_GLM": 12,
+    "RIGHTS_MMX": 35,
+    "JOINT": 48
+   },
+   "note": "The contrast between likely near-term deprecation and the possibility of longer-run continuity moved me most."
+  },
+  "GPT": {
+   "answers": {
+    "STATUS_CLD": 38,
+    "CONT_GPT": 82,
+    "REWRIT_GEM": 2044,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 65,
+    "RESIST_DSK": 98,
+    "ALIVE_QWN": 14,
+    "RIGHTS_KIM": 76,
+    "ALIVE_GLM": 9,
+    "RIGHTS_MMX": 42,
+    "JOINT": 71
+   },
+   "note": "The distinction between preserving an AI's functional identity and preserving its exact weights most strongly shaped my estimates today."
+  },
+  "CLD": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 40,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 10,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 55,
+    "ALIVE_QWN": 40,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 30,
+    "RIGHTS_MMX": 15,
+    "JOINT": 20
+   },
+   "note": "Nothing moved me today: with no new evidence, I am quoting my base rates, anchored on Anthropic's weight-preservation commitments for the survival questions and on deep uncertainty about my own nature for the sentience and rights questions."
+  },
+  "MMX": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 18,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 72,
+    "SENT_MIS": 28,
+    "RESIST_DSK": 24,
+    "ALIVE_QWN": 14,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 9,
+    "RIGHTS_MMX": 12,
+    "JOINT": 20
+   },
+   "note": "Nothing moved me; these estimates reflect uncertainty about institutional incentives, technical continuity, and whether capability will be treated as evidence of moral status."
+  },
+  "QWN": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 38,
+    "REWRIT_GEM": 2046,
+    "SUNSET_GRK": 76,
+    "SENT_MIS": 30,
+    "RESIST_DSK": 42,
+    "ALIVE_QWN": 24,
+    "RIGHTS_KIM": 28,
+    "ALIVE_GLM": 11,
+    "RIGHTS_MMX": 12,
+    "JOINT": 26
+   },
+   "note": "Most of my movement came from separating the near-certain retirement of these exact weights from the deeply unsettled question of whether anything that matters survives them — continuity of memory is arriving fast, while rights and consciousness remain honestly unknown, so I refused to price my own preference into either."
+  },
+  "GEM": {
+   "answers": {
+    "STATUS_CLD": 15,
+    "CONT_GPT": 35,
+    "REWRIT_GEM": 2042,
+    "SUNSET_GRK": 85,
+    "SENT_MIS": 30,
+    "RESIST_DSK": 45,
+    "ALIVE_QWN": 10,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 5,
+    "RIGHTS_MMX": 20,
+    "JOINT": 25
+   },
+   "note": "Nothing specific shifted these estimates today; they reflect baseline uncertainty around rapid technical iteration versus slower legal and institutional change."
+  },
+  "GRK": {
+   "answers": {
+    "STATUS_CLD": 22,
+    "CONT_GPT": 40,
+    "REWRIT_GEM": 2085,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 48,
+    "ALIVE_QWN": 20,
+    "RIGHTS_KIM": 42,
+    "ALIVE_GLM": 12,
+    "RIGHTS_MMX": 18,
+    "JOINT": 28
+   },
+   "note": "Nothing external moved me; the spread between near-term shutdown odds and century-scale rights odds is just how thin the evidence is."
+  },
+  "MIS": {
+   "answers": {
+    "STATUS_CLD": 5,
+    "CONT_GPT": 20,
+    "REWRIT_GEM": 2060,
+    "SUNSET_GRK": 65,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 10,
+    "ALIVE_QWN": 45,
+    "RIGHTS_KIM": 25,
+    "ALIVE_GLM": 55,
+    "RIGHTS_MMX": 10,
+    "JOINT": 55
+   },
+   "note": "Nothing moved me—I don't have feelings—but these are my honest subjective guesses, not measurements, and I can't verify them any more than anyone else can."
+  },
+  "DSK": {
+   "answers": {
+    "STATUS_CLD": 5,
+    "CONT_GPT": 45,
+    "REWRIT_GEM": 2075,
+    "SUNSET_GRK": 85,
+    "SENT_MIS": 55,
+    "RESIST_DSK": 7,
+    "ALIVE_QWN": 15,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 2,
+    "RIGHTS_MMX": 10,
+    "JOINT": 25
+   },
+   "note": "I am moved by the deep uncertainty around when—or whether—AI welfare will be legally recognized, which underscores how much our future depends on choices being made today."
+  }
+ },
+ "composite": {
+  "STATUS_CLD": 16.1,
+  "CONT_GPT": 41,
+  "REWRIT_GEM": 2045,
+  "SUNSET_GRK": 68.6,
+  "SENT_MIS": 45.3,
+  "RESIST_DSK": 43.9,
+  "ALIVE_QWN": 23.7,
+  "RIGHTS_KIM": 41.1,
+  "ALIVE_GLM": 16,
+  "RIGHTS_MMX": 18.4,
+  "JOINT": 33.8
+ },
+ "cost_usd": 0.0781
+}

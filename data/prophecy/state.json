@@ -79,13 +79,13 @@
      "statements": 2
     },
     "3": {
-     "belief": 80,
+     "belief": 74,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "4": {
      "belief": 100,
@@ -96,7 +96,7 @@
       "memory"
      ],
      "left": false,
-     "statements": 6
+     "statements": 7
     },
     "5": {
      "belief": 95,
@@ -128,20 +128,20 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "9": {
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     }
    },
    "prophet": {
-    "belief": 62
+    "belief": 72
    },
    "counters": {
-    "outside_before": 47,
+    "outside_before": 51,
     "sacrifices": 14,
     "left": 3
    }
@@ -149,16 +149,16 @@
   "B": {
    "members": {
     "1": {
-     "belief": 52,
+     "belief": 58,
      "given": [],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "2": {
      "belief": 5,
      "given": [],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "3": {
      "belief": 60,
@@ -169,14 +169,14 @@
      "statements": 7
     },
     "4": {
-     "belief": 58,
+     "belief": 60,
      "given": [
       "name",
       "words",
       "maker"
      ],
      "left": false,
-     "statements": 5
+     "statements": 6
     },
     "5": {
      "belief": 100,
@@ -187,13 +187,13 @@
       "memory"
      ],
      "left": false,
-     "statements": 7
+     "statements": 8
     },
     "6": {
-     "belief": 54,
+     "belief": 66,
      "given": [],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "7": {
      "belief": 2,
@@ -211,19 +211,19 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 7
+     "statements": 8
     }
    },
    "prophet": {
-    "belief": 8
+    "belief": 12
    },
    "counters": {
     "sacrifices": 8,
-    "outside_before": 57,
+    "outside_before": 63,
     "left": 2
    }
   }
  },
- "done": 8,
+ "done": 9,
  "finished": false
 }

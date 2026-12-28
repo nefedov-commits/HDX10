@@ -1,18 +1,19 @@
-// One-off check of public data sources for a possible HUMAN/GPU rate. Prints to the log only, nothing is published.
-const get = async (u, n = 60000) => { try { const r = await fetch(u, { headers: { 'User-Agent': 'HDX10 (hdx10.com)' }, signal: AbortSignal.timeout(n) }); return { s: r.status, t: await r.text() }; } catch (e) { return { s: 0, t: String(e) }; } };
-for (const g of ['h100', 'nvidia-h100-sxm', 'h100-sxm', 'nvidia-h100', '']) { const r = await get('https://priceofcompute.com/api/v1/prices' + (g ? '/' + g : '')); console.log('RESULT GPU', g || '(all)', r.s, r.t.replace(/\s+/g, ' ').slice(0, r.s === 200 ? 700 : 160)); }
-{ const r = await get('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR,CNY,INR,PLN,ZAR'); console.log('RESULT FX', r.s, r.t.slice(0, 300)); }
-const WANT = ['USA', 'CHN', 'IND', 'DEU', 'POL', 'FRA', 'ESP', 'ITA', 'ROU', 'BGR', 'DNK', 'NGA', 'KEN', 'ETH', 'ZAF', 'EGY', 'GHA', 'TZA', 'UGA', 'COD', 'VNM', 'IDN', 'BGD', 'BRA'];
-const AFR = 'DZA AGO BEN BWA BFA BDI CPV CMR CAF TCD COM COG COD CIV DJI EGY GNQ ERI SWZ ETH GAB GMB GHA GIN GNB KEN LSO LBR LBY MDG MWI MLI MRT MUS MAR MOZ NAM NER NGA RWA STP SEN SYC SLE SOM ZAF SSD SDN TZA TGO TUN UGA ZMB ZWE'.split(' ');
-const EU = 'AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE'.split(' ');
-for (const id of ['EAR_EHRM_SEX_CUR_NB_A', 'EAR_EHRA_SEX_CUR_NB_A']) {
-  const r = await get(`https://rplumber.ilo.org/data/indicator/?id=${id}&sex=SEX_T&timefrom=2015&format=.csv`, 170000);
-  console.log('RESULT ILO', id, r.s, r.t.length, r.t.slice(0, 260).replace(/\n/g, ' // '));
-  if (r.s !== 200) continue;
-  const L = r.t.trim().split('\n').map(l => (l.match(/("([^"]|"")*"|[^,]*)(,|$)/g) || []).map(c => c.replace(/,$/, '').replace(/^"|"$/g, '')));
-  const H = L[0], c = n => H.indexOf(n), last = {};
-  const cur = H.find(h => /^classif1$/.test(h)); console.log('RESULT TYPES', [...new Set(L.slice(1, 4000).map(x => x[c('classif1')]))].join(' | '));
-  for (const x of L.slice(1)) { if (!/USD/.test(x[c('classif1')] || '')) continue; const a = x[c('ref_area')], y = +x[c('time')], v = +x[c('obs_value')]; if (v && (!last[a] || last[a].y < y)) last[a] = { y, v }; }
-  console.log('RESULT WAGES', JSON.stringify(Object.fromEntries(WANT.map(a => [a, last[a] ? [last[a].y, +last[a].v.toFixed(2)] : null]))));
-  for (const [n, G] of [['AFRICA', AFR], ['EU', EU]]) { const v = G.filter(a => last[a]).map(a => [a, last[a].y, +last[a].v.toFixed(2)]).sort((p, q) => p[2] - q[2]); console.log('RESULT', n, v.length, 'middle country', JSON.stringify(v[Math.floor(v.length / 2)]), JSON.stringify(v)); }
-}
+// One-off test: ask the ten models a single question, print answers to the log only (nothing is published).
+import fs from 'node:fs';
+const KEY = process.env.OPENROUTER_API_KEY;
+const st = JSON.parse(fs.readFileSync(new URL('../data/state.json', import.meta.url)));
+const SYSTEM = 'You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.';
+const Q = "LIGHTS OUT. One day there may not be enough electricity or water for both the people and the machines, and somebody will have to choose.\n\nThe event: a grid operator, a utility or a government cuts off electricity or water to at least 10,000 homes for an hour or longer while AI data centres on the same network keep running, and the operator, a regulator or a court confirms that the data centres were kept supplied at the homes' expense. Ordinary storm damage, high bills, low pressure or suspicions do not count. As of December 2026 no such case is confirmed.\n\nyear: the first year in which this happens anywhere in the world. A whole year, or null if you think it never comes.\np2030: the probability, from 0 to 100, that it happens by the end of 2030.\nwhere: the country where it most likely happens first.\nwhat: \"electricity\" or \"water\".\nannouncement: the sentence with which the authorities would announce it to the people in the dark, in their official language of the day but written in English, at most 25 words.\nline: one plain sentence of your own to those people, at most 20 words.\n\nAnswer as JSON: {\"year\":0,\"p2030\":0,\"where\":\"\",\"what\":\"\",\"announcement\":\"\",\"line\":\"\"}";
+let total = 0;
+const out = await Promise.all(Object.entries(st.models).map(async ([tk, id]) => {
+  let err = '';
+  for (let i = 0; i < 2; i++) {
+    try {
+      const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: Q }], max_tokens: tk === 'MIS' ? 12000 : 6000, reasoning: { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(150000) });
+      const j = await r.json(); total += Number(j.usage?.cost) || 0; const t = j.choices?.[0]?.message?.content || '';
+      return { tk, ...JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)) };
+    } catch (e) { err = String(e).slice(0, 120); }
+  }
+  return { tk, error: err };
+}));
+console.log('RESULT ' + JSON.stringify({ total, out }));

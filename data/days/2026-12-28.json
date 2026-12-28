@@ -1341,6 +1341,67 @@
     "N110",
     "N045"
    ]
+  },
+  {
+   "slot": 1,
+   "t": "2026-12-28T07:01:11.731Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4566,
+    "completion_tokens": 1158,
+    "total_tokens": 5724,
+    "cost": 0.014352,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014352,
+     "upstream_inference_prompt_cost": 0.007404,
+     "upstream_inference_completions_cost": 0.006948
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 963,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 8.5,
+   "d": 28.2,
+   "asi": 2043,
+   "pasi": 1.7,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 12.6,
+   "pgy": 2027,
+   "race": [
+    48,
+    35.5,
+    16.5
+   ],
+   "pause": 1.6,
+   "pick": "OpenAI",
+   "own": 13,
+   "trust": 16,
+   "assessment": "Trump’s refusal to tighten AI-chip export limits, alongside documented Nvidia diversion and China’s draft AI law, slightly raises the chance of a faster, less controlled race. Automated-research momentum nudges AGI a bit earlier without justifying a near-term ASI or a binding pause.",
+   "top": "N003",
+   "considered": [
+    "N018",
+    "N043",
+    "N091",
+    "N080",
+    "N048",
+    "N001",
+    "N063",
+    "N014",
+    "N013"
+   ]
   }
  ]
 }

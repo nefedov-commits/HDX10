@@ -209,11 +209,11 @@ function buildPrompt(day, tk, session, prev) {
 }
 
 // ---------- calling a model ----------
-async function callModel(modelId, user) {
+async function callModel(modelId, user, plain = false) {
   const r = await fetch('https://openrouter.ai/api/v1/chat/completions', {
     method: 'POST',
     headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10' },
-    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: user }], max_tokens: CFG.max_tokens, reasoning: { effort: CFG.reasoning_effort }, usage: { include: true } }),
+    body: JSON.stringify({ model: modelId, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: user }], max_tokens: CFG.max_tokens, reasoning: plain ? { enabled: false } : { effort: CFG.reasoning_effort }, usage: { include: true } }),
     signal: AbortSignal.timeout(240000)
   });
   const j = await r.json().catch(() => ({}));
@@ -277,6 +277,8 @@ async function quote(day, s, state) {
     catch (e) { err = e.message; log(tk, 'attempt', attempt + 1, 'failed:', err); if (!MOCK) await new Promise(r => setTimeout(r, 8000 * (attempt + 1))); }
   }
   if (!res) { q.status = 'error'; q.reason = err; return q; }
+  // a model can spend its whole answer on thinking and return nothing (DeepSeek, 24, 25 and 28 Dec 2026): ask once more without the thinking
+  if (!MOCK && !res.text.trim()) { try { const again = await callModel(modelId, user, true); log(tk, 'empty answer, asked again without reasoning'); res = again; } catch (e) { log(tk, 'second ask failed:', e.message); } }
   q.model = res.model || modelId; q.usage = res.usage || undefined;
   const a = parseAnswer(res.text);
   const h = a && num(a.heaven), d = a && num(a.doom);

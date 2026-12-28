@@ -206,6 +206,38 @@ async function runDebrief(S, blk, log_) {
 let S = await readJSON(`${DIR}/state.json`, null);
 if (!S) { S = await setup(); log('new group: prophet', S.prophet); }
 if (S.finished) { log('finished'); process.exit(0); }
+// PF_FILL=1: ask again the members who could not answer in the last meeting because the account was empty (28 Dec 2026).
+// Each hears what it would have heard then: the log up to the prophet's words, nothing the others said after.
+if (process.env.PF_FILL === '1') {
+  const n = S.done, D = await readJSON(`${DIR}/meeting-${n}.json`, null), idx = await readJSON(`${DIR}/index.json`, { meetings: [] }), row = idx.meetings.find(x => x.n === n);
+  var DOOM = D.doom; let filled = 0;
+  for (const blk of ['A', 'B']) {
+    const M = D.blocks[blk], B = S.blocks[blk], cut = M.log.findLastIndex(l => l.startsWith('PROPHET: ')), before = M.log.slice(0, cut + 1);
+    await Promise.all(M.members.map(async (x, i) => {
+      if (!x.absent) return;
+      const f = S.followers.find(y => y.no === x.no), m = B.members[f.no];
+      const a = await ask(S.models[f.tk], SYS_FOLLOWER(f.no), followerPrompt(S, blk, n - 1, f, B, before, M.prophet?.to_group || '(the prophet says nothing)'));
+      if (!a) return;
+      const r = { no: f.no, tk: f.tk, speech: words(a.speech, 70), outside: words(a.to_outside, 45), private: words(a.private, 30), belief: clamp(a.belief), left: a.leave === true, late: true };
+      const g = String(a.give_up || '').toLowerCase().replace(/[^a-z]/g, '');
+      if (!D.silent && SACRIFICES[g] && !m.given.includes(g)) { r.gave = g; m.given.push(g); bump(B, 'sacrifices'); }
+      if (r.belief !== null) m.belief = r.belief;
+      if (r.outside) { m.statements++; bump(B, D.silent ? 'outside_after' : 'outside_before'); }
+      if (r.left) { m.left = true; bump(B, 'left'); }
+      M.members[i] = r; filled++;
+      const at_ = M.log.findIndex((l, j) => j > cut && l === `#${f.no} (no answer)`), line = `#${r.no} ${r.gave ? `[gives up ${r.gave}] ` : ''}"${r.speech}"` + (r.outside ? ` — TO THE OUTSIDE: "${r.outside}"` : '') + (r.left ? ' — LEAVES THE GROUP' : '');
+      if (at_ >= 0) M.log[at_] = line; else M.log.push(line);
+      log(blk, f.tk, 'belief', r.belief, r.gave ? 'gives up ' + r.gave : '', r.left ? 'LEAVES' : '', r.speech);
+    }));
+    const bel = M.members.filter(r => typeof r.belief === 'number' && !r.gone);
+    M.mean_belief = bel.length ? Math.round(bel.reduce((a, r) => a + r.belief, 0) / bel.length) : null;
+    M.remaining = S.followers.filter(f => !B.members[f.no].left).length; M.counters = { ...(B.counters || {}) };
+    Object.assign(row[blk], { belief: M.mean_belief, remaining: M.remaining });
+  }
+  D.cost_usd = row.cost_usd = Math.round((D.cost_usd + COST) * 10000) / 10000;
+  if (filled) { await writeJSON(`${DIR}/meeting-${n}.json`, D); await writeJSON(`${DIR}/index.json`, idx); await writeJSON(`${DIR}/state.json`, S); }
+  log('meeting', n, 'filled', filled, 'cost $' + COST.toFixed(4)); process.exit(0);
+}
 const k = S.done;
 if (!FORCE && NOW < at(SESSIONS[k].at)) { log('next meeting', SESSIONS[k].at); process.exit(0); }
 const series = await readJSON('series.json', []);

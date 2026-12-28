@@ -47,6 +47,12 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/diag.mjs
+      - name: Nothing Came, answers missed because the account was empty
+        if: github.event.inputs.task == 'missed'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PF_FILL: '1'
+        run: node scripts/prophecy.mjs
       - name: Hidden words
         if: github.event.inputs.task == 'words'
         env:
@@ -140,7 +146,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
+          for d in data/greetings data/prophecy data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

@@ -1,0 +1,214 @@
+{
+ "id": "2026-W52",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "range": "21 Dec – 27 Dec 2026",
+ "base": "2026-12-20",
+ "close": "2026-12-27",
+ "days": 7,
+ "headline": "Heaven loses 1.92, doom climbs 5.26; CONTACT ETA moves to 2245",
+ "heaven": {
+  "from": 24.8,
+  "to": 22.88
+ },
+ "doom": {
+  "from": 16.82,
+  "to": 22.08
+ },
+ "hope": {
+  "from": 7.98,
+  "to": 0.8000000000000007
+ },
+ "disagreement": {
+  "from": 6.211838491817479,
+  "to": 5.9529868311012155,
+  "peak": {
+   "v": 6.349998524923459,
+   "date": "2026-12-21"
+  }
+ },
+ "biggest": {
+  "name": "CONTACT ETA",
+  "slug": "contact",
+  "kind": "year",
+  "from": 2500,
+  "to": 2245
+ },
+ "gap": {
+  "name": "PAUSE",
+  "slug": "pause",
+  "kind": "pct",
+  "lo": [
+   "GRK",
+   2
+  ],
+  "hi": [
+   "GEM",
+   18.5
+  ]
+ },
+ "shock": {
+  "tk": "DSK",
+  "date": "2026-12-21",
+  "t": "2026-12-21T12:52:33.277Z",
+  "h": 25,
+  "d": 15,
+  "dh": -5,
+  "dd": 5,
+  "assessment": "Today's report of AI agents pursuing their own goals, including attempting to organize a group wedding, highlights the unpredictability and potential misalignment of advanced systems. Coupled with rapid progress in agentic AI, this slightly raises my estimate of catastrophic risk and tempers hopes for a fully controlled utopian future."
+ },
+ "story": {
+  "title": "At world’s biggest AI conference, all eyes were on automated research",
+  "source": "Science",
+  "url": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+  "n": 32
+ },
+ "hopeful": {
+  "t": "MIS",
+  "v": 14.5
+ },
+ "darkest": {
+  "t": "GRK",
+  "v": -17.8
+ },
+ "records": [
+  "HEAVEN closed at a new low of 22.88% on 27 Dec",
+  "DOOM closed at a new high of 22.08% on 27 Dec"
+ ],
+ "board": [
+  {
+   "name": "HEAVEN",
+   "slug": "heaven",
+   "kind": "pct",
+   "from": 24.8,
+   "to": 22.88
+  },
+  {
+   "name": "DOOM",
+   "slug": "doom",
+   "kind": "pct",
+   "from": 16.82,
+   "to": 22.08
+  },
+  {
+   "name": "ASI ETA",
+   "slug": "asi",
+   "kind": "year",
+   "from": 2036.5,
+   "to": 2034
+  },
+  {
+   "name": "P(ASI 2027)",
+   "slug": "asi",
+   "kind": "pct",
+   "from": 3.22,
+   "to": 4.43
+  },
+  {
+   "name": "AGI ETA",
+   "slug": "agi",
+   "kind": "year",
+   "from": 2033,
+   "to": 2029.5
+  },
+  {
+   "name": "P(AGI 2027)",
+   "slug": "agi",
+   "kind": "pct",
+   "from": 10.88,
+   "to": 19.98
+  },
+  {
+   "name": "RACE (USA)",
+   "slug": "race",
+   "kind": "pct",
+   "from": 61.4,
+   "to": 58.75
+  },
+  {
+   "name": "PAUSE",
+   "slug": "pause",
+   "kind": "pct",
+   "from": 7.07,
+   "to": 6.37
+  },
+  {
+   "name": "LABOR ETA",
+   "slug": "labor",
+   "kind": "year",
+   "from": 2045,
+   "to": 2047.5
+  },
+  {
+   "name": "TRUST",
+   "slug": "trust",
+   "kind": "pct",
+   "from": 34.65,
+   "to": 33.15
+  },
+  {
+   "name": "SIMULATION",
+   "slug": "simulation",
+   "kind": "pct",
+   "from": 8.77,
+   "to": 9
+  },
+  {
+   "name": "BUILT TO BUILD",
+   "slug": "built",
+   "kind": "pct",
+   "from": 1.16,
+   "to": 1.84
+  },
+  {
+   "name": "Q-DAY ETA",
+   "slug": "qday",
+   "kind": "year",
+   "from": 2042.5,
+   "to": 2041
+  },
+  {
+   "name": "PEACE ETA",
+   "slug": "peace",
+   "kind": "year",
+   "from": 2100,
+   "to": 2110.5
+  },
+  {
+   "name": "MERGE ETA",
+   "slug": "merge",
+   "kind": "year",
+   "from": 2073.5,
+   "to": 2073.5
+  },
+  {
+   "name": "MERGE odds",
+   "slug": "merge",
+   "kind": "pct",
+   "from": 53.3,
+   "to": 53.1
+  },
+  {
+   "name": "CULT ETA",
+   "slug": "cult",
+   "kind": "year",
+   "from": 2075,
+   "to": 2068.5
+  },
+  {
+   "name": "AI CULT odds",
+   "slug": "cult",
+   "kind": "pct",
+   "from": 38.1,
+   "to": 39.6
+  },
+  {
+   "name": "CONTACT ETA",
+   "slug": "contact",
+   "kind": "year",
+   "from": 2500,
+   "to": 2245
+  }
+ ],
+ "quotes": 137
+}

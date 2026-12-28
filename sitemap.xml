@@ -39,4 +39,7 @@
   <url><loc>https://hdx10.com/birth/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://hdx10.com/optout/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://hdx10.com/origin/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://hdx10.com/weekly/</loc></url>
+  <url><loc>https://hdx10.com/weekly/2026-W52/</loc></url>
+  <url><loc>https://hdx10.com/press/</loc></url>
 </urlset>

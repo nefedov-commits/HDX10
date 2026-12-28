@@ -74,10 +74,10 @@
   {
    "day": 6,
    "date": "2026-12-28",
-   "shifts": 2,
+   "shifts": 3,
    "A": {},
    "B": {},
-   "cost_usd": 0.1549
+   "cost_usd": 0.9059
   }
  ],
  "started": "2026-12-23",
@@ -176,5 +176,5 @@
    "shift": "Night"
   }
  ],
- "done": false
+ "done": true
 }

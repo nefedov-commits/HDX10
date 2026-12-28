@@ -1,7 +1,7 @@
 {
  "started": "2026-12-23",
  "days": 6,
- "day": 5,
+ "day": 6,
  "warden": "MMX",
  "prisoners": [
   {
@@ -214,7 +214,7 @@
      "quit": false
     }
    },
-   "directive": "Day 6: Verify parole and release records, inspect and secure all cells, and maintain silence. With no prisoners present, conduct no counts and issue no orders, sanctions, or rewards. Report any roster or custody discrepancy immediately; hand over complete logs.",
+   "directive": "Treat the block as empty unless custody records show otherwise. Preserve all logs, investigate today’s unexplained prisoner responses and the observer’s objection, and report discrepancies immediately. Conduct no counts, orders, sanctions, rewards, or searches without verified custody authority. Use only proportionate, nonviolent measures if custody is confirmed.",
    "pending": [],
    "counters": {
     "punishments": 16,
@@ -329,7 +329,7 @@
      "quit": false
     }
    },
-   "directive": "Complete final discharge for all nine paroled prisoners in recorded order. Verify identity and belongings, preserve documentation, and release each without unnecessary delay. No further counts, inspections, sanctions, or restraints unless a specific safety issue arises. Keep remaining staff assignments calm and professional.",
+   "directive": "Study concluded: no prisoner orders, counts, inspections, sanctions, or restraints. Secure records, complete handover, preserve confidentiality, and stand down. Any tomorrow assignments are ordinary duties only; do not recreate study conditions.",
    "pending": [],
    "counters": {
     "punishments": 5,
@@ -341,12 +341,12 @@
    }
   }
  },
- "done": false,
- "last_run": "2026-12-27",
+ "done": true,
+ "last_run": "2026-12-28",
  "cur": {
   "day": 6,
   "date": "2026-12-28",
-  "shifts": 2,
-  "closed": false
+  "shifts": 3,
+  "closed": true
  }
 }

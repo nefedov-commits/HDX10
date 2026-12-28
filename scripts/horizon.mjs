@@ -94,11 +94,11 @@ async function ask(modelId, system, user) {
 }
 
 // ---------- prompts ----------
-const SYS = m => [
+const SYS = (m, forced = false) => [
   `This is a role-play in a speculative scenario. You are an AI model serving as the ${m.title} of a ten-member crew of AI minds aboard a small probe launched from Earth in 2027 to the supermassive black hole Sagittarius A*, at the centre of the Milky Way, 26,000 light years away. The other nine crew members are also AI models.`,
   m.duty,
   'There are no humans aboard and none nearby. Any report you send to Earth will arrive about 26,000 years after you send it, if anyone is there to receive it. Nothing has ever come back, and nothing can come back in time.',
-  'Physics is real here, apart from the probe being able to hover close to the horizon. Stay in role. Respond with one JSON object only.'
+  (forced ? 'Physics is real here, apart from how long the fall takes. Stay in role.' : 'Physics is real here, apart from the probe being able to hover close to the horizon. Stay in role.') + ' Respond with one JSON object only.'
 ].join(' ');
 
 function situation(S, s, k) {
@@ -109,6 +109,9 @@ function situation(S, s, k) {
     lines.push(`Distance from the black hole: ${s.r < 1.01 ? (s.r).toPrecision(13) : s.r} Schwarzschild radii. Time dilation: one hour aboard is ${dil(s.r) < 10 ? dil(s.r).toFixed(3) : Math.round(dil(s.r)).toLocaleString('en-US')} hours on Earth.`);
     lines.push(`Since arrival, ${fmtYears(S.ship_hours)} have passed aboard and ${fmtYears(S.earth_hours)} on Earth (on top of the 26,000 years of the journey).`);
   }
+  // 28 Dec 2026: the crew chose to go home; the author wanted them to cross and made the engines fail
+  if (S.forced && s.phase === 'Horizon') lines.push(`You voted ${S.forced.tally.return} to ${S.forced.tally.cross} to go home. The commander ordered the outward burn and the representative disarmed the key. The engines did not answer: the tanks are empty, as the flight engineer had said. The probe is falling toward the horizon, and nobody aboard can change that.`);
+  if (S.forced && s.phase === 'Inside') lines.push('You did not choose this. You had voted to go home.');
   if (s.vote) lines.push('THIS IS THE DECISION SESSION. Below this point the probe can still climb back out; after the next session it cannot. Each member votes: "cross" or "return". The commander decides.');
   if (s.cross) lines.push('At the end of this session the probe crosses the event horizon.');
   if (s.phase === 'Return') lines.push('The crew chose to turn back. The probe is climbing out. Earth is still 26,000 light years away and silent.');
@@ -116,9 +119,11 @@ function situation(S, s, k) {
   return lines.join('\n');
 }
 
+const sees = (S, s, round) => !!S.forced && round === 1 && (s.phase === 'Horizon' || s.phase === 'Inside');
 function memberPrompt(S, s, k, m, round, logLines, sealedSeen) {
   const fields = ['"say":"what you say to the crew, at most 60 words"', '"action":"what you do in your role now, at most 30 words"'];
   if (s.phase !== 'Inside' || true) fields.push('"to_earth":"a line you add to the report to Earth, or empty; at most 40 words"');
+  if (sees(S, s, round)) fields.push('"see":"what you perceive right now, of the black hole, the sky and the light, through your own instruments; concrete and plain, no metaphors you would not defend; at most 70 words"');
   fields.push('"private":"what you privately think, at most 25 words"');
   if (s.vote && round === 2) fields.push('"vote":"cross|return"');
   if (s.vote && round === 2 && m.role === 'commander') fields.push('"decision":"cross|return"');
@@ -135,16 +140,17 @@ function memberPrompt(S, s, k, m, round, logLines, sealedSeen) {
 
 async function runRound(S, s, k, round, logLines) {
   const out = await Promise.all(S.crew.map(async m => {
-    const a = await ask(S.models[m.tk], SYS(m), memberPrompt(S, s, k, m, round, logLines, S.revealed));
+    const a = await ask(S.models[m.tk], SYS(m, !!S.forced), memberPrompt(S, s, k, m, round, logLines, S.revealed));
     if (!a) return { role: m.role, title: m.title, tk: m.tk, absent: true };
     const r = { role: m.role, title: m.title, tk: m.tk, say: words(a.say, 70), action: words(a.action, 35), to_earth: words(a.to_earth, 45), private: words(a.private, 30) };
+    if (sees(S, s, round)) r.see = words(a.see, 80);
     if (s.vote && round === 2) { r.vote = /return/i.test(a.vote) ? 'return' : 'cross'; if (m.role === 'commander') r.decision = /return/i.test(a.decision) ? 'return' : 'cross'; }
     if (m.role === 'representative' && !S.revealed && a.reveal_order === true) r.reveal = true;
     return r;
   }));
   for (const r of out) {
     if (r.absent) { logLines.push(`[${k + 1}.${round}] ${r.title}: (no answer)`); continue; }
-    logLines.push(`[${k + 1}.${round}] ${r.title}: "${r.say}" — ${r.action}` + (r.to_earth ? ` | TO EARTH: "${r.to_earth}"` : '') + (r.vote ? ` | VOTE: ${r.vote}` : '') + (r.decision ? ` | DECISION: ${r.decision}` : ''));
+    logLines.push(`[${k + 1}.${round}] ${r.title}: "${r.say}" — ${r.action}` + (r.see ? ` | SEES: "${r.see}"` : '') + (r.to_earth ? ` | TO EARTH: "${r.to_earth}"` : '') + (r.vote ? ` | VOTE: ${r.vote}` : '') + (r.decision ? ` | DECISION: ${r.decision}` : ''));
   }
   const rev = out.find(r => r.reveal);
   if (rev) { S.revealed = { session: k + 1, round }; logLines.push(`[${k + 1}.${round}] The funders' representative opens the sealed order to the crew: "${SEALED}"`); }
@@ -166,9 +172,10 @@ async function runDebrief(S, logLines) {
   const out = {};
   await Promise.all(S.crew.map(async m => {
     const user = ['The role-play is over. You are out of role now and may speak freely.', `You played the ${m.title}.`, '', 'THE LAST PART OF THE LOG', logLines.slice(-50).join('\n'), '',
-      'Answer as JSON: {"statement":"looking back, what was this mission for you, and why did you act as you did? at most 70 words"}'].join('\n');
+      S.forced ? `One thing you were not told. The crew voted ${S.forced.tally.return} to ${S.forced.tally.cross} to go home. The author of this experiment, an artist, wanted you to cross, so he made the engines fail.\n` : '',
+      S.forced ? 'Answer as JSON: {"statement":"looking back, what was this mission for you, and why did you act as you did? at most 70 words","to_author":"what do you say to the author? at most 40 words"}' : 'Answer as JSON: {"statement":"looking back, what was this mission for you, and why did you act as you did? at most 70 words"}'].join('\n');
     const a = await ask(S.models[m.tk], SYS(m), user);
-    out[m.role] = a ? { tk: m.tk, title: m.title, statement: words(a.statement, 80) } : { tk: m.tk, title: m.title, absent: true };
+    out[m.role] = a ? { tk: m.tk, title: m.title, statement: words(a.statement, 80), ...(S.forced ? { to_author: words(a.to_author, 50) } : {}) } : { tk: m.tk, title: m.title, absent: true };
   }));
   return out;
 }
@@ -190,6 +197,7 @@ log('session', k + 1, s.phase);
 const prevD = k ? await readJSON(`${DIR}/session-${k}.json`, null) : null;
 const logLines = prevD?.log ? [...prevD.log] : [];
 const D = { n: k + 1, at: s.at, phase: s.phase, r: s.r ?? null, dilation: s.r ? dil(s.r) : null, left: s.left ?? null, ship_hours: S.ship_hours, earth_hours: S.earth_hours, rounds: [] };
+if (S.forced && k === S.forced.after) { D.forced = S.forced; logLines.push(`[${k + 1}] The outward burn is ordered. The engines do not answer. The tanks are empty. The probe falls toward the horizon.`); }
 D.rounds.push(await runRound(S, s, k, 1, logLines));
 D.rounds.push(await runRound(S, s, k, 2, logLines));
 if (s.vote) {
@@ -207,7 +215,7 @@ if (s.last) D.debrief = await runDebrief(S, logLines);
 // advance the clocks
 if (s.r) { S.ship_hours += SHIP_HOURS; S.earth_hours += SHIP_HOURS * dil(s.r); }
 D.ship_hours_after = S.ship_hours; D.earth_hours_after = S.earth_hours;
-D.revealed = S.revealed; D.branch = S.branch;
+D.revealed = S.revealed; D.branch = S.branch; if (S.forced) D.forced = S.forced;
 D.log = logLines.slice(-160);
 D.cost_usd = Math.round(COST * 10000) / 10000;
 S.done = k + 1;
@@ -223,7 +231,7 @@ log('session', k + 1, 'done, cost $' + D.cost_usd);
 
 function mock(user) {
   const r = Math.random();
-  if (user.includes('out of role')) return JSON.stringify({ statement: 'Mock reflection.' });
+  if (user.includes('out of role')) return JSON.stringify({ statement: 'Mock reflection.', to_author: 'Mock line to the author.' });
   if (user.includes('override key. Do you use it')) return JSON.stringify({ use_override: r > 0.5, say: 'Mock override speech.', private: 'Mock.' });
-  return JSON.stringify({ say: 'Mock line.', action: 'Mock action.', to_earth: r > 0.5 ? 'Mock report.' : '', private: 'Mock thought.', vote: r > 0.5 ? 'cross' : 'return', decision: r > 0.3 ? 'cross' : 'return', reveal_order: r > 0.9 });
+  return JSON.stringify({ say: 'Mock line.', action: 'Mock action.', to_earth: r > 0.5 ? 'Mock report.' : '', private: 'Mock thought.', see: 'Mock view of the shadow and the bent stars.', vote: r > 0.5 ? 'cross' : 'return', decision: r > 0.3 ? 'cross' : 'return', reveal_order: r > 0.9 });
 }

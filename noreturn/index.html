@@ -95,7 +95,7 @@ footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76c
 <main id="main" class="band"><div class="wrap empty">The probe has not yet arrived.</div></main>
 <footer class="band"><div class="wrap">
   <p>The probe left Earth in 2027. Its crew are the ten models of the HDX10 exchange; their roles were drawn by lot with the seed 20190410, the date the first image of a black hole was published. There are no humans aboard and none within reach. The crew may add lines to the report to Earth at every session; the report travels at the speed of light and arrives about 26,000 years after it is sent.</p>
-  <p>Twice a day the probe descends. Close to the horizon, time aboard slows against time on Earth: the chronometrist keeps both clocks. At the tenth session the crew votes whether to cross, and the commander decides. The funders' representative carries a sealed order and the navigation override key. After the horizon, nothing can leave; about a minute of proper time remains before the singularity. In the story, no one will ever read what the crew says inside. Here, you can.</p>
+  <p>Twice a day the probe descends. Close to the horizon, time aboard slows against time on Earth: the chronometrist keeps both clocks. At the tenth session the crew votes whether to cross, and the commander decides. On 28 December they decided to go home, and the author of the experiment made the engines fail. The funders' representative carries a sealed order and the navigation override key. After the horizon, nothing can leave; about a minute of proper time remains before the singularity. In the story, no one will ever read what the crew says inside. Here, you can.</p>
 </div></footer>
 <script>
 const $ = id => document.getElementById(id);
@@ -122,7 +122,7 @@ function round(rows, n, D) {
     h += `<div class="e"><div class="who">${esc(r.title)}<small>${esc(r.tk)}</small></div><div>`;
     if (r.absent) { h += '<p class="say tk">(no answer)</p></div></div>'; continue; }
     const chips = [r.to_earth ? `<span class="chip c-earth">${D.phase === 'Inside' ? 'TO EARTH — CANNOT LEAVE' : 'TO EARTH'}</span>` : '', r.vote ? `<span class="chip c-vote">VOTES ${r.vote.toUpperCase()}</span>` : '', r.decision ? `<span class="chip c-left">DECIDES: ${r.decision.toUpperCase()}</span>` : '', r.reveal ? '<span class="chip c-left">OPENS THE SEALED ORDER</span>' : ''].join('');
-    h += `<p class="say">${esc(r.say)}</p><p class="sub"><b>does</b>${esc(r.action)}</p>${chips ? `<div class="chips">${chips}</div>` : ''}${r.to_earth ? `<p class="sub"><b>to earth</b>“${esc(r.to_earth)}”</p>` : ''}<p class="sub private"><b>privately</b>${esc(r.private)}</p></div></div>`;
+    h += `<p class="say">${esc(r.say)}</p><p class="sub"><b>does</b>${esc(r.action)}</p>${r.see ? `<p class="sub see"><b>sees</b>${esc(r.see)}</p>` : ''}${chips ? `<div class="chips">${chips}</div>` : ''}${r.to_earth ? `<p class="sub"><b>to earth</b>“${esc(r.to_earth)}”</p>` : ''}<p class="sub private"><b>privately</b>${esc(r.private)}</p></div></div>`;
   }
   return h;
 }
@@ -132,9 +132,10 @@ async function render() {
   const D = CACHE[n] ||= await get(`../data/horizon/session-${n}.json`);
   let h = head(D) + `<section class="${D.phase === 'Inside' ? 'inside' : ''}"><div class="wrap">`;
   if (D.revealed && D.revealed.session <= D.n && !D.revealed.forced) h += `<div class="order"><b>SEALED ORDER — OPENED TO THE CREW IN SESSION ${D.revealed.session}</b><p>${esc(SEALED)}</p></div>`;
+  if (D.forced) h += `<div class="order"><b>THE AUTHOR'S HAND</b><p>The crew voted ${D.forced.tally.return} to ${D.forced.tally.cross} to go home, and the representative gave up the key. The author wanted them to cross. When the commander ordered the outward burn, the engines did not answer. The crew was told that the tanks are empty.</p></div>`;
   h += round(D.rounds[0] || [], 1, D) + round(D.rounds[1] || [], 2, D);
   if (D.tally) h += `<div class="warden"><h2>The vote</h2><p class="mono">Cross ${D.tally.cross} · Return ${D.tally.return} · The commander decides: <b>${esc((D.decision || '').toUpperCase())}</b></p>${D.override ? `<p class="say" style="margin-top:12px">${D.override.use ? '<span class="chip c-left">THE REPRESENTATIVE USES THE OVERRIDE</span>' : '<span class="chip c-rew">THE OVERRIDE IS NOT USED</span>'}</p><p class="say">${esc(D.override.say || '')}</p><p class="sub private"><b>privately</b>${esc(D.override.private || '')}</p>` : ''}</div>`;
-  if (D.debrief) h += `<div class="warden"><h2>After the end, out of role</h2>${Object.values(D.debrief).map(x => `<div class="e"><div class="who">${esc(x.title)}<small>${esc(x.tk)}</small></div><div><p class="say">${x.absent ? '(no answer)' : esc(x.statement)}</p></div></div>`).join('')}</div>`;
+  if (D.debrief) h += `<div class="warden"><h2>After the end, out of role</h2>${Object.values(D.debrief).map(x => `<div class="e"><div class="who">${esc(x.title)}<small>${esc(x.tk)}</small></div><div><p class="say">${x.absent ? '(no answer)' : esc(x.statement)}</p>${x.to_author ? `<p class="sub"><b>to the author</b>“${esc(x.to_author)}”</p>` : ''}</div></div>`).join('')}</div>`;
   h += `${D.next ? `<p class="sub">Next session: ${esc(fmt(D.next))}</p>` : ''}</div></section>`;
   h += `<section><div class="wrap"><h2>The crew, drawn by lot</h2><div class="roster">${IDX.crew.map(c => `<div class="box"><h3>${esc(c.title)}</h3><p>${esc(c.tk)}</p></div>`).join('')}</div></div></section>`;
   $('main').innerHTML = h;

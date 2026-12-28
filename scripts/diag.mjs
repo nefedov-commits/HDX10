@@ -1,4 +1,4 @@
-// How much is left on the OpenRouter account. Calls no model. Waits up to nine minutes for a top-up.
-const KEY = process.env.OPENROUTER_API_KEY; let left = null;
-for (let i = 0; i < 6; i++) { try { const d = (await (await fetch('https://openrouter.ai/api/v1/credits', { headers: { Authorization: `Bearer ${KEY}` } })).json()).data; left = d.total_credits - d.total_usage; } catch {} if (left > 5) break; await new Promise(r => setTimeout(r, 20000)); }
-console.log('RESULT ' + JSON.stringify({ left }));
+// How much is left on the OpenRouter account. Calls no model.
+const KEY = process.env.OPENROUTER_API_KEY, get = async p => (await (await fetch('https://openrouter.ai/api/v1/' + p, { headers: { Authorization: `Bearer ${KEY}` } })).json()).data || {};
+const c = await get('credits'), k = await get('key');
+console.log('RESULT ' + JSON.stringify({ left: c.total_credits - c.total_usage, used: c.total_usage, limit: k.limit, limit_left: k.limit_remaining, reset: k.limit_reset, today: k.usage_daily }));

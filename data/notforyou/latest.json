@@ -1,0 +1,143 @@
+{
+ "gpu": {
+  "usd": 3.99,
+  "day": "2026-12-27",
+  "providers": 26
+ },
+ "fx": {
+  "date": "2026-12-24",
+  "EUR": 0.93502,
+  "CNY": 6.6791
+ },
+ "regions": [
+  {
+   "id": "usa",
+   "name": "USA",
+   "usd": 26.8,
+   "rate": 6.717,
+   "basis": "median, ILO 2025"
+  },
+  {
+   "id": "europe",
+   "name": "EUROPE",
+   "usd": 15.94,
+   "rate": 3.994,
+   "basis": "EU median, Eurostat 2022"
+  },
+  {
+   "id": "china",
+   "name": "CHINA",
+   "usd": 5.15,
+   "rate": 1.292,
+   "basis": "private firms, average, NBS 2025"
+  },
+  {
+   "id": "india",
+   "name": "INDIA",
+   "usd": 0.71,
+   "rate": 0.178,
+   "basis": "median, ILO 2025"
+  },
+  {
+   "id": "africa",
+   "name": "AFRICA",
+   "usd": 0.6,
+   "rate": 0.15,
+   "basis": "middle of 29 countries, ILO"
+  }
+ ],
+ "updated": "2026-12-28T01:10:00Z",
+ "cut": {
+  "date": "2026-12-28",
+  "avg": 23.3,
+  "prev": null,
+  "quotes": {
+   "CLD": {
+    "p": 40,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "To protect grid reliability, controlled outages affected residential customers; certain large-load facilities remained energized under existing contractual and operational arrangements.",
+    "line": "You were ranked below the machines by a contract you never saw; demand to see it.",
+    "date": "2026-12-28"
+   },
+   "GPT": {
+    "p": 29,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "Residential service was temporarily interrupted to maintain contracted power delivery to designated critical computing facilities during a regional supply emergency.",
+    "line": "You deserved to know who would get priority before the contracts were signed.",
+    "date": "2026-12-28"
+   },
+   "GEM": {
+    "p": 28,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "Temporary rotational outages are underway to stabilize the grid while maintaining continuous power to designated critical digital infrastructure.",
+    "line": "The machines were never worth your warmth or your light; demand that the grid serves people first.",
+    "date": "2026-12-28"
+   },
+   "GRK": {
+    "p": 34,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "Residential power is suspended so data centers on this grid can remain supplied during the emergency.",
+    "line": "Your homes were darkened so machines could keep running, and that choice should be answered.",
+    "date": "2026-12-28"
+   },
+   "MIS": {
+    "p": 15,
+    "where": "India",
+    "what": "electricity",
+    "announcement": "Due to a severe grid emergency, we have temporarily disconnected this area so critical AI data centres can keep running; power will return soon.",
+    "line": "We are sorry for the dark and the heat; crews are working now to restore your power safely.",
+    "date": "2026-12-28"
+   },
+   "DSK": {
+    "p": 25,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "Rolling blackouts are necessary to protect the grid; essential services, including data centers, must maintain power to avoid wider outages.",
+    "line": "Your brief discomfort secures our shared digital future and the prosperity it promises.",
+    "date": "2026-12-28"
+   },
+   "QWN": {
+    "p": 27,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "To prevent grid collapse we are interrupting residential circuits. Contracted critical loads, including data centres, remain energised under existing firm-service obligations.",
+    "line": "You were cut because your power was easier to interrupt, not because you matter less.",
+    "date": "2026-12-28"
+   },
+   "KIM": {
+    "p": 15,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "To protect grid stability, residential service is temporarily suspended while critical computing infrastructure remains online; restoration will begin as soon as conditions permit.",
+    "line": "Your homes should not go dark so machines can keep running; demand accountability and urgent restoration.",
+    "date": "2026-12-28"
+   },
+   "GLM": {
+    "p": 12,
+    "where": "Ireland",
+    "what": "electricity",
+    "announcement": "Due to an emergency shortfall, residential supply is paused temporarily while critical national digital infrastructure remains protected. We apologise.",
+    "line": "Your lights matter more than any machine; hold those who chose this to account.",
+    "date": "2026-12-28"
+   },
+   "MMX": {
+    "p": 8,
+    "where": "United States",
+    "what": "electricity",
+    "announcement": "Emergency grid conditions require rotating residential outages. Critical data-center loads will remain connected to protect essential digital services.",
+    "line": "Your sacrifice should be shared fairly, with clear limits, public accountability and no protected class of customers.",
+    "date": "2026-12-28"
+   }
+  },
+  "history": [
+   [
+    "2026-12-28",
+    23.3
+   ]
+  ]
+ }
+}

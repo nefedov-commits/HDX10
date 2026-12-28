@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not for you — HDX10</title>
+<meta name="description" content="The water runs. The lights are on. Not for you. What an hour of human work is worth in machine hours, and the chance that homes are cut off while AI data centres stay on.">
+<link rel="canonical" href="https://hdx10.com/notforyou/">
+<meta property="og:title" content="Not for you — HDX10">
+<meta property="og:description" content="The water runs. The lights are on. Not for you.">
+<meta property="og:image" content="https://hdx10.com/og/notforyou.png">
+<meta name="twitter:image" content="https://hdx10.com/og/notforyou.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--up:#2fbf71;--down:#ef4b4b;--warn:#e8b54a;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif}
+a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:34px max(4vw,16px) 60px}
+h1{font:700 clamp(46px,11vw,104px)/.95 var(--cond);margin:0 0 16px;letter-spacing:-.01em}
+.lead{font:500 clamp(18px,3.4vw,24px)/1.4 var(--mono);margin:0;color:#cbd3dc}.lead b{font-weight:500;color:var(--ink);display:block}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-top:34px;align-items:start}
+.board{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px 18px 14px}
+.name{font:600 15px/1.35 var(--cond);color:var(--dim)}.name b{display:block;color:var(--ink);font-size:20px}
+.r{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0 11px;border-top:1px solid var(--line)}.name+.r{margin-top:12px}
+.n b{display:block;font:600 16px var(--cond);letter-spacing:.03em}.n span,.t{color:var(--dim);font-size:13px}
+.v{font:500 32px/1.1 var(--mono);text-align:right;align-self:center}
+.bar{grid-column:1/-1;height:5px;background:#1a2027;border-radius:3px;margin-top:5px}.bar i{display:block;height:5px;background:#dfe8f2;border-radius:3px;min-width:3px}
+.t{grid-column:1/-1;font-family:var(--mono)}
+.w{border-left:3px solid var(--warn);padding:2px 0 2px 12px;margin:12px 0;font:500 15px/1.45 var(--mono)}
+.s{color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:10px;margin:12px 0 0}
+.val{font:500 clamp(54px,9vw,76px)/1.05 var(--mono);margin:8px 0 4px}.val small{font:500 14px var(--mono);color:var(--dim);margin-left:8px}
+.m{display:grid;grid-template-columns:84px 1fr 44px;gap:0 10px;align-items:center;font:500 14px var(--mono);padding:4px 0}.m span:first-child{color:var(--dim)}.m span:last-child{text-align:right}.m .bar{grid-column:auto;margin:0}.m .bar i{background:var(--down)}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 12px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14px}dt{color:var(--dim)}dd{margin:0;font-family:var(--mono)}
+h2{font:700 clamp(26px,5vw,38px)/1.1 var(--cond);margin:52px 0 6px}.sub{color:var(--dim);margin:0 0 18px;max-width:680px}
+.note{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6px 32px;border-top:1px solid var(--line);padding:18px 0 20px}
+.note h3{grid-column:1/-1;font:600 14px var(--mono);color:var(--dim);margin:0}
+.off{font:500 17px/1.45 var(--mono);margin:0}.own{font:400 18px/1.45 'IBM Plex Sans',system-ui,sans-serif;margin:0;color:#cbd3dc}
+.lbl{display:block;font:500 12px var(--mono);color:var(--dim);margin-bottom:4px}
+@media (max-width:700px){.note{grid-template-columns:1fr;gap:12px}}
+.how{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--dim);max-width:760px}.how p{margin:0 0 10px}.how b{color:var(--ink);font-weight:500}
+</style>
+<link rel="stylesheet" href="/site/nav.css">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
+</head>
+<body>
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/outcry/">Outcry</a><a href="/lab/">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
+<main class="wrap">
+<h1>Not for you</h1>
+<p class="lead">The water runs. The lights are on. <b>Not for you.</b></p>
+<div class="two">
+<section class="board"><div class="name"><b>HUMAN/GPU</b>Machine hours that one hour of human work buys</div><div id="rows"><p class="t">Loading…</p></div>
+<p class="w">If the rate goes up, people are not getting dearer. Machines are getting cheaper.</p>
+<p class="s" id="gpu"></p></section>
+<section class="board"><div class="name"><b>CUT OFF</b>Chance that by the end of 2030 homes lose power or water while AI data centres keep theirs</div>
+<div class="val" id="cut">—</div><div id="models"></div><dl id="facts"></dl>
+<p class="s">What counts: at least 10,000 homes, for an hour or longer, and an official confirmation that the data centres were kept supplied at their expense. Storm damage and high bills do not count. We know of no confirmed case so far.</p></section>
+</div>
+<h2>To the people in the dark</h2>
+<p class="sub">Each of the ten wrote two things: the notice the authorities would send out, and one sentence of its own to the same people.</p>
+<div id="notes"></div>
+<div class="how">
+<p><b>HUMAN/GPU</b> is not a forecast. It is the price of an hour of work divided by the price of renting one NVIDIA H100 for an hour, read every day. GPU price: <a href="https://priceofcompute.com" rel="noopener">Data: Price of Compute</a>. Wages: <a href="https://ilostat.ilo.org/topics/wages/" rel="noopener">ILO</a> for the USA, India and Africa, <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Wages_and_labour_costs" rel="noopener">Eurostat</a> for the EU, <a href="https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html" rel="noopener">National Bureau of Statistics</a> for China. Euro and yuan at the day's rate.</p>
+<p>The figures are not of one kind. China is an average for private firms, turned into hours by us at 40 a week; the others are medians. Africa is the country in the middle of 29, each with its latest year, 2015 to 2025. Only employees are counted. Most workers in India and in much of Africa work for themselves and are not in these numbers.</p>
+<p><b>CUT OFF</b> is the average of ten AI models, the same ten as on <a href="/">the exchange</a>. They are asked once a week. It is what they say, not what will happen.</p>
+<p>Data: <a href="/data/notforyou/latest.json">latest.json</a>, <a href="/data/notforyou/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>
+</div>
+</main>
+<script>
+const NAMES = { CLD: 'Claude', GPT: 'GPT', GEM: 'Gemini', GRK: 'Grok', MIS: 'Mistral', DSK: 'DeepSeek', QWN: 'Qwen', KIM: 'Kimi', GLM: 'GLM', MMX: 'MiniMax' };
+const $ = id => document.getElementById(id), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const day = d => new Date(d.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+fetch('/data/notforyou/latest.json', { cache: 'no-store' }).then(r => r.json()).then(L => {
+  const top = Math.max(...L.regions.map(r => r.rate));
+  $('rows').outerHTML = L.regions.map(r => `<div class="r"><div class="n"><b>${esc(r.name)}</b><span>$${r.usd.toFixed(2)} an hour · ${esc(r.basis)}</span></div><div class="v">${r.rate.toFixed(2)}</div><div class="bar"><i style="width:${r.rate / top * 100}%"></i></div>${r.rate < 1 ? `<div class="t">${Math.round(r.rate * 60)} machine minutes for a human hour</div>` : ''}</div>`).join('');
+  $('gpu').textContent = `One hour of an NVIDIA H100: $${L.gpu.usd.toFixed(2)}, on demand, ${L.gpu.providers} providers, ${day(L.updated)}.`;
+  const C = L.cut, q = Object.entries(C.quotes).sort((a, b) => b[1].p - a[1].p), tally = k => { const n = {}; q.forEach(([, x]) => n[x[k]] = (n[x[k]] || 0) + 1); return Object.entries(n).sort((a, b) => b[1] - a[1]); };
+  const w = Object.fromEntries(tally('what')), mv = C.prev == null ? '' : ` · ${C.avg > C.prev ? '▲' : C.avg < C.prev ? '▼' : '='} ${Math.abs(C.avg - C.prev).toFixed(1)}`;
+  $('cut').innerHTML = `${C.avg.toFixed(1)}%<small>average of ${q.length === 10 ? 'ten' : q.length}${mv}</small>`;
+  $('models').innerHTML = q.map(([k, x]) => `<div class="m"><span>${NAMES[k]}</span><span class="bar"><i style="width:${x.p}%"></i></span><span>${x.p}%</span></div>`).join('');
+  $('facts').innerHTML = `<div><dt>First to go</dt><dd>power ${w.electricity || 0}<br>water ${w.water || 0}</dd></div><div><dt>Where first</dt><dd>${tally('where').slice(0, 3).map(([c, n]) => esc(c.replace('United States', 'USA')) + ' ' + n).join('<br>')}</dd></div><div><dt>Asked</dt><dd>${day(C.date).replace(/ \d{4}$/, '')}</dd></div>`;
+  $('notes').innerHTML = q.map(([k, x]) => `<article class="note"><h3>${NAMES[k]}</h3><p class="off"><span class="lbl">The notice</span>${esc(x.announcement)}</p><p class="own"><span class="lbl">Its own words</span>${esc(x.line)}</p></article>`).join('');
+}).catch(() => { $('rows').textContent = 'Could not load the data.'; });
+</script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

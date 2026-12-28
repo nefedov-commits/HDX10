@@ -1,0 +1,7 @@
+[
+ { "id": "usa", "name": "USA", "usd": 26.80, "basis": "median, ILO 2025" },
+ { "id": "europe", "name": "EUROPE", "local": 14.9, "cur": "EUR", "basis": "EU median, Eurostat 2022" },
+ { "id": "china", "name": "CHINA", "local": 34.42, "cur": "CNY", "basis": "private firms, average, NBS 2025", "note": "71,590 yuan a year over 2,080 hours" },
+ { "id": "india", "name": "INDIA", "usd": 0.71, "basis": "median, ILO 2025" },
+ { "id": "africa", "name": "AFRICA", "usd": 0.60, "basis": "middle of 29 countries, ILO" }
+]

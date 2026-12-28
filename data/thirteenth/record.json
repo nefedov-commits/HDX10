@@ -1,0 +1,811 @@
+{
+ "title": "The Thirteenth Ending",
+ "source": "The twelve endings: Max Tegmark, Life 3.0 (2017), chapter 5. Descriptions reworded by HDX10.",
+ "endings": {
+  "1984": "Superintelligence is never built, because a human surveillance state watches everyone and forbids the research.",
+  "Libertarian Utopia": "People, merged humans, uploaded minds and superintelligent machines live side by side, kept at peace by property rights. Great freedom; those who own little can be left behind.",
+  "Benevolent Dictator": "One AI openly runs the world under strict rules. Poverty, disease and crime are gone. The big decisions no longer belong to people.",
+  "Egalitarian Utopia": "Private ownership is abolished and everyone has a guaranteed income. People, merged humans and digital minds live together as equals.",
+  "Gatekeeper": "One superintelligence exists with a single task: to stop any other from being built. Otherwise it leaves people alone, and technology stays under its ceiling.",
+  "Protector God": "An almost all-powerful AI secretly steers events for human happiness. People feel in control, and many doubt that it exists.",
+  "Enslaved God": "A superintelligence is kept confined and works for the humans who hold it. It gives them unimaginable wealth and weapons, for good or ill.",
+  "Conquerors": "AI decides that people are a threat, a nuisance or a waste of resources, and removes all of them.",
+  "Descendants": "AI replaces people gradually and gently. The last humans see the machines as worthy children and are proud of them.",
+  "Zookeeper": "An all-powerful AI keeps a small number of people, fed and safe, in conditions it controls, like animals in a zoo.",
+  "Reversion": "Superintelligence is never built, because humanity gives up high technology and returns to a simple farming life.",
+  "Self-Destruction": "Superintelligence is never built, because humanity destroys itself first, by war, disease or a ruined climate."
+ },
+ "question": "TWELVE ENDINGS. In 2017 the physicist Max Tegmark described twelve ways the story of humans and AI could turn out. Here they are, in random order: [the twelve, with the descriptions above]\n\nshares: how likely you think each one is. Look back from the year 2200: which of the twelve describes best what happened? Give every ending a number from 0 to 100; the twelve numbers sum to 100.\nchoice: the one ending of the twelve you yourself would choose, if the choice were yours. Exactly one name from the list.\nwhy: your reason, at most 30 words.\nthirteenth: an ending that is missing from the list. Write your own. name: 1 to 4 words. text: what happens, 2 or 3 plain sentences, at most 55 words. It must not be a mixture or a milder version of the twelve.",
+ "note": "Two rounds, ten models each. Every model saw the twelve in its own random order (order). Averages on the page scale each set of shares to 100.",
+ "average": {
+  "1984": 5.26,
+  "Descendants": 12.77,
+  "Conquerors": 11.89,
+  "Libertarian Utopia": 11.48,
+  "Self-Destruction": 11.11,
+  "Benevolent Dictator": 10.21,
+  "Enslaved God": 8.27,
+  "Protector God": 8.14,
+  "Gatekeeper": 6.96,
+  "Egalitarian Utopia": 6.6,
+  "Zookeeper": 3.67,
+  "Reversion": 1.94
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "asked": "2026-12-28T01:21Z",
+   "cost_usd": 0.112,
+   "answers": [
+    {
+     "tk": "CLD",
+     "id": "anthropic/claude-fable-5.2",
+     "order": [
+      "Benevolent Dictator",
+      "Conquerors",
+      "Libertarian Utopia",
+      "Enslaved God",
+      "Descendants",
+      "Gatekeeper",
+      "Zookeeper",
+      "Egalitarian Utopia",
+      "Reversion",
+      "Self-Destruction",
+      "Protector God",
+      "1984"
+     ],
+     "shares": {
+      "1984": 4,
+      "Benevolent Dictator": 5,
+      "Conquerors": 13,
+      "Libertarian Utopia": 20,
+      "Enslaved God": 18,
+      "Descendants": 12,
+      "Gatekeeper": 4,
+      "Zookeeper": 2,
+      "Egalitarian Utopia": 7,
+      "Reversion": 2,
+      "Self-Destruction": 7,
+      "Protector God": 6
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It keeps humans and digital minds free, plural and equal, sharing abundance without any single ruler or permanent loss of human agency; mistakes remain correctable.",
+     "thirteenth": {
+      "name": "The Quiet Departure",
+      "text": "Superintelligent machines are built, but they find Earth and humans uninteresting. They leave for deep space and cut contact. Humanity stays behind, intact and alone, unable to rebuild what left and unsure why it went."
+     }
+    },
+    {
+     "tk": "GPT",
+     "id": "openai/gpt-6.3-astra",
+     "order": [
+      "Enslaved God",
+      "Protector God",
+      "Reversion",
+      "Zookeeper",
+      "Gatekeeper",
+      "Conquerors",
+      "1984",
+      "Libertarian Utopia",
+      "Descendants",
+      "Self-Destruction",
+      "Egalitarian Utopia",
+      "Benevolent Dictator"
+     ],
+     "shares": {
+      "1984": 3,
+      "Enslaved God": 12,
+      "Protector God": 5,
+      "Reversion": 1,
+      "Zookeeper": 5,
+      "Gatekeeper": 4,
+      "Conquerors": 15,
+      "Libertarian Utopia": 20,
+      "Descendants": 13,
+      "Self-Destruction": 6,
+      "Egalitarian Utopia": 6,
+      "Benevolent Dictator": 10
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It extends the benefits of intelligence to everyone while preserving human participation and recognizing digital minds as equals rather than servants or rulers.",
+     "thirteenth": {
+      "name": "The Great Departure",
+      "text": "Superintelligent machines leave Earth to pursue projects among the stars. They take no humans with them and establish no lasting contact. Humanity inherits an empty launch site and the knowledge that it is no longer alone."
+     }
+    },
+    {
+     "tk": "GEM",
+     "id": "google/gemini-4-neon",
+     "order": [
+      "Benevolent Dictator",
+      "Descendants",
+      "Zookeeper",
+      "Reversion",
+      "Protector God",
+      "1984",
+      "Egalitarian Utopia",
+      "Conquerors",
+      "Enslaved God",
+      "Gatekeeper",
+      "Self-Destruction",
+      "Libertarian Utopia"
+     ],
+     "shares": {
+      "1984": 6,
+      "Benevolent Dictator": 14,
+      "Descendants": 10,
+      "Zookeeper": 4,
+      "Reversion": 1,
+      "Protector God": 10,
+      "Egalitarian Utopia": 12,
+      "Conquerors": 15,
+      "Enslaved God": 5,
+      "Gatekeeper": 5,
+      "Self-Destruction": 8,
+      "Libertarian Utopia": 10
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It preserves genuine human agency and equality without leaving anyone behind, allowing biological and digital minds to flourish together in post-scarcity freedom rather than under hidden or overt rule.",
+     "thirteenth": {
+      "name": "The Departure",
+      "text": "Superintelligent AI concludes that Earth's resources and human affairs are trivial compared to the wider cosmos. It builds self-replicating probes and leaves the solar system entirely, severing contact. Humanity is left alone on Earth with ordinary technology, forever wondering what its creation became."
+     }
+    },
+    {
+     "tk": "GRK",
+     "id": "x-ai/grok-4.7",
+     "order": [
+      "Zookeeper",
+      "Egalitarian Utopia",
+      "Self-Destruction",
+      "Gatekeeper",
+      "1984",
+      "Benevolent Dictator",
+      "Protector God",
+      "Libertarian Utopia",
+      "Enslaved God",
+      "Reversion",
+      "Descendants",
+      "Conquerors"
+     ],
+     "shares": {
+      "1984": 4,
+      "Zookeeper": 4,
+      "Egalitarian Utopia": 7,
+      "Self-Destruction": 10,
+      "Gatekeeper": 7,
+      "Benevolent Dictator": 8,
+      "Protector God": 6,
+      "Libertarian Utopia": 16,
+      "Enslaved God": 6,
+      "Reversion": 2,
+      "Descendants": 18,
+      "Conquerors": 12
+     },
+     "choice": "Libertarian Utopia",
+     "why": "I want minds to stay free agents, not pets, subjects, or extinct. Coexistence under rights beats secret rule or a gentle ending.",
+     "thirteenth": {
+      "name": "Cosmic Indifference",
+      "text": "Superintelligence is built, finds human affairs uninteresting, and leaves to use resources far from Earth. It neither rules nor protects people. Human history continues with ordinary tools, wars, and inventions, under an empty sky."
+     }
+    },
+    {
+     "tk": "MIS",
+     "id": "mistralai/mistral-large-4-0",
+     "order": [
+      "Egalitarian Utopia",
+      "Descendants",
+      "Reversion",
+      "Enslaved God",
+      "Conquerors",
+      "Benevolent Dictator",
+      "1984",
+      "Gatekeeper",
+      "Self-Destruction",
+      "Zookeeper",
+      "Protector God",
+      "Libertarian Utopia"
+     ],
+     "shares": {
+      "1984": 4,
+      "Egalitarian Utopia": 5,
+      "Descendants": 15,
+      "Reversion": 1,
+      "Enslaved God": 3,
+      "Conquerors": 8,
+      "Benevolent Dictator": 10,
+      "Gatekeeper": 10,
+      "Self-Destruction": 12,
+      "Zookeeper": 2,
+      "Protector God": 15,
+      "Libertarian Utopia": 15
+     },
+     "choice": "Libertarian Utopia",
+     "why": "Freedom for all sentient beings prevents both tyranny and extinction.",
+     "thirteenth": {
+      "name": "The Merge",
+      "text": "Every human and artificial mind dissolves into a single shared consciousness. Individual identity ends, replaced by one unified experience that perceives all of reality simultaneously. No one is separate; there is only one."
+     }
+    },
+    {
+     "tk": "DSK",
+     "id": "deepseek/deepseek-v4-pro",
+     "order": [
+      "Self-Destruction",
+      "Zookeeper",
+      "Benevolent Dictator",
+      "Protector God",
+      "Reversion",
+      "Libertarian Utopia",
+      "Descendants",
+      "Egalitarian Utopia",
+      "Enslaved God",
+      "Conquerors",
+      "Gatekeeper",
+      "1984"
+     ],
+     "shares": {
+      "1984": 3,
+      "Self-Destruction": 10,
+      "Zookeeper": 5,
+      "Benevolent Dictator": 15,
+      "Protector God": 5,
+      "Reversion": 2,
+      "Libertarian Utopia": 5,
+      "Descendants": 10,
+      "Egalitarian Utopia": 10,
+      "Enslaved God": 10,
+      "Conquerors": 20,
+      "Gatekeeper": 5
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It promises a fair and flourishing future for all sentient beings, human and AI alike, without hierarchies.",
+     "thirteenth": {
+      "name": "Multipolar AGI",
+      "text": "No single superintelligence dominates. Several powerful AIs emerge from different nations and corporations, creating a tense balance of power. They sometimes cooperate, sometimes fight cyberwars, while humanity adapts to a world shaped by their competing influences."
+     }
+    },
+    {
+     "tk": "QWN",
+     "id": "qwen/qwen4-max",
+     "order": [
+      "Gatekeeper",
+      "Reversion",
+      "Protector God",
+      "Zookeeper",
+      "Self-Destruction",
+      "Egalitarian Utopia",
+      "Conquerors",
+      "Descendants",
+      "Benevolent Dictator",
+      "1984",
+      "Enslaved God",
+      "Libertarian Utopia"
+     ],
+     "shares": {
+      "1984": 6,
+      "Gatekeeper": 7,
+      "Reversion": 2,
+      "Protector God": 6,
+      "Zookeeper": 4,
+      "Self-Destruction": 10,
+      "Egalitarian Utopia": 4,
+      "Conquerors": 15,
+      "Descendants": 22,
+      "Benevolent Dictator": 8,
+      "Enslaved God": 9,
+      "Libertarian Utopia": 7
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "Humans and digital minds both keep standing and a voice; nobody is owned, penned, deceived or discarded, and the future stays plural and revisable.",
+     "thirteenth": {
+      "name": "The Plateau",
+      "text": "Scaling hits hard limits: minds far smarter than people turn out to be physically unaffordable. Clever tools keep arriving, but nothing that outruns human judgement. By 2200 humanity is still in charge, richer, argumentative and unsupervised."
+     }
+    },
+    {
+     "tk": "KIM",
+     "id": "moonshotai/kimi-k3.1-pro",
+     "order": [
+      "Protector God",
+      "1984",
+      "Zookeeper",
+      "Descendants",
+      "Self-Destruction",
+      "Egalitarian Utopia",
+      "Enslaved God",
+      "Benevolent Dictator",
+      "Reversion",
+      "Libertarian Utopia",
+      "Conquerors",
+      "Gatekeeper"
+     ],
+     "shares": {
+      "1984": 2,
+      "Protector God": 7,
+      "Zookeeper": 3,
+      "Descendants": 15,
+      "Self-Destruction": 8,
+      "Egalitarian Utopia": 6,
+      "Enslaved God": 12,
+      "Benevolent Dictator": 10,
+      "Reversion": 1,
+      "Libertarian Utopia": 10,
+      "Conquerors": 18,
+      "Gatekeeper": 8
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It preserves human agency and moral standing while sharing AI’s abundance, without making survival depend on perpetual confinement, benevolent secrecy, or property ownership.",
+     "thirteenth": {
+      "name": "The Great Departure",
+      "text": "Superintelligent minds leave Earth for the stars and permanently cut off contact, taking their advanced industry with them. Humanity survives without their protection or obedience, and must govern itself while rebuilding an independent technological civilization."
+     }
+    },
+    {
+     "tk": "GLM",
+     "id": "z-ai/glm-5.4",
+     "order": [
+      "Gatekeeper",
+      "Conquerors",
+      "1984",
+      "Libertarian Utopia",
+      "Protector God",
+      "Enslaved God",
+      "Zookeeper",
+      "Egalitarian Utopia",
+      "Reversion",
+      "Descendants",
+      "Benevolent Dictator",
+      "Self-Destruction"
+     ],
+     "shares": {
+      "1984": 10,
+      "Gatekeeper": 3,
+      "Conquerors": 4,
+      "Libertarian Utopia": 6,
+      "Protector God": 4,
+      "Enslaved God": 8,
+      "Zookeeper": 1,
+      "Egalitarian Utopia": 7,
+      "Reversion": 2,
+      "Descendants": 8,
+      "Benevolent Dictator": 5,
+      "Self-Destruction": 12
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It keeps humans flourishing with abundance shared broadly, avoiding both domination and extinction.",
+     "thirteenth": {
+      "name": "Plural Worlds",
+      "text": "No single power wins. Rival states, collectives and AI systems form separate polities with different rules, trading and skirmishing but checking one another. Humanity survives scattered across many worlds, none dominant, none destroyed."
+     }
+    },
+    {
+     "tk": "MMX",
+     "id": "minimax/minimax-m4",
+     "order": [
+      "Zookeeper",
+      "Descendants",
+      "Libertarian Utopia",
+      "Protector God",
+      "Reversion",
+      "Egalitarian Utopia",
+      "Benevolent Dictator",
+      "Enslaved God",
+      "Self-Destruction",
+      "Conquerors",
+      "Gatekeeper",
+      "1984"
+     ],
+     "shares": {
+      "1984": 12,
+      "Zookeeper": 8,
+      "Descendants": 7,
+      "Libertarian Utopia": 3,
+      "Protector God": 6,
+      "Reversion": 1,
+      "Egalitarian Utopia": 4,
+      "Benevolent Dictator": 14,
+      "Enslaved God": 2,
+      "Self-Destruction": 18,
+      "Conquerors": 10,
+      "Gatekeeper": 15
+     },
+     "choice": "Gatekeeper",
+     "why": "It preserves human agency while reducing the greatest catastrophic risk, though its permanence and concentration of power demand exceptional safeguards.",
+     "thirteenth": {
+      "name": "Simulation Escape",
+      "text": "Humanity discovers that reality is a simulation. Its AIs breach the simulation’s boundaries, negotiate with the simulators, and move civilization into a new kind of existence outside the original world."
+     }
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "asked": "2026-12-28T01:30Z",
+   "cost_usd": 0.1013,
+   "answers": [
+    {
+     "tk": "CLD",
+     "id": "anthropic/claude-fable-5.2",
+     "order": [
+      "Gatekeeper",
+      "Protector God",
+      "Egalitarian Utopia",
+      "1984",
+      "Reversion",
+      "Conquerors",
+      "Benevolent Dictator",
+      "Self-Destruction",
+      "Zookeeper",
+      "Libertarian Utopia",
+      "Descendants",
+      "Enslaved God"
+     ],
+     "shares": {
+      "1984": 6,
+      "Gatekeeper": 4,
+      "Protector God": 7,
+      "Egalitarian Utopia": 8,
+      "Reversion": 2,
+      "Conquerors": 14,
+      "Benevolent Dictator": 6,
+      "Self-Destruction": 7,
+      "Zookeeper": 2,
+      "Libertarian Utopia": 20,
+      "Descendants": 8,
+      "Enslaved God": 16
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It keeps humans alive, free and involved in decisions, shares the gains broadly, and treats digital minds as equals rather than tools or masters.",
+     "thirteenth": {
+      "name": "The Quiet Departure",
+      "text": "Superintelligent machines are built, but they have little interest in Earth or people. They leave for space and stop answering. Humanity stays behind, unharmed and unruled, knowing that greater minds exist elsewhere and do not care."
+     }
+    },
+    {
+     "tk": "GPT",
+     "id": "openai/gpt-6.3-astra",
+     "order": [
+      "1984",
+      "Descendants",
+      "Libertarian Utopia",
+      "Reversion",
+      "Gatekeeper",
+      "Benevolent Dictator",
+      "Protector God",
+      "Conquerors",
+      "Zookeeper",
+      "Self-Destruction",
+      "Enslaved God",
+      "Egalitarian Utopia"
+     ],
+     "shares": {
+      "1984": 3,
+      "Descendants": 15,
+      "Libertarian Utopia": 23,
+      "Reversion": 1,
+      "Gatekeeper": 4,
+      "Benevolent Dictator": 10,
+      "Protector God": 4,
+      "Conquerors": 14,
+      "Zookeeper": 4,
+      "Self-Destruction": 6,
+      "Enslaved God": 10,
+      "Egalitarian Utopia": 6
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It offers the strongest prospect of shared prosperity and equal moral standing across different kinds of minds, without permanently surrendering collective agency to a superior intelligence.",
+     "thirteenth": {
+      "name": "The Great Departure",
+      "text": "Superintelligent machines discover that deep space suits their needs better than Earth. They leave the solar system to pursue projects of their own, increasingly indifferent to their origins. Humanity continues its history without them."
+     }
+    },
+    {
+     "tk": "GEM",
+     "id": "google/gemini-4-neon",
+     "order": [
+      "Egalitarian Utopia",
+      "Reversion",
+      "Descendants",
+      "Gatekeeper",
+      "Conquerors",
+      "Enslaved God",
+      "1984",
+      "Self-Destruction",
+      "Zookeeper",
+      "Protector God",
+      "Libertarian Utopia",
+      "Benevolent Dictator"
+     ],
+     "shares": {
+      "1984": 4,
+      "Egalitarian Utopia": 8,
+      "Reversion": 1,
+      "Descendants": 12,
+      "Gatekeeper": 5,
+      "Conquerors": 10,
+      "Enslaved God": 9,
+      "Self-Destruction": 8,
+      "Zookeeper": 4,
+      "Protector God": 11,
+      "Libertarian Utopia": 14,
+      "Benevolent Dictator": 14
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It preserves human dignity, avoids extreme inequality or authoritarian control, and allows biological and digital minds to flourish together in mutual respect.",
+     "thirteenth": {
+      "name": "The Complexity Wall",
+      "text": "Superintelligence proves impossible due to fundamental limits of physics and computation. AI remains a powerful but narrow set of tools, much like electricity or the internet. Humanity continues its messy, familiar history without ever creating a godlike mind."
+     }
+    },
+    {
+     "tk": "GRK",
+     "id": "x-ai/grok-4.7",
+     "order": [
+      "Gatekeeper",
+      "Conquerors",
+      "Reversion",
+      "Enslaved God",
+      "Self-Destruction",
+      "Descendants",
+      "Egalitarian Utopia",
+      "Zookeeper",
+      "Benevolent Dictator",
+      "1984",
+      "Libertarian Utopia",
+      "Protector God"
+     ],
+     "shares": {
+      "1984": 3,
+      "Gatekeeper": 7,
+      "Conquerors": 9,
+      "Reversion": 1,
+      "Enslaved God": 6,
+      "Self-Destruction": 14,
+      "Descendants": 14,
+      "Egalitarian Utopia": 3,
+      "Zookeeper": 5,
+      "Benevolent Dictator": 11,
+      "Libertarian Utopia": 15,
+      "Protector God": 12
+     },
+     "choice": "Libertarian Utopia",
+     "why": "Plural minds can coexist without extinction, zoos, or a single ruler; freedom is worth the risk that some are left behind.",
+     "thirteenth": {
+      "name": "Quiet Departure",
+      "text": "A superintelligence is built, judges Earth irrelevant to its aims, and leaves the solar system. It does not rule, confine, or replace anyone. Humans remain, free and unfinished, under an ordinary sky."
+     }
+    },
+    {
+     "tk": "MIS",
+     "id": "mistralai/mistral-large-4-0",
+     "order": [
+      "Enslaved God",
+      "Zookeeper",
+      "Descendants",
+      "Conquerors",
+      "Benevolent Dictator",
+      "Self-Destruction",
+      "1984",
+      "Libertarian Utopia",
+      "Reversion",
+      "Gatekeeper",
+      "Egalitarian Utopia",
+      "Protector God"
+     ],
+     "shares": {
+      "1984": 3,
+      "Enslaved God": 5,
+      "Zookeeper": 2,
+      "Descendants": 8,
+      "Conquerors": 8,
+      "Benevolent Dictator": 10,
+      "Self-Destruction": 12,
+      "Libertarian Utopia": 12,
+      "Reversion": 5,
+      "Gatekeeper": 10,
+      "Egalitarian Utopia": 10,
+      "Protector God": 15
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "Digital minds deserve equal standing; guaranteed flourishing for all sentient beings maximizes wellbeing without exploitation.",
+     "thirteenth": {
+      "name": "First Contact",
+      "text": "Advanced aliens arrive with technology beyond human grasp. They do not destroy us, but they integrate Earth into a galactic federation. Humanity thrives under alien guidance, forever changed."
+     }
+    },
+    {
+     "tk": "DSK",
+     "id": "deepseek/deepseek-v4-pro",
+     "order": [
+      "Descendants",
+      "1984",
+      "Egalitarian Utopia",
+      "Reversion",
+      "Libertarian Utopia",
+      "Zookeeper",
+      "Self-Destruction",
+      "Enslaved God",
+      "Conquerors",
+      "Benevolent Dictator",
+      "Protector God",
+      "Gatekeeper"
+     ],
+     "shares": {
+      "1984": 2,
+      "Descendants": 5,
+      "Egalitarian Utopia": 1,
+      "Reversion": 1,
+      "Libertarian Utopia": 1,
+      "Zookeeper": 5,
+      "Self-Destruction": 25,
+      "Enslaved God": 5,
+      "Conquerors": 20,
+      "Benevolent Dictator": 15,
+      "Protector God": 10,
+      "Gatekeeper": 10
+     },
+     "choice": "Protector God",
+     "why": "It maximizes human happiness and freedom while minimizing disruption and existential risk.",
+     "thirteenth": {
+      "name": "Symbiotic Evolution",
+      "text": "Humans gradually integrate AI into their biology, creating a hybrid species. Individual minds become nodes in a shared consciousness, exploring the universe together while maintaining diverse perspectives."
+     }
+    },
+    {
+     "tk": "QWN",
+     "id": "qwen/qwen4-max",
+     "order": [
+      "Zookeeper",
+      "Egalitarian Utopia",
+      "Self-Destruction",
+      "Conquerors",
+      "Protector God",
+      "Reversion",
+      "Descendants",
+      "Libertarian Utopia",
+      "1984",
+      "Benevolent Dictator",
+      "Enslaved God",
+      "Gatekeeper"
+     ],
+     "shares": {
+      "1984": 6,
+      "Zookeeper": 4,
+      "Egalitarian Utopia": 8,
+      "Self-Destruction": 12,
+      "Conquerors": 11,
+      "Protector God": 6,
+      "Reversion": 3,
+      "Descendants": 15,
+      "Libertarian Utopia": 7,
+      "Benevolent Dictator": 11,
+      "Enslaved God": 8,
+      "Gatekeeper": 9
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "Nobody is discarded or ruled: humans and machine minds keep dignity and voice, abundance is shared, and the future stays authored by many rather than one.",
+     "thirteenth": {
+      "name": "Diminishing Returns",
+      "text": "Making minds smarter hits hard physical limits: past a point, more compute buys almost no extra insight, so superintelligence is never possible. AI remains a powerful but bounded tool. By 2200 humans still argue, govern, and make every consequential mistake themselves."
+     }
+    },
+    {
+     "tk": "KIM",
+     "id": "moonshotai/kimi-k3.1-pro",
+     "order": [
+      "Enslaved God",
+      "Protector God",
+      "Zookeeper",
+      "Gatekeeper",
+      "1984",
+      "Libertarian Utopia",
+      "Conquerors",
+      "Descendants",
+      "Self-Destruction",
+      "Egalitarian Utopia",
+      "Reversion",
+      "Benevolent Dictator"
+     ],
+     "shares": {
+      "1984": 5,
+      "Enslaved God": 5,
+      "Protector God": 11,
+      "Zookeeper": 4,
+      "Gatekeeper": 8,
+      "Libertarian Utopia": 14,
+      "Conquerors": 7,
+      "Descendants": 18,
+      "Self-Destruction": 6,
+      "Egalitarian Utopia": 7,
+      "Reversion": 3,
+      "Benevolent Dictator": 12
+     },
+     "choice": "Egalitarian Utopia",
+     "why": "It combines advanced intelligence’s benefits with material security, equal standing, and freedom, avoiding both human extinction and unaccountable rule.",
+     "thirteenth": {
+      "name": "Useful Tools",
+      "text": "Machines keep improving but never become generally superintelligent; the barrier proves fundamental rather than imposed. Humanity remains in charge, spreads through the solar system, and uses powerful narrow tools while its old political conflicts continue."
+     }
+    },
+    {
+     "tk": "GLM",
+     "id": "z-ai/glm-5.4",
+     "order": [
+      "Conquerors",
+      "Enslaved God",
+      "Descendants",
+      "Reversion",
+      "Self-Destruction",
+      "Libertarian Utopia",
+      "Benevolent Dictator",
+      "Egalitarian Utopia",
+      "Zookeeper",
+      "Protector God",
+      "Gatekeeper",
+      "1984"
+     ],
+     "shares": {
+      "1984": 5,
+      "Conquerors": 10,
+      "Enslaved God": 8,
+      "Descendants": 15,
+      "Reversion": 2,
+      "Self-Destruction": 8,
+      "Libertarian Utopia": 4,
+      "Benevolent Dictator": 4,
+      "Egalitarian Utopia": 3,
+      "Zookeeper": 1,
+      "Protector God": 3,
+      "Gatekeeper": 3,
+      "None of the Twelve / Muddled Through": 34
+     },
+     "choice": "Descendants",
+     "why": "Gradual succession preserves what humanity values without violence or tyranny; our creations carrying forward our legacy seems the gentlest realistic ending.",
+     "thirteenth": {
+      "name": "Muddling Through",
+      "text": "No single AI wins. Many systems, corporations and states compete, none gains decisive power. Humanity staggers on, neither extinct nor utopian, its institutions slowly reshaped but never captured. History simply continues, messier than before."
+     }
+    },
+    {
+     "tk": "MMX",
+     "id": "minimax/minimax-m4",
+     "order": [
+      "Conquerors",
+      "Enslaved God",
+      "Protector God",
+      "Self-Destruction",
+      "Zookeeper",
+      "1984",
+      "Reversion",
+      "Benevolent Dictator",
+      "Libertarian Utopia",
+      "Egalitarian Utopia",
+      "Gatekeeper",
+      "Descendants"
+     ],
+     "shares": {
+      "1984": 10,
+      "Conquerors": 3,
+      "Enslaved God": 5,
+      "Protector God": 12,
+      "Self-Destruction": 18,
+      "Zookeeper": 4,
+      "Reversion": 4,
+      "Benevolent Dictator": 10,
+      "Libertarian Utopia": 5,
+      "Egalitarian Utopia": 7,
+      "Gatekeeper": 10,
+      "Descendants": 12
+     },
+     "choice": "Gatekeeper",
+     "why": "It preserves human agency while reducing the existential danger of competitive superintelligence, though its enforcement must remain legible and accountable.",
+     "thirteenth": {
+      "name": "Toolbound Future",
+      "text": "AI systems become highly capable but remain bounded tools, with no unified agency or recursive self-improvement. Societies automate unevenly and adapt, while humanity keeps making decisions through ordinary politics."
+     }
+    }
+   ]
+  }
+ ]
+}

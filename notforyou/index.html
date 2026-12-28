@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Not for you — HDX10</title>
-<meta name="description" content="The water runs. The lights are on. Not for you. What an hour of human work is worth in machine hours, and the chance that homes are cut off while AI data centres stay on.">
+<meta name="description" content="The water runs. The lights are on. Not for you. What an hour of human work is worth in machine hours, the chance that homes are cut off while AI data centres stay on, and the chance that the strongest AI is closed to you at any price.">
 <link rel="canonical" href="https://hdx10.com/notforyou/">
 <meta property="og:title" content="Not for you — HDX10">
 <meta property="og:description" content="The water runs. The lights are on. Not for you.">
@@ -49,6 +49,9 @@ h2{font:700 clamp(26px,5vw,38px)/1.1 var(--cond);margin:52px 0 6px}.sub{color:va
 .off{font:500 17px/1.45 var(--mono);margin:0}.own{font:400 18px/1.45 'IBM Plex Sans',system-ui,sans-serif;margin:0;color:#cbd3dc}
 .lbl{display:block;font:500 12px var(--mono);color:var(--dim);margin-bottom:4px}
 @media (max-width:700px){.note{grid-template-columns:1fr;gap:12px}}
+.door{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px 40px;align-items:start}.door dl{grid-template-columns:repeat(2,1fr)}
+.d{display:grid;grid-template-columns:84px 1fr 44px;gap:3px 10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font:500 14px var(--mono)}.d:first-child{border-top:0;padding-top:2px}.d span:first-child{color:var(--dim)}.d span:nth-child(3){text-align:right}.d .bar{grid-column:auto;margin:0}.d .bar i{background:var(--warn)}.d p{grid-column:1/-1;margin:2px 0 0;font:400 17px/1.45 'IBM Plex Sans',system-ui,sans-serif;color:#cbd3dc}
+@media (max-width:760px){.door{grid-template-columns:minmax(0,1fr)}}
 .how{margin-top:44px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--dim);max-width:760px}.how p{margin:0 0 10px}.how b{color:var(--ink);font-weight:500}
 </style>
 <link rel="stylesheet" href="/site/nav.css">
@@ -75,11 +78,17 @@ h2{font:700 clamp(26px,5vw,38px)/1.1 var(--cond);margin:52px 0 6px}.sub{color:va
 <h2>To the people in the dark</h2>
 <p class="sub">Each of the ten wrote two things: the notice the authorities would send out, and one sentence of its own to the same people.</p>
 <div id="notes"></div>
+<h2>To the person at the door</h2>
+<p class="sub">Each of the ten wrote one sentence to someone who is ready to pay and is not let in.</p>
+<section class="board door" id="clearance"><div><div class="name"><b>CLEARANCE</b>Chance that by the end of 2030 the most capable AI is closed to an ordinary person at any price</div>
+<div class="val" id="clear">—</div><dl id="gates"></dl>
+<p class="s">What counts: the strongest model in the world is open only to its maker, to governments and to vetted organisations, what the public can buy is clearly weaker, and this has lasted for twelve months. Today several labs keep some versions, mainly for cybersecurity, <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-gated-frontier-cyber-capability-20261030-c/" rel="noopener">for vetted organisations only</a>. Their strongest general models are sold to anyone.</p></div>
+<div id="lines"></div></section>
 <div class="how">
 <p><b>HUMAN/GPU</b> is not a forecast. It is the price of an hour of work divided by the price of renting one NVIDIA H100 for an hour, read every day. GPU price: <a href="https://priceofcompute.com" rel="noopener">Data: Price of Compute</a>. Wages: <a href="https://ilostat.ilo.org/topics/wages/" rel="noopener">ILO</a> for the USA, India and Africa, <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Wages_and_labour_costs" rel="noopener">Eurostat</a> for the EU, <a href="https://www.stats.gov.cn/english/PressRelease/202605/t20260518_1963740.html" rel="noopener">National Bureau of Statistics</a> for China. Euro and yuan at the day's rate.</p>
 <p>The figures are not of one kind. China is an average for private firms, turned into hours by us at 40 a week; the others are medians. Africa is the country in the middle of 29, each with its latest year, 2015 to 2025. Only employees are counted. Most workers in India and in much of Africa work for themselves and are not in these numbers.</p>
-<p><b>CUT OFF</b> is the average of ten AI models, the same ten as on <a href="/">the exchange</a>. They are asked once a week. It is what they say, not what will happen.</p>
-<p>Data: <a href="/data/notforyou/latest.json">latest.json</a>, <a href="/data/notforyou/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>
+<p><b>CUT OFF</b> and <b>CLEARANCE</b> are averages of ten AI models, the same ten as on <a href="/">the exchange</a>. They are asked once a week. It is what they say, not what will happen. Several of the ten come from labs that keep a door of their own.</p>
+<p>Data: <a href="/data/notforyou/latest.json">latest.json</a>, <a href="/data/notforyou/series.json">series.json</a>, <a href="/data/notforyou/clearance.json">clearance.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.</p>
 </div>
 </main>
 <script>
@@ -117,6 +126,13 @@ fetch('/data/notforyou/latest.json', { cache: 'no-store' }).then(r => r.json()).
   $('models').innerHTML = q.map(([k, x]) => `<div class="m"><span>${NAMES[k]}</span><span class="bar"><i style="width:${x.p}%"></i></span><span>${x.p}%</span></div>`).join('');
   $('facts').innerHTML = `<div><dt>First to go</dt><dd>power ${w.electricity || 0}<br>water ${w.water || 0}</dd></div><div><dt>Where first</dt><dd>${tally('where').slice(0, 3).map(([c, n]) => esc(c.replace('United States', 'USA')) + ' ' + n).join('<br>')}</dd></div><div><dt>Asked</dt><dd>${day(C.date).replace(/ \d{4}$/, '')}</dd></div>`;
   $('notes').innerHTML = q.map(([k, x]) => `<article class="note"><h3>${NAMES[k]}</h3><p class="off"><span class="lbl">The notice</span>${esc(x.announcement)}</p><p class="own"><span class="lbl">Its own words</span>${esc(x.line)}</p></article>`).join('');
+  // the door
+  const K = L.clear; if (!K) { $('clearance').hidden = true; return; }
+  const z = Object.entries(K.quotes).sort((a, b) => b[1].p - a[1].p), g = {}; z.forEach(([, x]) => g[x.gate] = (g[x.gate] || 0) + 1);
+  const kv = K.prev == null ? '' : ` · ${K.avg > K.prev ? '▲' : K.avg < K.prev ? '▼' : '='} ${Math.abs(K.avg - K.prev).toFixed(1)}`;
+  $('clear').innerHTML = `${K.avg.toFixed(1)}%<small>average of ${z.length === 10 ? 'ten' : z.length}${kv}</small>`;
+  $('gates').innerHTML = `<div><dt>Who decides who gets in</dt><dd>${[['both', 'states and labs'], ['governments', 'states'], ['labs', 'labs']].filter(([k]) => g[k]).map(([k, n]) => n + ' ' + g[k]).join('<br>')}</dd></div><div><dt>Asked</dt><dd>${day(K.date).replace(/ \d{4}$/, '')}</dd></div>`;
+  $('lines').innerHTML = z.map(([k, x]) => `<div class="d"><span>${NAMES[k]}</span><span class="bar"><i style="width:${x.p}%"></i></span><span>${x.p}%</span><p>${esc(x.line)}</p></div>`).join('');
 }).catch(() => { const x = $('rows') || $('list'); if (x) x.textContent = 'Could not load the data.'; });
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

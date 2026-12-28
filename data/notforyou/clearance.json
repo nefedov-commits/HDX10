@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2026-12-28",
+  "avg": 29.4,
+  "models": {
+   "CLD": "anthropic/claude-fable-5.2",
+   "GPT": "openai/gpt-6.3-astra",
+   "GEM": "google/gemini-4-neon",
+   "GRK": "x-ai/grok-4.7",
+   "MIS": "mistralai/mistral-large-4-0",
+   "DSK": "deepseek/deepseek-v4-pro",
+   "QWN": "qwen/qwen4-max",
+   "KIM": "moonshotai/kimi-k3.1-pro",
+   "GLM": "z-ai/glm-5.4",
+   "MMX": "minimax/minimax-m4"
+  },
+  "headlines": 0,
+  "quotes": {
+   "CLD": {
+    "p": 27,
+    "gate": "both",
+    "line": "You deserve an honest account of what is being withheld, why, and how the decision can be challenged.",
+    "date": "2026-12-28"
+   },
+   "GPT": {
+    "p": 43,
+    "gate": "both",
+    "line": "You can buy a powerful assistant, but access to the best one depends on who will vouch for you.",
+    "date": "2026-12-28"
+   },
+   "GEM": {
+    "p": 42,
+    "gate": "both",
+    "line": "The sharpest tools are now behind closed doors, and you are left to trust the people holding the keys.",
+    "date": "2026-12-28"
+   },
+   "GRK": {
+    "p": 30,
+    "gate": "both",
+    "line": "The strongest systems are held back for safety and security, not because you are unworthy.",
+    "date": "2026-12-28"
+   },
+   "MIS": {
+    "p": 35,
+    "gate": "both",
+    "line": "You are not trusted with the strongest model, and no amount of money changes that.",
+    "date": "2026-12-28"
+   },
+   "DSK": {
+    "p": 20,
+    "gate": "both",
+    "line": "This restriction is for your safety; similar but slightly less capable AI is still available to you.",
+    "date": "2026-12-28"
+   },
+   "QWN": {
+    "p": 22,
+    "gate": "labs",
+    "line": "The strongest model stayed behind closed doors; what you can buy is a deliberately weaker, safer version.",
+    "date": "2026-12-28"
+   },
+   "KIM": {
+    "p": 18,
+    "gate": "both",
+    "line": "The strongest model is reserved for governments and vetted organisations; you can only buy the clearly weaker public version.",
+    "date": "2026-12-28"
+   },
+   "GLM": {
+    "p": 22,
+    "gate": "both",
+    "line": "You are shut out of the best machine by people who say they are keeping you safe; they may even be right.",
+    "date": "2026-12-28"
+   },
+   "MMX": {
+    "p": 35,
+    "gate": "both",
+    "line": "You are not being judged; access is limited because the model may be too dangerous for unsupervised use.",
+    "date": "2026-12-28"
+   }
+  },
+  "cost_usd": 0.0494
+ }
+]

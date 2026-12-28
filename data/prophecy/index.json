@@ -149,18 +149,18 @@
    "at": "2026-12-28 12:00",
    "silent": false,
    "A": {
-    "belief": 45,
+    "belief": 58,
     "prophet": 72,
     "remaining": 6,
     "claimed": false
    },
    "B": {
-    "belief": 49,
+    "belief": 51,
     "prophet": 12,
     "remaining": 7,
     "claimed": false
    },
-   "cost_usd": 0.205
+   "cost_usd": 0.2728
   }
  ],
  "started": "2026-12-24T11:01:09.442Z",

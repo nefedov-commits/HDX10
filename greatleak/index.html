@@ -88,5 +88,6 @@ Promise.all([fetch('/data/gazette/state.json', { cache: 'no-store' }).then(r => 
   document.getElementById('chron').innerHTML = I.map(i => `<div class="issue"><div class="d">Day ${i.n}<small>${fmt(i.date)}<br>by ${who(i.tk)}</small></div><div class="hs">${i.headlines.map(head).join('')}</div></div>`).join('');
 }).catch(() => { document.getElementById('dl').innerHTML = '<span>Could not load the paper</span>'; });
 </script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

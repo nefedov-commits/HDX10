@@ -35,6 +35,7 @@ ${navHTML()}
 <script>window.HDX_SLUG = '${ix.slug}';</script>
 <script src="/idx/indices.js"></script>
 <script src="/idx/page.js"></script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `;
@@ -58,6 +59,7 @@ ${FONTS}
 <script>window.HDX_EMBED = true;</script>
 <script src="/idx/indices.js"></script>
 <script src="/idx/page.js"></script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `);

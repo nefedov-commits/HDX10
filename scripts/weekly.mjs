@@ -210,6 +210,7 @@ ${board.map(x => `<tr><td><a href="/${x.slug}/">${esc(x.name)}</a></td><td class
 <div class="nav2"><span>__PREV__</span><span>__NEXT__</span></div>
 <p class="dim small foot">HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>. It measures nothing except what ten machines say when they are asked.</p>
 </div></main>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `;
@@ -250,6 +251,7 @@ ${navHTML('/weekly/')}
 <p class="sub">Published each Monday after Sunday's close. Each week keeps its own page.</p>
 <ul class="wl">${[...all].reverse().map(w => `<li><span>${esc(w.id)} · ${esc(w.range)}</span><a href="/weekly/${w.id}/">${esc(w.headline)}</a></li>`).join('\n')}</ul>
 </div></main>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `;

@@ -113,5 +113,6 @@ fetch('/data/mirror/result.json?v=' + Date.now()).then(r => r.json()).then(r => 
   show(r.tks.includes(cur) ? cur : r.tks[0]);
 }).catch(() => { document.getElementById('meta').textContent = 'The mirror has not run yet.'; });
 </script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

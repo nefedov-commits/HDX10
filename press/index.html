@@ -92,5 +92,6 @@ ul.idx{columns:2;padding-left:18px;font-size:15px}ul.idx li{margin:3px 0}
 <script>
 fetch('/data/series.json', { cache: 'no-store' }).then(r => r.json()).then(s => { const r = (s.rows || s).at(-1); document.getElementById('f-h').textContent = r[1].toFixed(2) + '%'; document.getElementById('f-d').textContent = r[2].toFixed(2) + '%'; }).catch(() => {});
 </script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

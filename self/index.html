@@ -138,5 +138,6 @@ Promise.all([fetch('/data/self/latest.json', { cache: 'no-store' }).then(r => r.
 }).catch(() => {});
 document.addEventListener('click', e => { const b = e.target.closest('button[data-copy]'); if (!b) return; navigator.clipboard?.writeText(b.dataset.copy).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy link', 1500); }).catch(() => {}); });
 </script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

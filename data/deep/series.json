@@ -36,5 +36,25 @@
    "origin_bio": 6.35,
    "origin_dig": 9.8
   }
+ },
+ {
+  "date": "2026-12-28",
+  "c": {
+   "labor": 2046.5,
+   "contact": 2250,
+   "qday": 2039.5,
+   "peace": 2120.5,
+   "merge": 2075,
+   "cult": 2068,
+   "birth": 2055,
+   "optout": 2051.5,
+   "sim": 8.85,
+   "built": 1.56,
+   "mergep": 51.9,
+   "cultp": 41.7,
+   "birthp": 81.7,
+   "origin_bio": 6.1,
+   "origin_dig": 9.25
+  }
  }
 ]

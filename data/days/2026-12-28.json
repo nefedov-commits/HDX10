@@ -1402,6 +1402,67 @@
     "N014",
     "N013"
    ]
+  },
+  {
+   "slot": 2,
+   "t": "2026-12-28T08:01:13.368Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3651,
+    "completion_tokens": 718,
+    "total_tokens": 4369,
+    "cost": 0.008272125,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008272125,
+     "upstream_inference_prompt_cost": 0.005202675,
+     "upstream_inference_completions_cost": 0.00306945
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 458,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24,
+   "d": 30.5,
+   "asi": 2030,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 40,
+   "pgy": 2027,
+   "race": [
+    61,
+    25,
+    14
+   ],
+   "pause": 2.5,
+   "pick": "OpenAI",
+   "own": 6,
+   "trust": 33,
+   "assessment": "The field's pivot to automated AI research (N048), plus frontier cryptanalysis safeguards at DeepMind, nudges my AGI/ASI medians slightly earlier and raises my doom share, since self-improving research loops compress the time available to solve control. Washington's refusal to tighten chip exports and Beijing's draft AI law point to national regulation and continued racing rather than a binding international pause, so I trim PAUSE and shift a point of RACE toward China.",
+   "top": "N048",
+   "considered": [
+    "N001",
+    "N091",
+    "N054",
+    "N063",
+    "N018",
+    "N003",
+    "N045",
+    "N080",
+    "N013"
+   ]
   }
  ]
 }

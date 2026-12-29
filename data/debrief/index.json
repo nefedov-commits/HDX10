@@ -90,6 +90,19 @@
     },
     "consensus": "9 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "most_questioned": "DSK",
+   "close": {
+    "h": 22.47,
+    "d": 22.98,
+    "prev": {
+     "h": 22.88,
+     "d": 22.08
+    },
+    "consensus": "8 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
+   }
   }
  ]
 }

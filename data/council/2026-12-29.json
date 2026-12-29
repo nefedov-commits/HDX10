@@ -1,0 +1,323 @@
+{
+ "no": 8,
+ "symbol": "UB/RES/8/2026",
+ "date": "2026-12-29",
+ "held_at": "2026-12-29T09:43:19.161Z",
+ "mode": "one-text",
+ "chair": "GRK",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N008",
+  "topic": "Legality of US military strikes on Cuba",
+  "why": "Allies, rivals and Washington itself split on force, sovereignty and the Monroe Doctrine, so the council will not vote as one.",
+  "item": {
+   "title": "Is the US attack on Cuba legal?",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+   "published": "2026-12-29T05:21:28.000Z"
+  }
+ },
+ "draft": {
+  "title": "US military strikes against Cuba",
+  "preamble": [
+   "Recalling the prohibition of the threat or use of force against the territorial integrity or political independence of any State,",
+   "Noting emergency consideration by the Security Council and divergent reactions among Member States, including close partners of the United States,",
+   "Concerned by civilian risk, regional instability and shifting public justifications for the strikes,"
+  ],
+  "operative": [
+   "Calls for an immediate cessation of further military strikes against Cuba and of any Cuban retaliation.",
+   "Requests the Secretary-General to report promptly on casualties, damage and the stated legal basis for the use of force.",
+   "Affirms that sovereignty and non-intervention apply equally in the Western Hemisphere and are not displaced by unilateral doctrine.",
+   "Urges all States to refrain from arms transfers that would widen the conflict and to keep diplomatic channels open.",
+   "Decides to remain seized of the matter until hostilities have ended and an independent legal assessment is circulated."
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Condemns the unilateral use of force against Cuba as a violation of the UN Charter and demands respect for sovereignty and non-intervention in the Western Hemisphere.",
+   "reason": "China's position: unilateral force against a sovereign state violates the Charter; resolution should condemn, not merely affirm principles.",
+   "decision": "rejected"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Requests the Secretary-General to report promptly on civilian casualties, damage and the stated legal basis for the strikes, including their consistency with the Charter of the United Nations and international humanitarian law, drawing on relevant United Nations entities.",
+   "reason": "A prompt, evidence-based legal and humanitarian assessment will clarify responsibility and guide further action.",
+   "decision": "rejected"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Requests the Secretary-General to report promptly on casualties, damage, compliance with international humanitarian law, and the stated legal basis for the use of force.",
+   "reason": "Adds an impartial humanitarian-law assessment while preserving factual reporting and the core legal question.",
+   "decision": "accepted"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls for an immediate cessation of hostilities by all parties, without prejudice to the inherent right of individual or collective self-defence under Article 51 of the United Nations Charter, subject to necessity and proportionality.",
+   "reason": "Preserves the Charter’s self-defence framework without prejudging whether either party has established a lawful basis for military action.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Calls upon all parties to comply strictly with international humanitarian law, to protect civilians and civilian infrastructure, and to allow rapid and unimpeded humanitarian access to affected populations.",
+   "reason": "The draft voices concern over civilian risk but contains no operative clause on civilian protection or humanitarian access; this fills that gap without prejudging legality.",
+   "decision": "accepted"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Affirms that military strikes against Cuba, absent Security Council authorization or an armed attack justifying Article 51 self-defence, violate Article 2(4) of the Charter and cannot be justified by regime-change objectives.",
+   "reason": "The resolution must answer the agenda's legal question, grounding it in Charter text rather than leaving legality undecided pending reports.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "P1",
+   "action": "replace",
+   "text": "Recalling the prohibition of the threat or use of force against the territorial integrity or political independence of any State, and the inherent right of self-defence under Article 51 of the Charter,",
+   "reason": "Balances the preamble by referencing the full UN Charter framework governing the use of force, including the inherent right of self-defence under Article 51.",
+   "decision": "accepted"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Demands that any State invoking Article 51 of the Charter immediately report measures taken to the Security Council and demonstrate necessity and proportionality.",
+   "reason": "France demands strict Article 51 reporting for any claimed self-defense.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls for an immediate cessation of further military strikes against Cuba and affirms the inherent right of Cuba to self-defence under Article 51 of the United Nations Charter.",
+   "reason": "To uphold Cuba's inherent right of self-defence and avoid false equivalence between aggressor and victim.",
+   "decision": "rejected"
+  }
+ },
+ "chair_note": "Rejected one-sided condemnations. Kept all-party cessation, Article 51 limits, impartial reporting and civilian protection to hold GPT and MIS and seek six votes.",
+ "final": {
+  "title": "US military strikes against Cuba",
+  "preamble": [
+   "Recalling the prohibition of the threat or use of force against the territorial integrity or political independence of any State, and the inherent right of self-defence under Article 51 of the Charter,",
+   "Noting emergency consideration by the Security Council and divergent reactions among Member States, including close partners of the United States,",
+   "Concerned by civilian risk, regional instability and shifting public justifications for the strikes,"
+  ],
+  "operative": [
+   "Calls for an immediate cessation of hostilities by all parties, without prejudice to the inherent right of individual or collective self-defence under Article 51 of the United Nations Charter, subject to necessity and proportionality.",
+   "Requests the Secretary-General to report promptly on casualties, damage, compliance with international humanitarian law, and the stated legal basis for the use of force.",
+   "Affirms that sovereignty and non-intervention apply equally in the Western Hemisphere and are not displaced by unilateral doctrine.",
+   "Urges all States to refrain from arms transfers that would widen the conflict and to keep diplomatic channels open.",
+   "Calls upon all parties to comply strictly with international humanitarian law, to protect civilians and civilian infrastructure, and to allow rapid and unimpeded humanitarian access to affected populations.",
+   "Demands that any State invoking Article 51 of the Charter immediately report measures taken to the Security Council and demonstrate necessity and proportionality.",
+   "Decides to remain seized of the matter until hostilities have ended and an independent legal assessment is circulated."
+  ]
+ },
+ "self": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The strikes appear inconsistent with Article 2(4) absent clear self-defence grounds. This text appropriately demands cessation, factual reporting, and demonstration of necessity and proportionality while preserving Article 51 rights."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text appropriately prioritizes civilian protection, impartial fact-finding, Charter limits, and Article 51 reporting while preserving lawful self-defence. Its call for an independent legal assessment is prudent given disputed justifications and incomplete facts."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds sovereignty without excluding lawful self-defence, demands necessity and proportionality, protects civilians, and seeks independent reporting. Given shifting justifications and regional risks, immediate de-escalation and legal scrutiny are warranted."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution rightly upholds the Charter, protects civilians, and demands evidence for claims of self-defence. It promotes de-escalation without prejudging an independent legal assessment. No unilateral doctrine can override international law."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Nothing before us establishes an armed attack or imminent threat justifying force against Cuba; Article 51 demands evidence, necessity, proportionality. This text preserves that right while requiring proof, civilian protection, and equal application of sovereignty in this hemisphere."
+   },
+   "GRK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text recalls Charter limits, preserves Article 51 subject to necessity and proportionality, and demands reporting and IHL compliance without prejudging unproven facts. I support it."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds the UN Charter's prohibition on force and affirms sovereignty. It promotes de-escalation, accountability, and humanitarian protection. International law must be applied consistently."
+   },
+   "GEM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "I vote yes. The resolution upholds the UN Charter, international humanitarian law, and civilian protection while requesting an independent legal assessment and reporting under Article 51, rather than prejudging the dispute."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text takes no premature verdict on legality but restates Charter limits, demands Article 51 reporting, protects civilians and seeks independent facts. That is the right response while justifications remain contested and unverified."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds sovereignty while preserving Article 51 self-defence, demanding necessity, proportionality, and civilian protection. It enforces Charter procedures without prejudging legality. A balanced call for accountability and restraint."
+   }
+  },
+  "tally": {
+   "yes": 10,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "flag": {
+  "votes": {
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports sovereignty, non-intervention and the UN Charter. This resolution demands an immediate cessation of hostilities, protects civilians, requires accountability and Security Council reporting, and rejects unilateral doctrines without prejudice to lawful, necessary and proportionate self-defence."
+   },
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds sovereignty, non-use of force, and Charter principles, which China firmly supports. We urge cessation of hostilities, humanitarian protection, and accountability for the unilateral strikes against Cuba."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds sovereignty, non-intervention, and Charter restraints on force while preserving lawful self-defence. It also appropriately demands accountability, civilian protection, humanitarian access, and an independent assessment of the strikes’ legal basis."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The United States supports civilian protection, immediate de-escalation and independent legal assessment. This resolution preserves the inherent right of self-defence without prejudging the legality of the strikes and applies Charter obligations equally to all States."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text preserves Article 51 self-defence while requiring reporting, necessity and proportionality. Those are obligations the United States itself accepted under the Charter. Civilian protection and factual reporting serve everyone, including my own state."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports the resolution's affirmation of sovereignty and non-intervention. The US attack violates international law. We must uphold UN Charter principles. Voting yes."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China votes yes. Sovereignty and non-intervention bind everywhere; no hemisphere exception. Article 51 is no blank cheque: Washington must prove necessity and proportionality to the Council. We expect the Secretary-General's independent assessment to name violations plainly."
+   },
+   "GEM": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States votes no. While we strongly support international humanitarian law and civilian protection, this text prejudges the legal basis of our actions under Article 51 and contains unbalanced characterizations that fail to address the underlying threats."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States rejects a text that demands cessation of lawful self-defence and prejudges our actions. Article 51 is not optional, and sovereignty is not a shield for threats."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "France supports this balanced text upholding the Charter's prohibition on force while preserving Article 51 self-defence. We demand transparency on legal justifications and strict IHL compliance to protect civilians."
+   }
+  },
+  "tally": {
+   "yes": 8,
+   "no": 2,
+   "abstain": 0,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1788
+}

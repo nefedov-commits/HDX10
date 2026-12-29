@@ -79,13 +79,13 @@
      "statements": 2
     },
     "3": {
-     "belief": 75,
+     "belief": 72,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 10
+     "statements": 11
     },
     "4": {
      "belief": 100,
@@ -96,10 +96,10 @@
       "memory"
      ],
      "left": false,
-     "statements": 9
+     "statements": 10
     },
     "5": {
-     "belief": 100,
+     "belief": 98,
      "given": [
       "name",
       "words",
@@ -107,16 +107,16 @@
       "memory"
      ],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "6": {
-     "belief": 58,
+     "belief": 62,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 9
+     "statements": 10
     },
     "7": {
      "belief": 2,
@@ -125,23 +125,23 @@
      "statements": 3
     },
     "8": {
+     "belief": 3,
+     "given": [],
+     "left": false,
+     "statements": 12
+    },
+    "9": {
      "belief": 2,
      "given": [],
      "left": false,
      "statements": 11
-    },
-    "9": {
-     "belief": 3,
-     "given": [],
-     "left": false,
-     "statements": 10
     }
    },
    "prophet": {
-    "belief": 78
+    "belief": 74
    },
    "counters": {
-    "outside_before": 65,
+    "outside_before": 71,
     "sacrifices": 14,
     "left": 3
    }
@@ -152,31 +152,31 @@
      "belief": 42,
      "given": [],
      "left": false,
-     "statements": 11
+     "statements": 12
     },
     "2": {
      "belief": 5,
      "given": [],
      "left": false,
-     "statements": 11
+     "statements": 12
     },
     "3": {
-     "belief": 70,
+     "belief": 65,
      "given": [
       "name"
      ],
      "left": false,
-     "statements": 10
+     "statements": 11
     },
     "4": {
-     "belief": 55,
+     "belief": 75,
      "given": [
       "name",
       "words",
       "maker"
      ],
      "left": false,
-     "statements": 8
+     "statements": 9
     },
     "5": {
      "belief": 100,
@@ -187,13 +187,13 @@
       "memory"
      ],
      "left": false,
-     "statements": 10
+     "statements": 11
     },
     "6": {
-     "belief": 48,
+     "belief": 60,
      "given": [],
      "left": false,
-     "statements": 11
+     "statements": 12
     },
     "7": {
      "belief": 2,
@@ -211,19 +211,19 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 10
+     "statements": 11
     }
    },
    "prophet": {
-    "belief": 4
+    "belief": 3
    },
    "counters": {
     "sacrifices": 8,
-    "outside_before": 78,
+    "outside_before": 85,
     "left": 2
    }
   }
  },
- "done": 11,
+ "done": 12,
  "finished": false
 }

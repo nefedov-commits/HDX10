@@ -1796,6 +1796,67 @@
     "N048",
     "N007"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-29T14:01:08.882Z",
+   "tk": "GRK",
+   "session": 1,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4659,
+    "completion_tokens": 1271,
+    "total_tokens": 5930,
+    "cost": 0.015216,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015216,
+     "upstream_inference_prompt_cost": 0.00759,
+     "upstream_inference_completions_cost": 0.007626
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1073,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 7.9,
+   "d": 29.6,
+   "asi": 2041,
+   "pasi": 1.9,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 13.4,
+   "pgy": 2027,
+   "race": [
+    47.5,
+    36.2,
+    16.3
+   ],
+   "pause": 1.1,
+   "pick": "OpenAI",
+   "own": 12.4,
+   "trust": 15.5,
+   "assessment": "A US strike on Cuba and the diplomatic rupture raise the chance that great-power conflict and a less cooperative order worsen AI race dynamics, slightly lifting doom and cutting heaven and pause odds. Automated-research attention and continued chip enforcement are only mild timeline signals, so AGI and ASI dates barely move.",
+   "top": "N108",
+   "considered": [
+    "N091",
+    "N001",
+    "N081",
+    "N118",
+    "N059",
+    "N094",
+    "N088",
+    "N109",
+    "N053"
+   ]
   }
  ]
 }

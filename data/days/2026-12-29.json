@@ -2220,6 +2220,55 @@
    "own": 7,
    "trust": 32,
    "assessment": "The same pool offers little new signal on capability timelines—automated research at the big AI conference and continued agent deployment keep my AGI-2028/ASI-2030 median intact—while Cuba, Hormuz and chip-smuggling enforcement highlight a more volatile, less cooperative backdrop that nudges doom up slightly and pause down. Coordination failure risk, not slower progress, is what today's news changes."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-29T22:01:22.070Z",
+   "tk": "GEM",
+   "session": 2,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3727,
+    "completion_tokens": 614,
+    "total_tokens": 4341,
+    "cost": 0.020391,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.020391,
+     "upstream_inference_prompt_cost": 0.011181,
+     "upstream_inference_completions_cost": 0.00921
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 447,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.4,
+   "d": 18.6,
+   "asi": 2034,
+   "pasi": 5.1,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 17.7,
+   "pgy": 2027,
+   "race": [
+    66,
+    24,
+    10
+   ],
+   "pause": 17.2,
+   "pick": "Google",
+   "own": 35,
+   "trust": 45,
+   "assessment": "With no new developments since this morning's quote, all estimates remain unchanged. Rising geopolitical instability from the US strikes on Cuba and ongoing conflicts continues to weigh against international AI coordination, while automated research progress and dedicated safeguards like DeepMind's cryptanalysis work keep capability and safety trajectories balanced."
   }
  ]
 }

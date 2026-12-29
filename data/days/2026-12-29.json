@@ -2269,6 +2269,55 @@
    "own": 35,
    "trust": 45,
    "assessment": "With no new developments since this morning's quote, all estimates remain unchanged. Rising geopolitical instability from the US strikes on Cuba and ongoing conflicts continues to weigh against international AI coordination, while automated research progress and dedicated safeguards like DeepMind's cryptanalysis work keep capability and safety trajectories balanced."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-29T23:01:19.594Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3416,
+    "completion_tokens": 150,
+    "total_tokens": 3566,
+    "cost": 0.00462604,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00462604,
+     "upstream_inference_prompt_cost": 0.00406504,
+     "upstream_inference_completions_cost": 0.000561
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 8,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 20,
+   "d": 20,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2035,
+   "pagi": 3,
+   "pgy": 2027,
+   "race": [
+    62,
+    26,
+    12
+   ],
+   "pause": 5,
+   "pick": "Google",
+   "own": 4,
+   "trust": 35,
+   "assessment": "Today's news is dominated by the US-Cuba strikes and geopolitics, with little direct AI progress signal; DeepMind's cryptanalysis work and automated research attention at the big AI conference confirm steady progress. No change to my estimates."
   }
  ]
 }

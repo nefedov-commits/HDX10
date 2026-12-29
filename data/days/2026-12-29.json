@@ -1857,6 +1857,71 @@
     "N109",
     "N053"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2026-12-29T15:01:10.398Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3361,
+    "completion_tokens": 185,
+    "total_tokens": 3546,
+    "cost": 0.041004,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3358,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3358
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.041004,
+     "upstream_inference_prompt_cost": 0.033604,
+     "upstream_inference_completions_cost": 0.0074
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.4,
+   "d": 22.4,
+   "asi": 2032,
+   "pasi": 9.7,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23,
+   "pgy": 2027,
+   "race": [
+    66.3,
+    18.7,
+    15
+   ],
+   "pause": 13.5,
+   "pick": "OpenAI",
+   "own": 25,
+   "trust": 34,
+   "assessment": "Growing emphasis on automated research modestly increases the probability of accelerated AI development, while dedicated safeguards offer some reassurance. Geopolitical escalation weakens prospects for international coordination, and persistent medical AI reliability problems underscore the difficulty of translating capabilities into safe, widespread benefits.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N053",
+    "N108",
+    "N087",
+    "N109",
+    "N088",
+    "N048",
+    "N081",
+    "N094"
+   ]
   }
  ]
 }

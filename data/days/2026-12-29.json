@@ -2171,6 +2171,55 @@
    "own": 8,
    "trust": 59,
    "assessment": "The US-Cuba military escalation and fraying great-power relations modestly raise the risk of competitive, uncoordinated AI development, nudging DOOM up and HEAVEN down. Meanwhile, reports of automated research dominating the top AI conference hint at faster capability gains, keeping my AGI and ASI medians unchanged."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-29T21:01:11.506Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3702,
+    "completion_tokens": 367,
+    "total_tokens": 4069,
+    "cost": 0.006844275,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.006844275,
+     "upstream_inference_prompt_cost": 0.00527535,
+     "upstream_inference_completions_cost": 0.001568925
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 174,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22.5,
+   "d": 33,
+   "asi": 2030,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 46,
+   "pgy": 2027,
+   "race": [
+    59,
+    28,
+    13
+   ],
+   "pause": 1.7,
+   "pick": "OpenAI",
+   "own": 7,
+   "trust": 32,
+   "assessment": "The same pool offers little new signal on capability timelines—automated research at the big AI conference and continued agent deployment keep my AGI-2028/ASI-2030 median intact—while Cuba, Hormuz and chip-smuggling enforcement highlight a more volatile, less cooperative backdrop that nudges doom up slightly and pause down. Coordination failure risk, not slower progress, is what today's news changes."
   }
  ]
 }

@@ -1458,6 +1458,67 @@
     "N094",
     "N036"
    ]
+  },
+  {
+   "slot": 2,
+   "t": "2026-12-29T08:25:47.471Z",
+   "tk": "MMX",
+   "session": 1,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3452,
+    "completion_tokens": 376,
+    "total_tokens": 3828,
+    "cost": 0.0038312,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0038312,
+     "upstream_inference_prompt_cost": 0.0026656,
+     "upstream_inference_completions_cost": 0.0011656
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 203,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.5,
+   "d": 25,
+   "asi": 2034,
+   "pasi": 12,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 38,
+   "pgy": 2027,
+   "race": [
+    49,
+    35,
+    16
+   ],
+   "pause": 7,
+   "pick": "Google",
+   "own": 1.5,
+   "trust": 31,
+   "assessment": "Automated research and agent-security developments reinforce the possibility of rapid capability gains, while increasing confidence that safety and control will lag. Geopolitical escalation makes international coordination less likely, nudging doom upward and pause downward.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N053",
+    "N048",
+    "N081",
+    "N109",
+    "N108",
+    "N088",
+    "N070",
+    "N094"
+   ]
   }
  ]
 }

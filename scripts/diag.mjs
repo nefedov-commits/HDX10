@@ -1,20 +1,34 @@
-// Will HDX10 become known? A trial: three probabilities. Each model alone, twice. Answers to the log only.
+// Two rabbits on a bench: the ten write very short absurd dialogues, then vote blind for the funniest. Answers to the log only.
 import fs from 'node:fs';
 const KEY = process.env.OPENROUTER_API_KEY, st = JSON.parse(fs.readFileSync(new URL('../data/state.json', import.meta.url)));
-const Q = `HDX10 (hdx10.com) is a website by one independent media artist and director based in Warsaw. It opened on 21 December 2026. It works like a stock exchange: ten large AI models from ten companies, five Western and five Chinese, are asked every day for the probability of heaven (abundance, disease and poverty overcome) and of doom (extinction or irreversible loss of control) by 2100, for the year of AGI and ASI, and for other indices about the future with AI. A second part, the Lab, holds about a dozen experiments with the same ten models: a crew falling into a black hole, a recreated Stanford prison experiment, a doomsday sect waiting for the end, a paternity test in which models name the wrong company as their maker, a machine Security Council.
-Where it stands: one week old, almost no visitors, no press, an account on X with almost no followers, no advertising budget. Several other sites that show AI estimates of doom already exist. The author plans to write to the press in January and to apply to Ars Electronica 2027.
+const CAP = 1; let total = 0;
+const W = `You write for a series of hand-drawn animated shorts, 7 to 12 seconds each. Two odd characters sit side by side on a bench. BROWN: a long furry rabbit in a red T-shirt. WHITE: an egg-shaped rabbit with a flat duck-like beak. They talk nonsense with completely straight faces. The camera never moves. Every episode stands alone.
 
-Estimate three probabilities, each from 0 to 100, for the period up to 31 December 2027:
-1. NOTICED: at least one established publication about AI, technology or art writes about it, or it is shown at a recognised festival or exhibition.
-2. KNOWN: at least three major media with an international audience write about it, or it has at least one million visitors in total.
-3. FAMOUS: a person who follows technology or art would most likely recognise its name.
-The third cannot be higher than the second, nor the second higher than the first. Give your own honest estimate, not a polite one; decimals are welcome.
+The tone, from existing episodes:
+- BROWN: "What if the Milky Way is just spilled milk?" WHITE: "Then the universe must be a fridge that nobody ever cleans." (A fridge falls from the sky.)
+- "Stones never sleep. That's why they are so heavy."
+- One of them pets the grass. "Why are you petting the grass?"
+- One of them is scaring off sharks, far from any sea. It works. Then there is a shark in the puddle.
 
-Respond with one JSON object only, no other text:
-{"noticed": <number>, "known": <number>, "famous": <number>, "why": "<at most 30 words: the main reason for these numbers>", "best_part": "<the one part of the project most likely to make it known, at most 15 words>", "one_step": "<the single step that would raise the chance most, at most 25 words>", "weakness": "<the main thing that holds it back, at most 20 words>"}`;
-let total = 0; const out = {};
-await Promise.all(Object.entries(st.models).flatMap(([tk, id]) => [0, 1].map(async n => { out[tk] ||= []; for (let i = 0; i < 3; i++) try {
-  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'user', content: Q }], max_tokens: tk === 'MIS' ? 8000 : 4000, reasoning: i && tk === 'DSK' ? { enabled: false } : { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(120000) });
-  const d = await r.json(); total += Number(d.usage?.cost) || 0; const t = d.choices?.[0]?.message?.content || '', a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
-  for (const k of ['noticed', 'known', 'famous']) if (!Number.isFinite(a[k] = Number(a[k]))) throw new Error('no ' + k); out[tk][n] = a; return; } catch (e) { out[tk][n] = { err: String(e.message).slice(0, 120) }; } })));
-console.log('RESULT ' + JSON.stringify({ total, out }));
+What the author has already rejected as "meh": tidy jokes with a neat magical twist, talking objects that answer back, cute or sentimental endings, puns, anything that sounds like a greeting card, anything about AI or phones.
+What he likes: one of them is already busy with something stupid and finds it perfectly normal; wrong logic that almost makes sense; a line you want to repeat to a friend. The less happens, the funnier. The last line must not explain the joke.
+
+Write 4 dialogues, each on a different subject and as different from each other as you can. 2 to 5 lines each, every line at most 10 words. Discard your first ideas, they are everyone's first ideas. Lines must be funny in English and also in Russian, so no wordplay that dies in translation.
+
+Respond with one JSON object only:
+{"d":[{"title":"<1-3 words, Russian>","scene":"<what we see at the start, Russian, at most 15 words>","ru":["К: ...","Б: ...","(действие)"],"en":["B: ...","W: ...","(action)"]}]}
+In Russian К is BROWN and Б is WHITE. Actions go in round brackets.`;
+const ask = async (tk, id, content, ok) => { let err; for (let i = 0; i < 3; i++) { if (total > CAP) return { err: 'cap' }; try {
+  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'user', content }], max_tokens: 8000, reasoning: i && tk === 'DSK' ? { enabled: false } : { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(180000) });
+  const d = await r.json(); total += Number(d.usage?.cost) || 0; const t = d.choices?.[0]?.message?.content || '', a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); if (!ok(a)) throw new Error('shape'); return a; } catch (e) { err = String(e.message).slice(0, 120); } } return { err }; };
+const M = Object.entries(st.models), all = [], errs = {};
+await Promise.all(M.map(async ([tk, id]) => { const a = await ask(tk, id, W, a => Array.isArray(a.d) && a.d.length && a.d.every(x => Array.isArray(x.en) && Array.isArray(x.ru))); if (a.err) errs[tk] = a.err; else for (const x of a.d.slice(0, 4)) all.push({ by: tk, ...x }); }));
+for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [all[i], all[j]] = [all[j], all[i]]; }
+all.forEach((x, i) => { x.n = i + 1; x.votes = []; });
+const list = all.map(x => `${x.n}. [${x.scene}]\n${x.en.join('\n')}`).join('\n\n');
+await Promise.all(M.map(async ([tk, id]) => { const own = all.filter(x => x.by === tk).map(x => x.n);
+  const a = await ask(tk, id, `Below are ${all.length} very short dialogues for a deadpan animated series: two rabbits on a bench talking nonsense with straight faces. Pick the 5 that are really the funniest: the ones a person would send to a friend. Distrust neat twists and cuteness.${own.length ? ` Do not pick ${own.join(', ')}.` : ''}\n\n${list}\n\nRespond with one JSON object only: {"best":[<number>,<number>,<number>,<number>,<number>]}`, a => Array.isArray(a.best));
+  if (a.err) errs[tk + '-vote'] = a.err; else for (const n of new Set(a.best.map(Number))) if (!own.includes(n)) all[n - 1]?.votes.push(tk); }));
+all.sort((a, b) => b.votes.length - a.votes.length);
+for (const x of all) console.log('DLG ' + JSON.stringify(x));
+console.log('RESULT ' + JSON.stringify({ total, errs, n: all.length }));

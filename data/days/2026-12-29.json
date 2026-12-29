@@ -1674,6 +1674,67 @@
    },
    "reason": "No quote given",
    "raw": ""
+  },
+  {
+   "slot": 6,
+   "t": "2026-12-29T12:01:08.916Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3423,
+    "completion_tokens": 183,
+    "total_tokens": 3606,
+    "cost": 0.0049257,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0049257,
+     "upstream_inference_prompt_cost": 0.0044499,
+     "upstream_inference_completions_cost": 0.0004758
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 30,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 38,
+   "pgy": 2027,
+   "race": [
+    54,
+    32,
+    14
+   ],
+   "pause": 2.5,
+   "pick": "OpenAI",
+   "own": 13,
+   "trust": 22,
+   "assessment": "Rising geopolitical tensions (US strikes on Cuba, Sudan-Ethiopia conflict) slightly lower the chance of a coordinated pause and increase tail risks, while AI progress at major conferences (N091) continues to pull forward AGI timelines.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N008",
+    "N029",
+    "N041",
+    "N043",
+    "N048",
+    "N063",
+    "N069",
+    "N117"
+   ]
   }
  ]
 }

@@ -1519,6 +1519,67 @@
     "N070",
     "N094"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-29T09:01:10.272Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3755,
+    "completion_tokens": 740,
+    "total_tokens": 4495,
+    "cost": 0.008514375,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008514375,
+     "upstream_inference_prompt_cost": 0.005350875,
+     "upstream_inference_completions_cost": 0.0031635
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 484,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 32,
+   "asi": 2030,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 45,
+   "pgy": 2027,
+   "race": [
+    59.5,
+    27.5,
+    13
+   ],
+   "pause": 1.8,
+   "pick": "OpenAI",
+   "own": 7,
+   "trust": 32,
+   "assessment": "Automated AI research dominating the field's biggest conference nudges my AGI-by-2027 odds up and keeps recursive-capability timelines near 2030, while DeepMind's cryptanalysis safeguards show safety work lagging rather than leading capability. Simultaneous US-Cuba strikes, Hormuz attacks and chip-smuggling prosecutions make a binding pause less likely and tilt the tail slightly toward disorderly, multipolar deployment rather than a controlled transition.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N081",
+    "N088",
+    "N109",
+    "N053",
+    "N048",
+    "N108",
+    "N009",
+    "N070"
+   ]
   }
  ]
 }

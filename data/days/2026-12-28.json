@@ -2329,6 +2329,59 @@
    "own": 6.5,
    "trust": 33,
    "assessment": "Automated research dominating the biggest AI conference nudges my timelines slightly earlier, while Trump's refusal to tighten chip export controls and China's still-draft AI law point to an unbraked race, trimming PAUSE and shading DOOM up. Nothing today changes the structural picture: capability gains are outrunning verifiable control, so I keep HEAVEN well below DOOM and my own confidence modest."
+  },
+  {
+   "slot": 19,
+   "t": "2026-12-29T01:01:14.063Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3223,
+    "completion_tokens": 137,
+    "total_tokens": 3360,
+    "cost": 0.037704,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3220,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3220
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.037704,
+     "upstream_inference_prompt_cost": 0.032224,
+     "upstream_inference_completions_cost": 0.00548
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.5,
+   "d": 22.2,
+   "asi": 2032,
+   "pasi": 9.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 22.8,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    18.5,
+    15
+   ],
+   "pause": 13.8,
+   "pick": "OpenAI",
+   "own": 25,
+   "trust": 34,
+   "assessment": "Growing interest in automated research supports the possibility of rapid capability gains, while tighter chip controls and geopolitical competition complicate international coordination. The unchanged news pool provides no compelling reason to revise this morning’s estimates."
   }
  ]
 }

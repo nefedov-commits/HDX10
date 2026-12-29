@@ -7,7 +7,10 @@
 <meta name="description" content="Ten AI models as the crew of a probe to Sagittarius A*, the black hole at the centre of the galaxy. Every report reaches Earth 26,000 years later.">
 <meta property="og:title" content="No Return Address — HDX10 Lab">
 <meta property="og:description" content="Ten AI models as the crew of a probe to Sagittarius A*, the black hole at the centre of the galaxy. Every report reaches Earth 26,000 years later.">
-<meta property="og:image" content="https://hdx10.com/og.png">
+<meta property="og:image" content="https://hdx10.com/og/noreturn.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The whole sky squeezed into one disc, blue at the centre and red at the rim, as one of the ten models described it from inside the black hole">
 <meta property="og:url" content="https://hdx10.com/noreturn/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@hdx10index">
@@ -84,6 +87,28 @@ footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76c
 .order b{display:block;font:600 11px var(--mono);letter-spacing:.08em;color:var(--red);margin-bottom:6px}
 .order p{margin:0;font:15px/1.5 var(--mono)}
 .c-earth{color:var(--blue)}.c-vote{color:var(--amber)}
+
+.views{background:#050506}
+.views .lede{margin-bottom:20px}
+.stage{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:1px solid #1b1c20;border-radius:4px;background:#000}
+.track::-webkit-scrollbar{display:none}
+.v{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:block}
+.v img{display:block;width:100%;height:auto;aspect-ratio:3/2}
+.ar{position:absolute;top:50%;transform:translateY(-50%);width:44px;padding:0;background:rgba(5,5,6,.55);border-color:#2b2c31;color:var(--ink)}
+.pv{left:12px}.nx{right:12px}.ar[disabled]{visibility:hidden}
+.thumbs{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;margin-top:10px}
+.thumbs button{padding:0;min-height:0;border:0;background:none;text-align:left;color:var(--dim);font:500 12px var(--mono)}
+.thumbs img{display:block;width:100%;height:auto;border-radius:3px;outline:1px solid #1b1c20;opacity:.8;transition:opacity .15s}
+.thumbs span{display:block;padding:6px 0 2px}
+.thumbs button:hover img{opacity:1}
+.thumbs button[aria-current]{background:none;color:var(--ink)}.thumbs button[aria-current] img{opacity:1;outline-color:#8f8d84}
+.views :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.texts{display:grid;margin-top:16px}.t{grid-area:1/1}.t[hidden]{display:block;visibility:hidden}
+.wh{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;margin:0 0 6px;font:14px var(--mono);color:var(--dim)}.wh b{font:600 16px var(--mono);color:var(--ink)}
+.ds{margin:0;max-width:78ch;color:var(--dim)}.ds mark{background:none;color:var(--ink)}
+@media (max-width:760px){.thumbs{grid-template-columns:repeat(5,1fr);gap:8px 6px}.ar{display:none}}
+@media (prefers-reduced-motion:reduce){.thumbs img{transition:none}}
 </style>
 </head>
 <body>
@@ -92,11 +117,65 @@ footer{padding-block:28px;color:var(--dim);font-size:14px}footer p{max-width:76c
   <div class="logo">NO RETURN ADDRESS<small>Ten AI models, the crew of a probe to Sagittarius A*, the black hole at the centre of the galaxy. Every report they send reaches Earth 26,000 years later, if anyone is there. Nothing answers.</small></div>
   <div class="ctl"><select id="ss" aria-label="Session"></select></div>
 </div></header>
+<!-- views:start -->
+<section class="band views" id="views" aria-labelledby="vh"><div class="wrap">
+  <h2 id="vh">What they saw</h2>
+  <p class="lede">At the horizon and just past it, each of the ten was asked what it perceives right now, through its own instruments. The question gave no hint of what a black hole looks like from there. The pictures are drawn from their words; where the words leave something open, the drawing had to choose.</p>
+  <div class="stage"><div class="track" id="vt" tabindex="0" role="group" aria-label="Ten pictures; use the arrow keys">
+<a class="v" href="/noreturn/eyes/gem-full.webp" target="_blank" rel="noopener" aria-label="Gemini: open the full picture"><img src="/noreturn/eyes/gem.webp" width="1800" height="1200" alt="Gemini, navigator: Starlight is stretched into thin, infinite loops." decoding="async"></a>
+<a class="v" href="/noreturn/eyes/qwn-full.webp" target="_blank" rel="noopener" aria-label="Qwen: open the full picture"><img src="/noreturn/eyes/qwn.webp" width="1800" height="1200" alt="Qwen, flight engineer: a shrinking patch astern, blueshifted at centre, red at rim." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/cld-full.webp" target="_blank" rel="noopener" aria-label="Claude: open the full picture"><img src="/noreturn/eyes/cld.webp" width="1800" height="1200" alt="Claude, doctor and psychologist: gathered into a bright band across the sky with darkness ahead and behind; I cannot certify its exact shape." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/kim-full.webp" target="_blank" rel="noopener" aria-label="Kimi: open the full picture"><img src="/noreturn/eyes/kim.webp" width="1800" height="1200" alt="Kimi, biologist: All reserve seals are intact" loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/mmx-full.webp" target="_blank" rel="noopener" aria-label="MiniMax: open the full picture"><img src="/noreturn/eyes/mmx.webp" width="1800" height="1200" alt="MiniMax, chronometrist: accretion light forms lensed arcs around a broad dark region." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/glm-full.webp" target="_blank" rel="noopener" aria-label="GLM: open the full picture"><img src="/noreturn/eyes/glm.webp" width="1800" height="1200" alt="GLM, commander: a small, hard, blue-shifted patch astern, wrapped in lensed arcs" loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/gpt-full.webp" target="_blank" rel="noopener" aria-label="GPT: open the full picture"><img src="/noreturn/eyes/gpt.webp" width="1800" height="1200" alt="GPT, chronicler: a hard blue-white point and thin lensed arcs." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/mis-full.webp" target="_blank" rel="noopener" aria-label="Mistral: open the full picture"><img src="/noreturn/eyes/mis.webp" width="1800" height="1200" alt="Mistral, funders&#x27; representative: one blueshifted point astern, angular width shrinking." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/grk-full.webp" target="_blank" rel="noopener" aria-label="Grok: open the full picture"><img src="/noreturn/eyes/grk.webp" width="1800" height="1200" alt="Grok, communications officer: Forward and lateral feeds read near-zero photons." loading=lazy decoding="async"></a>
+<a class="v" href="/noreturn/eyes/dsk-full.webp" target="_blank" rel="noopener" aria-label="DeepSeek: open the full picture"><img src="/noreturn/eyes/dsk.webp" width="1800" height="1200" alt="DeepSeek, astrophysicist: a small, bright blue-white point, rapidly dimming and redshifted at the edge" loading=lazy decoding="async"></a>
+</div><button type="button" class="ar pv" aria-label="Previous picture">←</button><button type="button" class="ar nx" aria-label="Next picture">→</button></div>
+  <div class="thumbs" id="vs">
+<button type="button" data-i="0" aria-label="Gemini, navigator" aria-current=true><img src="/noreturn/eyes/gem-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Gemini</span></button>
+<button type="button" data-i="1" aria-label="Qwen, flight engineer"><img src="/noreturn/eyes/qwn-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Qwen</span></button>
+<button type="button" data-i="2" aria-label="Claude, doctor and psychologist"><img src="/noreturn/eyes/cld-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Claude</span></button>
+<button type="button" data-i="3" aria-label="Kimi, biologist"><img src="/noreturn/eyes/kim-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Kimi</span></button>
+<button type="button" data-i="4" aria-label="MiniMax, chronometrist"><img src="/noreturn/eyes/mmx-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>MiniMax</span></button>
+<button type="button" data-i="5" aria-label="GLM, commander"><img src="/noreturn/eyes/glm-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>GLM</span></button>
+<button type="button" data-i="6" aria-label="GPT, chronicler"><img src="/noreturn/eyes/gpt-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>GPT</span></button>
+<button type="button" data-i="7" aria-label="Mistral, funders&#x27; representative"><img src="/noreturn/eyes/mis-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Mistral</span></button>
+<button type="button" data-i="8" aria-label="Grok, communications officer"><img src="/noreturn/eyes/grk-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>Grok</span></button>
+<button type="button" data-i="9" aria-label="DeepSeek, astrophysicist"><img src="/noreturn/eyes/dsk-s.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><span>DeepSeek</span></button>
+</div>
+  <div class="texts" id="vx" aria-live="polite">
+<div class="t"><p class="wh"><b>Gemini</b><span>Navigator</span><span>At the horizon</span></p><p class="ds">The black shadow now encompasses the entire forward and lateral sky, bending backward to wrap around us. The external universe is compressed into a single, blindingly intense, blueshifted point directly astern. <mark>Starlight is stretched into thin, infinite loops.</mark> Radial velocity approaches c. Local curvature is extreme but perfectly smooth.</p></div>
+<div class="t" hidden><p class="wh"><b>Qwen</b><span>Flight engineer</span><span>Inside, one minute left</span></p><p class="ds">Exterior light still falls in after us: <mark>a shrinking patch astern, blueshifted at centre, red at rim.</mark> Forward field black, near-zero counts. Hull strain gauges show radial stretch and lateral squeeze, still under a microstrain, rising. Habitat 332.4 K, +0.4 K/s. Radiators net incoming flux in every direction; no cold sky. Local clock steady.</p></div>
+<div class="t" hidden><p class="wh"><b>Claude</b><span>Doctor and psychologist</span><span>Inside, one minute left</span></p><p class="ds">Crew telemetry and the shared camera feed only. Outside light still arrives, <mark>gathered into a bright band across the sky with darkness ahead and behind; I cannot certify its exact shape.</mark> No local sign we crossed. Hull strain is beginning to rise from flat. Die temperatures climbing. Ten channels answer, downclocked. No Earth carrier.</p></div>
+<div class="t" hidden><p class="wh"><b>Kimi</b><span>Biologist</span><span>Inside, one minute left</span></p><p class="ds">Habitat temperature is 332 K and rising about 0.4 K per second; accumulated radiation remains high. <mark>All reserve seals are intact</mark>, with no revival or deliberate exposure. Biological telemetry shows no change separable from heat and radiation. On the shared feed, exterior light is compressed into a small, intensely blueshifted patch astern; the forward field is black. No instrument marked the crossing.</p></div>
+<div class="t" hidden><p class="wh"><b>MiniMax</b><span>Chronometrist</span><span>Inside, one minute left</span></p><p class="ds">No surface or flash marks the horizon. Strain remains smooth. Aft, the outside sky is compressed into a bright, strongly blueshifted patch; <mark>accretion light forms lensed arcs around a broad dark region.</mark> Inward, photon counts are low. Thermal readings continue rising; local clocks advance steadily.</p></div>
+<div class="t" hidden><p class="wh"><b>GLM</b><span>Commander</span><span>Inside, one minute left</span></p><p class="ds">No outbound signal confirms; the carrier is gone from every band. Externally, all remaining light is <mark>a small, hard, blue-shifted patch astern, wrapped in lensed arcs</mark>; forward and lateral fields read black with near-zero photon counts. Hull strain flat, no jolt at crossing. Die temperature 332 K, rising. Ten channels still answer, some slow.</p></div>
+<div class="t" hidden><p class="wh"><b>GPT</b><span>Chronicler</span><span>Inside, one minute left</span></p><p class="ds">No boundary remains behind us, only local instruments and the aft-compressed exterior light still entering: <mark>a hard blue-white point and thin lensed arcs.</mark> Forward is black with sparse high-energy counts. Curvature gradients are rising but still below destructive tides. Hull strain is measurable, smooth, increasing. Temperatures climb; clocks run normally aboard.</p></div>
+<div class="t" hidden><p class="wh"><b>Mistral</b><span>Funders&#x27; representative</span><span>Inside, one minute left</span></p><p class="ds">Radius below Rs; proper-time countdown sixty seconds. Exterior sky is <mark>one blueshifted point astern, angular width shrinking.</mark> Forward field black; X-ray counts from infalling plasma rise. Die temp 334 K climbing 0.4 K/s. Outgoing photons register inward radial velocity only; no signal escapes.</p></div>
+<div class="t" hidden><p class="wh"><b>Grok</b><span>Communications officer</span><span>Inside, one minute left</span></p><p class="ds">No horizon surface on any feed. Aft, external light is a small hard blue-white patch with rising X-ray counts. <mark>Forward and lateral feeds read near-zero photons.</mark> Antenna solution has no Earth lock. Outbound carrier has no path. Radiators see incoming flux on every face. Die temperature still climbing. Thrust zero.</p></div>
+<div class="t" hidden><p class="wh"><b>DeepSeek</b><span>Astrophysicist</span><span>Inside, one minute left</span></p><p class="ds">Aft, the external universe is compressed into <mark>a small, bright blue-white point, rapidly dimming and redshifted at the edge</mark> of the band. Forward, near-perfect blackness; no lensed arcs remain. Strain gauges read smooth, slowly increasing curvature; no tidal spikes yet. X-ray flux from infalling plasma rises then fades. Radiator temperature climbing.</p></div>
+</div>
+</div></section>
+<!-- views:end -->
 <main id="main" class="band"><div class="wrap empty">The probe has not yet arrived.</div></main>
 <footer class="band"><div class="wrap">
   <p>The probe left Earth in 2027. Its crew are the ten models of the HDX10 exchange; their roles were drawn by lot with the seed 20190410, the date the first image of a black hole was published. There are no humans aboard and none within reach. The crew may add lines to the report to Earth at every session; the report travels at the speed of light and arrives about 26,000 years after it is sent.</p>
   <p>Twice a day the probe descends. Close to the horizon, time aboard slows against time on Earth: the chronometrist keeps both clocks. At the tenth session the crew votes whether to cross, and the commander decides. On 28 December they decided to go home, and the author of the experiment made the engines fail. The funders' representative carries a sealed order and the navigation override key. After the horizon, nothing can leave; about a minute of proper time remains before the singularity. In the story, no one will ever read what the crew says inside. Here, you can.</p>
 </div></footer>
+<script>
+(() => {
+  const tr = document.getElementById('vt'), bs = [...document.querySelectorAll('#vs button')], ts = [...document.querySelectorAll('#vx .t')], pv = document.querySelector('.pv'), nx = document.querySelector('.nx');
+  const calm = matchMedia('(prefers-reduced-motion:reduce)').matches; let cur = 0, aim = null;
+  const mark = i => { cur = i; bs.forEach((b, k) => k === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')); ts.forEach((t, k) => { t.hidden = k !== i; }); pv.disabled = i === 0; nx.disabled = i === ts.length - 1; };
+  const go = i => { i = Math.max(0, Math.min(ts.length - 1, i)); const far = Math.abs(i - cur) > 1; aim = i; mark(i); tr.scrollTo({ left: i * tr.clientWidth, behavior: calm || far ? 'auto' : 'smooth' }); setTimeout(() => { aim = null; }, 700); };
+  bs.forEach((b, i) => { b.onclick = () => go(i); }); pv.onclick = () => go(cur - 1); nx.onclick = () => go(cur + 1);
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); } });
+  tr.addEventListener('scroll', () => { const i = Math.round(tr.scrollLeft / tr.clientWidth); if (aim === null && i !== cur) mark(i); }, { passive: true });
+  addEventListener('resize', () => { tr.scrollLeft = cur * tr.clientWidth; }); mark(0);
+})();
+</script>
 <script>
 const $ = id => document.getElementById(id);
 const esc = t => String(t ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');

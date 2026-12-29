@@ -1735,6 +1735,67 @@
     "N069",
     "N117"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-29T13:01:07.774Z",
+   "tk": "CLD",
+   "session": 1,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5638,
+    "completion_tokens": 251,
+    "total_tokens": 5889,
+    "cost": 0.055144,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.055144,
+     "upstream_inference_prompt_cost": 0.045104,
+     "upstream_inference_completions_cost": 0.01004
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23.3,
+   "d": 16.7,
+   "asi": 2036,
+   "pasi": 2.7,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5.8,
+   "pgy": 2027,
+   "race": [
+    67,
+    24,
+    9
+   ],
+   "pause": 2,
+   "pick": "Google",
+   "own": 19,
+   "trust": 22,
+   "assessment": "Focus on automated research at the top AI conference and cryptanalysis safeguards signal continued capability progress, while US strikes on Cuba and wider geopolitical fracture slightly lower prospects for international coordination. Overall estimates are little changed.",
+   "top": "N091",
+   "considered": [
+    "N001",
+    "N053",
+    "N109",
+    "N081",
+    "N003",
+    "N094",
+    "N009",
+    "N048",
+    "N007"
+   ]
   }
  ]
 }

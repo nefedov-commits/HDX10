@@ -63,10 +63,19 @@ jobs:
           git add data index.html
           if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
           git commit -m "Quote $(date -u +'%Y-%m-%d %H:%M') UTC"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
-          # another run already wrote this slot: drop this run's copy, the next tick catches up
-          echo "::warning::quote commit conflicted with a newer one and was dropped"; git fetch -q origin main && git reset -q --hard origin/main
-          exit 0
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
+          # another run already wrote this slot: drop this run's copy, the next tick catches up.
+          # The X login is different: each token works once, so the newest one is always kept.
+          echo "::warning::quote commit conflicted with a newer one and was dropped"
+          mkdir -p /tmp/x && cp data/x/token.enc data/x/posted.json data/x/status.json /tmp/x/ || true
+          git fetch -q origin main && git reset -q --hard origin/main
+          cp /tmp/x/* data/x/ || true
+          git add data/x
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "X state"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done
+          echo "::error::X state could not be saved"
+          exit 1
 
   prison:
     # Model Prisoners: one shift per run when due (10:00, 15:00, 21:00 Warsaw); exits at once otherwise

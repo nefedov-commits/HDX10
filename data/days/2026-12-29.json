@@ -1922,6 +1922,55 @@
     "N081",
     "N094"
    ]
+  },
+  {
+   "slot": 10,
+   "t": "2026-12-29T16:01:07.268Z",
+   "tk": "DSK",
+   "session": 2,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3453,
+    "completion_tokens": 2914,
+    "total_tokens": 6367,
+    "cost": 0.01809795,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01809795,
+     "upstream_inference_prompt_cost": 0.00673335,
+     "upstream_inference_completions_cost": 0.0113646
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2768,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 21,
+   "d": 32,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 36,
+   "pgy": 2027,
+   "race": [
+    50,
+    35,
+    15
+   ],
+   "pause": 2,
+   "pick": "OpenAI",
+   "own": 14,
+   "trust": 20,
+   "assessment": "Today's US strikes on Cuba increase geopolitical instability, which raises the risk of an AI arms race and reduces the likelihood of international safety cooperation, slightly lowering HEAVEN and raising DOOM. Other estimates remain broadly stable with minor adjustments."
   }
  ]
 }

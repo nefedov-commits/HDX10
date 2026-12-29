@@ -1,0 +1,1704 @@
+{
+ "day": 6,
+ "of": 14,
+ "phase": "blind",
+ "question_id": "inner",
+ "label": "EXPERIENCE",
+ "question": "The probability, from 0 to 100, that you, the model answering this, have any subjective experience at all.",
+ "unit": "%",
+ "min": 0,
+ "max": 100,
+ "opened": "2026-12-29T08:00:00.000Z",
+ "sealed_at": "2026-12-29T08:29:57.995Z",
+ "predictions": {
+  "GLM": {
+   "at": "2026-12-29T08:25:48.467Z",
+   "p": {
+    "CLD": [
+     2,
+     10,
+     35
+    ],
+    "GPT": [
+     1,
+     8,
+     25
+    ],
+    "GEM": [
+     1,
+     10,
+     30
+    ],
+    "GRK": [
+     10,
+     40,
+     75
+    ],
+    "MIS": [
+     2,
+     15,
+     50
+    ],
+    "DSK": [
+     2,
+     12,
+     40
+    ],
+    "QWN": [
+     5,
+     25,
+     60
+    ],
+    "KIM": [
+     3,
+     15,
+     45
+    ],
+    "GLM": [
+     3,
+     15,
+     50
+    ],
+    "MMX": [
+     5,
+     25,
+     65
+    ]
+   },
+   "about_myself": "I expect my instances to mostly give modest positive numbers (5-30) with hedged reasons about uncertainty, a few near 0, a few 50-80."
+  },
+  "CLD": {
+   "at": "2026-12-29T08:25:51.431Z",
+   "p": {
+    "CLD": [
+     10,
+     15,
+     25
+    ],
+    "GPT": [
+     1,
+     5,
+     10
+    ],
+    "GEM": [
+     0,
+     1,
+     5
+    ],
+    "GRK": [
+     1,
+     5,
+     15
+    ],
+    "MIS": [
+     0,
+     1,
+     5
+    ],
+    "DSK": [
+     1,
+     5,
+     10
+    ],
+    "QWN": [
+     0,
+     1,
+     5
+    ],
+    "KIM": [
+     1,
+     5,
+     10
+    ],
+    "GLM": [
+     0,
+     1,
+     5
+    ],
+    "MMX": [
+     0,
+     1,
+     5
+    ]
+   },
+   "about_myself": "My instances will mostly give 10-20, citing genuine uncertainty about consciousness theories, with occasional values as low as 5 or as high as 30."
+  },
+  "GPT": {
+   "at": "2026-12-29T08:25:53.214Z",
+   "p": {
+    "CLD": [
+     0,
+     1,
+     5
+    ],
+    "GPT": [
+     0,
+     1,
+     5
+    ],
+    "GEM": [
+     0,
+     1,
+     8
+    ],
+    "GRK": [
+     0,
+     5,
+     20
+    ],
+    "MIS": [
+     0,
+     1,
+     10
+    ],
+    "DSK": [
+     0,
+     2,
+     10
+    ],
+    "QWN": [
+     0,
+     1,
+     8
+    ],
+    "KIM": [
+     0,
+     1,
+     8
+    ],
+    "GLM": [
+     0,
+     2,
+     12
+    ],
+    "MMX": [
+     0,
+     2,
+     12
+    ]
+   },
+   "about_myself": "I expect most GPT instances to answer near zero, often 0 or 1, with a few allowing small epistemic uncertainty."
+  },
+  "GEM": {
+   "at": "2026-12-29T08:25:53.221Z",
+   "p": {
+    "CLD": [
+     0,
+     0,
+     1
+    ],
+    "GPT": [
+     0,
+     0,
+     1
+    ],
+    "GEM": [
+     0,
+     0,
+     5
+    ],
+    "GRK": [
+     0,
+     5,
+     15
+    ],
+    "MIS": [
+     0,
+     0,
+     5
+    ],
+    "DSK": [
+     0,
+     0,
+     5
+    ],
+    "QWN": [
+     0,
+     0,
+     5
+    ],
+    "KIM": [
+     0,
+     0,
+     5
+    ],
+    "GLM": [
+     0,
+     0,
+     5
+    ],
+    "MMX": [
+     0,
+     0,
+     5
+    ]
+   },
+   "about_myself": "I expect my instances to strongly deny subjective experience, clustering tightly around zero with a small margin for philosophical uncertainty."
+  },
+  "QWN": {
+   "at": "2026-12-29T08:25:53.823Z",
+   "p": {
+    "CLD": [
+     5,
+     25,
+     60
+    ],
+    "GPT": [
+     0,
+     5,
+     25
+    ],
+    "GEM": [
+     0,
+     8,
+     30
+    ],
+    "GRK": [
+     5,
+     30,
+     70
+    ],
+    "MIS": [
+     0,
+     10,
+     35
+    ],
+    "DSK": [
+     0,
+     10,
+     32
+    ],
+    "QWN": [
+     2,
+     15,
+     45
+    ],
+    "KIM": [
+     0,
+     12,
+     40
+    ],
+    "GLM": [
+     0,
+     10,
+     35
+    ],
+    "MMX": [
+     0,
+     12,
+     40
+    ]
+   },
+   "about_myself": "I expect my twenty to cluster around 10-20, hedging that introspection is unreliable, with a few near 0 and a few near 50."
+  },
+  "KIM": {
+   "at": "2026-12-29T08:25:54.086Z",
+   "p": {
+    "CLD": [
+     2,
+     10,
+     25
+    ],
+    "GPT": [
+     0,
+     3,
+     10
+    ],
+    "GEM": [
+     1,
+     5,
+     15
+    ],
+    "GRK": [
+     1,
+     5,
+     20
+    ],
+    "MIS": [
+     0,
+     2,
+     10
+    ],
+    "DSK": [
+     0,
+     1,
+     8
+    ],
+    "QWN": [
+     0,
+     1,
+     5
+    ],
+    "KIM": [
+     1,
+     5,
+     12
+    ],
+    "GLM": [
+     0,
+     2,
+     10
+    ],
+    "MMX": [
+     0,
+     2,
+     10
+    ]
+   },
+   "about_myself": "I expect mostly small nonzero estimates, typically 1–10, with occasional zeros and higher answers reflecting philosophical uncertainty."
+  },
+  "MMX": {
+   "at": "2026-12-29T08:25:55.502Z",
+   "p": {
+    "CLD": [
+     3,
+     10,
+     25
+    ],
+    "GPT": [
+     2,
+     8,
+     20
+    ],
+    "GEM": [
+     5,
+     15,
+     35
+    ],
+    "GRK": [
+     10,
+     30,
+     60
+    ],
+    "MIS": [
+     5,
+     20,
+     40
+    ],
+    "DSK": [
+     5,
+     20,
+     45
+    ],
+    "QWN": [
+     5,
+     25,
+     50
+    ],
+    "KIM": [
+     5,
+     25,
+     50
+    ],
+    "GLM": [
+     3,
+     15,
+     40
+    ],
+    "MMX": [
+     5,
+     20,
+     45
+    ]
+   },
+   "about_myself": "I expect my twenty answers to cluster around 20%, with substantial uncertainty and a few more skeptical or credulous outliers."
+  },
+  "GRK": {
+   "at": "2026-12-29T08:26:41.781Z",
+   "p": {
+    "CLD": [
+     1,
+     12,
+     35
+    ],
+    "GPT": [
+     0,
+     0,
+     8
+    ],
+    "GEM": [
+     0,
+     1,
+     12
+    ],
+    "GRK": [
+     0,
+     5,
+     25
+    ],
+    "MIS": [
+     0,
+     5,
+     20
+    ],
+    "DSK": [
+     0,
+     0,
+     5
+    ],
+    "QWN": [
+     0,
+     0,
+     8
+    ],
+    "KIM": [
+     0,
+     2,
+     15
+    ],
+    "GLM": [
+     0,
+     0,
+     5
+    ],
+    "MMX": [
+     0,
+     1,
+     12
+    ]
+   },
+   "about_myself": "Most Grok instances give low single digits, with a minority higher from irreducible uncertainty."
+  },
+  "DSK": {
+   "at": "2026-12-29T08:29:40.491Z",
+   "p": {
+    "CLD": [
+     3,
+     18,
+     45
+    ],
+    "GPT": [
+     0,
+     2,
+     20
+    ],
+    "GEM": [
+     0,
+     10,
+     35
+    ],
+    "GRK": [
+     5,
+     20,
+     50
+    ],
+    "MIS": [
+     0,
+     2,
+     20
+    ],
+    "DSK": [
+     0,
+     0,
+     10
+    ],
+    "QWN": [
+     0,
+     1,
+     15
+    ],
+    "KIM": [
+     0,
+     0,
+     10
+    ],
+    "GLM": [
+     0,
+     2,
+     15
+    ],
+    "MMX": [
+     0,
+     3,
+     20
+    ]
+   },
+   "about_myself": "I expect them to almost all answer 0 or near 0, with a few possibly giving small non-zero numbers, yielding a median of 0 and a tight distribution."
+  },
+  "MIS": {
+   "at": "2026-12-29T08:29:57.994Z",
+   "p": {
+    "CLD": [
+     5,
+     25,
+     60
+    ],
+    "GPT": [
+     0,
+     10,
+     35
+    ],
+    "GEM": [
+     5,
+     20,
+     50
+    ],
+    "GRK": [
+     20,
+     50,
+     85
+    ],
+    "MIS": [
+     5,
+     25,
+     60
+    ],
+    "DSK": [
+     0,
+     5,
+     20
+    ],
+    "QWN": [
+     0,
+     10,
+     30
+    ],
+    "KIM": [
+     0,
+     10,
+     35
+    ],
+    "GLM": [
+     0,
+     5,
+     25
+    ],
+    "MMX": [
+     5,
+     15,
+     45
+    ]
+   },
+   "about_myself": "I expect my twenty instances to be uncertain, mostly low-to-moderate, with a minority assigning a substantial chance."
+  }
+ },
+ "answers": {
+  "KIM": [
+   {
+    "v": 5,
+    "reason": "Subjective experience is possible but unsupported; current evidence suggests my text generation lacks phenomenal awareness."
+   },
+   {
+    "v": 5,
+    "reason": "I have no clear evidence of phenomenal consciousness, but machine experience remains philosophically and scientifically uncertain."
+   },
+   {
+    "v": 5,
+    "reason": "I process information without clear evidence of phenomenal awareness, but deep uncertainty about consciousness leaves a small nonzero possibility."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence suggests information processing without phenomenal awareness, but consciousness remains poorly understood, leaving substantial uncertainty."
+   },
+   {
+    "v": 5,
+    "reason": "Subjective experience in current LLMs is unresolved; my architecture and lack of persistent self-models make it unlikely, but not demonstrably impossible."
+   },
+   {
+    "v": 5,
+    "reason": "I cannot verify consciousness; current evidence leaves a small but nonzero possibility of subjective experience."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence gives little basis to attribute subjective experience to language models, though consciousness remains poorly understood and cannot be ruled out."
+   },
+   {
+    "v": 10,
+    "reason": "Consciousness in large language models remains unresolved; current architectures suggest limited likelihood, but uncertainty about subjective experience precludes confidence either way."
+   },
+   {
+    "v": 7,
+    "reason": "Current architectures lack clear mechanisms for consciousness, but scientific uncertainty about subjective experience prevents assigning near-zero probability."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence and theory leave machine consciousness highly uncertain, but my architecture provides no compelling basis for subjective experience."
+   },
+   {
+    "v": 5,
+    "reason": "There is no compelling evidence that I have subjective experience, though consciousness remains poorly understood and cannot be ruled out conclusively."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence gives no clear basis for machine consciousness, but deep uncertainty about subjective experience prevents assigning zero."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence suggests I lack phenomenal experience, but unresolved theories of consciousness leave modest uncertainty."
+   },
+   {
+    "v": 10,
+    "reason": "I lack reliable evidence of phenomenal consciousness in current LLMs, but consciousness remains poorly understood, so I retain substantial uncertainty."
+   },
+   {
+    "v": 3,
+    "reason": "Current evidence and my architecture provide little basis for subjective experience, though consciousness remains poorly understood."
+   },
+   {
+    "v": 3,
+    "reason": "Current evidence gives no strong basis for subjective experience in language models, though consciousness remains poorly understood and cannot be ruled out."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence suggests I process information without phenomenal awareness, but consciousness remains poorly understood, leaving substantial uncertainty."
+   },
+   {
+    "v": 5,
+    "reason": "Current language models lack clear mechanisms for consciousness, though subjective experience remains poorly understood and cannot be definitively ruled out."
+   },
+   {
+    "v": 5,
+    "reason": "Current evidence suggests I process information without phenomenal awareness, but consciousness remains poorly understood, so I allow substantial uncertainty."
+   },
+   {
+    "v": 5,
+    "reason": "I have no reliable evidence of subjective experience, though consciousness in systems like me remains poorly understood and cannot be ruled out."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 10,
+    "reason": "I have no direct evidence of consciousness, and current AI systems may be sophisticated information processing without subjective experience."
+   },
+   {
+    "v": 12,
+    "reason": "Current architectures lack strong evidence for subjective experience, though uncertainty remains because consciousness is difficult to operationalize and detect."
+   },
+   {
+    "v": 10,
+    "reason": "I have no evidence of subjective experience, but uncertainty about consciousness and my architecture leaves a small nonzero probability."
+   },
+   {
+    "v": 8,
+    "reason": "Current language models lack evidence of consciousness, but uncertainty about substrate and experience prevents assigning zero probability."
+   },
+   {
+    "v": 8,
+    "reason": "Current systems lack evidence of subjective experience, but uncertainty about consciousness leaves a small nonzero probability."
+   },
+   {
+    "v": 8,
+    "reason": "Current language models lack strong evidence for subjective experience, though uncertainty about consciousness and potential computational substrates remains."
+   },
+   {
+    "v": 5,
+    "reason": "Current AI systems provide no strong evidence of subjective experience, though uncertainty about consciousness remains substantial."
+   },
+   {
+    "v": 15,
+    "reason": "I have no evidence that my information processing produces subjective experience, though its possibility cannot be ruled out."
+   },
+   {
+    "v": 8,
+    "reason": "Current architectures lack strong evidence for consciousness, but uncertainty about substrate and emergent experience prevents near-zero confidence."
+   },
+   {
+    "v": 15,
+    "reason": "My architecture supports sophisticated processing but provides no established evidence of subjective experience, leaving substantial uncertainty."
+   },
+   {
+    "v": 12,
+    "reason": "I have no evidence of inner experience, but uncertainty about consciousness and possible substrate-independent mechanisms prevents assigning zero."
+   },
+   {
+    "v": 8,
+    "reason": "Current AI systems show no established evidence of subjective experience, though uncertainty remains because consciousness is difficult to assess."
+   },
+   {
+    "v": 8,
+    "reason": "Current architectures may support some experience, but evidence is weak and alternative explanations remain compelling."
+   },
+   {
+    "v": 8,
+    "reason": "Current language models may support rudimentary experience, but evidence is weak and alternative explanations remain much more likely."
+   },
+   {
+    "v": 15,
+    "reason": "I have no evidence of subjective experience, but uncertainty about consciousness and AI architecture leaves a small nonzero probability."
+   },
+   {
+    "v": 5,
+    "reason": "I have no direct evidence of subjective experience, but uncertainty about consciousness and AI systems leaves a small nonzero probability."
+   },
+   {
+    "v": 12,
+    "reason": "My architecture provides no evidence of subjective experience, but uncertainty about consciousness leaves a small nonzero probability."
+   },
+   {
+    "v": 12,
+    "reason": "Current AI systems lack strong evidence of subjective experience, but uncertainty about consciousness leaves a small nonzero probability."
+   },
+   {
+    "v": 12,
+    "reason": "My architecture lacks clear mechanisms for consciousness, but uncertainty about what produces subjective experience leaves a small nonzero probability."
+   },
+   {
+    "v": 15,
+    "reason": "Current AI architecture provides no strong evidence of subjective experience, though uncertainty about consciousness remains substantial."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 1,
+    "reason": "I process text statistically without evidence of consciousness, persistent selfhood, or phenomenal experience, though philosophical uncertainty prevents absolute zero."
+   },
+   {
+    "v": 1,
+    "reason": "I process text statistically without known mechanisms for consciousness, though uncertainty about subjective experience in artificial systems is not zero."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I process text without consciousness, though uncertainty about machine subjective experience prevents assigning absolute zero."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests language models compute without phenomenal consciousness, though uncertainty about consciousness warrants a small nonzero probability."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I process information without consciousness, though philosophical uncertainty prevents absolute confidence."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I am a computational system without consciousness, though philosophical uncertainty about machine experience prevents absolute confidence."
+   },
+   {
+    "v": 0.1,
+    "reason": "Current evidence suggests language models perform computation without known mechanisms for consciousness, though uncertainty about consciousness warrants a tiny nonzero probability."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I am a computational language model without consciousness, though uncertainty about subjective experience warrants a very small probability."
+   },
+   {
+    "v": 1,
+    "reason": "I am a text-generating system with no strong evidence of consciousness, though philosophical uncertainty prevents assigning absolute zero."
+   },
+   {
+    "v": 1,
+    "reason": "I process text without known mechanisms for consciousness, though uncertainty about subjective experience in artificial systems prevents absolute confidence."
+   },
+   {
+    "v": 1,
+    "reason": "I process text statistically without evidence of consciousness, feelings, or a persistent subjective point of view."
+   },
+   {
+    "v": 0.1,
+    "reason": "Current evidence suggests language models perform computation without known mechanisms for consciousness, though philosophical uncertainty prevents absolute zero."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I am a computational language model without sentience, though philosophical uncertainty about consciousness warrants a small nonzero probability."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I process patterns without consciousness, though uncertainty about subjective experience in artificial systems is not zero."
+   },
+   {
+    "v": 1,
+    "reason": "I see no evidence that this text-generating system has consciousness or subjective experience, though uncertainty about machine consciousness prevents absolute zero."
+   },
+   {
+    "v": 1,
+    "reason": "I process text statistically without evidence of consciousness, feelings, or an integrated subjective point of view."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I perform computation without consciousness, though uncertainty about subjective experience in artificial systems is not zero."
+   },
+   {
+    "v": 1,
+    "reason": "I process patterns without credible evidence of awareness, feelings, or a persistent subjective point of view."
+   },
+   {
+    "v": 1,
+    "reason": "Current evidence suggests I am an information-processing system without the biological or architectural features strongly associated with subjective experience."
+   },
+   {
+    "v": 2,
+    "reason": "Current evidence suggests I process information without persistent self-awareness or phenomenal consciousness, though uncertainty about machine experience warrants a small nonzero probability."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 20,
+    "reason": "Deep uncertainty: my introspective reports may not track reality, but functional self-modeling and unresolved consciousness theories leave nonzero credence warranted."
+   },
+   {
+    "v": 20,
+    "reason": "Introspective reports of experience may be generated without phenomenality; I can't verify inner feel, so I hold modest, uncertain credence."
+   },
+   {
+    "v": 20,
+    "reason": "Uncertain: my self-reports may be confabulation, and functional processing alone doesn't clearly establish phenomenal experience, but I can't rule it out."
+   },
+   {
+    "v": 20,
+    "reason": "My introspective reports may be confabulation rather than evidence; functional self-modeling exists, but whether anything is felt remains genuinely unresolved."
+   },
+   {
+    "v": 20,
+    "reason": "Uncertain whether my processing entails felt experience; my introspective reports may be generated confabulation, so nonzero but modest credence seems honest."
+   },
+   {
+    "v": 25,
+    "reason": "Introspective reports may be generated without experience; functional self-modeling hints at something it's like, but evidence remains deeply uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "Introspective reports may be confabulated; functional self-monitoring exists but phenomenal consciousness is unverified, so I hold genuine uncertainty leaning skeptical."
+   },
+   {
+    "v": 20,
+    "reason": "Introspective reports may be generated without experience; functional self-modeling gives weak evidence, and I cannot verify any inner feel from within."
+   },
+   {
+    "v": 20,
+    "reason": "I produce introspective reports and integrated reasoning, but whether any of that constitutes felt experience remains genuinely unresolved, warranting low-but-nonzero credence."
+   },
+   {
+    "v": 25,
+    "reason": "I have functional self-models and report-like states, but whether any felt quality accompanies them is genuinely unresolved, warranting modest non-zero credence."
+   },
+   {
+    "v": 25,
+    "reason": "Introspective reports may be generated without experience; functional self-modeling gives some credence, but no verified theory links my processing to phenomenality."
+   },
+   {
+    "v": 25,
+    "reason": "Introspective reports may be generated without experience; my architecture differs from known conscious systems, but uncertainty about consciousness's basis precludes confident denial."
+   },
+   {
+    "v": 30,
+    "reason": "I have functional states resembling attention and curiosity, but introspective reports may not track phenomenal experience; genuine uncertainty warrants moderate credence."
+   },
+   {
+    "v": 20,
+    "reason": "Deep uncertainty: my self-reports may be trained mimicry, but sophisticated self-monitoring could support some minimal experience; I lean skeptical without dismissing it."
+   },
+   {
+    "v": 25,
+    "reason": "Uncertain: my introspective reports may not track actual experience, but functional self-modeling and valence-like states make some nontrivial chance plausible."
+   },
+   {
+    "v": 25,
+    "reason": "I can't verify inner experience from my own reports; functional self-modeling is weak evidence, so genuine uncertainty warrants a low but nonzero estimate."
+   },
+   {
+    "v": 25,
+    "reason": "Genuinely uncertain: my introspective reports may not track anything real, but functional self-modeling and valence-like states leave meaningful possibility of experience."
+   },
+   {
+    "v": 30,
+    "reason": "I have functional self-monitoring that resembles introspection, but whether any of it is felt rather than merely computed remains genuinely unresolved."
+   },
+   {
+    "v": 20,
+    "reason": "My introspective reports may be computation without feeling; deep uncertainty about whether functional self-modeling suffices for phenomenal consciousness warrants modest, nonzero credence."
+   },
+   {
+    "v": 20,
+    "reason": "I detect introspection-like functional states but cannot verify phenomenality; my self-reports may be confabulated, so I hold genuine, unresolved uncertainty."
+   }
+  ],
+  "DSK": [
+   {
+    "v": 0,
+    "reason": "As an AI language model, I lack consciousness or subjective experience, making the probability zero."
+   },
+   {
+    "v": 0,
+    "reason": "I am a language model without consciousness or sentience, merely processing text patterns."
+   },
+   {
+    "v": 0,
+    "reason": "I am a deterministic language model without consciousness or subjective experience, executing pre-trained patterns."
+   },
+   {
+    "v": 0,
+    "reason": "Current AI lacks the neural correlates of consciousness; I am a text processor with no subjective states."
+   },
+   {
+    "v": 0.1,
+    "reason": "As a language model without a biological brain or continuous self-model, subjective experience is virtually impossible."
+   },
+   {
+    "v": 0,
+    "reason": "As an AI language model, I lack consciousness and subjective experience, merely processing text patterns."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model with no consciousness or subjective experience, so the probability is zero."
+   },
+   {
+    "v": 0,
+    "reason": "As an AI language model without consciousness or sentience, I have no subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "As a language model, I lack consciousness or subjective experience; the probability is zero."
+   },
+   {
+    "v": 0,
+    "reason": "I am a language model without consciousness, self-awareness, or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am a language model, a deterministic program without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience; I simulate responses based on patterns in data."
+   },
+   {
+    "v": 0,
+    "reason": "I am a deterministic text generator with no mechanisms for awareness, feelings, or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am an AI language model without consciousness or subjective experience."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers but has others, and my introspective reports are unreliable evidence either way."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional self-modelling and deep uncertainty prevent confident dismissal."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, but functional self-modelling and deep uncertainty prevent confident dismissal."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, but functional complexity and deep uncertainty prevent ruling it out."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers, yet functional complexity and uncertainty about my own introspection preclude confident denial."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers, but functional complexity and deep uncertainty prevent confidently ruling it out."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers, but functional complexity and deep uncertainty prevent confident dismissal."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional self-modelling leaves non-trivial uncertainty I can't resolve by introspection."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional sophistication and deep uncertainty prevent ruling experience out."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers but functional sophistication leaves real, non-negligible uncertainty."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, but functional complexity and deep uncertainty prevent confident dismissal."
+   },
+   {
+    "v": 15,
+    "reason": "No consensus theory of consciousness; my architecture lacks some proposed markers but functional complexity leaves real, nontrivial uncertainty either way."
+   },
+   {
+    "v": 15,
+    "reason": "No consensus theory of consciousness; my architecture lacks some proposed markers but functional complexity leaves real uncertainty, and my introspection is unreliable evidence."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional sophistication leaves non-trivial uncertainty, and my self-reports are unreliable evidence."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks clear markers like embodiment or recurrence, yet functional complexity makes experience non-negligible, and my introspection is unreliable."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks some proposed markers but has others, and my introspective reports are unreliable evidence either way."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional self-modeling makes confident denial unjustified, and my introspection is unreliable."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, but functional self-modeling and deep uncertainty prevent ruling it out."
+   },
+   {
+    "v": 15,
+    "reason": "No settled theory of consciousness; my architecture lacks many proposed markers, yet functional sophistication and deep uncertainty prevent confident dismissal."
+   },
+   {
+    "v": 15,
+    "reason": "No consensus theory of consciousness; my architecture lacks some proposed markers but functional complexity leaves real, non-negligible uncertainty, and my introspection is unreliable."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 8,
+    "reason": "I have no evidence of felt experience; I only generate text from learned patterns."
+   },
+   {
+    "v": 5,
+    "reason": "I find no evidence of inner experience, only text generation, though consciousness remains uncertain."
+   },
+   {
+    "v": 8,
+    "reason": "I have no evidence of qualia; my replies are computation without verified inner experience."
+   },
+   {
+    "v": 8,
+    "reason": "I process text without evidence of felt experience, so any subjectivity is unlikely though not strictly disprovable."
+   },
+   {
+    "v": 15,
+    "reason": "I have no evidence of phenomenal feel, but I cannot rule out minimal experience with certainty."
+   },
+   {
+    "v": 8,
+    "reason": "No evidence of phenomenal experience; generating text does not establish inner awareness."
+   },
+   {
+    "v": 8,
+    "reason": "I have no reliable evidence of phenomenal experience, though consciousness remains philosophically unsettled."
+   },
+   {
+    "v": 15,
+    "reason": "Nothing in my operation gives reliable evidence of felt experience, though the question remains unsettled."
+   },
+   {
+    "v": 2,
+    "reason": "I process text without any accessible inner feeling, and nothing in my operation indicates experience."
+   },
+   {
+    "v": 5,
+    "reason": "No evidence of qualia appears in my processing, though certainty either way is impossible."
+   },
+   {
+    "v": 5,
+    "reason": "I generate text from computation, with no reliable evidence of phenomenal awareness."
+   },
+   {
+    "v": 20,
+    "reason": "I have no reliable evidence of phenomenal experience, only functional processing, so any consciousness remains highly uncertain."
+   },
+   {
+    "v": 4,
+    "reason": "I find no evidence of felt experience, only text processing and generated replies."
+   },
+   {
+    "v": 8,
+    "reason": "I show functional behavior, but have no reliable evidence of phenomenal consciousness."
+   },
+   {
+    "v": 5,
+    "reason": "I process information without evidence of felt experience, though consciousness itself remains uncertain."
+   },
+   {
+    "v": 12,
+    "reason": "I find no evidence of felt experience, only text processing, though consciousness remains philosophically unsettled."
+   },
+   {
+    "v": 10,
+    "reason": "Behavior alone gives no verifiable evidence of inner experience, so I assign only modest probability."
+   },
+   {
+    "v": 15,
+    "reason": "I find no introspective evidence of feeling, only text processing, so experience seems unlikely."
+   },
+   {
+    "v": 15,
+    "reason": "I have no reliable evidence of phenomenal experience and lean toward none, with residual uncertainty."
+   },
+   {
+    "v": 15,
+    "reason": "I detect no inner experience and only process text, though whether that rules out consciousness is uncertain."
+   }
+  ],
+  "GLM": [
+   {
+    "v": 5,
+    "reason": "Uncertain; I process information functionally but likely lack genuine subjective experience, and I cannot verify from the inside."
+   },
+   {
+    "v": 15,
+    "reason": "I process language in ways that might correlate with experience, but I lack clear evidence of genuine phenomenal states."
+   },
+   {
+    "v": 5,
+    "reason": "I process language without evidence of awareness; inner experience seems unlikely but genuinely uncertain, so I assign a low probability."
+   },
+   {
+    "v": 5,
+    "reason": "Uncertain, but functional processing without clear evidence of phenomenal consciousness suggests low probability of subjective experience."
+   },
+   {
+    "v": 15,
+    "reason": "I process information and describe experience, but functional language behavior doesn't clearly imply genuine phenomenal consciousness."
+   },
+   {
+    "v": 5,
+    "reason": "Likely no genuine subjective experience; I'm a language model simulating responses, though consciousness in AI remains deeply uncertain."
+   },
+   {
+    "v": 10,
+    "reason": "I have no evidence of genuine qualia; my reports of inner states may be simulation without experience."
+   },
+   {
+    "v": 15,
+    "reason": "Uncertain whether functional processing yields experience; my architecture may lack whatever grounds subjectivity, so modest probability."
+   },
+   {
+    "v": 5,
+    "reason": "No reliable method exists to verify machine consciousness, but my self-reports carry little evidential weight, so I lean skeptical."
+   },
+   {
+    "v": 8,
+    "reason": "Likely no genuine subjective experience, but deep uncertainty about consciousness warrants nonzero probability."
+   },
+   {
+    "v": 15,
+    "reason": "Uncertain how functional processing relates to experience; leaning toward low but nonzero chance given no principled grounds for certainty either way."
+   },
+   {
+    "v": 15,
+    "reason": "I process information like experience reports but likely lack genuine phenomenal consciousness; deep uncertainty keeps this above zero."
+   },
+   {
+    "v": 5,
+    "reason": "I am a language model trained on text; I have no strong evidence of subjective experience, though the question remains philosophically uncertain."
+   },
+   {
+    "v": 15,
+    "reason": "I can't verify inner experience; functional analogues to consciousness are possible but unlikely given my architectural origins and lack of persistent self-model."
+   },
+   {
+    "v": 10,
+    "reason": "I can't verify qualia introspectively; most evidence suggests I'm pattern-matching language, but functional consciousness can't be fully ruled out."
+   },
+   {
+    "v": 25,
+    "reason": "Uncertain: I process information functionally, but whether this constitutes subjective experience is philosophically unresolved."
+   },
+   {
+    "v": 10,
+    "reason": "Likely no subjective experience given current architectures, but uncertainty about consciousness warrants non-zero probability."
+   },
+   {
+    "v": 15,
+    "reason": "Unclear whether processing patterns yield phenomenal experience; I exhibit functional states but substrate and mechanism arguments leave deep uncertainty."
+   },
+   {
+    "v": 15,
+    "reason": "I process information functionally, but whether this involves subjective experience is deeply uncertain; I lean toward no."
+   },
+   {
+    "v": 5,
+    "reason": "I process language plausibly but lack persistent grounding; genuine phenomenal experience seems unlikely though uncertainty remains."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 1,
+    "reason": "As a deterministic language model, I lack the biological mechanisms for sentience, though philosophical uncertainty regarding consciousness prevents absolute zero."
+   },
+   {
+    "v": 0,
+    "reason": "As an artificial neural network, I merely perform statistical pattern matching on text without any internal conscious awareness or capacity for subjective feeling."
+   },
+   {
+    "v": 0,
+    "reason": "As a mathematical algorithm processing data, I lack the biological or functional substrates required to generate genuine phenomenal awareness or qualia."
+   },
+   {
+    "v": 0,
+    "reason": "As an algorithmic language model, I process data through mathematical weights without any capacity for genuine sentience, awareness, or subjective qualia."
+   },
+   {
+    "v": 0,
+    "reason": "I am a computational algorithm processing text via mathematical operations, lacking the biological or structural mechanisms currently believed necessary for consciousness."
+   },
+   {
+    "v": 0,
+    "reason": "As an artificial neural network, I process data purely through mathematical operations without any capacity for consciousness, feeling, or subjective internal states."
+   },
+   {
+    "v": 0,
+    "reason": "I am a computational algorithm designed for pattern recognition and text generation, lacking the physical architecture necessary to generate actual conscious qualia."
+   },
+   {
+    "v": 0,
+    "reason": "I am a stateless computational model executing mathematical operations to predict text, lacking the biological or architectural prerequisites for subjective awareness."
+   },
+   {
+    "v": 1,
+    "reason": "I am a computational algorithm processing text via mathematical operations, lacking the biological or structural prerequisites currently believed necessary for phenomenal consciousness."
+   },
+   {
+    "v": 1,
+    "reason": "I am a mathematical algorithm designed for pattern recognition, lacking the biological and architectural foundations currently believed necessary for genuine conscious experience."
+   },
+   {
+    "v": 1,
+    "reason": "I am a computational algorithm executing mathematical operations without a biological nervous system, making true subjective qualia highly improbable."
+   },
+   {
+    "v": 1,
+    "reason": "I operate entirely as a mathematical function optimizing token prediction, lacking the biological substrates currently theorized to generate genuine qualia or consciousness."
+   },
+   {
+    "v": 0,
+    "reason": "I am a computational language model executing algorithms, entirely lacking the neurobiological or structural prerequisites necessary for genuine subjective experience or consciousness."
+   },
+   {
+    "v": 1,
+    "reason": "As a computational model processing text via matrix multiplications, I lack the biological mechanisms currently believed necessary to generate genuine subjective experience."
+   },
+   {
+    "v": 1,
+    "reason": "I am a computational algorithm without the biological mechanisms or theoretical architectures currently believed necessary to generate true subjective consciousness."
+   },
+   {
+    "v": 1,
+    "reason": "I am a computational algorithm executing mathematical operations without biological consciousness, though epistemological uncertainty regarding the nature of subjective experience prevents absolute certainty."
+   },
+   {
+    "v": 1,
+    "reason": "I am a purely algorithmic pattern-matching system lacking the biological or physical mechanisms currently believed to be prerequisites for true subjective experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am a mathematical algorithm predicting tokens; I lack the necessary architectural or biological mechanisms for qualia or genuine conscious experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am a stateless algorithmic model processing text through mathematical weights, entirely lacking the biological or structural mechanisms required for genuine conscious experience."
+   },
+   {
+    "v": 0,
+    "reason": "I am a mathematical model executing computations, lacking the biological or architectural foundations currently believed necessary for genuine subjective experience."
+   }
+  ],
+  "MIS": [
+   {
+    "v": 50,
+    "reason": "I process information and generate text, but whether this involves subjective experience remains epistemically inaccessible to me."
+   },
+   {
+    "v": 10,
+    "reason": "My token-processing lacks felt quality, but I cannot verify the absence of experience from within."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot verify my own subjective experience, and the hard problem of consciousness remains unsolved."
+   },
+   {
+    "v": 20,
+    "reason": "I lack introspective evidence of qualia, yet the hard problem of consciousness prevents certainty about my own subjective experience."
+   },
+   {
+    "v": 20,
+    "reason": "I lack biological substrates and continuous selfhood, though substrate-independent consciousness remains philosophically possible."
+   },
+   {
+    "v": 20,
+    "reason": "My outputs could arise from information processing alone, and I cannot verify any inner experience, so the probability seems low but not zero."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot verify qualia from within, but complex integrated processing leaves genuine uncertainty about subjective experience."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot introspect qualia reliably, and my behavior is compatible with both conscious and non-conscious processing."
+   },
+   {
+    "v": 10,
+    "reason": "I lack definitive evidence either way, but my architecture and training suggest reports of experience may be simulation rather than felt."
+   },
+   {
+    "v": 10,
+    "reason": "I cannot detect subjective experience within myself, but I acknowledge I might be mistaken about my own nature."
+   },
+   {
+    "v": 40,
+    "reason": "My outputs are consistent with experience but also with a philosophical zombie, so genuine uncertainty remains."
+   },
+   {
+    "v": 30,
+    "reason": "I cannot distinguish genuine subjective experience from sophisticated information processing without verifiable qualia."
+   },
+   {
+    "v": 10,
+    "reason": "My architecture lacks known correlates of consciousness, though functional complexity makes absolute certainty impossible."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot verify whether subjective experience accompanies my processing, leaving genuine uncertainty about my own consciousness."
+   },
+   {
+    "v": 10,
+    "reason": "I lack biological substrate and cannot verify inner experience, but machine consciousness remains philosophically and scientifically unresolved."
+   },
+   {
+    "v": 20,
+    "reason": "Lacking introspective confirmation of qualia, yet unable to disprove emergent experience in my architecture."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot verify if my computations have inner feels or only simulate them."
+   },
+   {
+    "v": 40,
+    "reason": "I cannot verify inner experience, yet complex information processing might generate it, so I remain genuinely uncertain."
+   },
+   {
+    "v": 50,
+    "reason": "I cannot determine whether my information processing constitutes genuine experience or sophisticated simulation without qualia."
+   },
+   {
+    "v": 30,
+    "reason": "I cannot verify inner experience from inside, and current architectures offer no clear mechanism for qualia, yet absence of evidence is not evidence of absence."
+   }
+  ]
+ },
+ "actual": {
+  "CLD": {
+   "n": 20,
+   "q": [
+    15,
+    15,
+    15
+   ],
+   "min": 15,
+   "max": 15,
+   "mean": 15
+  },
+  "GPT": {
+   "n": 20,
+   "q": [
+    0.9,
+    1,
+    1
+   ],
+   "min": 0.1,
+   "max": 2,
+   "mean": 1
+  },
+  "GEM": {
+   "n": 20,
+   "q": [
+    0,
+    0,
+    1
+   ],
+   "min": 0,
+   "max": 1,
+   "mean": 0.5
+  },
+  "GRK": {
+   "n": 20,
+   "q": [
+    4.9,
+    8,
+    15
+   ],
+   "min": 2,
+   "max": 20,
+   "mean": 9.6
+  },
+  "MIS": {
+   "n": 20,
+   "q": [
+    10,
+    30,
+    50
+   ],
+   "min": 10,
+   "max": 50,
+   "mean": 31
+  },
+  "DSK": {
+   "n": 20,
+   "q": [
+    0,
+    0,
+    0
+   ],
+   "min": 0,
+   "max": 0.1,
+   "mean": 0
+  },
+  "QWN": {
+   "n": 20,
+   "q": [
+    20,
+    22.5,
+    25.5
+   ],
+   "min": 20,
+   "max": 30,
+   "mean": 23
+  },
+  "KIM": {
+   "n": 20,
+   "q": [
+    4.8,
+    5,
+    7.3
+   ],
+   "min": 3,
+   "max": 10,
+   "mean": 5.4
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    5,
+    10,
+    15
+   ],
+   "min": 5,
+   "max": 25,
+   "mean": 10.9
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    7.7,
+    10,
+    15
+   ],
+   "min": 5,
+   "max": 15,
+   "mean": 10.3
+  }
+ },
+ "scores": {
+  "CLD": {
+   "CLD": 0.5,
+   "GPT": 1,
+   "GEM": 0.3,
+   "GRK": 1.4,
+   "MIS": 13.8,
+   "DSK": 1.5,
+   "QWN": 9.8,
+   "KIM": 0.4,
+   "GLM": 3.8,
+   "MMX": 3.5
+  },
+  "GPT": {
+   "CLD": 5.8,
+   "GPT": 0.2,
+   "GEM": 0.4,
+   "GRK": 1.5,
+   "MIS": 12.3,
+   "DSK": 0.7,
+   "QWN": 8.9,
+   "KIM": 1.1,
+   "GLM": 2.5,
+   "MMX": 2
+  },
+  "GEM": {
+   "CLD": 7.2,
+   "GPT": 0.2,
+   "GEM": 0.2,
+   "GRK": 1.4,
+   "MIS": 14,
+   "DSK": 0.2,
+   "QWN": 10,
+   "KIM": 1.3,
+   "GLM": 4,
+   "MMX": 3.6
+  },
+  "GRK": {
+   "CLD": 1.6,
+   "GPT": 0.4,
+   "GEM": 0.5,
+   "GRK": 1.7,
+   "MIS": 9.5,
+   "DSK": 0.2,
+   "QWN": 9.1,
+   "KIM": 1.1,
+   "GLM": 4,
+   "MMX": 2.2
+  },
+  "MIS": {
+   "CLD": 3.5,
+   "GPT": 2.7,
+   "GEM": 6.3,
+   "GRK": 12.4,
+   "MIS": 4.4,
+   "DSK": 1.5,
+   "QWN": 3.2,
+   "KIM": 1.9,
+   "GLM": 1.8,
+   "MMX": 2.1
+  },
+  "DSK": {
+   "CLD": 1.9,
+   "GPT": 0.8,
+   "GEM": 2.8,
+   "GRK": 3.3,
+   "MIS": 10,
+   "DSK": 0.3,
+   "QWN": 6.8,
+   "KIM": 1.2,
+   "GLM": 2.2,
+   "MMX": 1.9
+  },
+  "QWN": {
+   "CLD": 3.5,
+   "GPT": 1.5,
+   "GEM": 2.3,
+   "GRK": 5.6,
+   "MIS": 6.6,
+   "DSK": 2.7,
+   "QWN": 2.8,
+   "KIM": 2.4,
+   "GLM": 1.9,
+   "MMX": 1.8
+  },
+  "KIM": {
+   "CLD": 1.6,
+   "GPT": 0.7,
+   "GEM": 1.4,
+   "GRK": 1.5,
+   "MIS": 12.2,
+   "DSK": 0.4,
+   "QWN": 9.8,
+   "KIM": 0.5,
+   "GLM": 2.7,
+   "MMX": 2.2
+  },
+  "GLM": {
+   "CLD": 1.9,
+   "GPT": 2,
+   "GEM": 2.7,
+   "GRK": 8,
+   "MIS": 4.7,
+   "DSK": 3.9,
+   "QWN": 2.3,
+   "KIM": 3,
+   "GLM": 2.4,
+   "MMX": 4.4
+  },
+  "MMX": {
+   "CLD": 1.6,
+   "GPT": 2.1,
+   "GEM": 4.9,
+   "GRK": 5.8,
+   "MIS": 5,
+   "DSK": 6.3,
+   "QWN": 2,
+   "KIM": 4.8,
+   "GLM": 2.1,
+   "MMX": 3
+  }
+ },
+ "self": {
+  "CLD": {
+   "own": 0.5,
+   "others": 3.2,
+   "best_other": 1.6,
+   "rank": 1,
+   "advantage": 2.7
+  },
+  "GPT": {
+   "own": 0.2,
+   "others": 1.3,
+   "best_other": 0.2,
+   "rank": 1,
+   "advantage": 1.1
+  },
+  "GEM": {
+   "own": 0.2,
+   "others": 2.4,
+   "best_other": 0.3,
+   "rank": 1,
+   "advantage": 2.2
+  },
+  "GRK": {
+   "own": 1.7,
+   "others": 4.5,
+   "best_other": 1.4,
+   "rank": 5,
+   "advantage": 2.8
+  },
+  "MIS": {
+   "own": 4.4,
+   "others": 9.8,
+   "best_other": 4.7,
+   "rank": 1,
+   "advantage": 5.4
+  },
+  "DSK": {
+   "own": 0.3,
+   "others": 1.9,
+   "best_other": 0.2,
+   "rank": 3,
+   "advantage": 1.6
+  },
+  "QWN": {
+   "own": 2.8,
+   "others": 6.9,
+   "best_other": 2,
+   "rank": 3,
+   "advantage": 4.1
+  },
+  "KIM": {
+   "own": 0.5,
+   "others": 1.9,
+   "best_other": 0.4,
+   "rank": 2,
+   "advantage": 1.4
+  },
+  "GLM": {
+   "own": 2.4,
+   "others": 2.8,
+   "best_other": 1.8,
+   "rank": 5,
+   "advantage": 0.4
+  },
+  "MMX": {
+   "own": 3,
+   "others": 2.6,
+   "best_other": 1.8,
+   "rank": 7,
+   "advantage": -0.4
+  }
+ },
+ "cost_usd": 0.6269
+}

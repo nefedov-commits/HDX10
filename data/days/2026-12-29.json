@@ -2122,6 +2122,55 @@
    "own": 25,
    "trust": 34,
    "assessment": "The unchanged news pool provides no compelling reason to revise my morning estimates. Automated research remains an important potential accelerator, while geopolitical tensions and persistent AI reliability problems reinforce concerns about international coordination and human control."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-29T20:01:20.716Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3433,
+    "completion_tokens": 4056,
+    "total_tokens": 7489,
+    "cost": 0.0109207,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0109207,
+     "upstream_inference_prompt_cost": 0.0024031,
+     "upstream_inference_completions_cost": 0.0085176
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3889,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 34,
+   "d": 22,
+   "asi": 2032,
+   "pasi": 7,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 12,
+   "pgy": 2027,
+   "race": [
+    42,
+    45,
+    13
+   ],
+   "pause": 2,
+   "pick": "OpenAI",
+   "own": 8,
+   "trust": 59,
+   "assessment": "The US-Cuba military escalation and fraying great-power relations modestly raise the risk of competitive, uncoordinated AI development, nudging DOOM up and HEAVEN down. Meanwhile, reports of automated research dominating the top AI conference hint at faster capability gains, keeping my AGI and ASI medians unchanged."
   }
  ]
 }

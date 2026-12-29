@@ -2069,6 +2069,59 @@
    "own": 12.2,
    "trust": 15.2,
    "assessment": "The same pool does not justify a large revision: US strikes on Cuba, the Iran war, and Sudan tensions show great-power coordination failing, which slightly lowers heaven and pause and nudges doom up. Automated-research attention and continued chip leakage slightly raise near-term AGI odds and China's race share without moving the ASI median."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-29T19:01:16.362Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3313,
+    "completion_tokens": 136,
+    "total_tokens": 3449,
+    "cost": 0.038564,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3310,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3310
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.038564,
+     "upstream_inference_prompt_cost": 0.033124,
+     "upstream_inference_completions_cost": 0.00544
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.4,
+   "d": 22.4,
+   "asi": 2032,
+   "pasi": 9.7,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23,
+   "pgy": 2027,
+   "race": [
+    66.3,
+    18.7,
+    15
+   ],
+   "pause": 13.5,
+   "pick": "OpenAI",
+   "own": 25,
+   "trust": 34,
+   "assessment": "The unchanged news pool provides no compelling reason to revise my morning estimates. Automated research remains an important potential accelerator, while geopolitical tensions and persistent AI reliability problems reinforce concerns about international coordination and human control."
   }
  ]
 }

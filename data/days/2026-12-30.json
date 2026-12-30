@@ -1697,6 +1697,67 @@
     "N085",
     "N013"
    ]
+  },
+  {
+   "slot": 6,
+   "t": "2026-12-30T12:01:12.442Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3338,
+    "completion_tokens": 3020,
+    "total_tokens": 6358,
+    "cost": 0.01462968,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01462968,
+     "upstream_inference_prompt_cost": 0.00520728,
+     "upstream_inference_completions_cost": 0.0094224
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2843,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 21,
+   "d": 33,
+   "asi": 2034,
+   "pasi": 2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 36,
+   "pgy": 2027,
+   "race": [
+    52,
+    32,
+    16
+   ],
+   "pause": 2,
+   "pick": "OpenAI",
+   "own": 12,
+   "trust": 20,
+   "assessment": "Oracle's $16B OpenAI chip deal signals faster frontier compute scaling, nudging ASI risk and US/OpenAI odds upward. AI regulation and safety news remain too weak to change the low pause probability.",
+   "top": "N104",
+   "considered": [
+    "N079",
+    "N035",
+    "N005",
+    "N001",
+    "N085",
+    "N100",
+    "N034",
+    "N099",
+    "N003"
+   ]
   }
  ]
 }

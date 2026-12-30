@@ -2096,6 +2096,55 @@
    "own": 25.4,
    "trust": 34,
    "assessment": "The reported infrastructure investment supports continued rapid AI development, while the reported theft of frontier AI code and geopolitical tensions reinforce concerns about security and international coordination. With no additional evidence since this morning, I retain my previous estimates."
+  },
+  {
+   "slot": 13,
+   "t": "2026-12-30T19:01:26.719Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4533,
+    "completion_tokens": 1413,
+    "total_tokens": 5946,
+    "cost": 0.015816,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015816,
+     "upstream_inference_prompt_cost": 0.007338,
+     "upstream_inference_completions_cost": 0.008478
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1263,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.5,
+   "d": 25.5,
+   "asi": 2043,
+   "pasi": 0.9,
+   "py": 2027,
+   "agi": 2032,
+   "pagi": 7,
+   "pgy": 2027,
+   "race": [
+    46,
+    37,
+    17
+   ],
+   "pause": 1.2,
+   "pick": "OpenAI",
+   "own": 11,
+   "trust": 17,
+   "assessment": "Cuba strikes and a reported theft of cutting-edge AI code point to a sharper, less coordinated race, nudging loss-of-control risk up without shifting median arrival years. OpenAI chip financing still makes that lab the modal first ASI builder."
   }
  ]
 }

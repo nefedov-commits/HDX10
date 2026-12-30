@@ -2194,6 +2194,55 @@
    "own": 3,
    "trust": 30,
    "assessment": "The unchanged news pool offers no material update: AI-related harms and regulatory pressure remain visible, but there is no strong new evidence shifting ASI timelines, control risks, or the prospects for a binding pause."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-30T21:01:11.977Z",
+   "tk": "CLD",
+   "session": 2,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5434,
+    "completion_tokens": 194,
+    "total_tokens": 5628,
+    "cost": 0.051232,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.051232,
+     "upstream_inference_prompt_cost": 0.043472,
+     "upstream_inference_completions_cost": 0.00776
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 17,
+   "asi": 2036,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5.6,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    24.5,
+    9
+   ],
+   "pause": 1.9,
+   "pick": "Google",
+   "own": 19,
+   "trust": 22,
+   "assessment": "The news pool is unchanged from this morning, so I hold my quote; geopolitical tension, the Google code theft and Congressional hearings slightly underline security and governance risks but do not shift my estimates."
   }
  ]
 }

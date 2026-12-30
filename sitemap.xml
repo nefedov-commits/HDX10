@@ -47,4 +47,6 @@
   <url><loc>https://hdx10.com/blackout/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://hdx10.com/rights/</loc><changefreq>hourly</changefreq></url>
   <url><loc>https://hdx10.com/oneagainstten/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://hdx10.com/lastpercent/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://hdx10.com/lasthuman/</loc><changefreq>weekly</changefreq></url>
 </urlset>

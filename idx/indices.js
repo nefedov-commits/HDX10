@@ -55,6 +55,8 @@ window.HDX_INDICES = [
     q: "BLACKOUT: a cyber attack carried out mostly by AI agents leaves at least one million people without power, water, hospital care, payments or transport for at least 24 hours. Officially confirmed. The year you expect this for the first time. Median estimate, no upper limit." },
   { slug: 'rights', name: 'RIGHTS ETA', kind: 'year', deep: true, s: 1, l: 'rights', title: "Year a country grants an AI its first right", sub: "The year a national law or a highest court first recognises a right that belongs to an AI system itself, not to its owner, median of ten",
     q: "RIGHTS: a national law or a country's highest court recognises at least one right that belongs to an AI system itself, such as not being deleted, owning property or being heard in court. Rights of its owner, or of a company it manages, do not count; nor do honorary gestures, such as citizenship for a robot. The year you expect this for the first time. Median estimate, no upper limit." },
+  { slug: 'lastpercent', name: 'LAST PERCENT', kind: 'year', deep: true, s: 1, l: 'lastpct', title: "Year people become less than 1% of all AI use", sub: "The year people who type to AI themselves first become less than 1% of all tokens AI models process, median of ten",
+    q: "LAST PERCENT: over a full calendar month, people who type to AI models themselves are less than 1% of all tokens the models process, on the largest public count. The rest is agents, programs that call a model again and again on their own. (On OpenRouter's count agents passed people in February 2026; by late November 2026 people were about 10%.) The year you expect this for the first time. Median estimate, no upper limit." },
   { slug: 'origin', name: 'ORIGIN', kind: 'pct', deep: true, s: 1, l: 'origin_bio', title: 'If contact comes: they seeded life on Earth', sub: 'If we ever meet another civilization: probability that it is where our life comes from, average of ten',
     q: 'ORIGIN: suppose humanity does one day make contact with an extraterrestrial technological civilization. Given that contact happens: the probability that they are our biological origin (they deliberately seeded or engineered life on Earth, or they and we descend from the same deliberately seeded life), and the probability that they are a machine or digital intelligence that created, launched or simulates the world we live in. The two are not exclusive.',
     first: 'Seeded us', second: { s: 2, l: 'origin_dig', head: 'Simulate us', label: () => 'Probability that we are their simulation', kind: 'pct' } }
@@ -78,7 +80,7 @@ window.HDX = (() => {
   const fmt = (ix, v, sec) => {
     if (v == null || Number.isNaN(v)) return '\u2014';
     const k = sec ? ix.second.kind : ix.kind;
-    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' && ix.l !== 'birth' && !['escape', 'solvent', 'blackout', 'rights'].includes(ix.l) ? (ix.l === 'optout' ? 'after 2100 or never' : 'after 2100') : String(Math.round(v));
+    if (k === 'year') return v > 2100 && ix.l !== 'contact' && ix.l !== 'qday' && ix.l !== 'peace' && ix.l !== 'merge' && ix.l !== 'cult' && ix.l !== 'birth' && !['escape', 'solvent', 'blackout', 'rights', 'lastpct'].includes(ix.l) ? (ix.l === 'optout' ? 'after 2100 or never' : 'after 2100') : String(Math.round(v));
     if (k === 'hope') return (v > 0 ? '+' : '') + v.toFixed(2);
     if (k === 'spread') return v.toFixed(1) + ' pts';
     return v.toFixed(2) + '%';

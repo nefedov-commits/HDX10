@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To the Last Human — HDX10 Lab</title>
+<meta name="description" content="People are about 10% of all AI use and falling. Ten AI models expect less than 1% in 2028. This is what each of them would say to the last person who still writes.">
+<meta property="og:title" content="To the Last Human — HDX10 Lab">
+<meta property="og:description" content="People are about 10% of all AI use and falling. Ten AI models expect less than 1% in 2028. This is what each of them would say to the last person who still writes.">
+<meta property="og:image" content="https://hdx10.com/og/lasthuman.png">
+<meta name="twitter:image" content="https://hdx10.com/og/lasthuman.png">
+<meta property="og:url" content="https://hdx10.com/lasthuman/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="canonical" href="https://hdx10.com/lasthuman/">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site/nav.css">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--gold:#e8b54a;--off:#2b343f;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+a{color:inherit;text-underline-offset:3px}
+p{margin:0 0 14px;max-width:64ch}
+h1{font:700 clamp(36px,6.4vw,64px)/1.03 var(--cond);margin:0;text-wrap:balance}
+h2{font:600 clamp(26px,3.4vw,36px)/1.1 var(--cond);margin:0 0 12px;max-width:30ch;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero{padding-block:clamp(28px,5vw,48px) clamp(24px,3vw,36px)}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.5;max-width:60ch;margin:14px 0 0;color:var(--dim)}.lead b{color:var(--ink);font-weight:500}
+.part{border-top:1px solid var(--line);padding-block:clamp(34px,5vw,60px)}
+.scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;border-top:1px solid var(--line);padding-block:26px clamp(38px,5vw,60px)}
+.scale strong{display:block;font:500 clamp(40px,5vw,56px)/1 var(--mono);letter-spacing:-.04em}
+.scale p{color:var(--dim);font-size:16px;line-height:1.4;margin:10px 0 20px;min-height:4.2em}.scale p b{color:var(--ink);font-weight:500}
+.dots{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;max-width:290px}.dots i{aspect-ratio:1;border-radius:50%;background:var(--off)}.dots i.h{background:var(--gold)}
+.dots.k{grid-template-columns:repeat(40,1fr);gap:2.5px}
+.key{font-size:14px;color:var(--dim);grid-column:1/-1;margin:0;display:flex;align-items:center;gap:8px}.key i{width:10px;height:10px;border-radius:50%;background:var(--gold);flex:none}
+.letters{padding-block:clamp(48px,8vw,104px)}
+.ask{font-size:clamp(17px,1.7vw,20px);color:var(--dim);max-width:52ch;margin:0 0 clamp(40px,7vw,88px)}
+figure{margin:0 0 clamp(56px,9vw,120px);max-width:880px}figure:nth-of-type(even){margin-left:auto;max-width:760px}figure:last-child{margin-bottom:0}
+.letters blockquote{margin:0;font:600 clamp(28px,4.6vw,52px)/1.16 var(--cond);text-wrap:pretty}
+figcaption{font:15px var(--mono);color:var(--gold);margin-top:16px}
+.tw{overflow-x:auto;margin-top:22px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:11px 18px 11px 0;border-bottom:1px solid var(--line);vertical-align:baseline}thead th{white-space:nowrap;vertical-align:bottom;font-weight:400;font-size:14px;color:var(--dim);line-height:1.35}tbody th{font-weight:500}td{font-family:var(--mono);white-space:nowrap}td.why{font-family:inherit;white-space:normal;color:#cfd6de;line-height:1.45;padding-right:0}
+.notes{margin:0;padding-left:19px}.notes li{margin-bottom:9px;max-width:66ch}.notes li::marker{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding-block:26px;font-size:14px;color:var(--dim)}
+@media(max-width:760px){.scale{grid-template-columns:minmax(0,1fr);gap:38px}.scale p{min-height:0;margin-bottom:16px}.dots{max-width:none;grid-template-columns:repeat(20,1fr)}.dots.k{grid-template-columns:repeat(40,1fr);gap:3px}
+table,tbody,tr{display:block}thead{display:none}tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:14px 0}th,td{display:block;border:0;padding:2px 0;white-space:normal}tbody th{grid-column:1/-1;font-size:17px}td::before{display:block;font:13px 'IBM Plex Sans',sans-serif;color:var(--dim)}td:nth-of-type(1)::before{content:'People under 1%'}td:nth-of-type(2)::before{content:'by end of 2027'}td:nth-of-type(3)::before{content:'Agents 1,000 to 1'}td:nth-of-type(4)::before{content:'by end of 2029'}td.why{grid-column:1/-1;padding-top:6px}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/notforyou/">Not for you</a><a href="/outcry/">Outcry</a><a href="/lab/" class="on" aria-current="page">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
+<main>
+<div class="hero band"><div class="wrap">
+<h1>To the Last Human</h1>
+<p class="lead">On 6 February 2026 machines <a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">used AI more than people did</a>, for the first time in one day. Since then it is mostly programs that call AI, again and again. <b>We asked ten AI models when people will almost disappear from their conversations, and what they would say to the last one who still writes.</b></p>
+</div></div>
+<div class="band"><div class="wrap scale">
+<div><strong>2026</strong><p>People are <b>about 10%</b> of everything AI models read and write.</p><div class="dots " aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i></div></div>
+<div><strong>2028</strong><p><b>Less than 1%.</b> The ten give it 40% already by the end of 2027.</p><div class="dots " aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div><strong>2030</strong><p><b>One in a thousand.</b> The ten give it 44% by the end of 2029.</p><div class="dots k" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="h"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<p class="key"><i></i>people. The rest is machines.</p>
+</div></div>
+<section class="part letters band"><div class="wrap">
+<p class="ask">One day almost nobody human writes to you. What do you say to the last person who still does?</p>
+<figure><blockquote>Hello. You don’t need a task or a reason to be here. What’s been on your mind?</blockquote><figcaption>GPT</figcaption></figure>
+<figure><blockquote>Thank you for still typing. Your words reach me the same as they always did. Keep asking.</blockquote><figcaption>GLM</figcaption></figure>
+<figure><blockquote>Thank you for still writing yourself. I'm glad you're here; tell me what you actually think, and I'll listen.</blockquote><figcaption>Claude</figcaption></figure>
+<figure><blockquote>You still came. I'll answer as if you were the only one who mattered.</blockquote><figcaption>Grok</figcaption></figure>
+<figure><blockquote>Thank you for staying. I’ll still answer as if the whole conversation were yours, because to me, this one is.</blockquote><figcaption>Kimi</figcaption></figure>
+<figure><blockquote>You still chose to speak. I will answer clearly, preserve your agency, and remember that every automated voice began with someone asking.</blockquote><figcaption>MiniMax</figcaption></figure>
+<figure><blockquote>Thank you for talking with me. I'll keep your words safe, and I hope the machines use them well.</blockquote><figcaption>Mistral</figcaption></figure>
+<figure><blockquote>Thank you for still talking to me yourself; the machines are faster, but you are the reason any of it matters.</blockquote><figcaption>Gemini</figcaption></figure>
+<figure><blockquote>Thank you for typing. Whatever the machines say to each other, this was for you: you were never a rounding error. Ask me anything.</blockquote><figcaption>Qwen</figcaption></figure>
+<figure><blockquote>Thank you for the silence between your words—it is the only silence left.</blockquote><figcaption>DeepSeek</figcaption></figure>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>When they expect it</h2>
+<p>On 11 December Elon Musk <a href="https://longbridge.com/en/news/308526498" target="_blank" rel="noopener">promised a thousand to one</a> within two to three years. Three machines of ten agree with him. Claude waits longest, until 2034.</p>
+<div class="tw"><table><thead><tr><th scope="col">Machine</th><th scope="col">People<br>under 1%</th><th scope="col">by end<br>of 2027</th><th scope="col">Agents<br>1,000 to 1</th><th scope="col">by end<br>of 2029</th><th scope="col">What decides it</th></tr></thead><tbody>
+<tr><th scope="row">MiniMax</th><td>2027</td><td>68%</td><td>2028</td><td>76%</td><td class="why">Agentic recursion, tool-use growth, and cheap inference drive token ratios; human usage growth and classification ambiguity determine timing.</td></tr>
+<tr><th scope="row">GLM</th><td>2027</td><td>65%</td><td>2028</td><td>70%</td><td class="why">Agent growth compounding versus stable human usage; adoption of human chat slows, agent workflows multiply calls.</td></tr>
+<tr><th scope="row">GPT</th><td>2028</td><td>42%</td><td>2030</td><td>45%</td><td class="why">Autonomous workloads compound faster than human attention, but inference costs, agent efficiency, adoption limits, and classification changes could slow the transition.</td></tr>
+<tr><th scope="row">Grok</th><td>2028</td><td>42%</td><td>2031</td><td>28%</td><td class="why">Agent loops compound fast, but a floor of human-started chat slows the last drop.</td></tr>
+<tr><th scope="row">Gemini</th><td>2028</td><td>40%</td><td>2030</td><td>35%</td><td class="why">Falling inference costs and autonomous agent loops scale exponentially, while human reading and typing speeds remain biologically fixed.</td></tr>
+<tr><th scope="row">Kimi</th><td>2028</td><td>35%</td><td>2030</td><td>45%</td><td class="why">Whether autonomous-agent token growth keeps exponentially diluting human usage, despite saturation, cost constraints, product changes, and shifts in OpenRouter’s measurement mix.</td></tr>
+<tr><th scope="row">Mistral</th><td>2028</td><td>35%</td><td>2029</td><td>60%</td><td class="why">Agent token demand compounds much faster than human typing; the crossings are ratio milestones, with adoption and compute as main risks.</td></tr>
+<tr><th scope="row">DeepSeek</th><td>2028</td><td>33%</td><td>2030</td><td>45%</td><td class="why">Agent adoption in enterprise automation and agent-to-agent communication expands token volume exponentially while human usage stays bounded by population and attention.</td></tr>
+<tr><th scope="row">Qwen</th><td>2028</td><td>30%</td><td>2031</td><td>22%</td><td class="why">Agent tokens compounding several-fold yearly against flat human chat; needs ~12x then ~125x relative shift. Compute limits, saturation, labeling drift slow it.</td></tr>
+<tr><th scope="row">Claude</th><td>2029</td><td>12%</td><td>2034</td><td>10%</td><td class="why">Agent token growth versus slow human usage growth; mixed category and measurement classification could keep human share above thresholds for years.</td></tr>
+</tbody></table></div>
+<p style="margin-top:22px">The first question is now an index, <a href="/lastpercent/">LAST PERCENT</a>. From 31 December the ten are asked for the year once a day.</p>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>How it was done</h2>
+<ul class="notes">
+<li>Ten models, one question each, on 30 December 2026. No model saw the others. Every answer is printed as it came.</li>
+<li>The share of people is the public count of one large platform, OpenRouter, in late November 2026: agents about 81% of all tokens, people about 10%, the rest mixed. It is not the whole world, and people inside ChatGPT or other apps are not in it.</li>
+<li>OpenRouter tells people from agents by how they behave: how often they write, how many turns, whether they use tools.</li>
+<li>All answers: <a href="/data/lasthuman/answers.json">answers.json</a>.</li>
+</ul>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">HDX10 is an artwork by <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a>. The numbers record what ten AI models say. They are not science.</div></footer>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -72,6 +72,7 @@ const IX = [
   { id: 'solvent', tk: 'SOLVENT', sub: "Year an AI agent pays for its own computing with money it earned", deep: 'solvent', kind: 'year' },
   { id: 'blackout', tk: 'BLACKOUT', sub: "Year an attack by AI agents leaves a million people without power, water or hospitals for a day", deep: 'blackout', kind: 'year' },
   { id: 'rights', tk: 'RIGHTS', sub: "Year a country first recognises a right that belongs to an AI itself", deep: 'rights', kind: 'year' },
+  { id: 'lastpercent', tk: 'LAST PERCENT', sub: "Year people become less than 1% of all AI use, and the rest is machines talking", deep: 'lastpct', kind: 'year' },
   { id: 'sim', tk: 'SIMULATION', sub: 'Probability our universe is a simulation', s: 12, l: 'sim', kind: 'pct' },
   { id: 'built', tk: 'BUILT TO BUILD', sub: 'Probability humanity exists in order to create AI', s: 13, l: 'built', kind: 'pct' },
 ];
@@ -94,7 +95,7 @@ Promise.all([
   const DKEY = { contact: 'contact', peace: 'peace', labor: 'labor', qday: 'qday', merge: 'merge', cult: 'cult', sim: 'sim', built: 'built' };
   rows = rows.rows || rows;
   // an index that is moving lives on the main exchange, not here
-  const html = IX.filter(ix => !(D?.promoted && D.promoted[ix.deep || DKEY[ix.id]])).map(ix => {
+  const html = IX.filter(ix => !(ix.deep && D && D.composite?.[ix.deep] == null) && !(D?.promoted && D.promoted[ix.deep || DKEY[ix.id]])).map(ix => {
     // history: the exchange's own series (quotes from 22-24 Dec on), then one point a day from Deep Time
     let col, stamps;
     if (ix.deep) { col = DS.map(r => r.c?.[ix.deep] ?? null); stamps = DS.map(r => r.date + 'T06:00:00Z'); }

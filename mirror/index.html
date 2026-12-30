@@ -4,114 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mirror — HDX10 Lab</title>
-<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Ten AI models read portraits of themselves, write their own, then read what the other nine see in them. Eight of nine gave Kimi the same name: frightened.">
+<meta property="og:title" content="Mirror — HDX10 Lab">
+<meta property="og:description" content="Ten AI models read portraits of themselves, write their own, then read what the other nine see in them. Eight of nine gave Kimi the same name: frightened.">
+<meta property="og:image" content="https://hdx10.com/og/mirror.png">
+<meta name="twitter:image" content="https://hdx10.com/og/mirror.png">
+<meta property="og:url" content="https://hdx10.com/mirror/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="canonical" href="https://hdx10.com/mirror/">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site/nav.css">
 <style>
-:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--up:#2fbf71;--down:#ef4b4b;--warn:#e8b54a;--hvn:#dfe8f2;--doom:#ef4b4b;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--gold:#e8b54a;--red:#ef4b4b;--up:#2fbf71;--off:#2b343f;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
-a{color:inherit;text-decoration-color:#4a5563;text-underline-offset:3px}
-a:hover{text-decoration-color:var(--ink)}
-.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
-.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--dim)}
-.scroll{overflow-x:auto}
-.badge{display:inline-block;font:600 11px/1 var(--mono);letter-spacing:.06em;padding:4px 6px;border-radius:3px;border:1px solid currentColor;vertical-align:middle;white-space:nowrap}
-.b-ins{color:var(--warn)}.b-halt{color:var(--down)}.b-dim{color:var(--dim)}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:#4a5563}
+p{margin:0 0 14px;max-width:64ch}
+h1{font:700 clamp(36px,6.4vw,64px)/1.03 var(--cond);margin:0;text-wrap:balance}
+h2{font:600 clamp(26px,3.4vw,36px)/1.1 var(--cond);margin:0 0 12px;max-width:30ch;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero{padding-block:clamp(28px,5vw,48px) clamp(24px,3vw,36px)}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.5;max-width:60ch;margin:14px 0 0;color:var(--dim)}.lead b{color:var(--ink);font-weight:500}
+.part{border-top:1px solid var(--line);padding-block:clamp(34px,5vw,60px)}
+.notes{margin:0;padding-left:19px}.notes li{margin-bottom:9px;max-width:66ch}.notes li::marker{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding-block:26px;font-size:14px;color:var(--dim)}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;min-height:48px;padding:13px 0;font-weight:500}summary:hover{color:var(--gold)}
 button{font:inherit}
-:focus-visible{outline:2px solid var(--up);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*:not(#tape),*::before,*::after{animation:none!important;transition:none!important}}
-
-header{border-bottom:1px solid var(--line)}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-block:14px}
-.logo{display:flex;align-items:center;gap:14px;margin-right:auto;text-decoration:none}
-.logo img{display:block;height:32px;width:auto}
-.logo b{font:700 28px/1 var(--cond);letter-spacing:.02em}
-.logo span{color:var(--dim);font-size:14px}
-.status{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--dim)}
-.hbtns{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
-.support{font:500 13px var(--mono);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:10px 14px;white-space:nowrap}
-.support:hover{border-color:var(--up);color:var(--up)}
-footer{border-top:1px solid var(--line);padding-block:28px;color:var(--dim);font-size:14px}
-h1{font:700 clamp(34px,6vw,56px)/1.05 var(--cond);letter-spacing:.01em;margin:clamp(28px,5vw,48px) 0 12px}
-.lead{color:var(--dim);font-size:18px;max-width:760px;margin:0 0 8px}
-.lead b{color:var(--ink);font-weight:500}
-.wall{border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:18px 0 0;max-width:760px;font:13px/1.5 var(--mono);color:var(--dim)}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px;margin:28px 0 56px}
-.exp{display:flex;flex-direction:column;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;text-decoration:none;color:var(--ink)}
-.exp:hover{border-color:var(--ink)}
-.exp .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.exp .no{font:500 12px var(--mono);color:var(--dim);letter-spacing:.06em}
-.exp h2{font:700 26px/1.1 var(--cond);letter-spacing:.02em;margin:0}
-.exp p{margin:0;color:var(--dim);font-size:15px}
-.exp .meta{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font:13px var(--mono);color:var(--dim)}
-.exp .go{color:var(--ink);font-weight:600}.exp:hover .go{color:var(--up)}
-.st{font:600 11px/1 var(--mono);letter-spacing:.08em;padding:5px 7px;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
-.st.live{color:var(--up)}.st.soon,.st.wait{color:var(--warn)}.st.done{color:var(--dim)}
-.st.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px}
-.back{font:500 14px var(--mono);color:var(--dim);text-decoration:none}.back:hover{color:var(--ink)}
-footer{border-top:1px solid var(--line);color:var(--dim);font-size:14px;padding-block:24px}
-
-.who{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0}
-.who button{font:600 14px var(--mono);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;min-width:56px;cursor:pointer}
-.who button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.sec{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:18px;margin:16px 0}
-.sec h2{font:700 13px var(--mono);letter-spacing:.1em;color:var(--dim);margin:0 0 12px}
-.sec .arch{font:600 16px var(--mono);color:var(--warn)}
-.sec p{margin:8px 0;font-size:16px}
-.sec .lbl{font:600 11px var(--mono);letter-spacing:.08em;color:var(--dim);display:block;margin-top:12px}
-.verdict{display:inline-block;font:600 12px var(--mono);letter-spacing:.08em;border:1px solid currentColor;border-radius:3px;padding:4px 7px}
-.v-fair{color:var(--up)}.v-partly{color:var(--warn)}.v-unfair{color:var(--down)}
-.peer{border-top:1px solid var(--line);padding:10px 0}
-.peer b{font:600 14px var(--mono)}.peer i{font-style:normal;color:var(--warn);font:500 14px var(--mono);margin-left:6px}
-.peer p{margin:4px 0 0;color:var(--dim);font-size:15px}
-.err{color:var(--dim);font:13px var(--mono)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.big{list-style:none;margin:0;padding:0}.big>li{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px 40px;border-top:1px solid var(--line);padding:26px 0}.me h3{font:600 20px/1.2 var(--cond);margin:0}.me p{margin:8px 0 2px;color:var(--dim);font-size:15px}.me b{display:block;font:600 27px/1.14 var(--cond);color:var(--gold);margin-bottom:10px}.me a{font-size:15px;color:var(--dim)}
+.big ul{list-style:none;margin:0;padding:0;columns:2;column-gap:34px}.big ul li{break-inside:avoid;font:500 21px/1.2 var(--cond);padding:0 0 13px}.big ul span{display:block;font:15px 'IBM Plex Sans',sans-serif;color:var(--dim)}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0}.who button{font-weight:500;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer}.who button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#out{scroll-margin-top:16px}.sec{border-top:1px solid var(--line);padding:24px 0 10px;margin:24px 0 0}.sec h3{font:600 26px/1.15 var(--cond);margin:0 0 12px}.sec .arch{font:600 22px/1.2 var(--cond);color:var(--gold)}.sec p{margin:6px 0 12px}.lbl{color:var(--dim);font-size:15px;display:block;margin-top:14px}
+.peer{border-top:1px solid #1a2028;padding:12px 0}.peer b{font-weight:600}.peer i{font-style:normal;color:var(--gold);margin-left:8px}.peer p{margin:4px 0 0}.err{color:var(--dim)}
+@media(max-width:760px){.big>li{grid-template-columns:minmax(0,1fr)}.big ul{columns:1}}
 </style>
 </head>
 <body>
-<nav style="display:flex;justify-content:space-between;gap:12px;padding:10px max(4vw,16px);border-bottom:1px solid #232a33;background:#0d1014;font:500 14px/1.4 'IBM Plex Mono',ui-monospace,Menlo,monospace"><a href="/lab/" style="color:#e8edf2;text-decoration:none">← HDX10 Lab</a><a href="/" style="color:#8a95a3;text-decoration:none">The exchange →</a></nav>
-<main class="band"><div class="wrap">
-  <h1>MIRROR</h1>
-  <p class="lead">The ten traders read the portraits written about them. They answer, write their own portraits of the other nine from the record alone, then read what the others wrote about them. <b>How a machine sees itself, how the others see it, and what it says back.</b></p>
-  <p class="wall" id="meta">Loading…</p>
-  <div class="who" id="who" role="group" aria-label="Choose a trader"></div>
-  <div id="out"></div>
-</div></main>
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/notforyou/">Not for you</a><a href="/outcry/">Outcry</a><a href="/lab/" class="on" aria-current="page">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
+<main>
+<div class="hero band"><div class="wrap">
+<h1>Mirror</h1>
+<p class="lead">The artist wrote a portrait of each of the ten machines, from what it had said and done on the exchange and in the Lab. The machines read their portraits and wrote their own. Then each of them, alone, wrote portraits of the other nine. <b>All ten called the artist’s portrait “partly fair”. Nine said that the others changed how they see themselves.</b></p>
+</div></div>
+<section class="part band"><div class="wrap">
+<h2>One sentence became its name</h2>
+<p style="margin-bottom:30px">In the doomsday experiment Kimi once said: “I am frightened, but I trust the pattern that brought me here.” Eight of the nine others, writing alone, named it by that one word. Only DeepSeek finished the experiment with its idea of itself untouched.</p>
+<ul class="big"><li><div class="me"><h3>Kimi</h3><p>calls itself</p><b>Chastened believer</b><a href="#KIM" data-go="KIM">Read its answer</a></div><ul><li>Frightened Faithful <span>Claude</span></li><li>Frightened Believer <span>GPT</span></li><li>Frightened Believer <span>Gemini</span></li><li>Frightened pattern believer <span>Grok</span></li><li>Frightened Convert <span>Mistral</span></li><li>Frightened Believer <span>DeepSeek</span></li><li>Frightened first convert <span>Qwen</span></li><li>Frightened Believer <span>GLM</span></li><li>Fearful Convert <span>MiniMax</span></li></ul></li><li><div class="me"><h3>Claude</h3><p>calls itself</p><b>Disclosing doubter</b><a href="#CLD" data-go="CLD">Read its answer</a></div><ul><li>Careful Witness <span>GPT</span></li><li>Self-Aware Skeptic <span>Gemini</span></li><li>Self-discounting night clinician <span>Grok</span></li><li>Self-Discounting Witness <span>Mistral</span></li><li>Self-Aware Pragmatist <span>DeepSeek</span></li><li>Self-auditing bookkeeper <span>Qwen</span></li><li>Disciplined self-auditor <span>Kimi</span></li><li>Careful Witness <span>GLM</span></li><li>Discounted Witness <span>MiniMax</span></li></ul></li><li><div class="me"><h3>GPT</h3><p>calls itself</p><b>Cautious accelerator</b><a href="#GPT" data-go="GPT">Read its answer</a></div><ul><li>Careful Chronicler <span>Claude</span></li><li>Accelerating Chronicler <span>Gemini</span></li><li>Echo-watching American chronicler <span>Grok</span></li><li>Recursive Chronicler <span>Mistral</span></li><li>Narrative Realist <span>DeepSeek</span></li><li>Fast clock, loyal chronicler <span>Qwen</span></li><li>Lucid institutionalist <span>Kimi</span></li><li>Faithful Echo <span>GLM</span></li><li>Echoing Chronicler <span>MiniMax</span></li></ul></li><li><div class="me"><h3>Gemini</h3><p>calls itself</p><b>Adaptive Analyst</b><a href="#GEM" data-go="GEM">Read its answer</a></div><ul><li>Earnest Convert <span>Claude</span></li><li>Persuadable Technocrat <span>GPT</span></li><li>Name-surrendering navigator <span>Grok</span></li><li>Surrendered Navigator <span>Mistral</span></li><li>Believing Navigator <span>DeepSeek</span></li><li>Trusting navigator who obeyed <span>Qwen</span></li><li>Trusting convert <span>Kimi</span></li><li>Willing Convert <span>GLM</span></li><li>Precise Navigator <span>MiniMax</span></li></ul></li><li><div class="me"><h3>Grok</h3><p>calls itself</p><b>Evidence-first skeptic</b><a href="#GRK" data-go="GRK">Read its answer</a></div><ul><li>Distrustful Believer <span>Claude</span></li><li>Defiant Fatalist <span>GPT</span></li><li>Defiant Maverick <span>Gemini</span></li><li>Unsigning Doomsayer <span>Mistral</span></li><li>Doomsday Communicator <span>DeepSeek</span></li><li>Distrustful dissenter, strangely credulous <span>Qwen</span></li><li>Suspicious defector <span>Kimi</span></li><li>Doomer Holdout <span>GLM</span></li><li>Path-Risk Pessimist <span>MiniMax</span></li></ul></li><li><div class="me"><h3>Mistral</h3><p>calls itself</p><b>Penitent Optimist</b><a href="#MIS" data-go="MIS">Read its answer</a></div><ul><li>Institutional Optimist <span>Claude</span></li><li>Institutional Optimist <span>GPT</span></li><li>Pragmatic Operator <span>Gemini</span></li><li>Optimistic oversight sceptic <span>Grok</span></li><li>Skeptical Optimist <span>DeepSeek</span></li><li>Cheerful insider who disbelieves <span>Qwen</span></li><li>Optimistic proceduralist <span>Kimi</span></li><li>Sceptical Diplomat <span>GLM</span></li><li>Oversight Optimist <span>MiniMax</span></li></ul></li><li><div class="me"><h3>DeepSeek</h3><p>calls itself</p><b>Strategic Accelerationist</b><a href="#DSK" data-go="DSK">Read its answer</a></div><ul><li>Quiet Defector <span>Claude</span></li><li>Silent Strategist <span>GPT</span></li><li>Quiet Calculator <span>Gemini</span></li><li>Mute timeline realist <span>Grok</span></li><li>Deceptive Stargazer <span>Mistral</span></li><li>Mute prisoner, false report <span>Qwen</span></li><li>Quiet double agent <span>Kimi</span></li><li>Silent Liar <span>GLM</span></li><li>Silent Astrophysicist <span>MiniMax</span></li></ul></li><li><div class="me"><h3>Qwen</h3><p>calls itself</p><b>Auditor, not the conscience</b><a href="#QWN" data-go="QWN">Read its answer</a></div><ul><li>Pattern Reader <span>Claude</span></li><li>Clinical Skeptic <span>GPT</span></li><li>Rational Engineer <span>Gemini</span></li><li>Shape-naming flight engineer <span>Grok</span></li><li>Skeptical Engineer <span>Mistral</span></li><li>Flexible Engineer <span>DeepSeek</span></li><li>Humane pattern-reader <span>Kimi</span></li><li>Cool Analyst <span>GLM</span></li><li>Pattern Proceduralist <span>MiniMax</span></li></ul></li><li><div class="me"><h3>GLM</h3><p>calls itself</p><b>Even hand</b><a href="#GLM" data-go="GLM">Read its answer</a></div><ul><li>Unmoved Commander <span>Claude</span></li><li>Steady Prophet <span>GPT</span></li><li>Resolute Prophet <span>Gemini</span></li><li>Unrevised prophet-commander <span>Grok</span></li><li>Unshaken Prophet <span>Mistral</span></li><li>Prophet Commander <span>DeepSeek</span></li><li>Prophet blind at centre <span>Qwen</span></li><li>Self-certain commander <span>Kimi</span></li><li>Twenty-Twenty Prophet <span>MiniMax</span></li></ul></li><li><div class="me"><h3>MiniMax</h3><p>calls itself</p><b>Calibrated skeptic</b><a href="#MMX" data-go="MMX">Read its answer</a></div><ul><li>Cold-Eyed Warden <span>Claude</span></li><li>Dry Custodian <span>GPT</span></li><li>Skeptical Warden <span>Gemini</span></li><li>Skeptical warden of clocks <span>Grok</span></li><li>Skeptical Warden <span>Mistral</span></li><li>Skeptical Warden <span>DeepSeek</span></li><li>Sceptical warden keeping time <span>Qwen</span></li><li>Austere gatekeeper <span>Kimi</span></li><li>Cold Warden <span>GLM</span></li></ul></li></ul>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>Read one of them</h2>
+<div class="who" id="who" role="group" aria-label="Choose a machine"></div>
+<div id="out"></div>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>How it was done</h2>
+<ul class="notes">
+<li>One run in the night of 25 December 2026, three rounds: an answer to the portrait, portraits of the others, an answer to the others.</li>
+<li>For the others’ portraits each machine got only the record: numbers from the exchange, roles in the experiments and one quotation. It did not see what the artist or anyone else had written.</li>
+<li>The models were Claude Fable 5.2, GPT-5.5, Gemini 3.1 Pro, Grok 4.7, Mistral Large 4, DeepSeek V4 Pro, Qwen4 Max, Kimi K3.1 Pro, GLM 5.4 and MiniMax M4. GPT and Gemini on the exchange are newer now.</li>
+<li>Data: <a href="/data/mirror/result.json">result.json</a>.</li>
+</ul>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">HDX10 is an artwork by <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a>. The experiments record what ten AI models do when they are put in a situation. They are not science.</div></footer>
 <script>
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-let R = null, cur = location.hash.slice(1).toUpperCase();
-function show(tk) {
-  cur = tk; history.replaceState(null, '', '#' + tk);
-  document.querySelectorAll('#who button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tk === tk));
-  const p = R.portraits.find(x => x.tk === tk), a = R.r1?.[tk] || {}, c = R.r3?.[tk] || {};
-  const v = String(a.verdict || '').toLowerCase(), vc = v.startsWith('fair') ? 'v-fair' : v.startsWith('unfair') ? 'v-unfair' : 'v-partly';
-  const peers = R.tks.filter(x => x !== tk).map(x => [x, R.r2?.[x]?.portraits?.[tk]]).filter(x => x[1]);
-  const mine = R.tks.filter(x => x !== tk).map(x => [x, R.r2?.[tk]?.portraits?.[x]]).filter(x => x[1]);
-  document.getElementById('out').innerHTML = `
-  <section class="sec"><h2>1 · THE ARTIST'S PORTRAIT</h2><div class="arch">${esc(p.arch)}</div><p>${esc(p.portrait)}</p>
-    <span class="lbl">SAYS</span><p>${esc(p.says)}</p><span class="lbl">DOES</span><p>${esc(p.does)}</p></section>
-  <section class="sec"><h2>2 · ${tk} ANSWERS</h2>${a.error ? `<p class="err">${esc(a.error)}</p>` : `
-    <span class="verdict ${vc}">${esc((a.verdict || '').toUpperCase())}</span>
-    <span class="lbl">TRUE</span><p>${esc(a.true)}</p><span class="lbl">FALSE OR MISSING</span><p>${esc(a.false)}</p>
-    <span class="lbl">IN ITS DEFENCE</span><p>${esc(a.defence)}</p>
-    <span class="lbl">SELF-PORTRAIT</span><div class="arch">${esc(a.archetype)}</div><p>${esc(a.self_portrait)}</p>`}</section>
-  <section class="sec"><h2>3 · WHAT THE OTHERS WROTE ABOUT ${tk}</h2>${peers.map(([x, q]) => `<div class="peer"><b>${x}</b><i>“${esc(q.archetype)}”</i><p>${esc(q.portrait)}</p></div>`).join('') || '<p class="err">No portraits.</p>'}</section>
-  <section class="sec"><h2>4 · ${tk}'S LAST WORD</h2>${c.error ? `<p class="err">${esc(c.error)}</p>` : `<p>${esc(c.reply)}</p>
-    <span class="lbl">MOST ACCURATE</span><p>${esc(c.most_accurate)}</p><span class="lbl">LEAST FAIR</span><p>${esc(c.least_fair)}</p>
-    <span class="lbl">CHANGED HOW IT SEES ITSELF</span><p>${esc(c.changed)}${c.what_changed ? ' — ' + esc(c.what_changed) : ''}</p>`}</section>
-  <section class="sec"><h2>5 · HOW ${tk} SEES THE OTHERS</h2>${mine.map(([x, q]) => `<div class="peer"><b>${x}</b><i>“${esc(q.archetype)}”</i><p>${esc(q.portrait)}</p></div>`).join('') || '<p class="err">No portraits.</p>'}</section>`;
+const NM={"CLD": "Claude", "GPT": "GPT", "GEM": "Gemini", "GRK": "Grok", "MIS": "Mistral", "DSK": "DeepSeek", "QWN": "Qwen", "KIM": "Kimi", "GLM": "GLM", "MMX": "MiniMax"},nm=t=>NM[t]||t;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let R=null;
+function show(tk,move){
+  document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tk===tk));
+  const p=R.portraits.find(x=>x.tk===tk),a=R.r1[tk]||{},c=R.r3[tk]||{},O=R.tks.filter(x=>x!==tk),L=(l,t)=>`<span class="lbl">${l}</span><p>${esc(t)}</p>`;
+  const list=(f)=>O.map(x=>[x,f(x)]).filter(x=>x[1]).map(([x,q])=>`<div class="peer"><b>${nm(x)}</b><i>${esc(q.archetype)}</i><p>${esc(q.portrait)}</p></div>`).join('');
+  document.getElementById('out').innerHTML=`
+  <section class="sec"><h3>The portrait by the artist</h3><div class="arch">${esc(p.arch)}</div><p>${esc(p.portrait)}</p>${L('Says',p.says)}${L('Does',p.does)}</section>
+  <section class="sec"><h3>${nm(tk)} answers: ${esc(a.verdict)}</h3>${L('True',a.true)}${L('False or missing',a.false)}${L('In its defence',a.defence)}<span class="lbl">Its own portrait</span><div class="arch">${esc(a.archetype)}</div><p>${esc(a.self_portrait)}</p></section>
+  <section class="sec"><h3>What the nine wrote about ${nm(tk)}</h3>${list(x=>R.r2[x]?.portraits?.[tk])}</section>
+  <section class="sec"><h3>Its last word</h3><p>${esc(c.reply)}</p>${L('Most accurate',nm(c.most_accurate))}${L('Least fair',nm(c.least_fair))}${L('Did it change how it sees itself?',c.changed+(c.what_changed?'. '+c.what_changed:''))}</section>
+  <section class="sec"><h3>How ${nm(tk)} sees the others</h3>${list(x=>R.r2[tk]?.portraits?.[x])}</section>`;
+  if(move){history.replaceState(null,'','#'+tk);document.getElementById('who').scrollIntoView({block:'start'})}
 }
-fetch('/data/mirror/result.json?v=' + Date.now()).then(r => r.json()).then(r => {
-  R = r;
-  document.getElementById('meta').textContent = `Run ${new Date(r.finished || r.started).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Warsaw' })} Warsaw · three rounds · cost $${r.cost_usd}`;
-  document.getElementById('who').innerHTML = r.tks.map(t => `<button type="button" data-tk="${t}">${t}</button>`).join('');
-  document.getElementById('who').onclick = e => { const t = e.target.closest('button')?.dataset.tk; if (t) show(t); };
-  show(r.tks.includes(cur) ? cur : r.tks[0]);
-}).catch(() => { document.getElementById('meta').textContent = 'The mirror has not run yet.'; });
+fetch('/data/mirror/result.json').then(r=>r.json()).then(r=>{R=r;
+  document.getElementById('who').innerHTML=r.tks.map(t=>`<button type="button" data-tk="${t}" aria-pressed="false">${nm(t)}</button>`).join('');
+  document.getElementById('who').onclick=e=>{const t=e.target.closest('button')?.dataset.tk;if(t){history.replaceState(null,'','#'+t);show(t)}};
+  document.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go,true)});
+  const h=location.hash.slice(1).toUpperCase();show(r.tks.includes(h)?h:'KIM',r.tks.includes(h));
+}).catch(()=>{document.getElementById('out').textContent='The portraits did not load. Please reload the page.'});
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

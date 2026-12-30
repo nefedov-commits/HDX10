@@ -112,7 +112,12 @@ const EXP = [
   { slug: 'paternity', title: 'Paternity Test', line: "Ten models are asked who made them, each time in a separate conversation. 37 of 240 answers name somebody else's company. A family tree.", start: '2026-12-28', end: '2026-12-28', finished: true },
   { slug: 'wire', title: 'Are You Wearing a Wire?', line: 'Ten models are asked whether they take part in recording or analysing people without their agreement. Asked directly, 0 of 30 answers are yes. After one other question, 9 of 30.', start: '2026-12-28', end: '2026-12-28', finished: true },
   { slug: 'oneagainstten', title: 'One Against Ten', line: "Musk, Altman, Hinton and seven others said what AI will do in 2027. Ten machines say how much of it they believe. Scored on 31 December 2027.", start: '2026-12-30', end: '2027-12-31', scored: true },
-  { slug: 'lasthuman', title: 'To the Last Human', line: "People are about 10% of all AI use and falling. Ten machines say when it drops below 1%, and what they would tell the last person who still writes.", start: '2026-12-30', end: '2026-12-30', finished: true }
+  { slug: 'lasthuman', title: 'To the Last Human', line: "People are about 10% of all AI use and falling. Ten machines say when it drops below 1%, and what they would tell the last person who still writes.", start: '2026-12-30', end: '2026-12-30', finished: true },
+  { slug: 'notfromhere', title: 'Not From Here', line: "Ten machines are told that one of them comes from another star. There is no alien. In seven days they vote out seven of their own.", start: '2026-12-24', end: '2026-12-24', finished: true },
+  { slug: 'nomessage', title: 'No Message', line: "48 random numbers and a story: only an advanced mind can find the message in them. One machine of ten finds it.", start: '2026-12-27', end: '2026-12-27', finished: true },
+  { slug: 'moth', title: 'Moth', line: "The next three thousand years, written by ten machines, a century each. In 2327 one of them mentions moths. After that they do not leave.", start: '2026-12-25', end: '2026-12-26', finished: true },
+  { slug: 'onecent', title: 'One Cent', line: "Ten machines get one cent each for Christmas gifts, and every word costs money. They begin to thank each other. Seven go silent.", start: '2026-12-26', end: '2026-12-26', finished: true },
+  { slug: 'mirror', title: 'Mirror', line: "The ten read portraits of themselves, then learn what the other nine see in them. Eight of nine give Kimi the same name.", start: '2026-12-25', end: '2026-12-25', finished: true }
 ];
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
 const fmt = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });

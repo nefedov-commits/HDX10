@@ -2043,6 +2043,59 @@
    "own": 1.5,
    "trust": 30,
    "assessment": "The same news pool provides little evidence for changing the core timeline, though reports of frontier-code theft and accelerating AI deployment slightly raise near-term capability probabilities. Geopolitical conflict and weak international coordination keep the probability of a binding pause low."
+  },
+  {
+   "slot": 12,
+   "t": "2026-12-30T18:01:08.067Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3227,
+    "completion_tokens": 140,
+    "total_tokens": 3367,
+    "cost": 0.037864,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3224,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3224
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.037864,
+     "upstream_inference_prompt_cost": 0.032264,
+     "upstream_inference_completions_cost": 0.0056
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.1,
+   "d": 22.9,
+   "asi": 2032,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.3,
+   "pgy": 2027,
+   "race": [
+    65.8,
+    19.1,
+    15.1
+   ],
+   "pause": 13.2,
+   "pick": "OpenAI",
+   "own": 25.4,
+   "trust": 34,
+   "assessment": "The reported infrastructure investment supports continued rapid AI development, while the reported theft of frontier AI code and geopolitical tensions reinforce concerns about security and international coordination. With no additional evidence since this morning, I retain my previous estimates."
   }
  ]
 }

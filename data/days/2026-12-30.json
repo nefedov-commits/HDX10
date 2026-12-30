@@ -1514,6 +1514,67 @@
     "N003",
     "N034"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-30T09:01:12.613Z",
+   "tk": "CLD",
+   "session": 1,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5509,
+    "completion_tokens": 260,
+    "total_tokens": 5769,
+    "cost": 0.054472,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.054472,
+     "upstream_inference_prompt_cost": 0.044072,
+     "upstream_inference_completions_cost": 0.0104
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 17,
+   "asi": 2036,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5.6,
+   "pgy": 2027,
+   "race": [
+    66.5,
+    24.5,
+    9
+   ],
+   "pause": 1.9,
+   "pick": "Google",
+   "own": 19,
+   "trust": 22,
+   "assessment": "The reported theft of cutting-edge Google AI code highlights weak security at the frontier and slightly raises proliferation and race risk, while congressional hearings and cryptanalysis safeguards are modest governance signals. Overall the day shifts my estimates only marginally.",
+   "top": "N035",
+   "considered": [
+    "N001",
+    "N079",
+    "N104",
+    "N044",
+    "N088",
+    "N099",
+    "N085",
+    "N100",
+    "N013"
+   ]
   }
  ]
 }

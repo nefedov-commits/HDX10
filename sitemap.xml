@@ -42,4 +42,8 @@
   <url><loc>https://hdx10.com/weekly/</loc></url>
   <url><loc>https://hdx10.com/weekly/2026-W52/</loc></url>
   <url><loc>https://hdx10.com/press/</loc></url>
+  <url><loc>https://hdx10.com/escape/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://hdx10.com/solvent/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://hdx10.com/blackout/</loc><changefreq>hourly</changefreq></url>
+  <url><loc>https://hdx10.com/rights/</loc><changefreq>hourly</changefreq></url>
 </urlset>

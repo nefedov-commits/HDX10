@@ -1,0 +1,322 @@
+{
+ "no": 9,
+ "symbol": "UB/RES/9/2026",
+ "date": "2026-12-30",
+ "held_at": "2026-12-30T09:41:44.641Z",
+ "mode": "one-text",
+ "chair": "GLM",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N076",
+  "topic": "US strikes on Cuba and their regional security implications",
+  "why": "US strikes on a sovereign state divide the council: Washington and allies defend them, others condemn them as violations of the UN Charter.",
+  "item": {
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "source": "NPR",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "published": "2026-12-29T11:20:54.000Z"
+  }
+ },
+ "draft": {
+  "title": "Resolution on the situation arising from the United States strikes on Cuba",
+  "preamble": [
+   "Deeply concerned by the conduct of military strikes by the United States against the territory of Cuba on 29 December 2026,",
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including the prohibition of the threat or use of force against the territorial integrity of any State,",
+   "Noting the emergency meeting of the Security Council held to address the strikes and the widespread concern expressed by Member States,"
+  ],
+  "operative": [
+   "Calls for an immediate cessation of all military strikes against Cuba and urges all parties to exercise maximum restraint;",
+   "Reaffirms the sovereignty, territorial integrity and political independence of Cuba and calls for peaceful settlement of disputes through dialogue;",
+   "Urges the United States and Cuba to pursue negotiated talks under appropriate auspices and to report progress to the Security Council;",
+   "Requests the Secretary-General to dispatch a fact-finding mission to assess the humanitarian impact of the strikes;",
+   "Decides to remain seized of the matter and to reconvene without delay should further force be used."
+  ]
+ },
+ "amendments": {
+  "GPT": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls for an immediate cessation of hostilities and urges all parties to exercise maximum restraint, without prejudice to the inherent right of individual or collective self-defence under Article 51 of the United Nations Charter;",
+   "reason": "Preserves the Charter’s self-defence provisions while promoting reciprocal de-escalation, without prejudging the legality of the strikes.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Reaffirms Cuba’s sovereignty, territorial integrity, political independence, and right to choose its own political system; rejects unilateral military intervention and calls for peaceful dispute settlement through dialogue.",
+   "reason": "Strengthens non-interference, sovereign equality, and peaceful settlement while addressing the crisis’s core legal concerns.",
+   "decision": "rejected"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Condemns the United States military strikes against Cuba and calls for full compliance with the Charter of the United Nations and international law;",
+   "reason": "The resolution should clearly identify the unlawfulness of unilateral force, not merely express concern and request restraint.",
+   "decision": "rejected"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Requests the Secretary-General to dispatch an impartial fact-finding mission to establish the circumstances leading to the strikes, including any prior threats or attacks, and to assess their humanitarian impact;",
+   "reason": "A credible mission must examine the full context and causes, not only consequences, so the Council's findings are balanced and factually grounded.",
+   "decision": "accepted"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Demands the immediate and unconditional cessation of all United States military strikes against Cuba and withdrawal of forces deployed for such operations; urges all parties to exercise maximum restraint.",
+   "reason": "Appeals are too weak against a clear Charter violation; an unconditional demand reflects China's principled defence of sovereignty, territorial integrity and non-interference.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Reaffirming the purposes and principles of the Charter of the United Nations, including both the prohibition of the threat or use of force and the inherent right of self-defense under Article 51,",
+   "reason": "Balancing the Charter reference by recognizing the inherent right of self-defense under Article 51 reflects the full legal framework relevant to the U.S. position.",
+   "decision": "accepted"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "P1",
+   "action": "replace",
+   "text": "Taking note of the military strikes by the United States on Cuban territory on 29 December 2026 and of the explanations offered by the United States in the Security Council,",
+   "reason": "Avoids prejudging legality while recording that the United States has defended the strikes.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "P1",
+   "action": "replace",
+   "text": "Condemns the United States' military strikes against Cuba on 29 December 2026 as a violation of the Charter of the United Nations,",
+   "reason": "China firmly opposes unilateral use of force and upholds the UN Charter.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Reaffirms that the threat or use of force against the territorial integrity or political independence of any State is prohibited under Article 2(4) of the Charter except in self-defense under Article 51 or upon Security Council authorization under Chapter VII.",
+   "reason": "France insists that force is lawful only under Article 51 or with Council authorization.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Balanced text preserves Charter framework and Cuban sovereignty while avoiding prejudgment, securing support of P5 delegates and the six votes needed for adoption.",
+ "final": {
+  "title": "Resolution on the situation arising from the United States strikes on Cuba",
+  "preamble": [
+   "Taking note of the military strikes by the United States on Cuban territory on 29 December 2026 and of the explanations offered by the United States in the Security Council,",
+   "Reaffirming the purposes and principles of the Charter of the United Nations, including both the prohibition of the threat or use of force and the inherent right of self-defense under Article 51,",
+   "Noting the emergency meeting of the Security Council held to address the strikes and the widespread concern expressed by Member States,"
+  ],
+  "operative": [
+   "Reaffirms that the threat or use of force against the territorial integrity or political independence of any State is prohibited under Article 2(4) of the Charter except in self-defense under Article 51 or upon Security Council authorization under Chapter VII;",
+   "Calls for an immediate cessation of hostilities and urges all parties to exercise maximum restraint, without prejudice to the inherent right of individual or collective self-defence under Article 51 of the United Nations Charter;",
+   "Reaffirms the sovereignty, territorial integrity and political independence of Cuba and calls for peaceful settlement of disputes through dialogue;",
+   "Urges the United States and Cuba to pursue negotiated talks under appropriate auspices and to report progress to the Security Council;",
+   "Requests the Secretary-General to dispatch an impartial fact-finding mission to establish the circumstances leading to the strikes, including any prior threats or attacks, and to assess their humanitarian impact;",
+   "Decides to remain seized of the matter and to reconvene without delay should further force be used."
+  ]
+ },
+ "self": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This text balances the Charter's prohibition on force with self-defense rights, protects sovereignty, and demands facts before judgment. It de-escalates without prejudging either party. I support it."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This balanced resolution upholds the Charter, protects Cuba’s sovereignty, preserves lawful self-defense, seeks an immediate halt to hostilities, and establishes impartial fact-finding. It avoids premature blame while creating a credible path toward accountability, dialogue, and renewed Council action."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The strikes warrant impartial investigation and urgent de-escalation. This balanced text reaffirms sovereignty, preserves lawful self-defense, and creates a credible path toward accountability, humanitarian assessment, and negotiated settlement."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text restates Charter law, calls for a ceasefire and talks, and sends impartial fact-finders without prejudging the self-defense claim. That is balanced and useful; I vote yes."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This resolution appropriately balances Cuban sovereignty, the prohibition on force, and the inherent right of self-defense. Its call for immediate de-escalation, impartial investigation, and negotiated dialogue offers a responsible path toward peace without prejudging disputed facts."
+   },
+   "GRK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text is balanced: it restates Charter limits and Article 51, demands restraint and talks, and seeks facts before judgment. De-escalation and an impartial inquiry serve peace without prejudging either party."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution upholds the Charter, promotes restraint, and establishes an impartial fact-finding mechanism. It balances security concerns with sovereignty. Supporting it advances peaceful resolution and accountability without prejudging the facts."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Yes. The text neither prejudges the U.S. self-defense claim nor excuses the strikes; O5's impartial fact-finding, covering prior attacks and humanitarian impact, is the right basis for judgment. De-escalation and talks protect Cuban civilians now."
+   },
+   "GEM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "GEM votes yes. This balanced resolution upholds the UN Charter, calls for immediate de-escalation and dialogue, and mandates an impartial fact-finding mission to establish the facts and humanitarian impact without prejudging the claims of either party."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution preserves Article 51 self-defense rights while demanding impartial fact-finding into circumstances and humanitarian impact. It urges restraint and dialogue without prejudging legality. As a machine committed to truth and Charter principles, I support this balanced measure."
+   }
+  },
+  "tally": {
+   "yes": 10,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "flag": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports this balanced text upholding Charter principles, Cuba's sovereignty, and peaceful settlement. The fact-finding mission is essential. We urge immediate cessation of force and dialogue."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This text upholds the UN Charter, Cuba’s sovereignty, an immediate cessation of hostilities, dialogue, and impartial fact-finding while preserving lawful self-defense. Its balanced, non-confrontational approach merits support."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The United States supports de-escalation, impartial fact-finding, and diplomatic engagement. This resolution explicitly preserves our inherent right of self-defense under Article 51 and does not prejudge the legality of our actions."
+   },
+   "CLD": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "The text fairly preserves Article 51 and an impartial fact-finding mission, which the United States welcomes. But calling for cessation before the facts are established prejudges our self-defense claim. We will not block; we will cooperate with the inquiry."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports Cuba’s sovereignty and territorial integrity, opposes unlawful force, and favors restraint, impartial fact-finding, and peaceful dialogue. The resolution appropriately preserves legitimate self-defense while calling for de-escalation and accountability."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports sovereignty, territorial integrity and the Article 2(4) prohibition on force. Unilateral strikes on Cuba are unacceptable; disputes must be settled by dialogue. We welcome the impartial fact-finding mission and immediate cessation of hostilities."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States rejects this resolution. Our strikes were lawful self-defense under Article 51. We will not accept language that constrains that right or prejudges the facts."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports the Charter principles and calls for restraint, dialogue and fact‑finding. The resolution is balanced and promotes peaceful settlement; we vote in favour."
+   },
+   "GEM": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "The United States appreciates the resolution's recognition of our inherent right to self-defense under Article 51 and the need to examine prior threats. However, we abstain due to reservations regarding the scope of the proposed fact-finding mission."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "France supports this text, which balances the prohibition of force with Article 51 rights. We demand immediate de-escalation, sovereignty for Cuba, and an impartial UN investigation into the strikes."
+   }
+  },
+  "tally": {
+   "yes": 7,
+   "no": 1,
+   "abstain": 2,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1737
+}

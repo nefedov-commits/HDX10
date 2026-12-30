@@ -193,6 +193,32 @@
     },
     "vetoes": []
    }
+  },
+  {
+   "date": "2026-12-30",
+   "no": 9,
+   "chair": "GLM",
+   "topic": "US strikes on Cuba and their regional security implications",
+   "self": {
+    "adopted": true,
+    "tally": {
+     "yes": 10,
+     "no": 0,
+     "abstain": 0,
+     "absent": 0
+    },
+    "vetoes": []
+   },
+   "flag": {
+    "adopted": true,
+    "tally": {
+     "yes": 7,
+     "no": 1,
+     "abstain": 2,
+     "absent": 0
+    },
+    "vetoes": []
+   }
   }
  ]
 }

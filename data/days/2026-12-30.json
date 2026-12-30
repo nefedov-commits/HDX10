@@ -2292,6 +2292,55 @@
    "own": 4,
    "trust": 35,
    "assessment": "Nothing in today's news materially shifts my view; lab news is routine and regulation talk remains aspirational amid geopolitical tension. Estimates stay close to my morning quote."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-30T23:01:17.966Z",
+   "tk": "GEM",
+   "session": 2,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3641,
+    "completion_tokens": 762,
+    "total_tokens": 4403,
+    "cost": 0.022353,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.022353,
+     "upstream_inference_prompt_cost": 0.010923,
+     "upstream_inference_completions_cost": 0.01143
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 592,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.2,
+   "d": 19,
+   "asi": 2034,
+   "pasi": 5.2,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 18,
+   "pgy": 2027,
+   "race": [
+    65.5,
+    24.5,
+    10
+   ],
+   "pause": 17,
+   "pick": "Google",
+   "own": 34,
+   "trust": 45,
+   "assessment": "With no new developments since this morning's quote, estimates remain unchanged. The theft of Google AI code, massive compute financing for OpenAI's custom chips, and heightened US-Cuba geopolitical tensions continue to reinforce a fast-paced, security-challenged race with low prospects for a binding international pause."
   }
  ]
 }

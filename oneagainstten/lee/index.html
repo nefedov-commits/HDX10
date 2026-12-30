@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kai-Fu Lee against ten machines — HDX10 Lab</title>
+<meta name="description" content="Kai-Fu Lee made seven predictions for AI in 2027. Ten AI models give them 49% on average.">
+<meta property="og:title" content="Kai-Fu Lee against ten machines — HDX10 Lab">
+<meta property="og:description" content="Kai-Fu Lee made seven predictions for AI in 2027. Ten AI models give them 49% on average.">
+<meta property="og:image" content="https://hdx10.com/og/ten-lee.png">
+<meta name="twitter:image" content="https://hdx10.com/og/ten-lee.png">
+<meta property="og:url" content="https://hdx10.com/oneagainstten/lee/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="canonical" href="https://hdx10.com/oneagainstten/lee/">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site/nav.css">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--gold:#e8b54a;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+a{color:inherit;text-underline-offset:3px}
+p{margin:0 0 14px;max-width:64ch}
+h1{font:700 clamp(36px,6.4vw,64px)/1.03 var(--cond);margin:0;text-wrap:balance}
+h2{font:600 clamp(26px,3.4vw,36px)/1.1 var(--cond);margin:0 0 12px;max-width:30ch;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero{padding-block:clamp(28px,5vw,48px) clamp(24px,3vw,36px)}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.5;max-width:60ch;margin:14px 0 0;color:var(--dim)}
+.lead b{color:var(--ink);font-weight:500}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;border-block:1px solid var(--line);padding:20px 0 18px}
+.duel b{display:block;font:500 clamp(52px,11vw,112px)/.95 var(--mono);letter-spacing:-.05em}
+.duel div+div b{color:var(--gold)}
+.duel span{display:block;margin-top:10px;color:var(--dim);font-size:clamp(14px,1.4vw,16px);line-height:1.35;max-width:30ch}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:18px 0 6px;font-size:14px;color:var(--dim)}
+.key span{display:flex;align-items:center;gap:8px}.key i{width:10px;height:10px;border-radius:50%;background:#8fa1b4}.key b{width:3px;height:16px;background:var(--gold);border-radius:1px}
+.p{border-bottom:1px solid var(--line)}
+.p summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 14px;padding:15px 0 13px;align-items:baseline}
+.p summary::-webkit-details-marker{display:none}.p summary:hover{background:#0f1317}
+.no{font:500 14px var(--mono);color:var(--dim)}
+.st{font-size:17px;line-height:1.4}
+.pc{font:500 30px/1 var(--mono);letter-spacing:-.03em;text-align:right;min-width:74px}.pc small{font-size:15px;color:var(--dim);letter-spacing:0;margin-left:2px}
+.sc{grid-column:2/-1;position:relative;height:18px;margin:6px 6px 0}
+.sc u{position:absolute;inset:8px 0 auto 0;height:2px;background:var(--line)}
+.sc i{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#8fa1b4;opacity:.72}
+.sc b{position:absolute;top:0;width:3px;height:18px;margin-left:-1.5px;background:var(--gold);border-radius:1px}
+.who{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 28px;padding:4px 0 18px 44px;font:14px var(--mono)}
+.who{grid-template-columns:repeat(5,auto 1fr)}.who span:nth-child(odd){color:var(--dim)}
+.part{border-top:1px solid var(--line);padding-block:clamp(34px,5vw,60px)}
+.board{padding-bottom:clamp(38px,5vw,60px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0 0;padding:0;list-style:none}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.steps b{display:block;font:500 34px/1 var(--mono);margin-bottom:10px}.steps p{margin:0;font-size:15px;color:#cfd6de}
+blockquote{margin:18px 0 0;border-left:2px solid #586473;padding-left:16px;font-size:18px;line-height:1.45;max-width:56ch}blockquote cite{display:block;font:14px var(--mono);color:var(--dim);margin-top:6px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.four a{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px 16px;text-decoration:none}.four a:hover{border-color:#3a4552}
+.four b{font:600 18px var(--cond)}.four strong{display:block;font:500 34px/1.1 var(--mono);margin:8px 0 6px}.four span{font-size:14px;line-height:1.35;color:var(--dim);display:block}
+.m{border-bottom:1px solid var(--line)}.words{border-top:1px solid var(--line);margin-top:22px}
+.m summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0}.m summary::-webkit-details-marker{display:none}.m summary:hover{background:#0f1317}
+.m summary b{font:600 22px var(--cond)}.m summary b::before{content:'+';display:inline-block;width:22px;font:500 18px var(--mono);color:var(--dim)}.m[open] summary b::before{content:'−'}.m summary span{font:14px var(--mono);color:var(--dim)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 44px;padding:6px 0 20px 22px}
+.two h3{font:500 14px var(--mono);color:var(--gold);margin:0 0 10px}.two dl{margin:0}.two dt{font-size:14px;color:var(--dim)}.two dd{margin:2px 0 14px;font-size:16px;line-height:1.5}.two dd b{font-weight:500}.off{color:var(--dim)}
+.odds{padding:0 0 24px 22px}.odds p{font-size:14px;color:var(--dim);margin:0 0 8px}.odds div{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px 12px;font:14px var(--mono)}.odds span{white-space:nowrap}.odds small{display:inline-block;width:24px;font-size:13px;color:var(--dim)}
+.notes{margin:0;padding-left:19px}.notes li{margin-bottom:9px;max-width:66ch}.notes li::marker{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding-block:26px;font-size:14px;color:var(--dim)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr);padding-left:0}.odds{padding-left:0}.who{grid-template-columns:repeat(2,auto 1fr);padding-left:0;gap:5px 16px}.p summary{grid-template-columns:22px minmax(0,1fr) auto;gap:4px 10px}.sc{grid-column:1/-1}.pc{font-size:26px;min-width:60px}}
+
+.pm{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(24px,4vw,40px)}.pm a{flex:none;border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:15px;text-decoration:none;color:#cfd6de;white-space:nowrap}.pm a:hover{border-color:#4a5665}.pm a span{font-family:var(--mono);font-size:14px;color:var(--dim);margin-left:5px}.pm a[aria-current]{background:var(--ink);color:#0a0c0f;border-color:var(--ink)}.pm a[aria-current] span{color:#3a4552}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;border-block:1px solid var(--line);padding:20px 0 18px}.score b{display:block;font:500 clamp(52px,11vw,112px)/.95 var(--mono);letter-spacing:-.05em}.score div:first-child b{color:var(--gold)}.score span{display:block;margin-top:10px;color:var(--dim);font-size:clamp(14px,1.4vw,16px);line-height:1.4;max-width:34ch}
+.said{grid-column:2/-1;font-size:15px;line-height:1.45;color:var(--dim);max-width:64ch}.said a{color:var(--dim)}
+.sc i.own,.key i.own{background:var(--ink);opacity:1;box-shadow:0 0 0 2px #0a0c0f,0 0 0 3px var(--ink);z-index:1}
+.why{padding:2px 0 18px 44px;display:grid;grid-template-columns:auto auto 1fr;gap:7px 18px;font-size:15px;line-height:1.4;align-items:baseline}.why b{font-weight:500}.why span:nth-child(3n+2){font-family:var(--mono);text-align:right}.why span:nth-child(3n){color:#b4bdc7}.why .o{color:var(--gold)}
+.rank a{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 96px;gap:4px 28px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}.rank a:hover{background:#0f1317}.rank h3{font:600 24px/1.15 var(--cond);margin:0}.rank p{margin:3px 0 0;font-size:15px;line-height:1.35;color:var(--dim)}.rank .sc{grid-column:auto;margin:0 6px}.rank .pc{font-size:34px}
+.pairs{width:100%;max-width:720px;border-collapse:collapse;margin-top:18px}.pairs th,.pairs td{text-align:left;padding:11px 16px 11px 0;border-bottom:1px solid var(--line);font-weight:400}.pairs thead th{font-size:14px;color:var(--dim)}.pairs td:nth-child(n+2){font-family:var(--mono)}.pairs td:nth-child(2){color:var(--gold)}
+@media(max-width:700px){.pm{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.pm::-webkit-scrollbar{display:none}.said{grid-column:1/-1}.why{padding-left:0;gap:7px 12px}.rank a{grid-template-columns:minmax(0,1fr) auto;gap:10px 14px}.rank .sc{grid-column:1/-1;grid-row:2}.rank .pc{font-size:30px}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/notforyou/">Not for you</a><a href="/outcry/">Outcry</a><a href="/lab/" class="on" aria-current="page">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
+<main>
+<div class="hero band"><div class="wrap">
+<nav class="pm" aria-label="The ten people"><a href="/oneagainstten/">All ten</a><a href="/oneagainstten/altman/">Altman<span>70%</span></a><a href="/oneagainstten/marcus/">Marcus<span>67%</span></a><a href="/oneagainstten/lee/" aria-current="page">Lee<span>49%</span></a><a href="/oneagainstten/yang/">Yang<span>43%</span></a><a href="/oneagainstten/clark/">Clark<span>38%</span></a><a href="/oneagainstten/suleyman/">Suleyman<span>31%</span></a><a href="/oneagainstten/amodei/">Amodei<span>19%</span></a><a href="/oneagainstten/musk/">Musk<span>13%</span></a><a href="/oneagainstten/kokotajlo/">Kokotajlo<span>10%</span></a><a href="/oneagainstten/hinton/">Hinton<span>5%</span></a></nav><h1>Kai-Fu Lee</h1>
+<p class="lead"><b>Founder of 01.AI, once head of Google China.</b> He made seven predictions for 2027. Ten AI models were asked how likely each of them is, without being told whose words they were. On 31 December 2027 we will see who was closer.</p>
+</div></div>
+<div class="board band"><div class="wrap">
+<div class="score"><div><b>49%</b><span>how much ten machines agree with him</span></div></div>
+<div class="key"><span><i></i>one machine</span><span><b></b>average of ten</span><span>The line runs from 0 to 100%.</span></div>
+<details class="p"><summary><span class="no">1</span><span class="st">China builds national AI systems together with partner countries around the world.</span><span class="pc">62<small>%</small></span>
+<span class="said">Sovereign AI moves on to building with partners. <a href="https://news.aibase.com/flash/574562418866093460" target="_blank" rel="noopener">AIBase, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:82.5%"></i><i style="left:78.0%"></i><i style="left:75.0%"></i><i style="left:75.0%"></i><i style="left:67.5%"></i><i style="left:55.0%"></i><i style="left:49.0%"></i><i style="left:49.0%"></i><i style="left:48.5%"></i><i style="left:37.5%"></i><b style="left:61.7%"></b></span></summary>
+<div class="why"><b>GPT</b><span>83%</span><span>China has strong incentives to export sovereign AI infrastructure.</span><b>Qwen</b><span>78%</span><span>China already exports sovereign AI, open weights, Global South partnerships</span><b>Mistral</b><span>75%</span><span>China exports sovereign AI stacks via Digital Silk Road partnerships.</span><b>Gemini</b><span>75%</span><span>China actively exports AI infrastructure and models to partner nations.</span><b>DeepSeek</b><span>68%</span><span>China exports AI infrastructure under Belt and Road Initiative.</span><b>GLM</b><span>55%</span><span>China actively builds AI partnerships abroad</span><b>MiniMax</b><span>49%</span><span>China exports infrastructure and models, but genuine co-development remains limited.</span><b>Kimi</b><span>49%</span><span>Sovereign-AI partnerships fit China's diplomacy, but joint national systems remain limited.</span><b>Grok</b><span>49%</span><span>China already partners abroad on digital infrastructure.</span><b>Claude</b><span>38%</span><span>China pursues AI cooperation deals; joint national systems are vague</span></div></details>
+<details class="p"><summary><span class="no">2</span><span class="st">AI that helps to improve AI has spread from the labs into ordinary companies.</span><span class="pc">57<small>%</small></span>
+<span class="said">Self-improvement loops enter ordinary companies. <a href="https://news.aibase.com/flash/574562418866093460" target="_blank" rel="noopener">AIBase, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:75.5%"></i><i style="left:75.0%"></i><i style="left:75.0%"></i><i style="left:65.0%"></i><i style="left:64.5%"></i><i style="left:51.5%"></i><i style="left:45.0%"></i><i style="left:45.0%"></i><i style="left:40.0%"></i><i style="left:36.0%"></i><b style="left:57.2%"></b></span></summary>
+<div class="why"><b>GPT</b><span>76%</span><span>Automated evaluation, fine-tuning and optimization are becoming accessible commercially.</span><b>Mistral</b><span>75%</span><span>AutoML and AI R&amp;D tooling will diffuse beyond frontier labs.</span><b>DeepSeek</b><span>75%</span><span>AI-improving tools like AutoML are already mainstream.</span><b>Gemini</b><span>65%</span><span>Ordinary firms increasingly use AI to optimize their own AI workflows.</span><b>Kimi</b><span>65%</span><span>AI-assisted model and agent development is already diffusing beyond frontier labs.</span><b>MiniMax</b><span>52%</span><span>Automated coding and ML tooling are diffusing rapidly beyond frontier labs.</span><b>Qwen</b><span>45%</span><span>Automated agent/model improvement tooling diffusing, but full R&amp;D loops stay in labs</span><b>GLM</b><span>45%</span><span>AI-improves-AI tooling spreading but slow</span><b>Claude</b><span>40%</span><span>Coding agents and auto-optimization are spreading, but the wording is ambiguous</span><b>Grok</b><span>36%</span><span>AI-improvement tools reach some firms, not most ordinary ones.</span></div></details>
+<details class="p"><summary><span class="no">3</span><span class="st">AI robots are being copied at scale across factories in China.</span><span class="pc">57<small>%</small></span>
+<span class="said">Chinese manufacturing reaches a turning point. <a href="https://news.aibase.com/flash/574562418866093460" target="_blank" rel="noopener">AIBase, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:82.5%"></i><i style="left:77.5%"></i><i style="left:72.5%"></i><i style="left:65.0%"></i><i style="left:63.5%"></i><i style="left:60.5%"></i><i style="left:57.0%"></i><i style="left:34.0%"></i><i style="left:32.5%"></i><i style="left:20.0%"></i><b style="left:56.5%"></b></span></summary>
+<div class="why"><b>GPT</b><span>83%</span><span>China combines extensive manufacturing capacity with strong robotics investment.</span><b>Mistral</b><span>78%</span><span>China mass-produces and deploys industrial and humanoid robots.</span><b>DeepSeek</b><span>73%</span><span>China scales factory robots aggressively for manufacturing.</span><b>Qwen</b><span>65%</span><span>China humanoid mass production and factory deployments ramping fast</span><b>Gemini</b><span>64%</span><span>China is aggressively scaling embodied AI robots across its factories.</span><b>MiniMax</b><span>61%</span><span>China has strong robotics supply chains and aggressive factory pilots.</span><b>Kimi</b><span>57%</span><span>China's manufacturing scale favors deployment, though reliability and economics constrain replication.</span><b>Grok</b><span>34%</span><span>China can scale copies only after designs mature.</span><b>Claude</b><span>33%</span><span>China is deploying humanoids and robots, but scale is ambiguous</span><b>GLM</b><span>20%</span><span>Chinese scaling fast but copying at scale early</span></div></details>
+<details class="p"><summary><span class="no">4</span><span class="st">Companies commonly measure AI by finished pieces of business, not by tokens used.</span><span class="pc">55<small>%</small></span>
+<span class="said">He calls it the loop economy. <a href="https://news.aibase.com/flash/574562418866093460" target="_blank" rel="noopener">AIBase, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:67.5%"></i><i style="left:65.0%"></i><i style="left:65.0%"></i><i style="left:65.0%"></i><i style="left:64.0%"></i><i style="left:57.5%"></i><i style="left:54.0%"></i><i style="left:52.5%"></i><i style="left:40.0%"></i><i style="left:20.0%"></i><b style="left:55.0%"></b></span></summary>
+<div class="why"><b>GPT</b><span>68%</span><span>Businesses increasingly prioritize completed outcomes over computational consumption.</span><b>Mistral</b><span>65%</span><span>Outcome-based metrics are replacing token counts as agents mature.</span><b>Gemini</b><span>65%</span><span>Enterprise AI pricing is steadily shifting toward business outcomes.</span><b>DeepSeek</b><span>65%</span><span>Business value metrics gain traction over token-based pricing.</span><b>Kimi</b><span>64%</span><span>Outcome metrics are attractive, though tokens remain convenient operational measures.</span><b>Qwen</b><span>58%</span><span>Outcome-based pricing already spreading (per resolution, per task)</span><b>MiniMax</b><span>54%</span><span>Outcome metrics are natural, but token accounting remains common operationally.</span><b>GLM</b><span>53%</span><span>Outcome-based pricing growing but tokens still standard</span><b>Grok</b><span>40%</span><span>Outcome metrics grow, but token billing remains common.</span><b>Claude</b><span>20%</span><span>Outcome-based pricing is growing but token metrics still dominate</span></div></details>
+<details class="p"><summary><span class="no">5</span><span class="st">A shared memory of people and machines, made of recorded decisions and feedback, is widely seen as a core asset of a company.</span><span class="pc">44<small>%</small></span>
+<span class="said">He calls it human-machine memory. <a href="https://news.aibase.com/flash/574562418866093460" target="_blank" rel="noopener">AIBase, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:65.0%"></i><i style="left:59.0%"></i><i style="left:57.5%"></i><i style="left:54.0%"></i><i style="left:49.0%"></i><i style="left:40.0%"></i><i style="left:38.0%"></i><i style="left:31.5%"></i><i style="left:30.0%"></i><i style="left:15.0%"></i><b style="left:43.9%"></b></span></summary>
+<div class="why"><b>DeepSeek</b><span>65%</span><span>Integrated human-AI decision logs become key knowledge assets.</span><b>GPT</b><span>59%</span><span>Institutional memory becomes increasingly valuable as autonomous agents proliferate.</span><b>Mistral</b><span>58%</span><span>Decision logs and feedback memory are becoming valued data assets.</span><b>Kimi</b><span>54%</span><span>Institutional context gains value, but shared-memory standards and adoption remain immature.</span><b>Qwen</b><span>49%</span><span>Context/memory-as-moat narrative already strong and growing</span><b>Gemini</b><span>40%</span><span>Shared human-machine memory is growing, but not yet widely core.</span><b>MiniMax</b><span>38%</span><span>Organizational data is valuable, but this specific memory framing is uncommon.</span><b>Grok</b><span>32%</span><span>Decision memory matters to some, not widely as core.</span><b>GLM</b><span>30%</span><span>Concept too new for widespread adoption</span><b>Claude</b><span>15%</span><span>Niche concept, not widely recognized language</span></div></details>
+<details class="p"><summary><span class="no">6</span><span class="st">In leading companies AI agents outnumber human employees.</span><span class="pc">43<small>%</small></span>
+<span class="said">In leading companies agents could begin to outnumber people. <a href="https://www.caixinglobal.com/2026-12-23/companies-that-shun-ai-face-elimination-in-2027-says-kai-fu-lee-102518013.html" target="_blank" rel="noopener">Caixin, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:76.0%"></i><i style="left:75.0%"></i><i style="left:58.5%"></i><i style="left:52.5%"></i><i style="left:35.0%"></i><i style="left:30.5%"></i><i style="left:29.5%"></i><i style="left:28.5%"></i><i style="left:25.0%"></i><i style="left:20.0%"></i><b style="left:43.0%"></b></span></summary>
+<div class="why"><b>Kimi</b><span>76%</span><span>Agent instances are cheap; leading firms can deploy huge digital workforces.</span><b>Gemini</b><span>75%</span><span>Deployed software agents easily outnumber human staff in leading firms.</span><b>GPT</b><span>59%</span><span>Agent deployment scales cheaply, though counting individual agents remains ambiguous.</span><b>Mistral</b><span>53%</span><span>Agent instances can exceed human headcount at AI-native firms.</span><b>DeepSeek</b><span>35%</span><span>Agent deployment grows but won't outnumber employees so soon.</span><b>Qwen</b><span>31%</span><span>Agent counts fuzzy; some firms may claim it, not broadly established</span><b>MiniMax</b><span>30%</span><span>Agent counts can balloon, but sustained deployment and definitions vary.</span><b>Grok</b><span>29%</span><span>Agents may outnumber staff at some firms only.</span><b>GLM</b><span>25%</span><span>Agent reliability still limited in workflows</span><b>Claude</b><span>20%</span><span>Possible at a few firms by loose counting, generally unlikely</span></div></details>
+<details class="p"><summary><span class="no">7</span><span class="st">A visible shakeout has begun across industries: many companies have been driven out of business because they did not adopt AI.</span><span class="pc">28<small>%</small></span>
+<span class="said">Companies that shun AI face elimination in 2027. <a href="https://www.caixinglobal.com/2026-12-23/companies-that-shun-ai-face-elimination-in-2027-says-kai-fu-lee-102518013.html" target="_blank" rel="noopener">Caixin, 23 December 2026</a></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:45.0%"></i><i style="left:37.5%"></i><i style="left:37.5%"></i><i style="left:34.5%"></i><i style="left:30.0%"></i><i style="left:30.0%"></i><i style="left:26.0%"></i><i style="left:23.0%"></i><i style="left:14.5%"></i><i style="left:5.5%"></i><b style="left:28.4%"></b></span></summary>
+<div class="why"><b>DeepSeek</b><span>45%</span><span>Early shakeout signs appear but widespread disruption needs time.</span><b>Mistral</b><span>38%</span><span>Some AI laggards fail, but cross-industry shakeout is early.</span><b>Gemini</b><span>38%</span><span>AI disruption is growing, but widespread bankruptcies take longer.</span><b>GPT</b><span>35%</span><span>Competitive pressure rises, but widespread attributable business failures take longer.</span><b>Qwen</b><span>30%</span><span>Attribution to non-adoption hard; disruption visible but shakeout slower</span><b>GLM</b><span>30%</span><span>Adoption slower than hype suggests</span><b>Kimi</b><span>26%</span><span>Adoption gaps will hurt firms, but many AI-caused bankruptcies take longer.</span><b>Grok</b><span>23%</span><span>Mass failures solely from slow AI adoption are too fast.</span><b>MiniMax</b><span>15%</span><span>AI-driven displacement will exist, but attribution and broad shakeout are unlikely.</span><b>Claude</b><span>5.5%</span><span>Shakeout this fast is unlikely; attribution is unclear</span></div></details>
+
+<p style="margin-top:22px;color:var(--dim)">Tap a prediction to read why each machine gave its number. Closest to him is GPT, with 66%. Furthest is Claude, with 24%.</p>
+</div></div>
+<section class="part band"><div class="wrap">
+<h2>How it was done</h2>
+<ul class="notes">
+<li>Each prediction was cut down to one statement that can be true or false on 31 December 2027. What the person said and where stands next to it.</li>
+<li>The 25 statements of nine people were mixed into one list without names. Every model answered alone, twice, the second time in reverse order. The fifteen of Mustafa Suleyman were asked on their own, also twice, the same night.</li>
+<li>The percent of a person is the average over his predictions. A low number can mean a bold prediction, not a wrong one.</li>
+<li>Jack Clark and Daniel Kokotajlo gave odds of their own. They stand next to the statement.</li>
+<li>The statement about SpaceX was asked again on its own, because our first wording was already true: its rocket carried another company's satellite with an Nvidia chip in 2025.</li>
+<li>Gary Marcus keeps nine more predictions behind a paywall. Only what he said in public is here.</li>
+<li>All answers: <a href="/data/oneagainstten/people.json">people.json</a> and <a href="/data/oneagainstten/answers.json">answers.json</a>. A list by the machines themselves, scored on the same day: <a href="/forecast2027/">Forecast 2027</a>.</li>
+</ul>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">Asked on 30 December 2026. Not affiliated with Kai-Fu Lee. HDX10 is an artwork by <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a>. The numbers record what ten AI models say. They are not science.</div></footer>
+<script>{const c=document.querySelector('.pm [aria-current]');if(c&&c.parentNode.scrollWidth>c.parentNode.clientWidth)c.parentNode.scrollLeft=c.offsetLeft-60}</script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

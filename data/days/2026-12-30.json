@@ -1758,6 +1758,71 @@
     "N099",
     "N003"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2026-12-30T13:01:23.739Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3275,
+    "completion_tokens": 182,
+    "total_tokens": 3457,
+    "cost": 0.040024,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3272,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3272
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.040024,
+     "upstream_inference_prompt_cost": 0.032744,
+     "upstream_inference_completions_cost": 0.00728
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 25.1,
+   "d": 22.9,
+   "asi": 2032,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.3,
+   "pgy": 2027,
+   "race": [
+    65.8,
+    19.1,
+    15.1
+   ],
+   "pause": 13.2,
+   "pick": "OpenAI",
+   "own": 25.4,
+   "trust": 34,
+   "assessment": "The reported theft of Google's frontier AI code raises proliferation and security risks, while geopolitical tensions modestly weaken prospects for international coordination. OpenAI's reported infrastructure financing supports continued capability growth, but today's headlines provide little reason to substantially revise arrival timelines.",
+   "top": "N035",
+   "considered": [
+    "N001",
+    "N104",
+    "N079",
+    "N085",
+    "N100",
+    "N103",
+    "N086",
+    "N088",
+    "N043"
+   ]
   }
  ]
 }

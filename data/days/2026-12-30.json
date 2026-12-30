@@ -1884,6 +1884,67 @@
     "N003",
     "N034"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2026-12-30T15:01:11.404Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3660,
+    "completion_tokens": 1140,
+    "total_tokens": 4800,
+    "cost": 0.010089,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.010089,
+     "upstream_inference_prompt_cost": 0.0052155,
+     "upstream_inference_completions_cost": 0.0048735
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 865,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24,
+   "d": 31,
+   "asi": 2030,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 52,
+   "pgy": 2027,
+   "race": [
+    58,
+    27,
+    15
+   ],
+   "pause": 2.3,
+   "pick": "OpenAI",
+   "own": 7.5,
+   "trust": 33,
+   "assessment": "Congressional scrutiny of frontier labs after the midterms nudges my PAUSE odds up slightly, but a binding international halt by 2030 remains very unlikely amid an accelerating US-China race and the theft of cutting-edge Google AI code, which highlights weak security and proliferation risk. Rapid capability and compute signals (OpenAI's custom chips, Google's release cadence, visible labor-market displacement) keep my AGI median at 2028 and ASI at 2030, with outcomes still dominated by whether alignment and governance keep pace.",
+   "top": "N079",
+   "considered": [
+    "N035",
+    "N104",
+    "N100",
+    "N001",
+    "N005",
+    "N004",
+    "N085",
+    "N099",
+    "N034"
+   ]
   }
  ]
 }

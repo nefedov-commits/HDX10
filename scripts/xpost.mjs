@@ -184,6 +184,13 @@ if (MODE === 'draft') { console.log(draft); console.log(`\n(${wlen(draft || '')}
 if (draft && wlen(draft) > 280) { console.log('draft too long'); process.exit(0); }
 if (!CID || !CSECRET) { console.log('X secrets not set, skipping'); process.exit(0); }
 
+// after a failure wait 3, 6, 12, then 24 hours: knocking on every tick looks like an attack and can get the account locked
+const last = readJSON(STATUS, null);
+if (MODE === 'auto' && last && last.ok === false && last.tried) {
+  const next = Date.parse(last.tried) + Math.min(24, 3 * 2 ** ((last.fails || 1) - 1)) * 3600e3;
+  if (Date.now() < next) { console.log(`X failed ${last.fails} time(s), next try after ${new Date(next).toISOString()}`); process.exit(0); }
+}
+
 const status = { mode: MODE, at: new Date().toISOString(), day: day && day.date, draft };
 try {
   if (MODE === 'check') {
@@ -220,7 +227,7 @@ try {
     }
   } else { process.exit(0); }
 } catch (e) {
-  Object.assign(status, { ok: false, error: String(e.message || e) });
+  Object.assign(status, { ok: false, error: String(e.message || e), tried: new Date().toISOString(), fails: ((last && last.ok === false && last.fails) || 0) + 1 });
   console.log(status.error);
 }
 writeJSON(STATUS, status);

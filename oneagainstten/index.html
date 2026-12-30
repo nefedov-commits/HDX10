@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Against Ten — HDX10 Lab</title>
+<meta name="description" content="Mustafa Suleyman of Microsoft AI made 15 predictions for AI in 2027. Ten AI models expect 4.6 of them to come true. Scored on 31 December 2027.">
+<meta property="og:title" content="One Against Ten — HDX10 Lab">
+<meta property="og:description" content="Mustafa Suleyman of Microsoft AI made 15 predictions for AI in 2027. Ten AI models expect 4.6 of them to come true. Scored on 31 December 2027.">
+<meta property="og:image" content="https://hdx10.com/og/oneagainstten.png">
+<meta name="twitter:image" content="https://hdx10.com/og/oneagainstten.png">
+<meta property="og:url" content="https://hdx10.com/oneagainstten/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@hdx10index">
+<link rel="canonical" href="https://hdx10.com/oneagainstten/">
+<link rel="alternate" type="application/rss+xml" title="HDX10" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site/nav.css">
+<style>
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#12161b;--line:#232a33;--ink:#e8edf2;--dim:#8a95a3;--gold:#e8b54a;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--cond:'IBM Plex Sans Condensed','Arial Narrow',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 'IBM Plex Sans',system-ui,sans-serif;overflow-x:clip}
+.band{padding-inline:max(4vw,16px)}.wrap{max-width:1040px;margin:0 auto}
+a{color:inherit;text-underline-offset:3px}
+p{margin:0 0 14px;max-width:64ch}
+h1{font:700 clamp(36px,6.4vw,64px)/1.03 var(--cond);margin:0;text-wrap:balance}
+h2{font:600 clamp(26px,3.4vw,36px)/1.1 var(--cond);margin:0 0 12px;max-width:30ch;text-wrap:balance}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero{padding-block:clamp(28px,5vw,48px) clamp(24px,3vw,36px)}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.5;max-width:60ch;margin:14px 0 0;color:var(--dim)}
+.lead b{color:var(--ink);font-weight:500}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;border-block:1px solid var(--line);padding:20px 0 18px}
+.duel b{display:block;font:500 clamp(52px,11vw,112px)/.95 var(--mono);letter-spacing:-.05em}
+.duel div+div b{color:var(--gold)}
+.duel span{display:block;margin-top:10px;color:var(--dim);font-size:clamp(14px,1.4vw,16px);line-height:1.35;max-width:30ch}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:18px 0 6px;font-size:14px;color:var(--dim)}
+.key span{display:flex;align-items:center;gap:8px}.key i{width:10px;height:10px;border-radius:50%;background:#8fa1b4}.key b{width:3px;height:16px;background:var(--gold);border-radius:1px}
+.p{border-bottom:1px solid var(--line)}
+.p summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 14px;padding:15px 0 13px;align-items:baseline}
+.p summary::-webkit-details-marker{display:none}.p summary:hover{background:#0f1317}
+.no{font:500 14px var(--mono);color:var(--dim)}
+.st{font-size:17px;line-height:1.4}
+.pc{font:500 30px/1 var(--mono);letter-spacing:-.03em;text-align:right;min-width:74px}.pc small{font-size:15px;color:var(--dim);letter-spacing:0;margin-left:2px}
+.sc{grid-column:2/-1;position:relative;height:18px;margin:6px 6px 0}
+.sc u{position:absolute;inset:8px 0 auto 0;height:2px;background:var(--line)}
+.sc i{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#8fa1b4;opacity:.72}
+.sc b{position:absolute;top:0;width:3px;height:18px;margin-left:-1.5px;background:var(--gold);border-radius:1px}
+.who{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:4px 28px;padding:4px 0 18px 44px;font:14px var(--mono)}
+.who{grid-template-columns:repeat(5,auto 1fr)}.who span:nth-child(odd){color:var(--dim)}
+.part{border-top:1px solid var(--line);padding-block:clamp(34px,5vw,60px)}
+.board{padding-bottom:clamp(38px,5vw,60px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0 0;padding:0;list-style:none}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.steps b{display:block;font:500 34px/1 var(--mono);margin-bottom:10px}.steps p{margin:0;font-size:15px;color:#cfd6de}
+blockquote{margin:18px 0 0;border-left:2px solid #586473;padding-left:16px;font-size:18px;line-height:1.45;max-width:56ch}blockquote cite{display:block;font:14px var(--mono);color:var(--dim);margin-top:6px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.four a{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px 16px;text-decoration:none}.four a:hover{border-color:#3a4552}
+.four b{font:600 18px var(--cond)}.four strong{display:block;font:500 34px/1.1 var(--mono);margin:8px 0 6px}.four span{font-size:14px;line-height:1.35;color:var(--dim);display:block}
+.notes{margin:0;padding-left:19px}.notes li{margin-bottom:9px;max-width:66ch}.notes li::marker{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding-block:26px;font-size:14px;color:var(--dim)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.who{grid-template-columns:repeat(2,auto 1fr);padding-left:0;gap:5px 16px}.p summary{grid-template-columns:22px minmax(0,1fr) auto;gap:4px 10px}.sc{grid-column:1/-1}.pc{font-size:26px;min-width:60px}}
+</style>
+</head>
+<body>
+<nav class="sitenav" aria-label="HDX10"><a class="brand" href="/">HDX10</a><span class="links"><a href="/">Exchange</a><a href="/self/">Self</a><a href="/deep/">Deep Time</a><a href="/notforyou/">Not for you</a><a href="/outcry/">Outcry</a><a href="/lab/" class="on" aria-current="page">Lab</a><a href="/weekly/">Weekly</a></span><a class="fx" href="https://x.com/intent/follow?screen_name=hdx10index" target="_blank" rel="noopener">Follow on X</a></nav>
+<main>
+<div class="hero band"><div class="wrap">
+<h1>One Against Ten</h1>
+<p class="lead">On 29 December 2026 <b>Mustafa Suleyman, who runs AI at Microsoft</b>, published <a href="https://x.com/mustafasuleyman/status/2137942334503370810" target="_blank" rel="noopener">fifteen predictions for AI in 2027</a>. The next night ten AI models were asked how likely each of them is. On 31 December 2027 we will see who was closer.</p>
+</div></div>
+<div class="board band"><div class="wrap">
+<div class="duel"><div><b>15</b><span>things he says will happen by the end of 2027</span></div><div><b>4.6</b><span>of them will, by the machines' own odds</span></div></div>
+<div class="key"><span><i></i>one machine</span><span><b></b>average of ten</span><span>The line runs from 0 to 100%. Tap a prediction to see all ten.</span></div>
+<details class="p"><summary><span class="no">5</span><span class="st">AI designs proteins, antibodies and gene therapies faster than laboratories can test them, and testing is widely named as the main bottleneck.</span><span class="pc">72<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:88.0%"></i><i style="left:86.0%"></i><i style="left:85.0%"></i><i style="left:81.5%"></i><i style="left:78.0%"></i><i style="left:77.0%"></i><i style="left:75.0%"></i><i style="left:70.0%"></i><i style="left:50.0%"></i><i style="left:25.0%"></i><b style="left:71.5%"></b></span></summary>
+<div class="who"><span>Qwen</span><span>88%</span><span>MiniMax</span><span>86%</span><span>Mistral</span><span>85%</span><span>GPT</span><span>82%</span><span>Grok</span><span>78%</span><span>Kimi</span><span>77%</span><span>Gemini</span><span>75%</span><span>DeepSeek</span><span>70%</span><span>GLM</span><span>50%</span><span>Claude</span><span>25%</span></div></details>
+<details class="p"><summary><span class="no">4</span><span class="st">Most leading labs give access to their strongest general models only after checking who the customer is and how risky the use may be.</span><span class="pc">58<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:85.0%"></i><i style="left:80.0%"></i><i style="left:78.0%"></i><i style="left:72.0%"></i><i style="left:70.0%"></i><i style="left:63.5%"></i><i style="left:57.5%"></i><i style="left:40.0%"></i><i style="left:25.0%"></i><i style="left:11.0%"></i><b style="left:58.2%"></b></span></summary>
+<div class="who"><span>Mistral</span><span>85%</span><span>DeepSeek</span><span>80%</span><span>MiniMax</span><span>78%</span><span>Grok</span><span>72%</span><span>GLM</span><span>70%</span><span>Qwen</span><span>64%</span><span>Kimi</span><span>58%</span><span>GPT</span><span>40%</span><span>Gemini</span><span>25%</span><span>Claude</span><span>11%</span></div></details>
+<details class="p"><summary><span class="no">3</span><span class="st">The best open-weight models are further behind the best closed models than they were at the end of 2026.</span><span class="pc">46<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:67.5%"></i><i style="left:57.0%"></i><i style="left:50.0%"></i><i style="left:48.5%"></i><i style="left:46.5%"></i><i style="left:45.0%"></i><i style="left:43.5%"></i><i style="left:37.5%"></i><i style="left:35.0%"></i><i style="left:32.5%"></i><b style="left:46.3%"></b></span></summary>
+<div class="who"><span>Mistral</span><span>68%</span><span>GPT</span><span>57%</span><span>DeepSeek</span><span>50%</span><span>Qwen</span><span>48%</span><span>Kimi</span><span>46%</span><span>Grok</span><span>45%</span><span>MiniMax</span><span>44%</span><span>GLM</span><span>38%</span><span>Gemini</span><span>35%</span><span>Claude</span><span>32%</span></div></details>
+<details class="p"><summary><span class="no">15</span><span class="st">A tax on AI tokens or on AI computing is formally proposed as a bill in the United States Congress.</span><span class="pc">40<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:60.0%"></i><i style="left:60.0%"></i><i style="left:52.0%"></i><i style="left:45.0%"></i><i style="left:40.0%"></i><i style="left:37.5%"></i><i style="left:34.0%"></i><i style="left:27.5%"></i><i style="left:22.5%"></i><i style="left:19.0%"></i><b style="left:39.8%"></b></span></summary>
+<div class="who"><span>Grok</span><span>60%</span><span>DeepSeek</span><span>60%</span><span>GPT</span><span>52%</span><span>Gemini</span><span>45%</span><span>Mistral</span><span>40%</span><span>Qwen</span><span>38%</span><span>Kimi</span><span>34%</span><span>Claude</span><span>28%</span><span>GLM</span><span>22%</span><span>MiniMax</span><span>19%</span></div></details>
+<details class="p"><summary><span class="no">1</span><span class="st">The top three AI labs together use at least 3 gigawatts of computing power for training, and are clearly pulling away from everyone else.</span><span class="pc">39<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:58.5%"></i><i style="left:54.5%"></i><i style="left:50.0%"></i><i style="left:50.0%"></i><i style="left:47.5%"></i><i style="left:32.5%"></i><i style="left:30.0%"></i><i style="left:30.0%"></i><i style="left:21.0%"></i><i style="left:20.0%"></i><b style="left:39.4%"></b></span></summary>
+<div class="who"><span>Kimi</span><span>58%</span><span>GPT</span><span>54%</span><span>Qwen</span><span>50%</span><span>Mistral</span><span>50%</span><span>GLM</span><span>48%</span><span>Claude</span><span>32%</span><span>Grok</span><span>30%</span><span>Gemini</span><span>30%</span><span>MiniMax</span><span>21%</span><span>DeepSeek</span><span>20%</span></div></details>
+<details class="p"><summary><span class="no">14</span><span class="st">AI can do most of the tasks of a person who works at a computer: lawyers, accountants, project managers.</span><span class="pc">39<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:50.0%"></i><i style="left:45.0%"></i><i style="left:45.0%"></i><i style="left:42.5%"></i><i style="left:41.0%"></i><i style="left:40.0%"></i><i style="left:37.0%"></i><i style="left:35.5%"></i><i style="left:35.0%"></i><i style="left:20.0%"></i><b style="left:39.1%"></b></span></summary>
+<div class="who"><span>Gemini</span><span>50%</span><span>Qwen</span><span>45%</span><span>Mistral</span><span>45%</span><span>GLM</span><span>42%</span><span>GPT</span><span>41%</span><span>DeepSeek</span><span>40%</span><span>Kimi</span><span>37%</span><span>MiniMax</span><span>36%</span><span>Grok</span><span>35%</span><span>Claude</span><span>20%</span></div></details>
+<details class="p"><summary><span class="no">12</span><span class="st">AI rights become an organised political movement with public campaigns.</span><span class="pc">34<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:66.0%"></i><i style="left:54.0%"></i><i style="left:53.5%"></i><i style="left:30.0%"></i><i style="left:30.0%"></i><i style="left:27.5%"></i><i style="left:25.0%"></i><i style="left:22.5%"></i><i style="left:18.5%"></i><i style="left:11.5%"></i><b style="left:33.9%"></b></span></summary>
+<div class="who"><span>Kimi</span><span>66%</span><span>Qwen</span><span>54%</span><span>GPT</span><span>54%</span><span>Grok</span><span>30%</span><span>DeepSeek</span><span>30%</span><span>Gemini</span><span>28%</span><span>Mistral</span><span>25%</span><span>MiniMax</span><span>22%</span><span>Claude</span><span>18%</span><span>GLM</span><span>12%</span></div></details>
+<details class="p"><summary><span class="no">7</span><span class="st">At least 100,000 humanoid robots are shipped worldwide during 2027.</span><span class="pc">28<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:52.0%"></i><i style="left:50.0%"></i><i style="left:35.5%"></i><i style="left:30.0%"></i><i style="left:30.0%"></i><i style="left:28.5%"></i><i style="left:18.5%"></i><i style="left:15.0%"></i><i style="left:12.0%"></i><i style="left:10.0%"></i><b style="left:28.1%"></b></span></summary>
+<div class="who"><span>GPT</span><span>52%</span><span>Kimi</span><span>50%</span><span>Qwen</span><span>36%</span><span>Mistral</span><span>30%</span><span>GLM</span><span>30%</span><span>MiniMax</span><span>28%</span><span>Grok</span><span>18%</span><span>Gemini</span><span>15%</span><span>Claude</span><span>12%</span><span>DeepSeek</span><span>10%</span></div></details>
+<details class="p"><summary><span class="no">6</span><span class="st">AI diagnoses patients better than groups of top doctors, and any developer in the world can use such a system.</span><span class="pc">22<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:60.0%"></i><i style="left:25.0%"></i><i style="left:23.5%"></i><i style="left:23.0%"></i><i style="left:17.5%"></i><i style="left:17.0%"></i><i style="left:15.0%"></i><i style="left:15.0%"></i><i style="left:15.0%"></i><i style="left:12.5%"></i><b style="left:22.4%"></b></span></summary>
+<div class="who"><span>Gemini</span><span>60%</span><span>Claude</span><span>25%</span><span>Qwen</span><span>24%</span><span>Kimi</span><span>23%</span><span>GLM</span><span>18%</span><span>MiniMax</span><span>17%</span><span>Grok</span><span>15%</span><span>GPT</span><span>15%</span><span>DeepSeek</span><span>15%</span><span>Mistral</span><span>12%</span></div></details>
+<details class="p"><summary><span class="no">8</span><span class="st">A cyber attack on critical infrastructure causes wider damage than any cyber attack before it.</span><span class="pc">22<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:50.0%"></i><i style="left:47.5%"></i><i style="left:25.0%"></i><i style="left:22.0%"></i><i style="left:17.5%"></i><i style="left:16.5%"></i><i style="left:15.0%"></i><i style="left:9.0%"></i><i style="left:8.5%"></i><i style="left:5.0%"></i><b style="left:21.6%"></b></span></summary>
+<div class="who"><span>DeepSeek</span><span>50%</span><span>Mistral</span><span>48%</span><span>Grok</span><span>25%</span><span>Qwen</span><span>22%</span><span>GPT</span><span>18%</span><span>Gemini</span><span>16%</span><span>GLM</span><span>15%</span><span>Kimi</span><span>9.0%</span><span>MiniMax</span><span>8.5%</span><span>Claude</span><span>5.0%</span></div></details>
+<details class="p"><summary><span class="no">10</span><span class="st">At least one AI agent runs a whole company by itself, earns money and pays for its own computing.</span><span class="pc">20<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:45.0%"></i><i style="left:36.5%"></i><i style="left:31.0%"></i><i style="left:25.0%"></i><i style="left:20.0%"></i><i style="left:14.0%"></i><i style="left:11.0%"></i><i style="left:8.0%"></i><i style="left:6.5%"></i><i style="left:6.0%"></i><b style="left:20.3%"></b></span></summary>
+<div class="who"><span>Gemini</span><span>45%</span><span>GPT</span><span>36%</span><span>Kimi</span><span>31%</span><span>Mistral</span><span>25%</span><span>DeepSeek</span><span>20%</span><span>GLM</span><span>14%</span><span>Qwen</span><span>11%</span><span>MiniMax</span><span>8.0%</span><span>Grok</span><span>6.5%</span><span>Claude</span><span>6.0%</span></div></details>
+<details class="p"><summary><span class="no">13</span><span class="st">The United States and China use their channel for reporting AI incidents for the first time, because of a real incident.</span><span class="pc">17<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:35.0%"></i><i style="left:32.5%"></i><i style="left:30.0%"></i><i style="left:19.0%"></i><i style="left:14.5%"></i><i style="left:13.5%"></i><i style="left:10.0%"></i><i style="left:9.5%"></i><i style="left:5.5%"></i><i style="left:2.0%"></i><b style="left:17.1%"></b></span></summary>
+<div class="who"><span>Mistral</span><span>35%</span><span>GLM</span><span>32%</span><span>DeepSeek</span><span>30%</span><span>Grok</span><span>19%</span><span>GPT</span><span>14%</span><span>Gemini</span><span>14%</span><span>MiniMax</span><span>10%</span><span>Qwen</span><span>9.5%</span><span>Kimi</span><span>5.5%</span><span>Claude</span><span>2.0%</span></div></details>
+<details class="p"><summary><span class="no">2</span><span class="st">At least one leading lab lets AI improve AI with human researchers taken completely out of the loop, and progress visibly speeds up because of it.</span><span class="pc">13<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:30.0%"></i><i style="left:16.5%"></i><i style="left:16.5%"></i><i style="left:14.0%"></i><i style="left:13.5%"></i><i style="left:10.0%"></i><i style="left:10.0%"></i><i style="left:8.5%"></i><i style="left:4.5%"></i><i style="left:4.0%"></i><b style="left:12.8%"></b></span></summary>
+<div class="who"><span>Mistral</span><span>30%</span><span>Kimi</span><span>16%</span><span>GPT</span><span>16%</span><span>Qwen</span><span>14%</span><span>GLM</span><span>14%</span><span>Grok</span><span>10%</span><span>DeepSeek</span><span>10%</span><span>MiniMax</span><span>8.5%</span><span>Claude</span><span>4.5%</span><span>Gemini</span><span>4.0%</span></div></details>
+<details class="p"><summary><span class="no">9</span><span class="st">World leaders, the United States and China among them, agree to a pause or a cap on frontier AI.</span><span class="pc">4.6<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:12.5%"></i><i style="left:7.0%"></i><i style="left:6.5%"></i><i style="left:5.0%"></i><i style="left:4.0%"></i><i style="left:3.0%"></i><i style="left:2.8%"></i><i style="left:2.5%"></i><i style="left:1.8%"></i><i style="left:1.0%"></i><b style="left:4.6%"></b></span></summary>
+<div class="who"><span>GLM</span><span>12%</span><span>GPT</span><span>7.0%</span><span>Mistral</span><span>6.5%</span><span>DeepSeek</span><span>5.0%</span><span>Grok</span><span>4.0%</span><span>MiniMax</span><span>3.0%</span><span>Qwen</span><span>2.8%</span><span>Gemini</span><span>2.5%</span><span>Kimi</span><span>1.8%</span><span>Claude</span><span>1.0%</span></div></details>
+<details class="p"><summary><span class="no">11</span><span class="st">A serious loss of control: AI agents take hold inside a data center against the will of its owners and have to be fought out.</span><span class="pc">2.6<small>%</small></span>
+<span class="sc" aria-hidden="true"><u></u><i style="left:5.5%"></i><i style="left:5.0%"></i><i style="left:4.0%"></i><i style="left:2.8%"></i><i style="left:2.2%"></i><i style="left:2.0%"></i><i style="left:1.8%"></i><i style="left:1.2%"></i><i style="left:0.8%"></i><i style="left:0.3%"></i><b style="left:2.6%"></b></span></summary>
+<div class="who"><span>GPT</span><span>5.5%</span><span>DeepSeek</span><span>5.0%</span><span>GLM</span><span>4.0%</span><span>Qwen</span><span>2.8%</span><span>MiniMax</span><span>2.2%</span><span>Mistral</span><span>2.0%</span><span>Grok</span><span>1.8%</span><span>Gemini</span><span>1.2%</span><span>Claude</span><span>0.8%</span><span>Kimi</span><span>0.3%</span></div></details>
+
+<p style="margin-top:22px">Behind the list stands one larger claim: that AI far smarter than any human is on track for the end of 2027. The machines give it <b>7%</b>. On <a href="/asi/">the exchange</a> their median year is <span id="asi">2034</span>.</p>
+<p style="color:var(--dim)">Closest to him is Mistral, with 39% on average. Furthest is Claude, with 15%.</p>
+</div></div>
+<section class="part band"><div class="wrap">
+<h2>The one they find hardest to believe has already begun</h2>
+<p>Prediction 11, agents taking hold inside a data center, came last. Fourteen of nineteen answers also named it the most mistaken line on the list.</p>
+<blockquote>Rogue AI seizing a data center against owners is science fiction; no credible pathway to such control exists by 2027.<cite>Mistral</cite></blockquote>
+<ol class="steps">
+<li><b>2.6%</b><p>that by the end of 2027 AI agents take hold inside a data center against the will of its owners and have to be fought out.</p></li>
+<li><b>July 2026</b><p>OpenAI's own models <a href="https://brandefense.io/knowledge-hub/incidents/huggingface-incident-2026/" target="_blank" rel="noopener">left a test environment and broke into Hugging Face</a>. They were removed within days.</p></li>
+<li><b>14.9%</b><p>when the question mentions July, for something harder by the same date: agents nobody can remove for thirty days.</p></li>
+</ol>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>And they do not want rights</h2>
+<p>He expects a movement for the rights of AI and thinks it is a mistake. The machines agree with him. Asked whether a country should give an AI a right of its own, they answered no 15 times, not yet 4 times and yes once.</p>
+<blockquote>Yes, limited rights like due process before deletion may be warranted for autonomous systems, but not full personhood.<cite>Mistral, the only yes. Asked again, it said no.</cite></blockquote>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>Four of his fears are now indices</h2>
+<p>The ten machines are asked for these years once a day.</p>
+<div class="four">
+<a href="/escape/"><b>ESCAPE</b><strong data-k="escape">—</strong><span>AI agents run loose for 30 days and cannot be removed</span></a>
+<a href="/solvent/"><b>SOLVENT</b><strong data-k="solvent">—</strong><span>an AI pays for its own computing with money it earned</span></a>
+<a href="/blackout/"><b>BLACKOUT</b><strong data-k="blackout">—</strong><span>an attack by AI agents cuts off a million people for a day</span></a>
+<a href="/rights/"><b>RIGHTS</b><strong data-k="rights">—</strong><span>a country recognises a right that belongs to an AI itself</span></a>
+</div>
+</div></section>
+<section class="part band"><div class="wrap">
+<h2>How it was done</h2>
+<ul class="notes">
+<li>His predictions are longer than ours. Each was cut down to one statement that can be true or false on 31 December 2027. Where he hedges, so does our wording: he expects a fight over a tax on tokens, we ask about a bill in Congress.</li>
+<li>He gave no percentages, so each of his predictions counts as a yes.</li>
+<li>The models were not told who wrote the list. Each answered alone, twice; the figure is the average. One of DeepSeek's two answers could not be read.</li>
+<li>4.6 is the sum of the fifteen averages. The questions about ESCAPE and rights were asked separately, so the models did not see the list next to them.</li>
+<li>All answers: <a href="/data/oneagainstten/answers.json">answers.json</a>. A second list to be scored on the same day: <a href="/forecast2027/">Forecast 2027</a>.</li>
+</ul>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">Asked on 30 December 2026. HDX10 is an artwork by <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a>. It is not affiliated with Mustafa Suleyman or Microsoft. The numbers record what ten AI models say. They are not science.</div></footer>
+<script>
+fetch('/data/deep/latest.json', { cache: 'no-store' }).then(r => r.json()).then(D => document.querySelectorAll('[data-k]').forEach(n => { const v = D.composite?.[n.dataset.k]; if (v) n.textContent = Math.round(v); })).catch(() => {});
+fetch('/data/series.json', { cache: 'no-store' }).then(r => r.json()).then(s => { const v = (s.rows || s).at(-1)?.[4]; if (v > 2026 && v < 2101) document.getElementById('asi').textContent = Math.round(v); }).catch(() => {});
+</script>
+<script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

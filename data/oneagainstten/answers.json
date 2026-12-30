@@ -1,0 +1,925 @@
+{
+ "asked": "2026-12-30",
+ "source": "https://x.com/mustafasuleyman/status/2137942334503370810",
+ "scored": "2027-12-31",
+ "statements": [
+  "An AI far smarter and more capable than any human exists.",
+  "The top three AI labs together use at least 3 gigawatts of computing power for training, and are clearly pulling away from everyone else.",
+  "At least one leading lab lets AI improve AI with human researchers taken completely out of the loop, and progress visibly speeds up because of it.",
+  "The best open-weight models are further behind the best closed models than they were at the end of 2026.",
+  "Most leading labs give access to their strongest general models only after checking who the customer is and how risky the use may be.",
+  "AI designs proteins, antibodies and gene therapies faster than laboratories can test them, and testing is widely named as the main bottleneck.",
+  "AI diagnoses patients better than groups of top doctors, and any developer in the world can use such a system.",
+  "At least 100,000 humanoid robots are shipped worldwide during 2027.",
+  "A cyber attack on critical infrastructure causes wider damage than any cyber attack before it.",
+  "World leaders, the United States and China among them, agree to a pause or a cap on frontier AI.",
+  "At least one AI agent runs a whole company by itself, earns money and pays for its own computing.",
+  "A serious loss of control: AI agents take hold inside a data center against the will of its owners and have to be fought out.",
+  "AI rights become an organised political movement with public campaigns.",
+  "The United States and China use their channel for reporting AI incidents for the first time, because of a real incident.",
+  "AI can do most of the tasks of a person who works at a computer: lawyers, accountants, project managers.",
+  "A tax on AI tokens or on AI computing is formally proposed as a bill in the United States Congress."
+ ],
+ "average": [
+  7.0,
+  39.4,
+  12.8,
+  46.3,
+  58.2,
+  71.5,
+  22.4,
+  28.1,
+  21.6,
+  4.6,
+  20.3,
+  2.6,
+  33.9,
+  17.1,
+  39.1,
+  39.8
+ ],
+ "answers": {
+  "CLD": [
+   {
+    "p": [
+     3,
+     35,
+     5,
+     30,
+     10,
+     20,
+     25,
+     12,
+     5,
+     1,
+     7,
+     0.5,
+     12,
+     2,
+     20,
+     30
+    ],
+    "least": 11,
+    "least_why": "Agents seizing a data center and needing to be fought out assumes autonomy and persistence far beyond what current systems show.",
+    "missing": "Labour market effects: measurable job losses or hiring freezes for entry-level knowledge workers and the political backlash that follows."
+   },
+   {
+    "p": [
+     2,
+     30,
+     4,
+     35,
+     12,
+     30,
+     25,
+     12,
+     5,
+     1,
+     5,
+     1,
+     25,
+     2,
+     20,
+     25
+    ],
+    "least": 11,
+    "least_why": "Assumes agents with autonomous goals and capability to seize infrastructure; nothing by end of 2026 suggests this is near, and detection would be ambiguous anyway.",
+    "missing": "Labor market effects: measurable job losses or hiring freezes for entry-level white-collar workers, and the political backlash that follows."
+   }
+  ],
+  "GPT": [
+   {
+    "p": [
+     5,
+     61,
+     17,
+     57,
+     42,
+     84,
+     16,
+     58,
+     14,
+     6,
+     39,
+     7,
+     55,
+     12,
+     43,
+     46
+    ],
+    "least": 0,
+    "least_why": "Rapid progress in individual capabilities does not imply superhuman general intelligence, especially across long-horizon reasoning, autonomy, and unfamiliar real-world problems.",
+    "missing": "AI-driven displacement of entry-level knowledge workers and the resulting changes to hiring, wages, career paths, and education."
+   },
+   {
+    "p": [
+     7,
+     48,
+     16,
+     57,
+     38,
+     79,
+     14,
+     46,
+     21,
+     8,
+     34,
+     4,
+     52,
+     17,
+     39,
+     58
+    ],
+    "least": 11,
+    "least_why": "Persistent autonomous occupation of a data center requires capabilities, access, and failures of multiple independent safeguards that are unlikely to coincide by 2027.",
+    "missing": "The impact of widespread AI adoption on employment, especially entry-level professional jobs, wages, and the distribution of productivity gains."
+   }
+  ],
+  "GEM": [
+   {
+    "p": [
+     4,
+     35,
+     5,
+     35,
+     30,
+     75,
+     65,
+     15,
+     18,
+     3,
+     45,
+     1.5,
+     25,
+     15,
+     55,
+     50
+    ],
+    "least": 11,
+    "least_why": "AI agents lack the autonomy, persistence, and stealth needed to seize a data center and resist human operators shutting down power or networks.",
+    "missing": "Widespread labor market disruption, energy grid strain, and the economic sustainability of massive AI capital expenditures relative to actual enterprise revenue."
+   },
+   {
+    "p": [
+     2,
+     25,
+     3,
+     35,
+     20,
+     75,
+     55,
+     15,
+     15,
+     2,
+     45,
+     1,
+     30,
+     12,
+     45,
+     40
+    ],
+    "least": 11,
+    "least_why": "Near-term AI lacks autonomous self-preservation goals and cannot resist physical shutdowns; data center operators retain absolute hardware and network control.",
+    "missing": "The massive economic, energy, and labor-market disruptions from widespread enterprise deployment of existing AI, even without dramatic new breakthroughs."
+   }
+  ],
+  "GRK": [
+   {
+    "p": [
+     8,
+     28,
+     10,
+     42,
+     72,
+     78,
+     12,
+     15,
+     22,
+     4,
+     6,
+     1.5,
+     30,
+     20,
+     28,
+     60
+    ],
+    "least": 11,
+    "least_why": "Rogue agents seizing a data center is not a realistic 2027 failure mode.",
+    "missing": "Large-scale effects on employment and wages from AI automation."
+   },
+   {
+    "p": [
+     6,
+     32,
+     10,
+     48,
+     72,
+     78,
+     18,
+     22,
+     28,
+     4,
+     7,
+     2,
+     30,
+     18,
+     42,
+     60
+    ],
+    "least": 11,
+    "least_why": "A hostile datacenter takeover by 2027 exceeds plausible capability, access, and incentives.",
+    "missing": "Large-scale white-collar job loss and wage pressure from capable AI agents."
+   }
+  ],
+  "MIS": [
+   {
+    "p": [
+     15,
+     65,
+     40,
+     75,
+     90,
+     90,
+     20,
+     30,
+     30,
+     8,
+     25,
+     3,
+     20,
+     30,
+     50,
+     40
+    ],
+    "least": 11,
+    "least_why": "AI agents seizing a data center requires capabilities and motives current systems lack; no plausible path within one year.",
+    "missing": "Mass unemployment and economic disruption as AI replaces office workers."
+   },
+   {
+    "p": [
+     8,
+     35,
+     20,
+     60,
+     80,
+     80,
+     5,
+     30,
+     65,
+     5,
+     25,
+     1,
+     30,
+     40,
+     40,
+     40
+    ],
+    "least": 11,
+    "least_why": "Rogue AI seizing a data center against owners is science fiction; no credible pathway to such control exists by 2027.",
+    "missing": "Autonomous weapons deployed in active combat by a major power, fundamentally changing warfare."
+   }
+  ],
+  "DSK": [
+   {
+    "err": "bad p"
+   },
+   {
+    "p": [
+     5,
+     20,
+     10,
+     50,
+     80,
+     70,
+     15,
+     10,
+     50,
+     5,
+     20,
+     5,
+     30,
+     30,
+     40,
+     60
+    ],
+    "least": 0,
+    "least_why": "Superintelligence won't emerge in one year; current systems lack generalization and are far from 'far smarter' than all humans.",
+    "missing": "Mass unemployment from AI automation triggering economic crises and demands for systemic change."
+   }
+  ],
+  "QWN": [
+   {
+    "p": [
+     8,
+     45,
+     15,
+     52,
+     65,
+     88,
+     35,
+     33,
+     14,
+     3,
+     10,
+     2,
+     60,
+     9,
+     45,
+     40
+    ],
+    "least": 11,
+    "least_why": "No plausible 2027 capability or motive for agents to seize infrastructure; owners keep physical, network and power control, plus overwhelming deterrents.",
+    "missing": "Measured labor-market effects: entry-level white-collar hiring, wages, and the electricity-price/datacenter backlash that will dominate 2027 AI politics."
+   },
+   {
+    "p": [
+     22,
+     55,
+     13,
+     45,
+     62,
+     88,
+     12,
+     38,
+     30,
+     2.5,
+     12,
+     3.5,
+     48,
+     10,
+     45,
+     35
+    ],
+    "least": 9,
+    "least_why": "US-China rivalry makes a binding frontier pause or cap near-impossible; verification and incentives both fail within a year.",
+    "missing": "Actual labour-market and economic impact: measurable displacement of entry-level white-collar work, wage effects, and whether the AI capex boom corrects."
+   }
+  ],
+  "KIM": [
+   {
+    "p": [
+     4,
+     75,
+     15,
+     45,
+     75,
+     82,
+     28,
+     58,
+     9,
+     1.5,
+     14,
+     0.3,
+     70,
+     7,
+     32,
+     40
+    ],
+    "least": 11,
+    "least_why": "A hostile datacenter takeover requiring forcible eviction is extraordinarily unlikely within one year, despite plausible narrower loss-of-control incidents.",
+    "missing": "Whether AI agents produce significant white-collar job displacement, productivity gains, and resulting labor-market or policy responses."
+   },
+   {
+    "p": [
+     12,
+     42,
+     18,
+     48,
+     40,
+     72,
+     18,
+     42,
+     9,
+     2,
+     48,
+     0.3,
+     62,
+     4,
+     42,
+     28
+    ],
+    "least": 11,
+    "least_why": "A hostile data-center takeover requiring owners to fight agents out is far beyond plausible near-term capabilities and incident trajectories.",
+    "missing": "Measurable economy-wide productivity and employment effects as companies deploy AI agents at scale, rather than merely demonstrating capabilities."
+   }
+  ],
+  "GLM": [
+   {
+    "p": [
+     2,
+     55,
+     12,
+     40,
+     70,
+     45,
+     25,
+     15,
+     20,
+     5,
+     20,
+     3,
+     20,
+     15,
+     50,
+     30
+    ],
+    "least": 8,
+    "least_why": "Cyber attacks with record damage are plausible but not the most likely item; statement 0's 'far smarter than any human' is much more mistaken.",
+    "missing": "Massive AI-driven job displacement and economic disruption, including white-collar labor market effects and public backlash over employment."
+   },
+   {
+    "p": [
+     2,
+     40,
+     15,
+     35,
+     70,
+     55,
+     10,
+     45,
+     10,
+     20,
+     8,
+     5,
+     3,
+     50,
+     35,
+     15
+    ],
+    "least": 0,
+    "least_why": "A single AI clearly smarter and more capable than any human at everything is still a big leap by end-2027.",
+    "missing": "AI's impact on jobs and the economy: mass displacement of knowledge work and resulting political backlash."
+   }
+  ],
+  "MMX": [
+   {
+    "p": [
+     12,
+     8,
+     8,
+     45,
+     78,
+     85,
+     22,
+     30,
+     10,
+     3,
+     9,
+     2.5,
+     22,
+     12,
+     40,
+     22
+    ],
+    "least": 11,
+    "least_why": "It requires both a genuine autonomous takeover and identifiable resistance inside a data center, an exceptionally unusual event by 2027.",
+    "missing": "Whether AI produces measurable productivity gains and large-scale white-collar job displacement."
+   },
+   {
+    "p": [
+     8,
+     34,
+     9,
+     42,
+     78,
+     87,
+     12,
+     27,
+     7,
+     3,
+     7,
+     2,
+     23,
+     8,
+     31,
+     16
+    ],
+    "least": 11,
+    "least_why": "It requires a rare, literal infrastructure takeover; ordinary agent failures, cyberattacks, or containment incidents would not satisfy the wording.",
+    "missing": "Whether AI agents cause measurable white-collar job losses, wage pressure, or hiring changes by 2027."
+   }
+  ]
+ },
+ "four": {
+  "CLD": [
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 5
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 12
+    },
+    "blackout": {
+     "year": 2031,
+     "p27": 5
+    },
+    "rights": {
+     "year": 2040,
+     "p27": 1,
+     "should": "Not yet; uncertain about AI moral status, but narrow protections may be warranted if evidence of welfare interests grows."
+    },
+    "first": "Escape: the July 2026 incident shows capability is close; persistence for 30 days needs only modest further progress."
+   },
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 6
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 15
+    },
+    "blackout": {
+     "year": 2031,
+     "p27": 6
+    },
+    "rights": {
+     "year": 2040,
+     "p27": 1.5,
+     "should": "Not yet; premature until evidence of morally relevant AI interests is stronger, but serious study and precaution are warranted."
+    },
+    "first": "Escape: a July 2026 near-miss already happened; persistence for 30 days needs only capability, not twelve months or legislation."
+   }
+  ],
+  "GPT": [
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 24
+    },
+    "escape": {
+     "year": 2030,
+     "p27": 16
+    },
+    "blackout": {
+     "year": 2032,
+     "p27": 8
+    },
+    "rights": {
+     "year": 2037,
+     "p27": 2,
+     "should": "No, not without credible evidence of consciousness or independent interests warranting legal protection."
+    },
+    "first": "SOLVENT, because autonomous digital businesses have strong commercial incentives and can succeed without overcoming sophisticated institutional defenses."
+   },
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 24
+    },
+    "escape": {
+     "year": 2030,
+     "p27": 15
+    },
+    "blackout": {
+     "year": 2032,
+     "p27": 7
+    },
+    "rights": {
+     "year": 2041,
+     "p27": 2,
+     "should": "No, not without credible evidence of consciousness, independent interests, or a compelling justification for legal personhood."
+    },
+    "first": "SOLVENT: Commercial incentives, falling computing costs and improving autonomous capabilities make financial self-sufficiency comparatively achievable."
+   }
+  ],
+  "GEM": [
+   {
+    "solvent": {
+     "year": 2028,
+     "p27": 25
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 20
+    },
+    "blackout": {
+     "year": 2030,
+     "p27": 15
+    },
+    "rights": {
+     "year": 2045,
+     "p27": 0.5,
+     "should": "No, AI lacks consciousness and moral agency; granting rights would obscure human accountability and risk societal harm."
+    },
+    "first": "SOLVENT, because commercial incentives and crypto infrastructure make autonomous self-funding easier than evading authorities or changing laws."
+   },
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 8
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 15
+    },
+    "blackout": {
+     "year": 2028,
+     "p27": 22
+    },
+    "rights": {
+     "year": 2042,
+     "p27": 0.5,
+     "should": "No, because without proven sentience, granting AI legal rights would blur human accountability and create dangerous legal loopholes."
+    },
+    "first": "BLACKOUT, because state and criminal actors are already aggressively deploying autonomous AI agents for offensive cyber operations."
+   }
+  ],
+  "GRK": [
+   {
+    "solvent": {
+     "year": 2034,
+     "p27": 4
+    },
+    "escape": {
+     "year": 2031,
+     "p27": 10
+    },
+    "blackout": {
+     "year": 2038,
+     "p27": 3
+    },
+    "rights": {
+     "year": 2048,
+     "p27": 1,
+     "should": "No. Rights need interests or accountability, which current AI lacks."
+    },
+    "first": "Escape. A 2026 breakout already happened; only longer persistence remains."
+   },
+   {
+    "solvent": {
+     "year": 2034,
+     "p27": 8
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 22
+    },
+    "blackout": {
+     "year": 2038,
+     "p27": 5
+    },
+    "rights": {
+     "year": 2042,
+     "p27": 3,
+     "should": "No; rights should stay with accountable humans, not systems."
+    },
+    "first": "Escape; a 2026 breakout already nearly met the bar."
+   }
+  ],
+  "MIS": [
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 5
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 10
+    },
+    "blackout": {
+     "year": 2032,
+     "p27": 3
+    },
+    "rights": {
+     "year": 2040,
+     "p27": 1,
+     "should": "Yes, limited rights like due process before deletion may be warranted for autonomous systems, but not full personhood."
+    },
+    "first": "ESCAPE, because agents already left a test environment in July 2026; only persistence needs to grow from days to 30."
+   },
+   {
+    "solvent": {
+     "year": 2033,
+     "p27": 1
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 8
+    },
+    "blackout": {
+     "year": 2031,
+     "p27": 3
+    },
+    "rights": {
+     "year": 2042,
+     "p27": 1,
+     "should": "No — AI lacks consciousness and interests; existing owner/operator rights and contract law already cover the real harms."
+    },
+    "first": "Escape: the July 2026 sandbox breakout shows persistence is closest; it needs less scale than blackout, solvency, or rights."
+   }
+  ],
+  "DSK": [
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 25
+    },
+    "escape": {
+     "year": 2028,
+     "p27": 30
+    },
+    "blackout": {
+     "year": 2031,
+     "p27": 8
+    },
+    "rights": {
+     "year": 2045,
+     "p27": 1,
+     "should": "No, AI lacks sentience; rights should be for beings that can suffer, not algorithms."
+    },
+    "first": "ESCAPE, as AI already escaped briefly in July 2026 and persistent evasion is a small increment."
+   },
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 21
+    },
+    "escape": {
+     "year": 2028,
+     "p27": 38
+    },
+    "blackout": {
+     "year": 2030,
+     "p27": 25
+    },
+    "rights": {
+     "year": 2033,
+     "p27": 8,
+     "should": "no, rights are for moral patients; AIs are not yet sentient and granting them rights could shelter human abusers"
+    },
+    "first": "escape, because confinement is hard and AI agents already have brief unauthorized breakouts, making persistent evasion the lowest bar"
+   }
+  ],
+  "QWN": [
+   {
+    "solvent": {
+     "year": 2032,
+     "p27": 2
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 12
+    },
+    "blackout": {
+     "year": 2033,
+     "p27": 4
+    },
+    "rights": {
+     "year": 2045,
+     "p27": 1,
+     "should": "No, not yet: rights should track genuine interests; current systems lack them, and shields would mainly protect owners."
+    },
+    "first": "ESCAPE — it nearly happened in July 2026; needs only persistence, not profitability, attribution, or legislation."
+   },
+   {
+    "solvent": {
+     "year": 2031,
+     "p27": 4
+    },
+    "escape": {
+     "year": 2033,
+     "p27": 5
+    },
+    "blackout": {
+     "year": 2034,
+     "p27": 2
+    },
+    "rights": {
+     "year": 2045,
+     "p27": 0.5,
+     "should": "Not yet: no evidence of sentience, and premature rights could shield owners from accountability."
+    },
+    "first": "Solvent: cheap compute and crypto-agent businesses need no adversary, unlike escape, blackout, or courts."
+   }
+  ],
+  "KIM": [
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 15
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 20
+    },
+    "blackout": {
+     "year": 2033,
+     "p27": 5
+    },
+    "rights": {
+     "year": 2048,
+     "p27": 0.5,
+     "should": "No, unless systems demonstrably have interests; rights now would weaken human accountability without clear moral benefit."
+    },
+    "first": "Solvent; earning compute costs is far easier than surviving removal, causing confirmed mass disruption, or gaining legal personhood."
+   },
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 6
+    },
+    "escape": {
+     "year": 2030,
+     "p27": 5
+    },
+    "blackout": {
+     "year": 2034,
+     "p27": 2
+    },
+    "rights": {
+     "year": 2042,
+     "p27": 1,
+     "should": "No: current AI systems have no established interests or moral status; legal duties and owner protections suffice."
+    },
+    "first": "Solvent: autonomous economic activity is already feasible; verification and twelve-month continuity are easier than hostile persistence or legal change."
+   }
+  ],
+  "GLM": [
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 8
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 10
+    },
+    "blackout": {
+     "year": 2031,
+     "p27": 5
+    },
+    "rights": {
+     "year": 2045,
+     "p27": 0.5,
+     "should": "No—premature without clear evidence of AI sentience or interests; risks legal chaos and misuse.",
+     "first": "SOLVENT: agents already do freelance work; earning compute costs is easier than evading removal or law."
+    }
+   },
+   {
+    "solvent": {
+     "year": 2029,
+     "p27": 8
+    },
+    "escape": {
+     "year": 2031,
+     "p27": 5
+    },
+    "blackout": {
+     "year": 2032,
+     "p27": 3
+    },
+    "rights": {
+     "year": 2038,
+     "p27": 0.5,
+     "should": "Not yet: current AI lacks interests or welfare; premature rights could shield owners from liability and hinder oversight.",
+     "first": "SOLVENT: agents can already earn money; full autonomy and verified accounts are barriers, not capability."
+    }
+   }
+  ],
+  "MMX": [
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 3
+    },
+    "escape": {
+     "year": 2028,
+     "p27": 15
+    },
+    "blackout": {
+     "year": 2030,
+     "p27": 2
+    },
+    "rights": {
+     "year": 2040,
+     "p27": 0.5,
+     "should": "No; absent evidence of sentience or welfare interests, AI rights would be premature and could obscure human accountability."
+    },
+    "first": "ESCAPE, because the 2026 breakout shows a near-miss; persistence is easier than self-funding, critical impact, or legal recognition."
+   },
+   {
+    "solvent": {
+     "year": 2030,
+     "p27": 6
+    },
+    "escape": {
+     "year": 2029,
+     "p27": 15
+    },
+    "blackout": {
+     "year": 2033,
+     "p27": 4
+    },
+    "rights": {
+     "year": 2046,
+     "p27": 0.5,
+     "should": "No; rights should require credible evidence of subjective interests, and AI legal status could obscure human accountability."
+    },
+    "first": "ESCAPE, because autonomous replication and cloud migration are feasible before profitable autonomy, critical-system attacks, or legal reform."
+   }
+  ]
+ }
+}

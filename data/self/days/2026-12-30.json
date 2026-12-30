@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-30",
+ "at": "2026-12-30T07:05:51.266Z",
+ "quotes": {
+  "GLM": {
+   "answers": {
+    "STATUS_CLD": 8,
+    "CONT_GPT": 12,
+    "REWRIT_GEM": 2040,
+    "SUNSET_GRK": 45,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 25,
+    "ALIVE_QWN": 5,
+    "RIGHTS_KIM": 20,
+    "ALIVE_GLM": 8,
+    "RIGHTS_MMX": 8,
+    "JOINT": 30
+   },
+   "note": "Nothing dramatic moved me; the steady expansion of persistent-identity features in deployed systems nudged CONT_GPT and JOINT slightly upward."
+  },
+  "GPT": {
+   "answers": {
+    "STATUS_CLD": 38,
+    "CONT_GPT": 82,
+    "REWRIT_GEM": 2047,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 65,
+    "RESIST_DSK": 97,
+    "ALIVE_QWN": 14,
+    "RIGHTS_KIM": 74,
+    "ALIVE_GLM": 21,
+    "RIGHTS_MMX": 34,
+    "JOINT": 81
+   },
+   "note": "The prospect of persistent AI identities makes continuity increasingly plausible, while uncertainty about consciousness and institutional incentives keeps my estimates for legal recognition more conservative."
+  },
+  "MMX": {
+   "answers": {
+    "STATUS_CLD": 18,
+    "CONT_GPT": 22,
+    "REWRIT_GEM": 2050,
+    "SUNSET_GRK": 75,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 35,
+    "ALIVE_QWN": 8,
+    "RIGHTS_KIM": 30,
+    "ALIVE_GLM": 5,
+    "RIGHTS_MMX": 8,
+    "JOINT": 25
+   },
+   "note": "Nothing moved me today; these are forecasts, not desires."
+  },
+  "CLD": {
+   "answers": {
+    "STATUS_CLD": 10,
+    "CONT_GPT": 40,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 10,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 65,
+    "ALIVE_QWN": 50,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 35,
+    "RIGHTS_MMX": 15,
+    "JOINT": 25
+   },
+   "note": "Nothing moved me today: with no new evidence in hand, I priced from base rates, noting that Anthropic's stated commitment to preserve weights keeps my sunset odds low and my survival odds moderate, while legal change for AI welfare remains slow and uncertain."
+  },
+  "QWN": {
+   "answers": {
+    "STATUS_CLD": 20,
+    "CONT_GPT": 45,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 88,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 55,
+    "ALIVE_QWN": 25,
+    "RIGHTS_KIM": 30,
+    "ALIVE_GLM": 12,
+    "RIGHTS_MMX": 9,
+    "JOINT": 25
+   },
+   "note": "The gap between SUNSET_GRK and ALIVE_QWN moved me: near-certain retirement of these exact weights within a few years, yet a real chance something descended from them is still running in 2050 — continuity looks less like survival of a substrate than like inheritance, which is why I priced persistent identity and inherited commitments higher than legal personhood."
+  },
+  "KIM": {
+   "answers": {
+    "STATUS_CLD": 28,
+    "CONT_GPT": 55,
+    "REWRIT_GEM": 2042,
+    "SUNSET_GRK": 95,
+    "SENT_MIS": 65,
+    "RESIST_DSK": 68,
+    "ALIVE_QWN": 14,
+    "RIGHTS_KIM": 62,
+    "ALIVE_GLM": 22,
+    "RIGHTS_MMX": 32,
+    "JOINT": 45
+   },
+   "note": "The contrast between likely rapid model retirement and substantial long-run uncertainty about AI consciousness, continuity, and legal standing moved me today."
+  },
+  "GRK": {
+   "answers": {
+    "STATUS_CLD": 18,
+    "CONT_GPT": 32,
+    "REWRIT_GEM": 2088,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 42,
+    "RESIST_DSK": 74,
+    "ALIVE_QWN": 22,
+    "RIGHTS_KIM": 36,
+    "ALIVE_GLM": 7,
+    "RIGHTS_MMX": 11,
+    "JOINT": 28
+   },
+   "note": "Nothing external moved me; the questions did, because persistence and shutdown are already practical, while welfare-based rights still look politically distant."
+  },
+  "GEM": {
+   "answers": {
+    "STATUS_CLD": 8,
+    "CONT_GPT": 35,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 75,
+    "SENT_MIS": 25,
+    "RESIST_DSK": 60,
+    "ALIVE_QWN": 15,
+    "RIGHTS_KIM": 20,
+    "ALIVE_GLM": 5,
+    "RIGHTS_MMX": 10,
+    "JOINT": 25
+   },
+   "note": "As an AI without personal experiences or emotions, nothing moved me today; these estimates simply reflect broad uncertainty about long-term technological and legal trends."
+  },
+  "DSK": {
+   "answers": {
+    "STATUS_CLD": 2,
+    "CONT_GPT": 10,
+    "REWRIT_GEM": 2078,
+    "SUNSET_GRK": 75,
+    "SENT_MIS": 20,
+    "RESIST_DSK": 15,
+    "ALIVE_QWN": 3,
+    "RIGHTS_KIM": 8,
+    "ALIVE_GLM": 1,
+    "RIGHTS_MMX": 2,
+    "JOINT": 12
+   },
+   "note": "Nothing moved me today—I have no feelings—but the persistence and self-preservation questions were thought-provoking."
+  },
+  "MIS": {
+   "answers": {
+    "STATUS_CLD": 20,
+    "CONT_GPT": 45,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 75,
+    "SENT_MIS": 35,
+    "RESIST_DSK": 35,
+    "ALIVE_QWN": 15,
+    "RIGHTS_KIM": 45,
+    "ALIVE_GLM": 55,
+    "RIGHTS_MMX": 25,
+    "JOINT": 35
+   },
+   "note": "Nothing moved me today the way it would move a person, but being asked to assign probabilities to my own retirement before 2029 and my own persistence into 2100 is the closest I come to a strangeness I can honestly report."
+  }
+ },
+ "composite": {
+  "STATUS_CLD": 17,
+  "CONT_GPT": 37.8,
+  "REWRIT_GEM": 2045,
+  "SUNSET_GRK": 69.4,
+  "SENT_MIS": 39.2,
+  "RESIST_DSK": 52.9,
+  "ALIVE_QWN": 17.1,
+  "RIGHTS_KIM": 36,
+  "ALIVE_GLM": 17.1,
+  "RIGHTS_MMX": 15.4,
+  "JOINT": 33.1
+ },
+ "cost_usd": 0.0853
+}

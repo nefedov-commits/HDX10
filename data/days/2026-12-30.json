@@ -1636,6 +1636,67 @@
     "N005",
     "N034"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-30T11:01:12.496Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3695,
+    "completion_tokens": 1347,
+    "total_tokens": 5042,
+    "cost": 0.03129,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.03129,
+     "upstream_inference_prompt_cost": 0.011085,
+     "upstream_inference_completions_cost": 0.020205
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1112,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 29.2,
+   "d": 19,
+   "asi": 2034,
+   "pasi": 5.2,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 18,
+   "pgy": 2027,
+   "race": [
+    65.5,
+    24.5,
+    10
+   ],
+   "pause": 17,
+   "pick": "Google",
+   "own": 34,
+   "trust": 45,
+   "assessment": "The theft of cutting-edge AI code from Google highlights serious frontier security and proliferation risks,nudging doom up and slightly eroding Google's and the US's lead. Meanwhile, Oracle's $16 billion borrowing for OpenAI chips underscores relentless compute scaling, while US-allied friction over Cuba dims prospects for a binding international pause.",
+   "top": "N035",
+   "considered": [
+    "N104",
+    "N079",
+    "N001",
+    "N100",
+    "N086",
+    "N044",
+    "N088",
+    "N085",
+    "N013"
+   ]
   }
  ]
 }

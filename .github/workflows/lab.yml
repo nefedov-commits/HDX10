@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | weekly | feed'
+        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | deepfill | weekly | feed'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -127,8 +127,9 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/ownidx.mjs
       - name: Deep Time daily ask
-        if: github.event.schedule == '5 6 * * *' || github.event.inputs.task == 'deep'
+        if: github.event.schedule == '5 6 * * *' || github.event.inputs.task == 'deep' || github.event.inputs.task == 'deepfill'
         env:
+          DEEP_FILL: ${{ github.event.inputs.task == 'deepfill' && '1' || '' }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: node scripts/deeptime.mjs
       - name: Self Exchange daily quote

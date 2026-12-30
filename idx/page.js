@@ -92,7 +92,7 @@
       <div class="chwrap">${chart(pts, Math.max(260, Math.min(882, $('app').clientWidth - 18)), 240)}</div>
       <h2>The ten machines</h2>${table}
       <h2>The question</h2><p class="q">${esc(ix.q)}</p>
-      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked ${DAILY ? 'once' : 'about twice'} a day. Full prompts and method on <a href="/#how">the exchange</a>.</p>
+      <p class="dim small">Every model answers alone, without seeing the others. ${ix.kind === 'year' ? 'The index is the median of the ten latest answers.' : ix.kind === 'pct' ? 'The index is the average of the ten latest answers.' : ''} Each model is asked ${ix.weekly ? 'once a week' : DAILY ? 'once a day' : 'about twice a day'}. Full prompts and method on <a href="/#how">the exchange</a>.</p>
       <h2>Use this index</h2>
       <p class="small">Free to quote and reproduce with credit, under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>. Please cite as:</p>
       <pre class="cite" id="cite">HDX10 ${esc(ix.name)}, ${esc(when)}. hdx10.com/${ix.slug}</pre>

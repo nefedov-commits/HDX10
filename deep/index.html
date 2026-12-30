@@ -67,6 +67,7 @@ const IX = [
   { id: 'merge', tk: 'MERGE', sub: 'Year a human and an AI become one organism', s: 17, l: 'merge', kind: 'year', p: { s: 18, l: 'mergep' } },
   { id: 'cult', tk: 'CULT', sub: 'Year a religion around an AI reaches 20 million followers', s: 19, l: 'cult', kind: 'year', p: { s: 20, l: 'cultp' } },
   { id: 'birth', tk: 'BIRTH', sub: 'Year the first human is born outside Earth', deep: 'birth', kind: 'year', p: { deep: 'birthp' } },
+  { id: 'affair', tk: 'AFFAIR', sub: "Year people have sex with machines more often than with each other", deep: 'affair', kind: 'year', p: { deep: 'affairp' } },
   { id: 'optout', tk: 'OPT OUT', sub: 'Year nobody can live unrecorded any more, even without a phone, accounts or cards', deep: 'optout', kind: 'year', cap: 2100 },
   { id: 'escape', tk: 'ESCAPE', sub: "Year AI agents run loose for 30 days and nobody can remove them", deep: 'escape', kind: 'year' },
   { id: 'solvent', tk: 'SOLVENT', sub: "Year an AI agent pays for its own computing with money it earned", deep: 'solvent', kind: 'year' },
@@ -128,7 +129,7 @@ Promise.all([
   const away = IX.filter(ix => D?.promoted?.[ix.deep || DKEY[ix.id]]).map(ix => `<a href="/${ix.id === 'sim' ? 'simulation' : ix.id}/">${ix.tk}</a>`);
   if (D?.promoted?.origin_bio || D?.promoted?.origin_dig) away.push('<a href="/origin/">ORIGIN</a>');
   if (away.length) { const a = document.getElementById('away'); a.hidden = false; a.innerHTML = 'They moved and are on the main exchange now: ' + away.join(', ') + '.'; }
-  document.getElementById('foot').innerHTML = `Asked once a day, at the opening bell. Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
+  document.getElementById('foot').innerHTML = `Asked once a day, at the opening bell; AFFAIR once a week. Years are the median of the ten models' latest answers, probabilities the average. Same ten models as <a href="/">the exchange</a>. Data: <a href="/data/series.json">series.json</a>. HDX10 is an artwork by <a href="https://chronophobe.art">Chronophobe</a>.`;
 }).catch(() => { document.getElementById('grid').textContent = 'Could not load the data.'; });
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

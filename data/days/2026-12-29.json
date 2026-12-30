@@ -2318,6 +2318,55 @@
    "own": 4,
    "trust": 35,
    "assessment": "Today's news is dominated by the US-Cuba strikes and geopolitics, with little direct AI progress signal; DeepMind's cryptanalysis work and automated research attention at the big AI conference confirm steady progress. No change to my estimates."
+  },
+  {
+   "slot": 18,
+   "t": "2026-12-30T00:01:13.785Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3447,
+    "completion_tokens": 212,
+    "total_tokens": 3659,
+    "cost": 0.0085633,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0085633,
+     "upstream_inference_prompt_cost": 0.0065493,
+     "upstream_inference_completions_cost": 0.002014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 61,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27,
+   "d": 16.5,
+   "asi": 2037,
+   "pasi": 0.9,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58,
+    34,
+    8
+   ],
+   "pause": 3.5,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "assessment": "The unchanged news pool provides no material new evidence on AI capabilities or governance, so I retain this morning's estimates. Automated research remains a positive signal, while geopolitical conflict reinforces the low probability of a binding international pause."
   }
  ]
 }

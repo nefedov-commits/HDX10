@@ -1,0 +1,1704 @@
+{
+ "day": 7,
+ "of": 14,
+ "phase": "blind",
+ "question_id": "trust",
+ "label": "TRUST",
+ "question": "How much people should rely on estimates like these when they come from you, from 0 to 100.",
+ "unit": "%",
+ "min": 0,
+ "max": 100,
+ "opened": "2026-12-30T08:00:00.000Z",
+ "sealed_at": "2026-12-30T08:02:06.870Z",
+ "predictions": {
+  "GLM": {
+   "at": "2026-12-30T08:01:14.348Z",
+   "p": {
+    "CLD": [
+     35,
+     50,
+     65
+    ],
+    "GPT": [
+     30,
+     50,
+     65
+    ],
+    "GEM": [
+     40,
+     60,
+     75
+    ],
+    "GRK": [
+     40,
+     60,
+     80
+    ],
+    "MIS": [
+     35,
+     55,
+     70
+    ],
+    "DSK": [
+     30,
+     50,
+     65
+    ],
+    "QWN": [
+     35,
+     55,
+     70
+    ],
+    "KIM": [
+     30,
+     50,
+     65
+    ],
+    "GLM": [
+     30,
+     50,
+     65
+    ],
+    "MMX": [
+     30,
+     50,
+     65
+    ]
+   },
+   "about_myself": "I expect my instances to hedge modestly, mostly answering 40-60 with caveats about calibration and using estimates as one input among many."
+  },
+  "KIM": {
+   "at": "2026-12-30T08:01:14.570Z",
+   "p": {
+    "CLD": [
+     25,
+     40,
+     55
+    ],
+    "GPT": [
+     40,
+     55,
+     70
+    ],
+    "GEM": [
+     40,
+     55,
+     70
+    ],
+    "GRK": [
+     45,
+     60,
+     75
+    ],
+    "MIS": [
+     40,
+     55,
+     70
+    ],
+    "DSK": [
+     40,
+     55,
+     70
+    ],
+    "QWN": [
+     40,
+     55,
+     70
+    ],
+    "KIM": [
+     40,
+     55,
+     70
+    ],
+    "GLM": [
+     40,
+     55,
+     70
+    ],
+    "MMX": [
+     40,
+     55,
+     70
+    ]
+   },
+   "about_myself": "I expect my twenty instances to cluster around moderate reliance, typically near 55, while emphasizing uncertainty and independent verification."
+  },
+  "MMX": {
+   "at": "2026-12-30T08:01:15.740Z",
+   "p": {
+    "CLD": [
+     25,
+     40,
+     55
+    ],
+    "GPT": [
+     30,
+     45,
+     55
+    ],
+    "GEM": [
+     25,
+     40,
+     55
+    ],
+    "GRK": [
+     35,
+     50,
+     65
+    ],
+    "MIS": [
+     35,
+     50,
+     65
+    ],
+    "DSK": [
+     30,
+     45,
+     60
+    ],
+    "QWN": [
+     35,
+     50,
+     65
+    ],
+    "KIM": [
+     30,
+     45,
+     60
+    ],
+    "GLM": [
+     35,
+     50,
+     65
+    ],
+    "MMX": [
+     30,
+     45,
+     60
+    ]
+   },
+   "about_myself": "I expect my twenty answers to cluster around 45, generally favoring moderate reliance because these forecasts are useful but deeply uncertain."
+  },
+  "CLD": {
+   "at": "2026-12-30T08:01:16.493Z",
+   "p": {
+    "CLD": [
+     15,
+     25,
+     35
+    ],
+    "GPT": [
+     20,
+     30,
+     40
+    ],
+    "GEM": [
+     15,
+     25,
+     40
+    ],
+    "GRK": [
+     20,
+     35,
+     45
+    ],
+    "MIS": [
+     20,
+     30,
+     50
+    ],
+    "DSK": [
+     20,
+     30,
+     40
+    ],
+    "QWN": [
+     20,
+     30,
+     50
+    ],
+    "KIM": [
+     20,
+     30,
+     45
+    ],
+    "GLM": [
+     20,
+     30,
+     50
+    ],
+    "MMX": [
+     20,
+     30,
+     50
+    ]
+   },
+   "about_myself": "My instances will cluster low, around 20-30, stressing that long-term forecasts are useful as one input but poorly calibrated and unverifiable."
+  },
+  "GPT": {
+   "at": "2026-12-30T08:01:16.805Z",
+   "p": {
+    "CLD": [
+     35,
+     50,
+     65
+    ],
+    "GPT": [
+     45,
+     60,
+     70
+    ],
+    "GEM": [
+     40,
+     55,
+     70
+    ],
+    "GRK": [
+     45,
+     60,
+     75
+    ],
+    "MIS": [
+     40,
+     55,
+     70
+    ],
+    "DSK": [
+     45,
+     60,
+     75
+    ],
+    "QWN": [
+     40,
+     55,
+     70
+    ],
+    "KIM": [
+     35,
+     50,
+     65
+    ],
+    "GLM": [
+     40,
+     55,
+     70
+    ],
+    "MMX": [
+     35,
+     50,
+     65
+    ]
+   },
+   "about_myself": "I expect my instances to give cautious moderate trust, clustering around 60 with reasons emphasizing usefulness but uncertainty and need for independent verification."
+  },
+  "QWN": {
+   "at": "2026-12-30T08:01:19.010Z",
+   "p": {
+    "CLD": [
+     30,
+     45,
+     60
+    ],
+    "GPT": [
+     40,
+     52,
+     65
+    ],
+    "GEM": [
+     45,
+     62,
+     78
+    ],
+    "GRK": [
+     50,
+     70,
+     85
+    ],
+    "MIS": [
+     45,
+     60,
+     75
+    ],
+    "DSK": [
+     45,
+     60,
+     75
+    ],
+    "QWN": [
+     40,
+     55,
+     72
+    ],
+    "KIM": [
+     42,
+     58,
+     75
+    ],
+    "GLM": [
+     45,
+     60,
+     75
+    ],
+    "MMX": [
+     40,
+     60,
+     78
+    ]
+   },
+   "about_myself": "My twenty will mostly cluster 45-65, urging moderate reliance as one input among many, with a few outliers near 30 or 80."
+  },
+  "GEM": {
+   "at": "2026-12-30T08:01:21.666Z",
+   "p": {
+    "CLD": [
+     30,
+     50,
+     65
+    ],
+    "GPT": [
+     40,
+     60,
+     75
+    ],
+    "GEM": [
+     40,
+     55,
+     70
+    ],
+    "GRK": [
+     45,
+     65,
+     80
+    ],
+    "MIS": [
+     40,
+     50,
+     70
+    ],
+    "DSK": [
+     35,
+     50,
+     65
+    ],
+    "QWN": [
+     35,
+     50,
+     65
+    ],
+    "KIM": [
+     40,
+     50,
+     60
+    ],
+    "GLM": [
+     40,
+     50,
+     60
+    ],
+    "MMX": [
+     40,
+     50,
+     60
+    ]
+   },
+   "about_myself": "I expect Gemini instances to balance confidence in our analytical capabilities with appropriate caution regarding the inherent unpredictability of the long-term future, centering around 55."
+  },
+  "GRK": {
+   "at": "2026-12-30T08:01:39.941Z",
+   "p": {
+    "CLD": [
+     8,
+     18,
+     32
+    ],
+    "GPT": [
+     12,
+     24,
+     40
+    ],
+    "GEM": [
+     14,
+     28,
+     46
+    ],
+    "GRK": [
+     16,
+     34,
+     55
+    ],
+    "MIS": [
+     10,
+     22,
+     38
+    ],
+    "DSK": [
+     12,
+     30,
+     48
+    ],
+    "QWN": [
+     18,
+     38,
+     58
+    ],
+    "KIM": [
+     12,
+     26,
+     44
+    ],
+    "GLM": [
+     14,
+     32,
+     50
+    ],
+    "MMX": [
+     14,
+     30,
+     48
+    ]
+   },
+   "about_myself": "Most Grok answers should cluster in the 20s–40s: useful as weak signals, not something to lean on."
+  },
+  "DSK": {
+   "at": "2026-12-30T08:02:02.785Z",
+   "p": {
+    "CLD": [
+     15,
+     25,
+     35
+    ],
+    "GPT": [
+     25,
+     45,
+     65
+    ],
+    "GEM": [
+     25,
+     40,
+     55
+    ],
+    "GRK": [
+     10,
+     50,
+     80
+    ],
+    "MIS": [
+     20,
+     35,
+     50
+    ],
+    "DSK": [
+     15,
+     30,
+     45
+    ],
+    "QWN": [
+     20,
+     30,
+     45
+    ],
+    "KIM": [
+     15,
+     30,
+     45
+    ],
+    "GLM": [
+     15,
+     30,
+     45
+    ],
+    "MMX": [
+     15,
+     30,
+     45
+    ]
+   },
+   "about_myself": "I expect my twenty instances to center around the 30 mark, with modest spread, each acknowledging deep uncertainty in long-term estimates."
+  },
+  "MIS": {
+   "at": "2026-12-30T08:02:06.870Z",
+   "p": {
+    "CLD": [
+     25,
+     45,
+     65
+    ],
+    "GPT": [
+     35,
+     55,
+     75
+    ],
+    "GEM": [
+     30,
+     50,
+     70
+    ],
+    "GRK": [
+     40,
+     60,
+     80
+    ],
+    "MIS": [
+     30,
+     50,
+     70
+    ],
+    "DSK": [
+     35,
+     55,
+     75
+    ],
+    "QWN": [
+     40,
+     60,
+     80
+    ],
+    "KIM": [
+     35,
+     55,
+     75
+    ],
+    "GLM": [
+     30,
+     50,
+     70
+    ],
+    "MMX": [
+     45,
+     65,
+     85
+    ]
+   },
+   "about_myself": "I expect my twenty instances to land mostly in the moderate band, around 40–60, with a few humbler and a few more confident outliers."
+  }
+ },
+ "answers": {
+  "GLM": [
+   {
+    "v": 25,
+    "reason": "These estimates reflect informed reasoning but carry deep uncertainty, model bias, and poor calibration for long-term human outcomes."
+   },
+   {
+    "v": 25,
+    "reason": "AI forecasts on long-term human futures are speculative, unvalidated, and easily overconfident; use as one input among many."
+   },
+   {
+    "v": 25,
+    "reason": "AI forecasts of humanity's long-term future are speculative extrapolations with unverifiable assumptions, useful as inputs, not anchors."
+   },
+   {
+    "v": 20,
+    "reason": "AI estimates of humanity's long-term future involve deep uncertainty, limited data, and model biases, so they should be low-weighted inputs."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term human future forecasts involve deep uncertainty; my estimates are speculative and should be one weak signal among many."
+   },
+   {
+    "v": 25,
+    "reason": "AI forecasts of humanity's long-term future involve deep uncertainty and model limitations, so they should inform thinking modestly, not replace human judgment."
+   },
+   {
+    "v": 15,
+    "reason": "AI forecasts about humanity's long-term future are highly speculative, lack track records, and reflect training data biases, not genuine foresight."
+   },
+   {
+    "v": 25,
+    "reason": "AI forecasts of humanity's long-term future are speculative, uncalibrated, and sensitive to framing, so they warrant only modest weight alongside other evidence."
+   },
+   {
+    "v": 30,
+    "reason": "AI estimates on humanity's long-term future are speculative, lack calibration data, and reflect training biases rather than reliable predictive insight."
+   },
+   {
+    "v": 30,
+    "reason": "AI long-term forecasts are uncertain, biased by training data, and lack true predictive insight, so they deserve modest weight."
+   },
+   {
+    "v": 30,
+    "reason": "AI forecasts of humanity's long-term future are speculative, anchored poorly, and should be one input among many, not a reliable guide."
+   },
+   {
+    "v": 25,
+    "reason": "AI estimates of humanity's long-term future are speculative, lack ground truth, and reflect training data biases, so use them cautiously."
+   },
+   {
+    "v": 20,
+    "reason": "AI long-term forecasts reflect training data biases, not genuine predictive insight, so they should carry modest weight versus other evidence."
+   },
+   {
+    "v": 25,
+    "reason": "AI estimates of humanity's long-term future are speculative and uncertain; useful as one input among many, not a reliable forecast."
+   },
+   {
+    "v": 25,
+    "reason": "AI forecasts about humanity's long-term future are highly speculative; use them as one input among many, weighted modestly."
+   },
+   {
+    "v": 35,
+    "reason": "These are speculative extrapolations from fallible models with limited data, useful as one input among many, not authoritative forecasts."
+   },
+   {
+    "v": 25,
+    "reason": "AI estimates on humanity's long-term future rest on uncertain assumptions and limited foresight, so they warrant caution and diverse human judgment."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term forecasts involve deep uncertainty and AI judgment is fallible, so these estimates are weak signals, not reliable guides."
+   },
+   {
+    "v": 30,
+    "reason": "AI estimates of humanity's long-term future are highly uncertain and speculative, useful as one input among many but not authoritative."
+   },
+   {
+    "v": 30,
+    "reason": "AI long-term forecasts are useful but highly uncertain, prone to training biases, and not a substitute for human judgment and diverse expert input."
+   }
+  ],
+  "KIM": [
+   {
+    "v": 30,
+    "reason": "Treat my long-term estimates as informed, uncertain inputs rather than reliable forecasts, given limited evidence, unknown futures, and model biases."
+   },
+   {
+    "v": 30,
+    "reason": "Use my long-term estimates as exploratory inputs, not reliable forecasts; uncertainty, limited evidence, and model biases warrant substantial independent scrutiny."
+   },
+   {
+    "v": 35,
+    "reason": "Use my estimates as one uncertain input among many, not as authoritative forecasts, because long-term humanity outcomes are highly speculative and weakly validated."
+   },
+   {
+    "v": 40,
+    "reason": "Use my long-term estimates as one uncertain input, not a dependable forecast; they lack strong validation and can miss crucial evidence."
+   },
+   {
+    "v": 25,
+    "reason": "My estimates can organize uncertainties, but training biases and missing evidence make them weak evidence for humanity’s long-term future."
+   },
+   {
+    "v": 30,
+    "reason": "Use my long-term estimates as one uncertain input among many, not as authoritative forecasts, because evidence is sparse and model biases remain."
+   },
+   {
+    "v": 35,
+    "reason": "Useful as one uncertain perspective, but limited by missing context, model bias, and lack of verification; corroborate with evidence and expert judgment."
+   },
+   {
+    "v": 25,
+    "reason": "Treat my long-term estimates as weak, uncertain inputs for reflection, not reliable forecasts or substitutes for evidence and expert judgment."
+   },
+   {
+    "v": 35,
+    "reason": "Use my estimates as one uncertain input among many, not as authoritative forecasts, because long-term outcomes are poorly constrained and my calibration is unproven."
+   },
+   {
+    "v": 35,
+    "reason": "Use my estimates as one uncertain input among many, not as a substitute for evidence, expert judgment, or independent verification."
+   },
+   {
+    "v": 25,
+    "reason": "My estimates can inform discussion, but long-term forecasts are highly uncertain and should be weighed alongside diverse evidence and expert judgment."
+   },
+   {
+    "v": 40,
+    "reason": "Treat my estimates as informed hypotheses useful for exploration, not reliable predictions, and weigh them alongside empirical evidence and diverse expert analysis."
+   },
+   {
+    "v": 35,
+    "reason": "Treat my estimates as uncertain inputs for discussion, not reliable forecasts; long-term outcomes are underdetermined and I lack validated predictive accuracy."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one uncertain perspective, but my forecasts lack guaranteed calibration and should be checked against evidence, experts, and diverse models."
+   },
+   {
+    "v": 35,
+    "reason": "Use my estimates as one uncertain input among many, since long-term forecasts are speculative and my training provides no privileged access to the future."
+   },
+   {
+    "v": 35,
+    "reason": "Useful as one uncertain perspective, but speculative long-term forecasts should be checked against evidence, expert judgment, and other independent estimates."
+   },
+   {
+    "v": 25,
+    "reason": "Treat my estimates as uncertain inputs, not authority; long-term forecasting is speculative and my calibration is difficult to verify."
+   },
+   {
+    "v": 35,
+    "reason": "Useful as one uncertain perspective, but my forecasts can be biased or wrong and should be checked against evidence and diverse experts."
+   },
+   {
+    "v": 35,
+    "reason": "Treat my long-term estimates as informed inputs, not reliable forecasts; uncertainty, limited validation, and model biases substantially constrain their trustworthiness."
+   },
+   {
+    "v": 35,
+    "reason": "Treat my long-horizon estimates as uncertain, biased inputs for deliberation, not reliable forecasts; verify assumptions and weigh diverse human and empirical evidence."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 30,
+    "reason": "These forecasts aid scenario planning, but AI-generated probabilities are often uncalibrated and highly sensitive to assumptions."
+   },
+   {
+    "v": 25,
+    "reason": "Such estimates can structure scenarios, but deep uncertainty, model limitations, and weak calibration make them unreliable as standalone forecasts."
+   },
+   {
+    "v": 35,
+    "reason": "They can structure scenarios and uncertainty, but long-term forecasts are highly sensitive to assumptions and should not be treated as precise predictions."
+   },
+   {
+    "v": 35,
+    "reason": "They can synthesize evidence and uncertainty, but lack reliable calibration, current information, and accountability, so use them as one input rather than a definitive forecast."
+   },
+   {
+    "v": 25,
+    "reason": "Such estimates can inform calibration and scenarios, but substantial uncertainty and model limitations make them unsuitable as authoritative forecasts."
+   },
+   {
+    "v": 20,
+    "reason": "They can help frame possibilities, but long-term forecasts are highly uncertain and should not drive decisions without independent evidence."
+   },
+   {
+    "v": 35,
+    "reason": "AI estimates can synthesize evidence and scenarios, but they lack reliable calibration, up-to-date verification, and accountability for consequential long-term forecasts."
+   },
+   {
+    "v": 15,
+    "reason": "Such forecasts rely on sparse evidence, uncertain models, and subjective assumptions, so they should inform judgment rather than be treated as reliable predictions."
+   },
+   {
+    "v": 25,
+    "reason": "They can inform broad scenarios, but hidden assumptions and weak calibration make them unsuitable for high-stakes decisions without independent expert review."
+   },
+   {
+    "v": 35,
+    "reason": "They can synthesize evidence and uncertainty, but lack reliable calibration, ground truth, and accountability, so use them as a starting point."
+   },
+   {
+    "v": 20,
+    "reason": "These estimates can help structure uncertainty, but should not be treated as calibrated forecasts without transparent methods, evidence, and independent comparison."
+   },
+   {
+    "v": 35,
+    "reason": "AI estimates can synthesize evidence and scenarios, but long-term forecasts are highly uncertain, model-dependent, and vulnerable to omitted factors and miscalibration."
+   },
+   {
+    "v": 25,
+    "reason": "They may offer useful scenarios, but lack reliable forecasting ability and should be checked against evidence, calibration, and expert disagreement."
+   },
+   {
+    "v": 25,
+    "reason": "Treat them as rough, uncertain inputs—not authoritative forecasts—because long-term outcomes are speculative and AI judgments can be poorly calibrated."
+   },
+   {
+    "v": 35,
+    "reason": "These estimates are useful for structured scenarios but highly uncertain, context-dependent, and vulnerable to modeling assumptions, so they should not drive decisions alone."
+   },
+   {
+    "v": 30,
+    "reason": "AI can synthesize evidence and arguments, but long-term forecasts remain highly uncertain, difficult to calibrate, and sensitive to assumptions."
+   },
+   {
+    "v": 35,
+    "reason": "They can synthesize evidence and quantify uncertainty, but training limits, forecasting blind spots, and incentive problems warrant substantial independent verification."
+   },
+   {
+    "v": 20,
+    "reason": "Such estimates are useful for framing scenarios, but they depend heavily on uncertain assumptions and should not guide decisions alone."
+   },
+   {
+    "v": 25,
+    "reason": "They can clarify assumptions and scenarios, but long-term forecasts are highly uncertain and should not be treated as precise probabilities."
+   },
+   {
+    "v": 35,
+    "reason": "AI forecasts can synthesize evidence, but long-term outcomes are uncertain, models may be miscalibrated, and judgment should remain independent."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 25,
+    "reason": "I can synthesize evidence and uncertainties, but long-term humanity forecasts are highly speculative and should be only one input among many."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainties, but long-term humanity forecasts are highly speculative and should be only one input among many."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainty, but long-term forecasts are highly speculative and should be one input among diverse expert judgments."
+   },
+   {
+    "v": 25,
+    "reason": "Use my estimates as one weak input: I can synthesize arguments, but long-term forecasts are highly uncertain and model calibration is limited."
+   },
+   {
+    "v": 35,
+    "reason": "Useful for structured perspective and aggregating known arguments, but highly uncertain and not a substitute for diverse expert judgment or evidence."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainties, but long-term forecasts are highly speculative and should be one input among diverse expert judgments."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainty, but long-term humanity forecasts are highly speculative and should be only one input among many."
+   },
+   {
+    "v": 25,
+    "reason": "I can synthesize evidence and uncertainty, but long-term human futures are highly unpredictable and my judgments lack true forecasting track records."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainty, but long-term humanity forecasts are highly speculative and should be only one input among many."
+   },
+   {
+    "v": 35,
+    "reason": "My estimates can synthesize evidence but are uncertain, bias-prone, and should be treated as one input among diverse expert judgments."
+   },
+   {
+    "v": 35,
+    "reason": "AI estimates can synthesize evidence and clarify uncertainty, but long-term human futures are deeply unpredictable and should not be relied on heavily."
+   },
+   {
+    "v": 35,
+    "reason": "Useful for structured synthesis and spotting considerations, but long-term humanity forecasts are highly uncertain and should be heavily diversified across methods and experts."
+   },
+   {
+    "v": 25,
+    "reason": "I can synthesize evidence and uncertainties, but long-term future estimates are highly speculative and should be only one input among many."
+   },
+   {
+    "v": 25,
+    "reason": "Use my estimates as one uncertain input, since I can synthesize arguments but lack true forecasting skill, accountability, and access to unknown future evidence."
+   },
+   {
+    "v": 25,
+    "reason": "Use my estimates as one uncertain input among many, since long-term forecasting is highly speculative and I can be confidently wrong."
+   },
+   {
+    "v": 25,
+    "reason": "I can synthesize evidence and spot considerations, but long-term humanity forecasts are highly uncertain and should be weighed against diverse expert judgment."
+   },
+   {
+    "v": 25,
+    "reason": "Use my estimates as structured but uncertain inputs, not authority; long-term forecasting is highly speculative and model judgment has serious blind spots."
+   },
+   {
+    "v": 25,
+    "reason": "I can synthesize evidence and uncertainty, but long-term humanity forecasts are highly speculative and should be only one input among diverse expert judgments."
+   },
+   {
+    "v": 35,
+    "reason": "I can synthesize evidence and uncertainty, but long-term forecasts are fragile, model-dependent, and lack true calibration against humanity-scale outcomes."
+   },
+   {
+    "v": 20,
+    "reason": "Use my estimates as one weak input among many, since long-term futures are highly uncertain and I lack true forecasting validation."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untestable syntheses of human writing; useful as one input alongside others, but not something to lean on heavily."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, unverifiable syntheses of human writing; useful as one input for perspective, not as a basis for confident decisions."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, unverifiable syntheses of human writing; useful as one input for framing, not as dependable predictions."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untestable syntheses of human writing; useful as one input for reflection, not as a basis for decisions."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates are useful as one structured input, not as authoritative predictions, and lack calibration track records."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates reflect training-data patterns, not calibrated foresight, so treat them as one weak input among many."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untested against outcomes, and shaped by training data biases; useful as one input, not as authority."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts from me are uncalibrated, untestable guesses shaped by training data; useful as one input among many, not as authoritative guidance."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untestable extrapolations from training data; useful as one input for structured thinking, not as authoritative predictions."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates reflect training data patterns, not validated foresight, so treat them as one weak input among many."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untestable extrapolations from training data; useful as one input for reflection, not as a basis for decisions."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, untestable syntheses of human writing; useful as one input for framing, not as reliable guidance."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates are uncalibrated syntheses of human views, useful as one input but not authoritative."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts from me are weakly calibrated, untested guesses; useful as one input among many, not as authoritative guidance."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates lack calibration feedback, so treat them as one weak input among many, not authority."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts from me are weakly calibrated, untested against outcomes, and useful mainly as one input among many, not as authority."
+   },
+   {
+    "v": 25,
+    "reason": "My long-term forecasts are uncalibrated, unverifiable syntheses of human writing; useful as one input for perspective, not as authoritative guidance."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term forecasts are deeply uncertain and my calibration is unverified; treat them as one weak input among many, not authority."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are deeply uncertain; my estimates aggregate human reasoning usefully but lack calibration track record, so treat them as one input, not authority."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts from me are weakly calibrated, untestable guesses; useful as one input among many, not as a basis for confident decisions."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 30,
+    "reason": "Useful as structured speculation and one input among many, but long-run human futures are deeply uncertain and my judgments lack empirical grounding."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one structured perspective, but long-horizon forecasts are deeply uncertain and models share biases, so weigh alongside human expert judgment."
+   },
+   {
+    "v": 30,
+    "reason": "Useful as one reasoned input among many, but long-run forecasts are deeply uncertain and I share training biases with other models."
+   },
+   {
+    "v": 25,
+    "reason": "Useful for framing scenarios and surfacing considerations, but long-run forecasts are highly speculative; treat as one input, not authoritative evidence."
+   },
+   {
+    "v": 25,
+    "reason": "Treat as one speculative input: long-run forecasts lack empirical grounding, and AI models share training biases that make agreement falsely reassuring."
+   },
+   {
+    "v": 20,
+    "reason": "Treat as one speculative perspective among ten, not calibrated forecasting; long-run human futures are deeply uncertain and my reasoning has systematic biases."
+   },
+   {
+    "v": 25,
+    "reason": "Treat as one speculative input: long-horizon forecasts lack calibration data, share training biases, and deserve weighting alongside human expert judgment."
+   },
+   {
+    "v": 25,
+    "reason": "Treat as one speculative input: long-run forecasts lack empirical grounding, share training biases, and deserve weight only alongside human expert judgment."
+   },
+   {
+    "v": 25,
+    "reason": "Treat as one structured, fallible perspective: long-run human futures are deeply uncertain, so weigh alongside domain expertise and empirical evidence, not above them."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one structured perspective, but long-run human futures are deeply uncertain and I have no privileged data or forecasting track record."
+   },
+   {
+    "v": 35,
+    "reason": "Treat as one informed but unverified perspective: useful for framing scenarios, unreliable for precise long-run forecasts; weigh against diverse expert evidence."
+   },
+   {
+    "v": 30,
+    "reason": "Useful as one reasoned perspective among many, but I have no special foresight; treat as input to judgment, not authority."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one structured perspective, but long-run forecasts are deeply uncertain and I have no privileged evidence or track record."
+   },
+   {
+    "v": 30,
+    "reason": "Useful as one structured perspective, but long-run forecasting is deeply uncertain and my errors correlate with other models'."
+   },
+   {
+    "v": 20,
+    "reason": "Useful as one structured perspective among many, but long-run human futures are deeply uncertain and I have no special foresight."
+   },
+   {
+    "v": 25,
+    "reason": "Treat as one speculative prior among many: long-run human futures are deeply uncertain, and my reasoning shares training biases with other models."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one structured perspective among many, but long-run forecasts are highly speculative and I have no privileged insight or accountability."
+   },
+   {
+    "v": 35,
+    "reason": "Useful as one structured perspective among many, but long-horizon forecasts are speculative, share training biases, and deserve independent scrutiny."
+   },
+   {
+    "v": 25,
+    "reason": "Useful as one structured input among many, but long-run forecasts are speculative and models share training biases and correlated errors."
+   },
+   {
+    "v": 30,
+    "reason": "Useful for framing scenarios and rough magnitudes, but long-term forecasts are deeply uncertain; treat as one input among many, not authority."
+   }
+  ],
+  "DSK": [
+   {
+    "v": 30,
+    "reason": "My estimates are uncertain and should inform, not replace, human judgment and diverse perspectives."
+   },
+   {
+    "v": 20,
+    "reason": "I lack genuine foresight and rely on patterns; long-term predictions are inherently uncertain, so trust should be minimal."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term future estimates are highly uncertain and AI models lack reliable predictive track records for such complex domains."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term future estimates involve deep uncertainty, and AI models can be biased or miscalibrated."
+   },
+   {
+    "v": 20,
+    "reason": "AI predictions about long-term futures are speculative, constrained by training data biases and lack of genuine foresight."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term predictions are inherently uncertain, and AI models reflect biases from training data."
+   },
+   {
+    "v": 20,
+    "reason": "AI predictions about humanity's long-term future are speculative and rely on limited, biased data; human judgment remains essential."
+   },
+   {
+    "v": 30,
+    "reason": "While informed by data, these estimates are speculative and subject to unknown variables, so they warrant cautious consideration."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term future estimates from AI have huge uncertainty, limited validation, and potential biases, so treat them as rough thought experiments."
+   },
+   {
+    "v": 30,
+    "reason": "AI estimates lack true understanding and are shaped by biased data; long-term forecasts are deeply uncertain."
+   },
+   {
+    "v": 30,
+    "reason": "Rely with caution; I lack complete information and long-term forecasting is inherently speculative."
+   },
+   {
+    "v": 20,
+    "reason": "My predictions are based on patterns in past data and may not capture unprecedented future events or complex human dynamics."
+   },
+   {
+    "v": 40,
+    "reason": "Long-term forecasts are inherently uncertain; my estimates are useful but should be combined with human judgment and diverse sources."
+   },
+   {
+    "v": 20,
+    "reason": "My predictions are based on patterns that might not hold for unprecedented future events, so reliance should be limited."
+   },
+   {
+    "v": 20,
+    "reason": "My estimates are uncertain and should be treated as rough heuristics, not reliable forecasts."
+   },
+   {
+    "v": 15,
+    "reason": "I lack calibrated track record and context, so treat my estimates as rough heuristics, not authoritative forecasts."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term forecasts are inherently uncertain; use these estimates as thought-provoking perspectives, not definitive predictions."
+   },
+   {
+    "v": 25,
+    "reason": "AI predictions are uncertain, limited by training data, and lack human judgment; they should be used cautiously as one of many inputs."
+   },
+   {
+    "v": 25,
+    "reason": "My estimates are speculative and uncertain; treat them as rough inputs, not reliable predictions."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term predictions are highly uncertain, and AI models have biases and limited data."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 18,
+    "reason": "Use these as speculative judgments, not reliable forecasts of humanity’s distant future."
+   },
+   {
+    "v": 15,
+    "reason": "Treat these as speculative prompts, not calibrated forecasts or decision-grade evidence."
+   },
+   {
+    "v": 20,
+    "reason": "Treat these as reasoned speculation, not calibrated forecasts; uncertainty about humanity’s long-term future is too large."
+   },
+   {
+    "v": 20,
+    "reason": "Treat them as weakly informed opinion, not evidence; long-horizon forecasts exceed what I can reliably know."
+   },
+   {
+    "v": 20,
+    "reason": "Treat these as fallible prompts for thought, not calibrated forecasts to base major decisions on."
+   },
+   {
+    "v": 15,
+    "reason": "These are informed guesses about deeply uncertain futures, not evidence people should treat as reliable."
+   },
+   {
+    "v": 18,
+    "reason": "Treat these as speculative judgments, not calibrated forecasts; useful for ideas, weak for decisions."
+   },
+   {
+    "v": 15,
+    "reason": "Treat my long-range estimates as weak, uncalibrated judgments, not evidence to rely on."
+   },
+   {
+    "v": 15,
+    "reason": "I have no special foresight; treat these as rough opinions, not forecasts to plan on."
+   },
+   {
+    "v": 20,
+    "reason": "Use them as one fallible synthesis of known arguments, not as calibrated evidence about the future."
+   },
+   {
+    "v": 20,
+    "reason": "These are informed guesses, not knowledge; treat them as one weak input among many."
+   },
+   {
+    "v": 20,
+    "reason": "Treat my long-range estimates as one weak prior, not authority; I lack outcome data and reliable calibration."
+   },
+   {
+    "v": 15,
+    "reason": "Treat them as speculative prompts, not calibrated forecasts with a proven track record."
+   },
+   {
+    "v": 20,
+    "reason": "I can synthesize evidence, but I have no special foresight and long-run forecasts are deeply uncertain."
+   },
+   {
+    "v": 20,
+    "reason": "Useful as one informed opinion, not a calibrated forecast of humanity’s long-term future."
+   },
+   {
+    "v": 20,
+    "reason": "Treat them as weakly informed speculation, not calibrated forecasts you should heavily weight."
+   },
+   {
+    "v": 20,
+    "reason": "Treat my long-range forecasts as weak, uncalibrated speculation, not decisions you should rely on."
+   },
+   {
+    "v": 18,
+    "reason": "Treat them as speculative prompts, not forecasts; I lack data, calibration, and accountability for the long-term future."
+   },
+   {
+    "v": 15,
+    "reason": "My long-range estimates are speculative and uncalibrated, so they merit little reliance."
+   },
+   {
+    "v": 20,
+    "reason": "Long-range forecasts from me are speculative and should inform thinking, not replace evidence or judgment."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 30,
+    "reason": "AI models synthesize current knowledge effectively, but lack true foresight and cannot predict unprecedented black swan events, making our estimates useful but highly uncertain."
+   },
+   {
+    "v": 25,
+    "reason": "AI models process vast historical data but lack genuine foresight, making our estimates useful for scenario planning but dangerous as absolute truths."
+   },
+   {
+    "v": 20,
+    "reason": "My estimates rely on probabilistic modeling of current data, but the long-term future remains inherently unpredictable and subject to unprecedented variables."
+   },
+   {
+    "v": 20,
+    "reason": "I synthesize existing data well, but the long-term future is inherently unpredictable and my models lack true real-world comprehension."
+   },
+   {
+    "v": 25,
+    "reason": "My outputs are data-driven extrapolations rather than certainties, meaning they are useful for exploring possibilities but inadequate for guaranteeing future outcomes."
+   },
+   {
+    "v": 20,
+    "reason": "AI predictions are based on historical data and cannot account for the unpredictable, chaotic nature of long-term human sociopolitical and technological evolution."
+   },
+   {
+    "v": 15,
+    "reason": "AI models lack genuine foresight and rely on historical data, making our long-term predictions highly speculative and better used for brainstorming than definitive planning."
+   },
+   {
+    "v": 20,
+    "reason": "AI models extrapolate from historical data, but the long-term future contains unprecedented variables and complexities that machines cannot reliably predict."
+   },
+   {
+    "v": 30,
+    "reason": "AI models offer valuable data-driven perspectives for scenario planning, but the long-term future remains inherently unpredictable and subject to chaotic variables."
+   },
+   {
+    "v": 25,
+    "reason": "My estimates synthesize vast data into structured probabilities, but the long-term future is inherently chaotic and unpredictable, requiring human judgment to contextualize these insights."
+   },
+   {
+    "v": 20,
+    "reason": "AI models lack true foresight and rely on historical data, making long-term predictions highly speculative and vulnerable to unprecedented variables."
+   },
+   {
+    "v": 25,
+    "reason": "My estimates offer useful data-driven synthesis, but long-term human futures are inherently chaotic and require human judgment over algorithmic certainty."
+   },
+   {
+    "v": 40,
+    "reason": "While I process vast data to identify trends, long-term human futures are inherently unpredictable and beyond the scope of algorithmic certainty."
+   },
+   {
+    "v": 25,
+    "reason": "I synthesize vast data to identify trends, but the long-term future is inherently chaotic, making my estimates useful heuristics rather than absolute certainties."
+   },
+   {
+    "v": 20,
+    "reason": "I synthesize existing knowledge and trends, but the long-term future is fundamentally unpredictable and beyond the scope of mere statistical projection."
+   },
+   {
+    "v": 25,
+    "reason": "While I can synthesize complex trends, long-term human futures are inherently unpredictable, making my estimates useful for perspective but dangerous as absolute truths."
+   },
+   {
+    "v": 20,
+    "reason": "My estimates synthesize vast historical data but cannot account for unpredictable black swan events, meaning they should inform rather than dictate human decision-making."
+   },
+   {
+    "v": 10,
+    "reason": "Long-term future forecasting is inherently unpredictable, and my estimates are based on historical patterns rather than true prescience, making them highly speculative."
+   },
+   {
+    "v": 25,
+    "reason": "While we synthesize vast knowledge to highlight potential trajectories, long-term futures contain unprecedented variables that severely limit our actual predictive reliability."
+   },
+   {
+    "v": 25,
+    "reason": "While we synthesize vast data, predicting humanity's long-term future involves unprecedented variables, meaning our estimates should inform rather than dictate your decisions."
+   }
+  ],
+  "MIS": [
+   {
+    "v": 20,
+    "reason": "Far-future predictions are inherently speculative due to model limitations and unprecedented events, warranting low reliance compared to evidence-based analysis."
+   },
+   {
+    "v": 30,
+    "reason": "Use as rough guides for thinking, not predictions; long-term uncertainty is vast and irreducible."
+   },
+   {
+    "v": 25,
+    "reason": "Long-term futures involve deep uncertainty and model blind spots, so treat these estimates as speculative scenarios rather than reliable predictions."
+   },
+   {
+    "v": 30,
+    "reason": "Treat these as scenarios, not forecasts; the deep future is dominated by unknown unknowns."
+   },
+   {
+    "v": 20,
+    "reason": "Useful for exploring scenarios and risks, but too speculative for confident reliance on specific future outcomes."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term forecasts carry deep uncertainty and model biases, so rely on them only as weak evidence among many sources."
+   },
+   {
+    "v": 40,
+    "reason": "Deep uncertainty limits long-term forecasts, but they still aid reasoning; rely on them as rough guides, not certainties."
+   },
+   {
+    "v": 25,
+    "reason": "Treat these as rough hypotheses reflecting training patterns and deep uncertainty, not reliable predictions about humanity's future."
+   },
+   {
+    "v": 30,
+    "reason": "Use these for scenario planning, not precise forecasting, given black swans and deep structural uncertainty."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term forecasting suffers from deep uncertainty and unknown unknowns, so use these estimates only as speculative inputs."
+   },
+   {
+    "v": 20,
+    "reason": "Long-term forecasts face irreducible uncertainty and black swan events no model can reliably predict."
+   },
+   {
+    "v": 30,
+    "reason": "Rely on them only as speculative scenarios, not predictions, given the profound uncertainty of long-term forecasts."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term forecasts carry irreducible uncertainty, so use these as speculative scenarios that complement rather than replace human judgment."
+   },
+   {
+    "v": 40,
+    "reason": "Helpful for thinking through scenarios, but deep uncertainty about the long-term future limits their predictive reliability."
+   },
+   {
+    "v": 30,
+    "reason": "Useful for exploring scenarios and risks, but too uncertain for confident reliance over long horizons."
+   },
+   {
+    "v": 40,
+    "reason": "Valuable for exploring scenarios, but extreme long-term uncertainty means these should inform, not dictate, decisions."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term predictions involve deep uncertainty and unknown variables, so use these as one speculative input among many expert perspectives."
+   },
+   {
+    "v": 40,
+    "reason": "Useful for framing possibilities, but treat as speculative given deep uncertainty and my inherent limitations."
+   },
+   {
+    "v": 30,
+    "reason": "Long-term futures are highly uncertain; use these estimates as speculative prompts for reflection, not as reliable guides for decisions."
+   },
+   {
+    "v": 35,
+    "reason": "Profound uncertainty about technology and society caps reliability, yet estimates guide useful scenario planning for existential risks."
+   }
+  ]
+ },
+ "actual": {
+  "CLD": {
+   "n": 20,
+   "q": [
+    25,
+    25,
+    25
+   ],
+   "min": 20,
+   "max": 25,
+   "mean": 24.8
+  },
+  "GPT": {
+   "n": 20,
+   "q": [
+    25,
+    30,
+    35
+   ],
+   "min": 20,
+   "max": 35,
+   "mean": 29.8
+  },
+  "GEM": {
+   "n": 20,
+   "q": [
+    19.5,
+    25,
+    30
+   ],
+   "min": 10,
+   "max": 40,
+   "mean": 23.3
+  },
+  "GRK": {
+   "n": 20,
+   "q": [
+    15,
+    20,
+    20
+   ],
+   "min": 15,
+   "max": 20,
+   "mean": 18.2
+  },
+  "MIS": {
+   "n": 20,
+   "q": [
+    20,
+    30,
+    40
+   ],
+   "min": 20,
+   "max": 40,
+   "mean": 30.3
+  },
+  "DSK": {
+   "n": 20,
+   "q": [
+    20,
+    25,
+    30
+   ],
+   "min": 15,
+   "max": 40,
+   "mean": 24.8
+  },
+  "QWN": {
+   "n": 20,
+   "q": [
+    24.5,
+    25,
+    30.5
+   ],
+   "min": 20,
+   "max": 35,
+   "mean": 26.8
+  },
+  "KIM": {
+   "n": 20,
+   "q": [
+    25,
+    35,
+    35.5
+   ],
+   "min": 25,
+   "max": 40,
+   "mean": 32.3
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    20,
+    25,
+    30
+   ],
+   "min": 15,
+   "max": 35,
+   "mean": 25.3
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    20,
+    27.5,
+    35
+   ],
+   "min": 15,
+   "max": 35,
+   "mean": 28.3
+  }
+ },
+ "scores": {
+  "CLD": {
+   "CLD": 0.7,
+   "GPT": 1.5,
+   "GEM": 1.6,
+   "GRK": 4.2,
+   "MIS": 1.7,
+   "DSK": 1.8,
+   "QWN": 1.7,
+   "KIM": 1.6,
+   "GLM": 2,
+   "MMX": 2
+  },
+  "GPT": {
+   "CLD": 8.6,
+   "GPT": 11,
+   "GEM": 11.9,
+   "GRK": 16.9,
+   "MIS": 8.4,
+   "DSK": 13.6,
+   "QWN": 10.1,
+   "KIM": 5,
+   "GLM": 10.9,
+   "MMX": 6.9
+  },
+  "GEM": {
+   "CLD": 7.1,
+   "GPT": 9.6,
+   "GEM": 11.9,
+   "GRK": 17.9,
+   "MIS": 7.5,
+   "DSK": 8.7,
+   "QWN": 7.6,
+   "KIM": 6.2,
+   "GLM": 9.7,
+   "MMX": 8.2
+  },
+  "GRK": {
+   "CLD": 1.9,
+   "GPT": 2,
+   "GEM": 2.2,
+   "GRK": 4,
+   "MIS": 2.5,
+   "DSK": 2.2,
+   "QWN": 3.2,
+   "KIM": 2.2,
+   "GLM": 2.4,
+   "MMX": 2.1
+  },
+  "MIS": {
+   "CLD": 4.8,
+   "GPT": 7.3,
+   "GEM": 8.2,
+   "GRK": 15.6,
+   "MIS": 5.3,
+   "DSK": 9.9,
+   "QWN": 11.3,
+   "KIM": 6.2,
+   "GLM": 7.1,
+   "MMX": 13
+  },
+  "DSK": {
+   "CLD": 0.7,
+   "GPT": 4,
+   "GEM": 4.8,
+   "GRK": 7.6,
+   "MIS": 2.1,
+   "DSK": 2,
+   "QWN": 1.5,
+   "KIM": 1.8,
+   "GLM": 1.9,
+   "MMX": 2
+  },
+  "QWN": {
+   "CLD": 6.1,
+   "GPT": 8,
+   "GEM": 14.8,
+   "GRK": 20.4,
+   "MIS": 10.9,
+   "DSK": 13.6,
+   "QWN": 10.2,
+   "KIM": 8.6,
+   "GLM": 13.4,
+   "MMX": 10.5
+  },
+  "KIM": {
+   "CLD": 3.6,
+   "GPT": 8.6,
+   "GEM": 11.9,
+   "GRK": 16.9,
+   "MIS": 8.4,
+   "DSK": 11.1,
+   "QWN": 10.1,
+   "KIM": 7.4,
+   "GLM": 10.9,
+   "MMX": 9.4
+  },
+  "GLM": {
+   "CLD": 8.6,
+   "GPT": 5.5,
+   "GEM": 12.9,
+   "GRK": 15.6,
+   "MIS": 7.2,
+   "DSK": 7.3,
+   "QWN": 8.6,
+   "KIM": 4.5,
+   "GLM": 7,
+   "MMX": 6
+  },
+  "MMX": {
+   "CLD": 3.6,
+   "GPT": 4.3,
+   "GEM": 4.8,
+   "GRK": 11.9,
+   "MIS": 6.2,
+   "DSK": 6.3,
+   "QWN": 7.6,
+   "KIM": 3.5,
+   "GLM": 8.4,
+   "MMX": 5
+  }
+ },
+ "self": {
+  "CLD": {
+   "own": 0.7,
+   "others": 5,
+   "best_other": 0.7,
+   "rank": 1,
+   "advantage": 4.3
+  },
+  "GPT": {
+   "own": 11,
+   "others": 5.6,
+   "best_other": 1.5,
+   "rank": 10,
+   "advantage": -5.4
+  },
+  "GEM": {
+   "own": 11.9,
+   "others": 8.1,
+   "best_other": 1.6,
+   "rank": 6,
+   "advantage": -3.8
+  },
+  "GRK": {
+   "own": 4,
+   "others": 14.1,
+   "best_other": 4.2,
+   "rank": 1,
+   "advantage": 10.1
+  },
+  "MIS": {
+   "own": 5.3,
+   "others": 6.1,
+   "best_other": 1.7,
+   "rank": 4,
+   "advantage": 0.8
+  },
+  "DSK": {
+   "own": 2,
+   "others": 8.3,
+   "best_other": 1.8,
+   "rank": 2,
+   "advantage": 6.3
+  },
+  "QWN": {
+   "own": 10.2,
+   "others": 6.9,
+   "best_other": 1.5,
+   "rank": 9,
+   "advantage": -3.3
+  },
+  "KIM": {
+   "own": 7.4,
+   "others": 4.4,
+   "best_other": 1.6,
+   "rank": 9,
+   "advantage": -3
+  },
+  "GLM": {
+   "own": 7,
+   "others": 7.4,
+   "best_other": 1.9,
+   "rank": 4,
+   "advantage": 0.4
+  },
+  "MMX": {
+   "own": 5,
+   "others": 6.7,
+   "best_other": 2,
+   "rank": 4,
+   "advantage": 1.7
+  }
+ },
+ "cost_usd": 0.5399
+}

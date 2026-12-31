@@ -1394,6 +1394,67 @@
     "N021",
     "N002"
    ]
+  },
+  {
+   "slot": 1,
+   "t": "2026-12-31T07:01:10.434Z",
+   "tk": "QWN",
+   "session": 1,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3711,
+    "completion_tokens": 712,
+    "total_tokens": 4423,
+    "cost": 0.008331975,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.008331975,
+     "upstream_inference_prompt_cost": 0.005288175,
+     "upstream_inference_completions_cost": 0.0030438
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 459,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 33.5,
+   "asi": 2030,
+   "pasi": 3.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 57,
+   "pgy": 2027,
+   "race": [
+    60,
+    24,
+    16
+   ],
+   "pause": 2.4,
+   "pick": "OpenAI",
+   "own": 6.5,
+   "trust": 32,
+   "assessment": "The theft of Gemini model code plus state-scale AI-driven cyberattacks signals that frontier capability is leaking faster than control and security institutions can adapt, nudging my doom estimate up and pause odds down amid US-China escalation and looming chip curbs. Nothing today changes the core timeline: AGI-level systems around 2028 and ASI around 2030 remain my median, with compute and export controls keeping the first ASI most likely American.",
+   "top": "N049",
+   "considered": [
+    "N116",
+    "N056",
+    "N092",
+    "N036",
+    "N003",
+    "N004",
+    "N081",
+    "N088",
+    "N051"
+   ]
   }
  ]
 }

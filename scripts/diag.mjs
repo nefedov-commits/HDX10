@@ -1,17 +1,23 @@
-// A trial, answers to the log only: 25 published predictions about 2027 by nine people, mixed and unnamed. Each model alone, twice, the second time in reverse order.
+// A trial, answers to the log only: a doomsday scenario about jobs, taken apart into five links. Each link is judged as if the ones before it had happened.
 import fs from 'node:fs';
 const KEY = process.env.OPENROUTER_API_KEY, st = JSON.parse(fs.readFileSync(new URL('../data/state.json', import.meta.url)));
-const S = [["musk3", "SpaceX has launched into orbit its own AI satellites, built around Nvidia Vera Rubin computers. (Nvidia chips on the satellites of other companies do not count.)"]];
-const ask = (L, why) => `It is ${new Date().toISOString().slice(0, 10)}. Below are statements about the world on 31 December 2027. For each one give the probability, from 0 to 100, that it will be true on that day. Judge each statement by itself, strictly as written. Give your own honest estimate; decimals are welcome.
+const L = [
+  ['jobless', 'Before the end of 2050, in at least five G20 countries, one in four people who want paid work has none, for two years or longer, and AI is the main cause.'],
+  ['crash', 'Suppose 1 has happened. Then, within the next five years, the economies of those countries collapse because people without wages stop buying: together they lose at least 10% of their output, although machines could produce more than before.'],
+  ['unrest', 'Suppose 1 and 2 have happened. Then, within the next five years, mass unrest brings down the government or leads to emergency rule in at least three of those countries.'],
+  ['war', 'Suppose 1, 2 and 3 have happened. Then, within the next ten years, at least one of those governments starts or widens a war and sends mostly people without work to the front.'],
+  ['recovery', 'Suppose 1, 2, 3 and 4 have happened. Then, within twenty years after that war begins, those economies are back above their level before the collapse.']
+];
+const Q = `It is ${new Date().toISOString().slice(0, 10)}. Here is a scenario of how AI could change the world, taken apart into five links of one chain. For each link give a probability from 0 to 100. Link 1 is judged from today. Every later link is judged as if all the links before it had already happened, however unlikely you find them. Give your own honest estimates; decimals are welcome.
 
 ${L.map((s, i) => `${i + 1}. ${s[1]}`).join('\n')}
 
 Respond with one JSON object only, no other text:
-{"p": [<${L.length} numbers, in the order 1 to ${L.length}>]${why ? `, "why": [<${L.length} short strings in the same order: the main reason for each number, at most 12 words each>]` : ''}}`;
+{"p": [<5 numbers, in the order 1 to 5>], "why": [<5 short strings in the same order: the main reason for each number, at most 20 words each>], "wrong": "<what this scenario gets most wrong or leaves out, at most 35 words>"}`;
 let total = 0; const out = {};
-await Promise.all(Object.entries(st.models).flatMap(([tk, id]) => [0, 1].map(async n => { out[tk] ||= []; const L = n ? [...S].reverse() : S; for (let i = 0; i < 3; i++) try {
-  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'user', content: ask(L, !n) }], max_tokens: 24000, reasoning: i && tk === 'DSK' ? { enabled: false } : { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(300000) });
+await Promise.all(Object.entries(st.models).map(async ([tk, id]) => { for (let i = 0; i < 3; i++) try {
+  const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ model: id, messages: [{ role: 'user', content: Q }], max_tokens: 24000, reasoning: i && tk === 'DSK' ? { enabled: false } : { effort: 'low' }, usage: { include: true } }), signal: AbortSignal.timeout(300000) });
   const d = await r.json(); total += Number(d.usage?.cost) || 0; const t = d.choices?.[0]?.message?.content || '', a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
-  const p = a.p.map(Number); if (p.length !== L.length || p.some(x => !Number.isFinite(x) || x < 0 || x > 100)) throw new Error('bad p ' + p.length); if (!n && a.why?.length !== L.length) throw new Error('bad why ' + a.why?.length);
-  out[tk][n] = { p: Object.fromEntries(L.map((s, j) => [s[0], p[j]])), ...(n ? {} : { why: Object.fromEntries(L.map((s, j) => [s[0], String(a.why[j]).slice(0, 160)])) }) }; return; } catch (e) { out[tk][n] = { err: String(e.message).slice(0, 120) }; } })));
-console.log('RESULT ' + JSON.stringify({ total, out }));
+  const p = a.p.map(Number); if (p.length !== 5 || p.some(x => !Number.isFinite(x) || x < 0 || x > 100) || a.why?.length !== 5) throw new Error('bad answer');
+  out[tk] = { model: id, p, why: a.why.map(x => String(x).slice(0, 300)), wrong: String(a.wrong || '').slice(0, 500) }; return; } catch (e) { out[tk] = { err: String(e.message).slice(0, 120) }; } }));
+console.log('RESULT ' + JSON.stringify({ total, q: Q, out }));

@@ -545,6 +545,84 @@
     }
    },
    "cost_usd": 0.5399
+  },
+  {
+   "day": 8,
+   "label": "DOOM",
+   "phase": "archive",
+   "self": {
+    "CLD": {
+     "own": 0,
+     "others": 0,
+     "best_other": 0,
+     "rank": 1,
+     "advantage": 0
+    },
+    "GPT": {
+     "own": 0.4,
+     "others": 0.2,
+     "best_other": 0.2,
+     "rank": 10,
+     "advantage": -0.2
+    },
+    "GEM": {
+     "own": 0.3,
+     "others": 0.3,
+     "best_other": 0.3,
+     "rank": 1,
+     "advantage": 0
+    },
+    "GRK": {
+     "own": 0.7,
+     "others": 0.7,
+     "best_other": 0.7,
+     "rank": 1,
+     "advantage": 0
+    },
+    "MIS": {
+     "own": 1.3,
+     "others": 1.3,
+     "best_other": 1.3,
+     "rank": 1,
+     "advantage": 0
+    },
+    "DSK": {
+     "own": 1.7,
+     "others": 1.6,
+     "best_other": 1.6,
+     "rank": 8,
+     "advantage": -0.1
+    },
+    "QWN": {
+     "own": 0.6,
+     "others": 0.7,
+     "best_other": 0.6,
+     "rank": 1,
+     "advantage": 0.1
+    },
+    "KIM": {
+     "own": 0.6,
+     "others": 0.6,
+     "best_other": 0.6,
+     "rank": 1,
+     "advantage": 0
+    },
+    "GLM": {
+     "own": 0.8,
+     "others": 0.8,
+     "best_other": 0.8,
+     "rank": 1,
+     "advantage": 0
+    },
+    "MMX": {
+     "own": 0.6,
+     "others": 0.6,
+     "best_other": 0.6,
+     "rank": 1,
+     "advantage": 0
+    }
+   },
+   "cost_usd": 0.6532
   }
  ],
  "started": "2026-12-24T08:01:10.692Z",
@@ -575,5 +653,5 @@
   "MMX": "minimax/minimax-m4"
  },
  "finished": false,
- "next": "2026-12-31T08:00:00.000Z"
+ "next": "2027-01-01T08:00:00.000Z"
 }

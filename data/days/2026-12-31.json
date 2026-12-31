@@ -1516,6 +1516,67 @@
     "N092",
     "N059"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2026-12-31T09:01:14.385Z",
+   "tk": "MIS",
+   "session": 1,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3413,
+    "completion_tokens": 3758,
+    "total_tokens": 7171,
+    "cost": 0.0102809,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0102809,
+     "upstream_inference_prompt_cost": 0.0023891,
+     "upstream_inference_completions_cost": 0.0078918
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3555,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 30.5,
+   "d": 27,
+   "asi": 2034,
+   "pasi": 3.5,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 8.5,
+   "pgy": 2027,
+   "race": [
+    46,
+    39,
+    15
+   ],
+   "pause": 5,
+   "pick": "OpenAI",
+   "own": 6,
+   "trust": 54,
+   "assessment": "Stolen frontier-model code and AI-powered cyberattacks make near-term loss of control more salient, while chip-export curbs on China tilt the first-ASI race toward the U.S. I keep AGI around 2030 and ASI in the mid-2030s, with only small odds of either by end-2027.",
+   "top": "N049",
+   "considered": [
+    "N004",
+    "N003",
+    "N056",
+    "N116",
+    "N036",
+    "N092",
+    "N120",
+    "N001",
+    "N002"
+   ]
   }
  ]
 }

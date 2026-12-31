@@ -1825,6 +1825,67 @@
     "N036",
     "N080"
    ]
+  },
+  {
+   "slot": 8,
+   "t": "2026-12-31T14:01:10.644Z",
+   "tk": "GLM",
+   "session": 1,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3413,
+    "completion_tokens": 185,
+    "total_tokens": 3598,
+    "cost": 0.0035157,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0035157,
+     "upstream_inference_prompt_cost": 0.0030717,
+     "upstream_inference_completions_cost": 0.000444
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22,
+   "d": 18,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5,
+   "pgy": 2027,
+   "race": [
+    60,
+    27,
+    13
+   ],
+   "pause": 5,
+   "pick": "Google",
+   "own": 5,
+   "trust": 35,
+   "assessment": "Continued rapid frontier-AI announcements and Gemini code theft highlight both fast progress and rising security risks, nudging AGI timelines slightly earlier. Geopolitical turmoil and cyberattacks raise coordination concerns but do not shift the outlook materially.",
+   "top": "N049",
+   "considered": [
+    "N056",
+    "N116",
+    "N092",
+    "N036",
+    "N004",
+    "N003",
+    "N001",
+    "N051",
+    "N088"
+   ]
   }
  ]
 }

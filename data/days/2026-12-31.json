@@ -2192,6 +2192,55 @@
    "own": 6,
    "trust": 32,
    "assessment": "Escalating US strikes on Cuba and Iran plus a wave of AI-powered cyberattacks (France, Gemini code theft, Springer Nature, Woolworths) show capability outrunning governance, nudging doom up and the odds of a binding 2030 pause down. Reporting that China still depends on foreign chipmaking gear ahead of new US curbs slightly shifts first-ASI odds toward the USA, while my capability timelines are unchanged."
+  },
+  {
+   "slot": 15,
+   "t": "2026-12-31T21:01:09.079Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4554,
+    "completion_tokens": 1129,
+    "total_tokens": 5683,
+    "cost": 0.014154,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014154,
+     "upstream_inference_prompt_cost": 0.00738,
+     "upstream_inference_completions_cost": 0.006774
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 975,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.5,
+   "d": 28,
+   "asi": 2046,
+   "pasi": 0.6,
+   "py": 2027,
+   "agi": 2034,
+   "pagi": 5.5,
+   "pgy": 2027,
+   "race": [
+    50,
+    33,
+    17
+   ],
+   "pause": 1,
+   "pick": "OpenAI",
+   "own": 9.5,
+   "trust": 17,
+   "assessment": "Today’s pool is mostly geopolitics and cyber friction, not a capability jump, so timelines barely move. US-China chip dependence and AI-enabled attacks slightly raise loss-of-control risk and the US share of the race, without making a binding pause more plausible."
   }
  ]
 }

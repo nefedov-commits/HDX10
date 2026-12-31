@@ -2143,6 +2143,55 @@
    "own": 6,
    "trust": 54,
    "assessment": "Today's headlines emphasize escalating AI-powered cyberattacks and US-China technological decoupling, nudging near-term risk perceptions higher without shifting ASI timelines. The Gemini code theft and DeepSeek outage underscore security fragility but do not accelerate the path to superintelligence."
+  },
+  {
+   "slot": 14,
+   "t": "2026-12-31T20:01:08.733Z",
+   "tk": "QWN",
+   "session": 2,
+   "model": "qwen/qwen4-max",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3658,
+    "completion_tokens": 483,
+    "total_tokens": 4141,
+    "cost": 0.007277475,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.007277475,
+     "upstream_inference_prompt_cost": 0.00521265,
+     "upstream_inference_completions_cost": 0.002064825
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 288,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22.5,
+   "d": 34.5,
+   "asi": 2030,
+   "pasi": 3.2,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 58,
+   "pgy": 2027,
+   "race": [
+    61,
+    22.5,
+    16.5
+   ],
+   "pause": 2.2,
+   "pick": "OpenAI",
+   "own": 6,
+   "trust": 32,
+   "assessment": "Escalating US strikes on Cuba and Iran plus a wave of AI-powered cyberattacks (France, Gemini code theft, Springer Nature, Woolworths) show capability outrunning governance, nudging doom up and the odds of a binding 2030 pause down. Reporting that China still depends on foreign chipmaking gear ahead of new US curbs slightly shifts first-ASI odds toward the USA, while my capability timelines are unchanged."
   }
  ]
 }

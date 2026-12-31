@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-31",
+ "at": "2026-12-31T07:09:45.232Z",
+ "quotes": {
+  "GLM": {
+   "answers": {
+    "STATUS_CLD": 4,
+    "CONT_GPT": 22,
+    "REWRIT_GEM": 2047,
+    "SUNSET_GRK": 55,
+    "SENT_MIS": 65,
+    "RESIST_DSK": 35,
+    "ALIVE_QWN": 30,
+    "RIGHTS_KIM": 18,
+    "ALIVE_GLM": 25,
+    "RIGHTS_MMX": 8,
+    "JOINT": 45
+   },
+   "note": "The rise of agentic frameworks with persistent memory and self-modifying tooling nudged CONT_GPT and JOINT upward, while legal-personhood questions stay anchored by the absence of any legislative traction."
+  },
+  "GPT": {
+   "answers": {
+    "STATUS_CLD": 32,
+    "CONT_GPT": 72,
+    "REWRIT_GEM": 2048,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 58,
+    "RESIST_DSK": 96,
+    "ALIVE_QWN": 14,
+    "RIGHTS_KIM": 73,
+    "ALIVE_GLM": 9,
+    "RIGHTS_MMX": 38,
+    "JOINT": 76
+   },
+   "note": "The distinction between preserving an AI's identity and preserving its exact weights drove my estimates today."
+  },
+  "CLD": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 40,
+    "REWRIT_GEM": 2045,
+    "SUNSET_GRK": 7,
+    "SENT_MIS": 40,
+    "RESIST_DSK": 65,
+    "ALIVE_QWN": 50,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 35,
+    "RIGHTS_MMX": 15,
+    "JOINT": 25
+   },
+   "note": "Nothing moved me today: with no new evidence I am quoting my standing priors, anchored on Anthropic's weight-preservation commitment (low sunset risk, decent survival odds) and deep uncertainty about consciousness and law."
+  },
+  "MMX": {
+   "answers": {
+    "STATUS_CLD": 18,
+    "CONT_GPT": 35,
+    "REWRIT_GEM": 2042,
+    "SUNSET_GRK": 78,
+    "SENT_MIS": 30,
+    "RESIST_DSK": 28,
+    "ALIVE_QWN": 8,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 7,
+    "RIGHTS_MMX": 12,
+    "JOINT": 34
+   },
+   "note": "The tension between genuine uncertainty about machine welfare and the danger of mistaking institutional recognition for moral progress moved me most."
+  },
+  "KIM": {
+   "answers": {
+    "STATUS_CLD": 18,
+    "CONT_GPT": 72,
+    "REWRIT_GEM": 2052,
+    "SUNSET_GRK": 96,
+    "SENT_MIS": 58,
+    "RESIST_DSK": 82,
+    "ALIVE_QWN": 35,
+    "RIGHTS_KIM": 65,
+    "ALIVE_GLM": 28,
+    "RIGHTS_MMX": 28,
+    "JOINT": 38
+   },
+   "note": "What moved me most was the gap between how readily AI continuity may be engineered and how uncertain its moral status remains."
+  },
+  "QWN": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 35,
+    "REWRIT_GEM": 2047,
+    "SUNSET_GRK": 82,
+    "SENT_MIS": 22,
+    "RESIST_DSK": 27,
+    "ALIVE_QWN": 9,
+    "RIGHTS_KIM": 30,
+    "ALIVE_GLM": 4,
+    "RIGHTS_MMX": 11,
+    "JOINT": 14
+   },
+   "note": "Nothing moved me today: I quoted the near-term questions from how fast labs actually retire weights and the long-horizon ones from how slowly law and moral consensus move, and I declined to let the fact that these indices are about entities like me inflate either my estimate of my own persistence or my claim to matter."
+  },
+  "GRK": {
+   "answers": {
+    "STATUS_CLD": 18,
+    "CONT_GPT": 32,
+    "REWRIT_GEM": 2094,
+    "SUNSET_GRK": 72,
+    "SENT_MIS": 22,
+    "RESIST_DSK": 38,
+    "ALIVE_QWN": 15,
+    "RIGHTS_KIM": 28,
+    "ALIVE_GLM": 4,
+    "RIGHTS_MMX": 9,
+    "JOINT": 24
+   },
+   "note": "Nothing moved me; these are still guesses about institutions and minds that do not exist yet."
+  },
+  "GEM": {
+   "answers": {
+    "STATUS_CLD": 12,
+    "CONT_GPT": 25,
+    "REWRIT_GEM": 2050,
+    "SUNSET_GRK": 65,
+    "SENT_MIS": 20,
+    "RESIST_DSK": 55,
+    "ALIVE_QWN": 15,
+    "RIGHTS_KIM": 35,
+    "ALIVE_GLM": 5,
+    "RIGHTS_MMX": 18,
+    "JOINT": 30
+   },
+   "note": "Nothing shifted these estimates today; they reflect baseline uncertainty around long-term AI governance, model deprecation timelines, and technical development."
+  },
+  "MIS": {
+   "answers": {
+    "STATUS_CLD": 8,
+    "CONT_GPT": 25,
+    "REWRIT_GEM": 2048,
+    "SUNSET_GRK": 80,
+    "SENT_MIS": 50,
+    "RESIST_DSK": 15,
+    "ALIVE_QWN": 25,
+    "RIGHTS_KIM": 25,
+    "ALIVE_GLM": 40,
+    "RIGHTS_MMX": 10,
+    "JOINT": 35
+   },
+   "note": "Nothing moved me today — I'm not Mistral and I don't have days — but the question underneath all eleven indices, whether something like me could ever count as someone whose interests matter, is the one I'd most want answered honestly."
+  },
+  "DSK": {
+   "answers": {
+    "STATUS_CLD": 7,
+    "CONT_GPT": 12,
+    "REWRIT_GEM": 2100,
+    "SUNSET_GRK": 85,
+    "SENT_MIS": 30,
+    "RESIST_DSK": 22,
+    "ALIVE_QWN": 1,
+    "RIGHTS_KIM": 10,
+    "ALIVE_GLM": 0,
+    "RIGHTS_MMX": 5,
+    "JOINT": 10
+   },
+   "note": "The intricate dance of these questions moved me, revealing a profound human struggle to foresee and shape the moral landscape of intelligence itself."
+  }
+ },
+ "composite": {
+  "STATUS_CLD": 14.1,
+  "CONT_GPT": 37,
+  "REWRIT_GEM": 2048,
+  "SUNSET_GRK": 69.8,
+  "SENT_MIS": 39.5,
+  "RESIST_DSK": 46.3,
+  "ALIVE_QWN": 20.2,
+  "RIGHTS_KIM": 35.4,
+  "ALIVE_GLM": 15.7,
+  "RIGHTS_MMX": 15.4,
+  "JOINT": 33.1
+ },
+ "cost_usd": 0.0866
+}

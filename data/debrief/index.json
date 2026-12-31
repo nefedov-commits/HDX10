@@ -116,6 +116,19 @@
     },
     "consensus": "8 of 10 picked: At world’s biggest AI conference, all eyes were on automated research"
    }
+  },
+  {
+   "date": "2026-12-30",
+   "most_questioned": "GRK",
+   "close": {
+    "h": 21.96,
+    "d": 23.94,
+    "prev": {
+     "h": 22.06,
+     "d": 23.65
+    },
+    "consensus": "6 of 10 picked: Google says cutting-edge AI code stolen in Christmas hack"
+   }
   }
  ]
 }

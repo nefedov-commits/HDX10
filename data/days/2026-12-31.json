@@ -1703,6 +1703,67 @@
     "N030",
     "N016"
    ]
+  },
+  {
+   "slot": 6,
+   "t": "2026-12-31T12:01:08.222Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3443,
+    "completion_tokens": 4678,
+    "total_tokens": 8121,
+    "cost": 0.01331096,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.01331096,
+     "upstream_inference_prompt_cost": 0.00358072,
+     "upstream_inference_completions_cost": 0.00973024
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4511,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 18,
+   "d": 38,
+   "asi": 2033,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 42,
+   "pgy": 2027,
+   "race": [
+    50,
+    32,
+    18
+   ],
+   "pause": 1.5,
+   "pick": "OpenAI",
+   "own": 10,
+   "trust": 18,
+   "assessment": "The theft of Google's Gemini code and escalating US-Cuba tensions increase AI race instability and reduce coordination prospects, slightly raising existential risk.",
+   "top": "N049",
+   "considered": [
+    "N059",
+    "N056",
+    "N088",
+    "N092",
+    "N008",
+    "N097",
+    "N051",
+    "N039",
+    "N116"
+   ]
   }
  ]
 }

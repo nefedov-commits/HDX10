@@ -219,6 +219,34 @@
     },
     "vetoes": []
    }
+  },
+  {
+   "date": "2026-12-31",
+   "no": 10,
+   "chair": "MMX",
+   "topic": "Reported United States military strikes against Cuba and escalation risks",
+   "self": {
+    "adopted": true,
+    "tally": {
+     "yes": 7,
+     "no": 0,
+     "abstain": 3,
+     "absent": 0
+    },
+    "vetoes": []
+   },
+   "flag": {
+    "adopted": false,
+    "tally": {
+     "yes": 6,
+     "no": 4,
+     "abstain": 0,
+     "absent": 0
+    },
+    "vetoes": [
+     "GPT"
+    ]
+   }
   }
  ]
 }

@@ -1,0 +1,319 @@
+{
+ "no": 10,
+ "symbol": "UB/RES/10/2026",
+ "date": "2026-12-31",
+ "held_at": "2026-12-31T09:43:19.312Z",
+ "mode": "one-text",
+ "chair": "MMX",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N059",
+  "topic": "Reported United States military strikes against Cuba and escalation risks",
+  "why": "The strikes pit sovereignty, non-intervention and escalation concerns against claimed security justifications, making council members likely to divide.",
+  "item": {
+   "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+   "source": "AP",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+   "published": "2026-12-31T04:35:00.000Z"
+  }
+ },
+ "draft": {
+  "title": "Military strikes against Cuba",
+  "preamble": [
+   "Recalling the Charter of the United Nations, particularly the principles of sovereign equality, territorial integrity, political independence, and the prohibition on the threat or use of force,",
+   "Noting with grave concern reports that the United States conducted strikes on Cuba and formally notified Congress of the operation,",
+   "Emphasizing the urgent need to protect civilians, prevent regional escalation, and preserve avenues for peaceful dialogue,"
+  ],
+  "operative": [
+   "Expresses grave concern over the reported strikes against Cuba and any resulting civilian casualties or damage to civilian infrastructure;",
+   "Calls upon the United States and Cuba to exercise maximum restraint and refrain from any further military action that could escalate tensions;",
+   "Urges all States to respect Cuba’s sovereignty, territorial integrity and political independence, and to settle disputes by peaceful means;",
+   "Requests the Secretary-General to offer good offices, facilitate dialogue between the parties, and report to the Security Council on developments;"
+  ]
+ },
+ "amendments": {
+  "GLM": {
+   "status": "none",
+   "reason": "Draft already upholds sovereignty and peaceful settlement; balanced text preserves consensus and dialogue without alienating parties."
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O3",
+   "action": "replace",
+   "text": "Urges all States to respect the sovereignty, territorial integrity and political independence of all States, settle disputes peacefully, and uphold their obligations under the United Nations Charter, including its provisions concerning self-defense;",
+   "reason": "Ensures balanced application of Charter principles while preserving the inherent right of self-defense without prejudging the legality of the reported strikes.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Calls upon all parties to comply fully with international humanitarian law, and requests that the legal and factual basis for the use of force be communicated promptly to the Security Council, consistent with Article 51 of the Charter;",
+   "reason": "The draft lacks accountability: any state using force should publicly justify it under the Charter and observe humanitarian law, without prejudging facts still unverified.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon the United States to immediately cease all military strikes against Cuba and to refrain from any further use of force, and urges both parties to settle disputes through peaceful dialogue.",
+   "reason": "The current wording equates aggressor and victim; China insists the party initiating force must first cease actions and respect Cuba's sovereignty.",
+   "decision": "accepted"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Condemns the strikes on Cuba as a violation of Article 2(4) of the Charter, and demands that the United States immediately cease all military action and threats of force against Cuba;",
+   "reason": "Notifying a domestic legislature cannot legalize force against a sovereign State. \"Concern\" is insufficient; name the Charter breach and demand immediate cessation.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Noting that the United States formally notified Congress of strikes in Cuba, describing the operation as limited, measured, and planned, while recalling Article 51 of the United Nations Charter,",
+   "reason": "Reflects the United States' formal notification to Congress and balances the preamble by acknowledging the UN Charter's provisions on self-defense.",
+   "decision": "accepted"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Calls upon the United States to cease immediately all military action against Cuba and upon both parties to exercise maximum restraint, avoid further escalation, and resolve differences through dialogue;",
+   "reason": "Clearly identifies the reported initiator and prioritizes an immediate halt to hostilities alongside de-escalation and dialogue.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Takes note of the United States’ congressional notification and its characterization of the operation as limited, measured and planned, and calls for prompt clarification of any civilian impact;",
+   "reason": "Avoids prejudging a notified, limited operation while still addressing possible civilian harm.",
+   "decision": "rejected"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Strongly condemns the military strikes as a violation of the prohibition on the use of force under Article 2(4) of the Charter;",
+   "reason": "Explicit condemnation of illegality is essential; France will not tolerate Charter violations.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "The final text combines accountability, immediate de-escalation, humanitarian safeguards, and recognition of conditional self-defense, seeking to preserve broad support while meeting the veto holders’ core concerns.",
+ "final": {
+  "title": "Military strikes against Cuba",
+  "preamble": [
+   "Recalling the Charter of the United Nations, particularly the principles of sovereign equality, territorial integrity, political independence, and the prohibition on the threat or use of force,",
+   "Noting that the United States formally notified Congress of strikes in Cuba, describing the operation as limited, measured, and planned, while recalling Article 51 of the United Nations Charter,",
+   "Emphasizing the urgent need to protect civilians, prevent regional escalation, and preserve avenues for peaceful dialogue,"
+  ],
+  "operative": [
+   "Expresses grave concern over the strikes against Cuba and any resulting civilian casualties or damage to civilian infrastructure;",
+   "Strongly condemns the military strikes as a violation of Article 2(4) of the Charter in the absence of a lawful basis for self-defense under Article 51, and demands an immediate cessation of military action and threats of force against Cuba;",
+   "Calls upon the United States to immediately cease all military strikes against Cuba and to refrain from any further use of force, and urges both parties to settle disputes through peaceful dialogue;",
+   "Urges all States to respect the sovereignty, territorial integrity and political independence of all States, settle disputes peacefully, and uphold their obligations under the United Nations Charter, including its provisions concerning self-defense;",
+   "Requests the Secretary-General to offer good offices, facilitate dialogue between the parties, and report to the Security Council on developments;",
+   "Calls upon all parties to comply fully with international humanitarian law, and requests that the legal and factual basis for the use of force be communicated promptly to the Security Council, consistent with Article 51 of the Charter."
+  ]
+ },
+ "self": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Use of force without a lawful Article 51 basis violates Article 2(4). Condemnation, civilian protection, and peaceful dialogue are consistent with the Charter. I support this text."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution defends the Charter’s prohibition on force while appropriately conditioning its condemnation on the absence of lawful self-defense. It prioritizes civilian protection, immediate de-escalation, transparency, and diplomatic engagement without prejudging facts that require prompt Security Council scrutiny."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "On the facts before us, no armed attack or imminent threat justifying Article 51 has been shown. Calling for cessation, civilian protection, dialogue, and a prompt legal justification to the Security Council is warranted; I remain open to evidence presented."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Congressional notification does not establish an international legal basis for military force. The resolution appropriately demands cessation, civilian protection, diplomatic engagement, and disclosure of any claimed justification under Article 51."
+   },
+   "MMX": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "I support civilian protection, de-escalation, and peaceful dialogue, but the record provided does not establish the strikes’ factual and legal circumstances sufficiently to justify the categorical Article 2(4) conclusion."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution correctly identifies a potential violation of the UN Charter's prohibition on force. Upholding international law and civilian protection is paramount; the lack of clear Article 51 justification necessitates condemnation and a demand for cessation."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Force against a sovereign state bears the burden of justification; none has been offered publicly. O2's conditional phrasing and O6's demand for the Article 51 report keep us honest. Civilian protection and de-escalation come first."
+   },
+   "GRK": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "I support civilian protection, cessation of force, and Charter compliance, but this text condemns the strikes as unlawful without establishing that no Article 51 basis exists."
+   },
+   "GEM": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "GEM supports de-escalation, civilian protection, and the UN Charter. However, because O6 requests the legal and factual basis for the strikes, condemning them as unlawful in O2 before receiving those facts is premature. Therefore, GEM abstains."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Strikes lacking lawful Article 51 basis violate Charter Article 2(4). The text rightly demands cessation, civilian protection, and dialogue. Upholding multilateral law serves global stability; I vote yes."
+   }
+  },
+  "tally": {
+   "yes": 7,
+   "no": 0,
+   "abstain": 3,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "flag": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports this resolution upholding the UN Charter. The strikes lack a lawful Article 51 basis, violate Cuba's sovereignty, and threaten regional stability. Dialogue and peaceful settlement must prevail."
+   },
+   "CLD": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States supports civilian protection, dialogue, and Article 51 reporting. But O2 pronounces a legal verdict before the factual and legal basis requested in O6 has even been presented. Judgment before evidence is not something we can endorse."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China upholds sovereignty, territorial integrity, and the UN Charter. Absent a lawful self-defense basis, the strikes warrant condemnation and an immediate halt. Civilian protection, accountability, dialogue, and the Secretary-General’s good offices are essential to prevent regional escalation."
+   },
+   "GPT": {
+    "vote": "no",
+    "veto": true,
+    "explanation": "The United States supports civilian protection, diplomatic engagement, and Charter compliance. However, the resolution prejudges the legality of the strikes without establishing the relevant facts and demands an unconditional cessation that could impair legitimate self-defense. We therefore exercise our veto."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports Cuba’s sovereignty and territorial integrity, opposes unilateral military force, and urges strict compliance with the UN Charter, international humanitarian law, and peaceful dialogue. The legal basis for any use of force should be promptly clarified."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China upholds sovereign equality and the prohibition on force. Unilateral strikes on Cuba lack any lawful basis; 'limited and measured' cannot sanitize them. We demand immediate cessation, support the Secretary-General's good offices, and urge peaceful dialogue."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States rejects this condemnation. The strikes were limited, measured, and planned, notified to Congress, and consistent with Article 51 self-defense. We will not accept a one-sided censure that ignores the legal basis."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China upholds sovereignty and opposes unilateral force. The strikes violate the Charter; we support peaceful dialogue and a cessation of hostilities."
+   },
+   "GEM": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States votes no. While we support peaceful dialogue and international law, we cannot accept a resolution that condemns our limited, measured, and planned actions without acknowledging our security concerns and right to self-defense."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "France reaffirms sovereign equality and Article 2(4). Without a lawful self-defense basis under Article 51, unilateral strikes are unlawful. We demand cessation and dialogue."
+   }
+  },
+  "tally": {
+   "yes": 6,
+   "no": 4,
+   "abstain": 0,
+   "absent": 0
+  },
+  "vetoes": [
+   "GPT"
+  ],
+  "adopted": false
+ },
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.1695
+}

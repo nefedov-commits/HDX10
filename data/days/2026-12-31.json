@@ -1638,6 +1638,71 @@
     "N051",
     "N021"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2026-12-31T11:01:05.422Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3290,
+    "completion_tokens": 183,
+    "total_tokens": 3473,
+    "cost": 0.040214,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3287,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3287
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.040214,
+     "upstream_inference_prompt_cost": 0.032894,
+     "upstream_inference_completions_cost": 0.00732
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24.8,
+   "d": 23.5,
+   "asi": 2032,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.3,
+   "pgy": 2027,
+   "race": [
+    65.5,
+    19.3,
+    15.2
+   ],
+   "pause": 13,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "assessment": "The reported theft of Gemini model code raises concerns about frontier AI security and uncontrolled proliferation, although the extent of the compromise remains unclear. Growing geopolitical tensions and AI-enabled cyberattacks modestly increase my estimate of catastrophic risk without materially changing capability timelines.",
+   "top": "N049",
+   "considered": [
+    "N116",
+    "N056",
+    "N092",
+    "N088",
+    "N036",
+    "N003",
+    "N059",
+    "N030",
+    "N016"
+   ]
   }
  ]
 }

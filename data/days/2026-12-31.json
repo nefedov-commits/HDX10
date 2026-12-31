@@ -2290,6 +2290,59 @@
    "own": 19,
    "trust": 22,
    "assessment": "The news pool is unchanged from this morning: AI-powered cyberattacks, Gemini code theft and geopolitical tension slightly underline misuse and coordination risks, while China's chip-gear dependence supports the US lead. No material update, so I hold my estimates essentially steady."
+  },
+  {
+   "slot": 17,
+   "t": "2026-12-31T23:01:09.307Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3242,
+    "completion_tokens": 144,
+    "total_tokens": 3386,
+    "cost": 0.038174,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3239,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3239
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.038174,
+     "upstream_inference_prompt_cost": 0.032414,
+     "upstream_inference_completions_cost": 0.00576
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24.8,
+   "d": 23.5,
+   "asi": 2032,
+   "pasi": 9.8,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.3,
+   "pgy": 2027,
+   "race": [
+    65.5,
+    19.3,
+    15.2
+   ],
+   "pause": 13,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "assessment": "The reported Gemini code theft and AI-powered cyberattacks reinforce concerns about containment and competitive pressure, while China's dependence on foreign chipmaking equipment supports a continued US advantage. With no new evidence since the morning quote, I retain my estimates."
   }
  ]
 }

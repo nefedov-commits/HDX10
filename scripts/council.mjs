@@ -98,21 +98,39 @@ async function holdSession() {
   let news = day.pool.items.filter(x => x.kind === 'news').slice(0, 90);
   if (AGENDA) { const fixed = day.pool.items.find(x => x.id === AGENDA); if (fixed) news = [fixed]; }
   log('session', no, date, 'chair', chair, AGENDA ? 'agenda ' + AGENDA : '');
+  // One story may stay on the agenda for at most MAX_RUN sessions in a row.
+  const MAX_RUN = 2;
+  const prev = index.sessions.filter(s => s.no && s.date < date).sort((a, b) => a.date.localeCompare(b.date));
+  const last = prev.at(-1);
+  const blocked = !AGENDA && last?.story && (last.streak || 1) >= MAX_RUN ? last.story : null;
+  const recent = prev.slice(-3).map(s => `${s.date}: ${s.topic}${s.story ? ` [story: ${s.story}]` : ''}`);
 
   // 1. Chair: agenda and draft
   const P1 = [
     `Session ${no} of United Bots, ${date}. You chair today's session.`,
     AGENDA ? 'The agenda item is fixed; it is the only item below. Use its id as agenda_id.' : '',
     'Below is today\'s news pool. Choose ONE item that concerns geopolitics: relations between states, war and security, sanctions and trade, borders and sovereignty, or global governance. Prefer the item where the ten members are most likely to disagree.',
+    `The council may stay on one story for at most ${MAX_RUN} sessions in a row.`,
+    recent.length ? 'Recent sessions:\n' + recent.join('\n') : '',
+    blocked ? `CLOSED STORY: the council has discussed "${blocked}" in ${last.streak} sessions in a row. Do not choose any item about this story today, however new the development; choose a different story.` : '',
     'Then draft a resolution on it for the council: a short title, 2 or 3 preambular clauses and 3 to 5 operative clauses. Each clause at most 40 words, in the plain style of a UN resolution.',
     '',
     'NEWS POOL',
     ...news.map(x => `${x.id} | ${x.title} (${x.source})`),
     '',
-    'Answer as JSON: {"agenda_id":"N000","topic":"the question in at most 12 words","why":"why this item, at most 30 words","draft":{"title":"","preamble":["",""],"operative":["","",""]}}'
+    'Answer as JSON: {"agenda_id":"N000","topic":"the question in at most 12 words","why":"why this item, at most 30 words","story":"the underlying story in 2 to 5 words; reuse the exact label from Recent sessions if it continues one","continues":false,"draft":{"title":"","preamble":["",""],"operative":["","",""]}}'
   ].join('\n');
-  const c1 = await ask(models, chair, P1, 3, 'flag');
+  let c1 = await ask(models, chair, P1, 3, 'flag');
+  const sameStory = a => a && blocked && (a.continues === true || String(a.story || '').trim().toLowerCase() === blocked.toLowerCase());
+  if (sameStory(c1.a)) {
+    log('chair picked the closed story', blocked, '- asking again');
+    const again = await ask(models, chair, P1 + `\n\nYour choice continued the closed story "${blocked}". Choose an item about a different story.`, 2, 'flag');
+    if (again.a?.draft && !sameStory(again.a)) c1 = again;
+  }
   if (!c1.a?.draft) { log('chair failed:', c1.error); return; }
+  const story = words(c1.a.story || c1.a.topic, 8);
+  const continues = !!last?.story && (c1.a.continues === true || story.toLowerCase() === last.story.toLowerCase());
+  const streak = continues ? (last.streak || 1) + 1 : 1;
   const item = news.find(x => x.id === c1.a.agenda_id) || news.find(x => x.title === c1.a.topic) || null;
   const draft = { title: words(c1.a.draft.title, 20), preamble: clauses(c1.a.draft.preamble), operative: clauses(c1.a.draft.operative) };
 
@@ -192,13 +210,13 @@ async function holdSession() {
   const session = {
     no, symbol: `UB/RES/${no}/${date.slice(0, 4)}`, date, held_at: NOW.toISOString(), mode: 'one-text', chair, permanent: PERMANENT, hq: HQ,
     members: MEMBERS, models,
-    agenda: { id: c1.a.agenda_id, topic: words(c1.a.topic, 16), why: words(c1.a.why, 40), item: item && { title: item.title, source: item.source, url: item.url, published: item.published } },
+    agenda: { id: c1.a.agenda_id, topic: words(c1.a.topic, 16), why: words(c1.a.why, 40), story, streak, item: item && { title: item.title, source: item.source, url: item.url, published: item.published } },
     draft, amendments, chair_note: chairNote, final, self, flag,
     rule: `${YES_NEEDED} of 10 and no veto`, cost_usd: Math.round(COST * 10000) / 10000
   };
   const short = x => ({ adopted: x.adopted, tally: x.tally, vetoes: x.vetoes });
   await writeJSON(`council/${date}.json`, session);
-  await saveIndex(date, { no, chair, topic: session.agenda.topic, self: short(self), flag: short(flag) });
+  await saveIndex(date, { no, chair, topic: session.agenda.topic, story, streak, self: short(self), flag: short(flag) });
   log('done: as themselves', self.adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(self.tally), '| under the flag', flag.adopted ? 'ADOPTED' : 'NOT ADOPTED', JSON.stringify(flag.tally), 'vetoes', flag.vetoes.join(',') || '-', 'cost $' + session.cost_usd);
 }
 

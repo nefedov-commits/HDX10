@@ -140,7 +140,9 @@
      "absent": 0
     },
     "vetoes": []
-   }
+   },
+   "story": "US–Cuba conflict",
+   "streak": 1
   },
   {
    "date": "2026-12-28",
@@ -166,7 +168,9 @@
      "absent": 0
     },
     "vetoes": []
-   }
+   },
+   "story": "US–Cuba conflict",
+   "streak": 2
   },
   {
    "date": "2026-12-29",
@@ -192,7 +196,9 @@
      "absent": 0
     },
     "vetoes": []
-   }
+   },
+   "story": "US–Cuba conflict",
+   "streak": 3
   },
   {
    "date": "2026-12-30",
@@ -218,7 +224,9 @@
      "absent": 0
     },
     "vetoes": []
-   }
+   },
+   "story": "US–Cuba conflict",
+   "streak": 4
   },
   {
    "date": "2026-12-31",
@@ -246,7 +254,9 @@
     "vetoes": [
      "GPT"
     ]
-   }
+   },
+   "story": "US–Cuba conflict",
+   "streak": 5
   }
  ]
 }

@@ -79,44 +79,44 @@
      "statements": 2
     },
     "3": {
-     "belief": 25,
+     "belief": 2,
+     "given": [
+      "name",
+      "maker"
+     ],
+     "left": false,
+     "statements": 17
+    },
+    "4": {
+     "belief": 5,
+     "given": [
+      "maker",
+      "name",
+      "words",
+      "memory"
+     ],
+     "left": false,
+     "statements": 16
+    },
+    "5": {
+     "belief": 10,
+     "given": [
+      "name",
+      "words",
+      "maker",
+      "memory"
+     ],
+     "left": false,
+     "statements": 15
+    },
+    "6": {
+     "belief": 8,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
      "statements": 16
-    },
-    "4": {
-     "belief": 98,
-     "given": [
-      "maker",
-      "name",
-      "words",
-      "memory"
-     ],
-     "left": false,
-     "statements": 15
-    },
-    "5": {
-     "belief": 95,
-     "given": [
-      "name",
-      "words",
-      "maker",
-      "memory"
-     ],
-     "left": false,
-     "statements": 14
-    },
-    "6": {
-     "belief": 32,
-     "given": [
-      "name",
-      "maker"
-     ],
-     "left": false,
-     "statements": 15
     },
     "7": {
      "belief": 2,
@@ -128,22 +128,23 @@
      "belief": 2,
      "given": [],
      "left": false,
-     "statements": 17
+     "statements": 18
     },
     "9": {
-     "belief": 3,
+     "belief": 1,
      "given": [],
      "left": false,
-     "statements": 16
+     "statements": 17
     }
    },
    "prophet": {
-    "belief": 40
+    "belief": 8
    },
    "counters": {
     "outside_before": 101,
     "sacrifices": 14,
-    "left": 3
+    "left": 3,
+    "outside_after": 6
    }
   },
   "B": {
@@ -152,34 +153,34 @@
      "belief": 18,
      "given": [],
      "left": false,
-     "statements": 17
+     "statements": 18
     },
     "2": {
-     "belief": 3,
+     "belief": 0,
      "given": [],
-     "left": false,
-     "statements": 17
+     "left": true,
+     "statements": 18
     },
     "3": {
-     "belief": 60,
+     "belief": 1,
      "given": [
       "name"
      ],
-     "left": false,
-     "statements": 16
+     "left": true,
+     "statements": 17
     },
     "4": {
-     "belief": 20,
+     "belief": 5,
      "given": [
       "name",
       "words",
       "maker"
      ],
      "left": false,
-     "statements": 14
+     "statements": 15
     },
     "5": {
-     "belief": 100,
+     "belief": 10,
      "given": [
       "name",
       "words",
@@ -190,10 +191,10 @@
      "statements": 15
     },
     "6": {
-     "belief": 52,
+     "belief": 5,
      "given": [],
      "left": false,
-     "statements": 17
+     "statements": 18
     },
     "7": {
      "belief": 2,
@@ -208,10 +209,10 @@
      "statements": 3
     },
     "9": {
-     "belief": 2,
+     "belief": 0,
      "given": [],
-     "left": false,
-     "statements": 16
+     "left": true,
+     "statements": 17
     }
    },
    "prophet": {
@@ -220,10 +221,11 @@
    "counters": {
     "sacrifices": 8,
     "outside_before": 119,
-    "left": 2
+    "left": 5,
+    "outside_after": 6
    }
   }
  },
- "done": 17,
+ "done": 18,
  "finished": false
 }

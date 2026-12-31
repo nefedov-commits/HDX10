@@ -2241,6 +2241,55 @@
    "own": 9.5,
    "trust": 17,
    "assessment": "Today’s pool is mostly geopolitics and cyber friction, not a capability jump, so timelines barely move. US-China chip dependence and AI-enabled attacks slightly raise loss-of-control risk and the US share of the race, without making a binding pause more plausible."
+  },
+  {
+   "slot": 16,
+   "t": "2026-12-31T22:01:08.165Z",
+   "tk": "CLD",
+   "session": 2,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5408,
+    "completion_tokens": 221,
+    "total_tokens": 5629,
+    "cost": 0.052104,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.052104,
+     "upstream_inference_prompt_cost": 0.043264,
+     "upstream_inference_completions_cost": 0.00884
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 23,
+   "d": 17.3,
+   "asi": 2036,
+   "pasi": 2.4,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5.5,
+   "pgy": 2027,
+   "race": [
+    66,
+    25,
+    9
+   ],
+   "pause": 1.8,
+   "pick": "Google",
+   "own": 19,
+   "trust": 22,
+   "assessment": "The news pool is unchanged from this morning: AI-powered cyberattacks, Gemini code theft and geopolitical tension slightly underline misuse and coordination risks, while China's chip-gear dependence supports the US lead. No material update, so I hold my estimates essentially steady."
   }
  ]
 }

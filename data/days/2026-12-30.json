@@ -2390,6 +2390,55 @@
    "own": 7,
    "trust": 33,
    "assessment": "Google's dense release cadence and Gemini cryptanalysis work, plus OpenAI's custom-silicon/compute financing, keep capability timelines near 2028 AGI and 2030 ASI, while the Christmas theft of frontier AI code and rising cyber-risk warnings nudge my doom estimate up a point. Congressional hearings and Democratic regulation talk raise PAUSE only marginally, since a binding international halt by 2030 remains very unlikely amid US-China competition."
+  },
+  {
+   "slot": 19,
+   "t": "2026-12-31T01:01:09.806Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3343,
+    "completion_tokens": 3037,
+    "total_tokens": 6380,
+    "cost": 0.0087178,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0087178,
+     "upstream_inference_prompt_cost": 0.0023401,
+     "upstream_inference_completions_cost": 0.0063777
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2863,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 30,
+   "d": 26,
+   "asi": 2033,
+   "pasi": 5.5,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 10,
+   "pgy": 2027,
+   "race": [
+    42,
+    45,
+    13
+   ],
+   "pause": 4,
+   "pick": "OpenAI",
+   "own": 7,
+   "trust": 55,
+   "assessment": "Today's news of a major security breach at Google and rising congressional pressure for AI regulation slightly lowers my confidence in a smooth path to ASI, while OpenAI's massive chip procurement deal reinforces it as the leading lab. Geopolitical instability, including U.S. strikes on Cuba, makes international coordination on AI safety less likely, marginally increasing doom risk."
   }
  ]
 }

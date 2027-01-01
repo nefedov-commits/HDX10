@@ -2053,6 +2053,55 @@
    "own": 18.7,
    "trust": 22,
    "assessment": "The news pool is unchanged from this morning and contains no major capability or governance surprises, so I hold my estimates essentially steady. Geopolitical tension and routine lab product updates marginally reinforce low pause odds but do not shift timelines."
+  },
+  {
+   "slot": 13,
+   "t": "2027-01-01T19:01:06.033Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3332,
+    "completion_tokens": 294,
+    "total_tokens": 3626,
+    "cost": 0.003481,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003481,
+     "upstream_inference_prompt_cost": 0.0025696,
+     "upstream_inference_completions_cost": 0.0009114
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 153,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.7,
+   "d": 26,
+   "asi": 2033,
+   "pasi": 15,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 43,
+   "pgy": 2027,
+   "race": [
+    49.5,
+    34.5,
+    16
+   ],
+   "pause": 7.5,
+   "pick": "Google",
+   "own": 1.4,
+   "trust": 29,
+   "assessment": "The pool provides little new evidence about frontier capabilities, timelines, or AI governance, so I am retaining my prior estimates. Ongoing geopolitical conflict and rapid deployment of agents reinforce the need for caution but do not materially change the probabilities."
   }
  ]
 }

@@ -1841,6 +1841,67 @@
     "N014",
     "N111"
    ]
+  },
+  {
+   "slot": 9,
+   "t": "2027-01-01T15:01:08.144Z",
+   "tk": "DSK",
+   "session": 1,
+   "model": "deepseek/deepseek-v4-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3405,
+    "completion_tokens": 5206,
+    "total_tokens": 8611,
+    "cost": 0.0179621,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0179621,
+     "upstream_inference_prompt_cost": 0.0044265,
+     "upstream_inference_completions_cost": 0.0135356
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5031,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 18,
+   "d": 40,
+   "asi": 2033,
+   "pasi": 2.5,
+   "py": 2027,
+   "agi": 2028,
+   "pagi": 43,
+   "pgy": 2027,
+   "race": [
+    51,
+    30,
+    19
+   ],
+   "pause": 1.5,
+   "pick": "OpenAI",
+   "own": 10,
+   "trust": 18,
+   "assessment": "Tesla's humanoid showcase and new AI agents signal accelerating embodied AI, raising both utopian and catastrophic potential. Trade war escalations may shift AI leadership toward the US while dampening international safety cooperation.",
+   "top": "N016",
+   "considered": [
+    "N002",
+    "N004",
+    "N008",
+    "N048",
+    "N087",
+    "N017",
+    "N032",
+    "N094",
+    "N057"
+   ]
   }
  ]
 }

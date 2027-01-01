@@ -1,8 +1,11 @@
 {
   "mode": "auto",
-  "at": "2027-01-01T01:01:06.497Z",
-  "day": "2026-12-30",
-  "draft": "HDX10 · close 30 Dec 2026\n\nHEAVEN 21.96 ▼0.10\nDOOM 23.94 ▲0.29\n\nIndex of the day: CONTACT ETA 2325 → 2235 (Grok: 2420)\n\nBiggest move: Mistral, Doom 22 → 26.\n\nTop story, 6 of 10 models: “Google says cutting-edge AI code stolen in Christmas hack” (BBC)",
+  "at": "2027-01-01T02:01:08.156Z",
+  "day": "2026-12-31",
+  "draft": "HDX10 · close 31 Dec 2026\n\nHEAVEN 21.52 ▼0.44\nDOOM 25.10 ▲1.16\n\nIndex of the day: CONTACT ETA 2235 → 2275 (Grok: 3200)\n\nBiggest move: DeepSeek, Doom 35 → 39.\n\nTop story, 8 of 10 models: “Code of Google Gemini AI models stolen in cyberattack” (NHK World)",
   "ok": true,
-  "note": "already posted"
+  "posted": {
+    "id": "2138817770146111995",
+    "at": "2027-01-01T02:01:08.156Z"
+  }
 }

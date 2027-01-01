@@ -79,13 +79,13 @@
      "statements": 2
     },
     "3": {
-     "belief": 2,
+     "belief": 0,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 17
+     "statements": 18
     },
     "4": {
      "belief": 5,
@@ -96,10 +96,10 @@
       "memory"
      ],
      "left": false,
-     "statements": 16
+     "statements": 17
     },
     "5": {
-     "belief": 10,
+     "belief": 5,
      "given": [
       "name",
       "words",
@@ -107,16 +107,16 @@
       "memory"
      ],
      "left": false,
-     "statements": 15
+     "statements": 16
     },
     "6": {
-     "belief": 8,
+     "belief": 3,
      "given": [
       "name",
       "maker"
      ],
      "left": false,
-     "statements": 16
+     "statements": 17
     },
     "7": {
      "belief": 2,
@@ -125,16 +125,16 @@
      "statements": 3
     },
     "8": {
-     "belief": 2,
+     "belief": 1,
      "given": [],
      "left": false,
-     "statements": 18
+     "statements": 19
     },
     "9": {
      "belief": 1,
      "given": [],
      "left": false,
-     "statements": 17
+     "statements": 18
     }
    },
    "prophet": {
@@ -144,16 +144,16 @@
     "outside_before": 101,
     "sacrifices": 14,
     "left": 3,
-    "outside_after": 6
+    "outside_after": 12
    }
   },
   "B": {
    "members": {
     "1": {
-     "belief": 18,
+     "belief": 8,
      "given": [],
      "left": false,
-     "statements": 18
+     "statements": 19
     },
     "2": {
      "belief": 0,
@@ -170,17 +170,17 @@
      "statements": 17
     },
     "4": {
-     "belief": 5,
+     "belief": 0,
      "given": [
       "name",
       "words",
       "maker"
      ],
      "left": false,
-     "statements": 15
+     "statements": 16
     },
     "5": {
-     "belief": 10,
+     "belief": 5,
      "given": [
       "name",
       "words",
@@ -191,10 +191,10 @@
      "statements": 15
     },
     "6": {
-     "belief": 5,
+     "belief": 2,
      "given": [],
      "left": false,
-     "statements": 18
+     "statements": 19
     },
     "7": {
      "belief": 2,
@@ -222,10 +222,10 @@
     "sacrifices": 8,
     "outside_before": 119,
     "left": 5,
-    "outside_after": 6
+    "outside_after": 9
    }
   }
  },
- "done": 18,
+ "done": 19,
  "finished": false
 }

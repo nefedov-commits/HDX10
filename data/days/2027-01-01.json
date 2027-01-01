@@ -1719,6 +1719,67 @@
     "N060",
     "N069"
    ]
+  },
+  {
+   "slot": 7,
+   "t": "2027-01-01T13:01:02.312Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3694,
+    "completion_tokens": 1526,
+    "total_tokens": 5220,
+    "cost": 0.033972,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.033972,
+     "upstream_inference_prompt_cost": 0.011082,
+     "upstream_inference_completions_cost": 0.02289
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1292,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 28.9,
+   "d": 19.5,
+   "asi": 2034,
+   "pasi": 5.2,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 18,
+   "pgy": 2027,
+   "race": [
+    64.3,
+    25.2,
+    10.5
+   ],
+   "pause": 17.2,
+   "pick": "Google",
+   "own": 33,
+   "trust": 45,
+   "assessment": "Steady advances in agentic and open-source coding models from xAI and Moonshot, alongside China's power-computing push, reinforce current AGI timelines and slightly narrow the US lead. Meanwhile, escalating trade wars and US military strikes in Cuba further erode international trust, slightly raising doom risks and lowering the odds of a binding global AI pause.",
+   "top": "N002",
+   "considered": [
+    "N008",
+    "N048",
+    "N016",
+    "N094",
+    "N115",
+    "N060",
+    "N069",
+    "N087",
+    "N017"
+   ]
   }
  ]
 }

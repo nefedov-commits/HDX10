@@ -1593,6 +1593,67 @@
     "N002",
     "N006"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2027-01-01T11:01:08.447Z",
+   "tk": "GLM",
+   "session": 1,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3372,
+    "completion_tokens": 175,
+    "total_tokens": 3547,
+    "cost": 0.00335108,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00335108,
+     "upstream_inference_prompt_cost": 0.00300108,
+     "upstream_inference_completions_cost": 0.00035
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22,
+   "d": 18,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5,
+   "pgy": 2027,
+   "race": [
+    60,
+    27,
+    13
+   ],
+   "pause": 5,
+   "pick": "Google",
+   "own": 5,
+   "trust": 35,
+   "assessment": "Routine frontier progress across US and Chinese labs with no major safety or governance developments leaves my estimates unchanged. Continued rapid capability gains keep timelines at 2033 with modest near-term probability.",
+   "top": "N004",
+   "considered": [
+    "N002",
+    "N006",
+    "N008",
+    "N048",
+    "N094",
+    "N032",
+    "N016",
+    "N115",
+    "N005"
+   ]
   }
  ]
 }

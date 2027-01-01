@@ -1,66 +1,66 @@
 {
  "gpu": {
-  "usd": 3.99,
-  "day": "2026-12-31",
-  "providers": 25
+  "usd": 4.151,
+  "day": "2027-01-01",
+  "providers": 24
  },
  "fx": {
-  "date": "2026-12-30",
-  "AUD": 1.5448,
-  "BRL": 5.6718,
-  "CAD": 1.4441,
-  "CHF": 0.86911,
-  "CNY": 6.6621,
-  "CZK": 23.109,
-  "EUR": 0.94366,
-  "GBP": 0.78747,
-  "INR": 93.68,
-  "JPY": 162.53,
-  "KRW": 1333.4,
-  "MXN": 19.9283,
-  "PLN": 4.1894,
-  "SEK": 10.5997,
-  "TRY": 51.702,
-  "ZAR": 17.9399
+  "date": "2026-12-31",
+  "AUD": 1.5427,
+  "BRL": 5.7177,
+  "CAD": 1.4434,
+  "CHF": 0.87,
+  "CNY": 6.6665,
+  "CZK": 23.15,
+  "EUR": 0.94473,
+  "GBP": 0.78696,
+  "INR": 93.53,
+  "JPY": 162.6,
+  "KRW": 1328.35,
+  "MXN": 20.03,
+  "PLN": 4.2006,
+  "SEK": 10.607,
+  "TRY": 51.838,
+  "ZAR": 18.0761
  },
  "regions": [
   {
    "id": "usa",
    "name": "USA",
    "usd": 26.8,
-   "rate": 6.717,
+   "rate": 6.456,
    "basis": "median, ILO 2025"
   },
   {
    "id": "europe",
    "name": "EUROPE",
-   "usd": 15.79,
-   "rate": 3.957,
+   "usd": 15.77,
+   "rate": 3.799,
    "basis": "EU median, Eurostat 2022"
   },
   {
    "id": "china",
    "name": "CHINA",
-   "usd": 5.17,
-   "rate": 1.295,
+   "usd": 5.16,
+   "rate": 1.244,
    "basis": "private firms, average, NBS 2025"
   },
   {
    "id": "india",
    "name": "INDIA",
    "usd": 0.71,
-   "rate": 0.178,
+   "rate": 0.171,
    "basis": "median, ILO 2025"
   },
   {
    "id": "africa",
    "name": "AFRICA",
    "usd": 0.6,
-   "rate": 0.15,
+   "rate": 0.145,
    "basis": "middle of 29 countries, ILO"
   }
  ],
- "updated": "2026-12-31T09:37:12.784Z",
+ "updated": "2027-01-01T07:31:21.766Z",
  "cut": {
   "date": "2026-12-28",
   "avg": 23.3,

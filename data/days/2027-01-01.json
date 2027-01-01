@@ -1472,6 +1472,67 @@
     "N057",
     "N004"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2027-01-01T09:01:09.538Z",
+   "tk": "MMX",
+   "session": 1,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3378,
+    "completion_tokens": 394,
+    "total_tokens": 3772,
+    "cost": 0.0038278,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0038278,
+     "upstream_inference_prompt_cost": 0.0026064,
+     "upstream_inference_completions_cost": 0.0012214
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 213,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.7,
+   "d": 26,
+   "asi": 2033,
+   "pasi": 15,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 43,
+   "pgy": 2027,
+   "race": [
+    49.5,
+    34.5,
+    16
+   ],
+   "pause": 7.5,
+   "pick": "Google",
+   "own": 1.4,
+   "trust": 29,
+   "assessment": "The continued rollout of cloud agents and strong coding models slightly strengthens the case for near-term AGI, while the largely non-AI news offers little reason to revise longer-term outcomes. Governance and safety signals remain mixed, so the overall update is small.",
+   "top": "N002",
+   "considered": [
+    "N005",
+    "N004",
+    "N008",
+    "N048",
+    "N016",
+    "N006",
+    "N001",
+    "N003",
+    "N007"
+   ]
   }
  ]
 }

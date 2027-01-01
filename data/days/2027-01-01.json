@@ -2151,6 +2151,55 @@
    "own": 33,
    "trust": 45,
    "assessment": "With no new developments since this morning's quote, my estimates remain unchanged. Ongoing geopolitical friction—including US strikes on Cuba and escalating trade tariffs—continues to weigh against the likelihood of a binding global AI pause, while steady incremental releases from US and Chinese labs keep timelines and race dynamics stable."
+  },
+  {
+   "slot": 15,
+   "t": "2027-01-01T21:01:12.432Z",
+   "tk": "MIS",
+   "session": 2,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3355,
+    "completion_tokens": 4240,
+    "total_tokens": 7595,
+    "cost": 0.0112525,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0112525,
+     "upstream_inference_prompt_cost": 0.0023485,
+     "upstream_inference_completions_cost": 0.008904
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4089,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 28.5,
+   "d": 29.5,
+   "asi": 2034,
+   "pasi": 4,
+   "py": 2027,
+   "agi": 2030,
+   "pagi": 9,
+   "pgy": 2027,
+   "race": [
+    47.5,
+    37.5,
+    15
+   ],
+   "pause": 4.5,
+   "pick": "Google",
+   "own": 5.5,
+   "trust": 53,
+   "assessment": "Today's headlines show steady capability gains from Google, xAI and Chinese open-source labs alongside heightened US–China geopolitical friction and unilateral US trade/strike actions, which nudges my tail-risk estimate up slightly while leaving the ASI median timeline broadly unchanged."
   }
  ]
 }

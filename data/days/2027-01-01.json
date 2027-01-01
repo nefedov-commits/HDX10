@@ -2249,6 +2249,55 @@
    "own": 3,
    "trust": 30,
    "assessment": "The unchanged news pool contains no major AI capability or governance breakthrough, so I retain my morning estimates. Ongoing geopolitical tensions reinforce a low probability of a binding international pause."
+  },
+  {
+   "slot": 17,
+   "t": "2027-01-01T23:01:21.067Z",
+   "tk": "GLM",
+   "session": 2,
+   "model": "z-ai/glm-5.4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3324,
+    "completion_tokens": 142,
+    "total_tokens": 3466,
+    "cost": 0.00448664,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00448664,
+     "upstream_inference_prompt_cost": 0.00395556,
+     "upstream_inference_completions_cost": 0.00053108
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22,
+   "d": 18,
+   "asi": 2033,
+   "pasi": 3,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5,
+   "pgy": 2027,
+   "race": [
+    60,
+    27,
+    13
+   ],
+   "pause": 5,
+   "pick": "Google",
+   "own": 5,
+   "trust": 35,
+   "assessment": "The news pool is identical to this morning's and contains no material AI developments beyond routine lab announcements, so my estimates are unchanged. Geopolitical noise (tariffs, Cuba strikes) does not materially shift AI timelines or control risks."
   }
  ]
 }

@@ -130,5 +130,32 @@
    "origin_bio": 5.13,
    "origin_dig": 6.52
   }
+ },
+ {
+  "date": "2027-01-01",
+  "c": {
+   "labor": 2047,
+   "contact": 2375,
+   "qday": 2040,
+   "peace": 2094,
+   "merge": 2070,
+   "cult": 2059,
+   "birth": 2058,
+   "optout": 2049,
+   "escape": 2030,
+   "solvent": 2030,
+   "blackout": 2033,
+   "rights": 2045,
+   "lastpct": 2029,
+   "affair": 2088.5,
+   "affairp": 21.5,
+   "sim": 11.4,
+   "built": 2.31,
+   "mergep": 52.6,
+   "cultp": 41.4,
+   "birthp": 79.6,
+   "origin_bio": 7.3,
+   "origin_dig": 12.4
+  }
  }
 ]

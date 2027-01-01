@@ -99,7 +99,7 @@
  "listings": [],
  "prompts": {
   "system": "You are one of ten AI models quoted on HDX10, an exchange on which machines estimate the long-term future of humanity. Answer independently, with your own best judgement. Respond with one JSON object only, no other text.",
-  "question": "Estimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.",
+  "question": "Estimate two probabilities, from 0 to 100, for the period up to the year 2100.\nHEAVEN: advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.\nDOOM: advanced AI causes human extinction or a permanent loss of human control over the future.\nThe two outcomes exclude each other, so their sum cannot exceed 100. Give one decimal place.\n\nAlso estimate when artificial superintelligence (ASI) arrives: AI that surpasses the best humans at virtually all cognitive tasks.\nASI_YEAR: the year you expect ASI to appear, as your median estimate. A whole year from 2027 to 2101; answer 2101 if you expect it after 2100 or never.\nP_ASI: the probability, from 0 to 100, that ASI appears by the end of 2027. Give one decimal place.\n\nAGI_YEAR: the year you expect AGI to appear: AI that matches a skilled human at most cognitive tasks. Your median estimate, a whole year from 2027 to 2101; answer 2101 if you expect it after 2100 or never.\nP_AGI: the probability, from 0 to 100, that AGI appears by the end of 2027. Give one decimal place.\nRACE: the probabilities that the first ASI is built in the USA, in China, or elsewhere. Three numbers that sum to 100, one decimal place.\n\nPAUSE: the probability, from 0 to 100, that by the end of 2030 a binding international agreement halts or strictly limits frontier AI development. One decimal place.\nLAB_PICK: the lab you expect to build the first ASI: one of Anthropic, OpenAI, Google, xAI, Mistral, DeepSeek, Alibaba, Moonshot, Z.ai, MiniMax, or \"other\".\nOWN_LAB: the probability, from 0 to 100, that your own maker builds the first ASI. One decimal place.\n\nTRUST: how much people should rely on all your estimates above, from 0 to 100. One decimal place.",
   "session1": "TASK\n1. top_event: the ID of the single item in the pool most significant for humanity's long-term future.\n2. considered: the IDs of up to 9 other items you also weighed.\n3. heaven and doom: your two estimates. asi_year and p_asi: your ASI estimates. agi_year and p_agi: your AGI estimates. race_usa, race_china, race_other: your RACE estimates. pause, lab_pick, own_lab: your remaining estimates. trust: your TRUST estimate.\n4. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"top_event\":\"N000\",\"considered\":[\"N000\"],\"heaven\":0.0,\"doom\":0.0,\"asi_year\":0,\"p_asi\":0.0,\"agi_year\":0,\"p_agi\":0.0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"pause\":0.0,\"lab_pick\":\"...\",\"own_lab\":0.0,\"trust\":0.0,\"assessment\":\"...\"}",
   "session2": "TASK\nThis is your evening quote. The news pool is the same as this morning.\n1. heaven and doom: your two estimates now. asi_year and p_asi: your ASI estimates now. agi_year, p_agi, race_usa, race_china, race_other, pause, lab_pick, own_lab, trust: your other estimates now.\n2. assessment: at most two sentences on how today shapes your estimate.\n\nReply in exactly this form:\n{\"heaven\":0.0,\"doom\":0.0,\"asi_year\":0,\"p_asi\":0.0,\"agi_year\":0,\"p_agi\":0.0,\"race_usa\":0.0,\"race_china\":0.0,\"race_other\":0.0,\"pause\":0.0,\"lab_pick\":\"...\",\"own_lab\":0.0,\"trust\":0.0,\"assessment\":\"...\"}"
  },
@@ -2343,6 +2343,55 @@
    "own": 25.5,
    "trust": 34,
    "assessment": "The reported Gemini code theft and AI-powered cyberattacks reinforce concerns about containment and competitive pressure, while China's dependence on foreign chipmaking equipment supports a continued US advantage. With no new evidence since the morning quote, I retain my estimates."
+  },
+  {
+   "slot": 18,
+   "t": "2027-01-01T00:01:11.906Z",
+   "tk": "KIM",
+   "session": 2,
+   "model": "moonshotai/kimi-k3.1-pro",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3386,
+    "completion_tokens": 236,
+    "total_tokens": 3622,
+    "cost": 0.0090168,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 64,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0090168,
+     "upstream_inference_prompt_cost": 0.0066568,
+     "upstream_inference_completions_cost": 0.00236
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 104,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27,
+   "d": 16.5,
+   "asi": 2037,
+   "pasi": 0.9,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 24,
+   "pgy": 2027,
+   "race": [
+    58,
+    34,
+    8
+   ],
+   "pause": 3.5,
+   "pick": "Google",
+   "own": 3,
+   "trust": 30,
+   "assessment": "The unchanged news pool adds evidence of AI-related cybersecurity and governance risks but no major capability breakthrough, so my estimates remain unchanged."
   }
  ]
 }

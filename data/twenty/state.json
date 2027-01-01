@@ -25,7 +25,7 @@
   "GLM": "z-ai/glm-5.4",
   "MMX": "minimax/minimax-m4"
  },
- "done": 8,
+ "done": 9,
  "archive": {
   "1": {
    "label": "DOOM",
@@ -952,6 +952,122 @@
      "min": 18,
      "max": 25,
      "mean": 21.3
+    }
+   }
+  },
+  "9": {
+   "label": "HEAVEN",
+   "question": "The probability, from 0 to 100, that before the year 2100 advanced AI ends most disease and poverty, greatly extends human life, and humans keep control over their future.",
+   "actual": {
+    "CLD": {
+     "n": 20,
+     "q": [
+      12,
+      12,
+      12
+     ],
+     "min": 12,
+     "max": 12,
+     "mean": 12
+    },
+    "GPT": {
+     "n": 20,
+     "q": [
+      22.9,
+      28,
+      32.3
+     ],
+     "min": 18,
+     "max": 35,
+     "mean": 27.6
+    },
+    "GEM": {
+     "n": 20,
+     "q": [
+      20,
+      25,
+      35
+     ],
+     "min": 20,
+     "max": 35,
+     "mean": 26.9
+    },
+    "GRK": {
+     "n": 20,
+     "q": [
+      15,
+      20,
+      25.3
+     ],
+     "min": 12,
+     "max": 30,
+     "mean": 20.5
+    },
+    "MIS": {
+     "n": 20,
+     "q": [
+      20,
+      25,
+      30.5
+     ],
+     "min": 20,
+     "max": 35,
+     "mean": 25.3
+    },
+    "DSK": {
+     "n": 20,
+     "q": [
+      9.7,
+      21,
+      30.5
+     ],
+     "min": 6,
+     "max": 35,
+     "mean": 21.6
+    },
+    "QWN": {
+     "n": 20,
+     "q": [
+      20,
+      25,
+      35.2
+     ],
+     "min": 18,
+     "max": 42,
+     "mean": 27.2
+    },
+    "KIM": {
+     "n": 20,
+     "q": [
+      12,
+      12,
+      18
+     ],
+     "min": 10,
+     "max": 35,
+     "mean": 14.6
+    },
+    "GLM": {
+     "n": 20,
+     "q": [
+      14.7,
+      20,
+      30
+     ],
+     "min": 12,
+     "max": 30,
+     "mean": 20.8
+    },
+    "MMX": {
+     "n": 20,
+     "q": [
+      14,
+      18,
+      28.4
+     ],
+     "min": 12,
+     "max": 32,
+     "mean": 19.8
     }
    }
   }

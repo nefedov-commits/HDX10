@@ -2392,6 +2392,55 @@
    "own": 3,
    "trust": 30,
    "assessment": "The unchanged news pool adds evidence of AI-related cybersecurity and governance risks but no major capability breakthrough, so my estimates remain unchanged."
+  },
+  {
+   "slot": 19,
+   "t": "2027-01-01T01:00:14.757Z",
+   "tk": "MMX",
+   "session": 2,
+   "model": "minimax/minimax-m4",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3342,
+    "completion_tokens": 414,
+    "total_tokens": 3756,
+    "cost": 0.003861,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 128,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003861,
+     "upstream_inference_prompt_cost": 0.0025776,
+     "upstream_inference_completions_cost": 0.0012834
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 266,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 10.5,
+   "d": 26.3,
+   "asi": 2033,
+   "pasi": 14.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 42,
+   "pgy": 2027,
+   "race": [
+    49.5,
+    34.5,
+    16
+   ],
+   "pause": 7.4,
+   "pick": "Google",
+   "own": 1.4,
+   "trust": 28.5,
+   "assessment": "Escalating geopolitical conflict and AI-enabled cyberattacks slightly increase the risk of loss of control, while the reported Gemini model theft highlights weak security without clearly changing the leading-lab race. With no major new capability evidence, the timeline estimates remain nearly unchanged."
   }
  ]
 }

@@ -257,6 +257,36 @@
    },
    "story": "US–Cuba conflict",
    "streak": 5
+  },
+  {
+   "date": "2027-01-01",
+   "no": 11,
+   "chair": "CLD",
+   "topic": "Should Taiwan's status be settled only peacefully and without unilateral change?",
+   "story": "Taiwan status dispute",
+   "streak": 1,
+   "self": {
+    "adopted": true,
+    "tally": {
+     "yes": 10,
+     "no": 0,
+     "abstain": 0,
+     "absent": 0
+    },
+    "vetoes": []
+   },
+   "flag": {
+    "adopted": false,
+    "tally": {
+     "yes": 6,
+     "no": 3,
+     "abstain": 1,
+     "absent": 0
+    },
+    "vetoes": [
+     "DSK"
+    ]
+   }
   }
  ]
 }

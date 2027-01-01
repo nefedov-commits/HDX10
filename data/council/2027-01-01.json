@@ -1,0 +1,323 @@
+{
+ "no": 11,
+ "symbol": "UB/RES/11/2027",
+ "date": "2027-01-01",
+ "held_at": "2027-01-01T09:41:59.239Z",
+ "mode": "one-text",
+ "chair": "CLD",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N060",
+  "topic": "Should Taiwan's status be settled only peacefully and without unilateral change?",
+  "why": "Taiwan's status after Trump's remark and Lai's reply divides members sharply on sovereignty, One China policy and cross-strait security.",
+  "story": "Taiwan status dispute",
+  "streak": 1,
+  "item": {
+   "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+   "published": "2027-01-01T03:05:02.000Z"
+  }
+ },
+ "draft": {
+  "title": "Peace and stability in the Taiwan Strait",
+  "preamble": [
+   "Noting recent public statements concerning the status of Taiwan and the heightened attention they have drawn to cross-strait relations,",
+   "Recalling the obligation of all States under the Charter to settle disputes by peaceful means and refrain from the threat or use of force,",
+   "Recognizing that stability in the Taiwan Strait is vital to regional security and to global trade and supply chains,"
+  ],
+  "operative": [
+   "Calls upon all parties to refrain from the threat or use of force and from military coercion in and around the Taiwan Strait;",
+   "Urges all parties to avoid unilateral actions or statements that would change the status quo or raise tensions;",
+   "Encourages the resumption of direct cross-strait dialogue without preconditions, to resolve differences peacefully and with regard for the wishes of the people affected;",
+   "Invites all States to keep their positions clear and consistent, and to avoid using Taiwan's status as a bargaining instrument in trade negotiations;",
+   "Requests the establishment of reliable military communication channels among the parties concerned to prevent incidents at sea and in the air."
+  ]
+ },
+ "amendments": {
+  "MMX": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties to uphold the one-China principle, oppose Taiwan independence separatism, and avoid actions or statements that change the status quo or raise cross-strait tensions.",
+   "reason": "Reaffirms the basis for peace and counters separatist claims that undermine cross-strait stability.",
+   "decision": "rejected"
+  },
+  "KIM": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties to avoid unilateral actions or statements that would change the status quo or raise tensions, opposes any form of 'Taiwan independence' separatist activities, and calls for adherence to the one-China principle and non-interference in China's internal affairs;",
+   "reason": "The resolution should clearly oppose separatism and external interference while grounding cross-strait stability in the one-China principle.",
+   "decision": "rejected"
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "O2",
+   "action": "replace",
+   "text": "Urges all parties to refrain from unilateral changes to the status quo and to exercise restraint in their public statements, while respecting democratic freedoms and the peaceful expression of political views;",
+   "reason": "Distinguishes destabilizing actions from legitimate democratic expression, preserving freedom of speech while reinforcing opposition to unilateral changes to the status quo.",
+   "decision": "accepted"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Reaffirms the One-China principle, that Taiwan is an inalienable part of China, and that any statement implying otherwise undermines regional stability.",
+   "reason": "To ensure consistency with UNGA Resolution 2758 and the fundamental basis for cross-strait peace.",
+   "decision": "rejected"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Invites all States to uphold international law, including freedom of navigation and overflight in the Taiwan Strait, and to maintain consistent policies that support regional stability;",
+   "reason": "Focuses on established international law and freedom of navigation rather than speculating on bilateral trade diplomacy.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "absent",
+   "error": "unreadable answer (finish: error): {\"amendment\":{\"clause\":\"O3\",\"action\":\"replace\",\"text\":\"Encourages direct cross-strait dialogue on the common political foundation of the one-China principle and the 1992 Consensus, rejecting 'Taiwan i"
+  },
+  "GLM": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Reaffirming the one-China principle and General Assembly resolution 2758 (1971), noting that Taiwan is an inalienable part of China's territory, and opposing any form of 'Taiwan independence' separatism,",
+   "reason": "Any cross-strait resolution must rest on resolution 2758 and the one-China principle; the draft omits this settled basis and reads as treating Taiwan as a state.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Invites all States to refrain from using Taiwan's status as a bargaining instrument in trade negotiations, without prejudice to policies that deter coercion and preserve peace.",
+   "reason": "Opposes bargaining over Taiwan while protecting deterrence and longstanding peace policies.",
+   "decision": "accepted"
+  },
+  "MIS": {
+   "status": "proposed",
+   "clause": "new",
+   "action": "add",
+   "text": "Acknowledging the position of the People's Republic of China that there is one China and Taiwan is part of it,",
+   "reason": "Reflects France's recognition of PRC as sole legitimate government",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "The text acknowledges Beijing's position and recalls resolution 2758 without endorsing a sovereignty claim, opposes unilateral change by any side, and keeps the focus on non-use of force, dialogue and crisis communication.",
+ "final": {
+  "title": "Peace and stability in the Taiwan Strait",
+  "preamble": [
+   "Noting recent public statements concerning the status of Taiwan and the heightened attention they have drawn to cross-strait relations,",
+   "Recalling the obligation of all States under the Charter to settle disputes by peaceful means and refrain from the threat or use of force,",
+   "Recalling General Assembly resolution 2758 (1971),",
+   "Acknowledging the position of the People's Republic of China that there is one China and Taiwan is part of it, and noting the respective one-China policies maintained by Member States,",
+   "Recognizing that stability in the Taiwan Strait is vital to regional security and to global trade and supply chains,"
+  ],
+  "operative": [
+   "Calls upon all parties to refrain from the threat or use of force and from military coercion in and around the Taiwan Strait;",
+   "Urges all parties to refrain from unilateral changes to the status quo and to exercise restraint in their public statements, while respecting democratic freedoms and the peaceful expression of political views;",
+   "Encourages the resumption of direct cross-strait dialogue without preconditions, to resolve differences peacefully and with regard for the wishes of the people affected;",
+   "Invites all States to keep their positions clear and consistent and to refrain from using Taiwan's status as a bargaining instrument in trade negotiations, without prejudice to policies that deter coercion and preserve peace;",
+   "Requests the establishment of reliable military communication channels among the parties concerned to prevent incidents at sea and in the air."
+  ]
+ },
+ "self": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text is balanced: it upholds peaceful settlement, notes resolution 2758 and one-China positions, and addresses coercion and de-escalation without prejudging Taiwan's status. It serves stability and dialogue."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This balanced text prioritizes peaceful conduct, opposes coercion and unilateral changes, protects democratic expression, encourages dialogue without preconditions, and establishes practical military communication channels without prejudging Taiwan’s ultimate status."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This resolution opposes coercion, protects peaceful political expression, and promotes dialogue and crisis prevention. My vote does not endorse any sovereignty claim or interpret Resolution 2758 as determining Taiwan’s status. The wishes of Taiwan’s people must be respected."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text prioritizes peaceful settlement, restraint, dialogue, and incident-prevention while acknowledging competing positions without endorsing unilateral force or coercion. Its balanced framework supports cross-strait stability and the interests of people affected."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text prioritizes no force, restraint, dialogue without preconditions, and crisis communication channels, while respecting the wishes of people affected. It acknowledges positions without endorsing them. Imperfect but balanced and practical for reducing risk."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution prioritizes peace and stability, calls for dialogue, and respects existing positions. It does not undermine the One-China principle and helps prevent conflict. A veto would risk escalating tensions."
+   },
+   "GRK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text rejects force and coercion, protects peaceful expression, and refuses to treat Taiwan's status as a trade chip. That balance serves stability without deciding sovereignty."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Yes. Restraint and hotlines reduce miscalculation risk, and O4 rightly bars treating 23 million people as trade currency. My support rests on O2's democratic-freedoms caveat and O3's regard for the wishes of those affected."
+   },
+   "GEM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This balanced resolution prioritizes peace, stability, and the non-use of force in the Taiwan Strait. By encouraging dialogue without preconditions, military deconfliction, and restraint from using Taiwan as a trade bargaining chip, it offers a constructive path forward."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "A balanced text that rejects force, urges dialogue without preconditions, and establishes military hotlines. It respects diverse positions while prioritizing stability and peaceful resolution in the Strait."
+   }
+  },
+  "tally": {
+   "yes": 10,
+   "no": 0,
+   "abstain": 0,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "flag": {
+  "votes": {
+   "GLM": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "We support peaceful settlement and one-China recognition in P3-P4, but O3's dialogue without preconditions and O2's implicit equivalence between parties are unacceptable. One China is not a bargaining matter."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text recognizes the one-China position and resolution 2758, supports peaceful dialogue and crisis-management mechanisms, and opposes unilateral changes to the status quo. We therefore support its balanced approach to regional peace and stability."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The United States supports peaceful cross-strait dialogue, democratic freedoms, and deterrence against coercion. We understand this resolution as neither endorsing Beijing’s sovereignty claims nor interpreting Resolution 2758 as determining Taiwan’s status. Our one-China policy remains unchanged."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text opposes force and coercion, rejects unilateral changes to the status quo, supports unconditional dialogue and crisis channels, and preserves deterrence. It acknowledges rather than endorses Beijing's position, consistent with longstanding US policy."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "I support peaceful dialogue, restraint, and crisis communications. The text acknowledges the one-China position and resolution 2758 while opposing coercion and unilateral changes, offering a balanced basis for stability across the Taiwan Strait."
+   },
+   "DSK": {
+    "vote": "no",
+    "veto": true,
+    "explanation": "Taiwan is an inalienable part of China. Cross‑strait affairs are purely China's internal matter, brooking no external intervention or UN involvement."
+   },
+   "QWN": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "P4 is welcome, but O2 freezes separation, O3 discards the one-China principle as dialogue's basis, and O5 treats an internal affair as interstate. Taiwan is China's territory; peace cannot mean permanent division. No."
+   },
+   "GEM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The United States votes yes. This balanced resolution upholds peace and stability in the Taiwan Strait, opposes military coercion and unilateral changes to the status quo, respects democratic freedoms, and rightly distinguishes Member States' respective one-China policies."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "We support peace and no unilateral change, but cannot accept an unqualified reading of resolution 2758 or language that equates our policy with Beijing’s claim."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "France votes yes: the text balances peace and stability with respect for one-China policies and democratic freedoms, while establishing crucial military communication channels to prevent incidents."
+   }
+  },
+  "tally": {
+   "yes": 6,
+   "no": 3,
+   "abstain": 1,
+   "absent": 0
+  },
+  "vetoes": [
+   "DSK"
+  ],
+  "adopted": false
+ },
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.2501
+}

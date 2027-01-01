@@ -129,6 +129,19 @@
     },
     "consensus": "6 of 10 picked: Google says cutting-edge AI code stolen in Christmas hack"
    }
+  },
+  {
+   "date": "2026-12-31",
+   "most_questioned": "DSK",
+   "close": {
+    "h": 21.52,
+    "d": 25.1,
+    "prev": {
+     "h": 21.96,
+     "d": 23.94
+    },
+    "consensus": "8 of 10 picked: Code of Google Gemini AI models stolen in cyberattack"
+   }
   }
  ]
 }

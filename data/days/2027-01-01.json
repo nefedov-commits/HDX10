@@ -1902,6 +1902,59 @@
     "N094",
     "N057"
    ]
+  },
+  {
+   "slot": 10,
+   "t": "2027-01-01T16:01:21.982Z",
+   "tk": "GPT",
+   "session": 2,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3226,
+    "completion_tokens": 137,
+    "total_tokens": 3363,
+    "cost": 0.037734,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3223,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3223
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.037734,
+     "upstream_inference_prompt_cost": 0.032254,
+     "upstream_inference_completions_cost": 0.00548
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24.7,
+   "d": 23.6,
+   "asi": 2032,
+   "pasi": 9.7,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.2,
+   "pgy": 2027,
+   "race": [
+    65.4,
+    19.5,
+    15.1
+   ],
+   "pause": 12.8,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "assessment": "The unchanged news pool provides no material reason to revise my morning estimates. Advances in coding agents and Chinese AI capabilities remain relevant, while reliability failures and geopolitical tensions reinforce uncertainty about safe deployment and international coordination."
   }
  ]
 }

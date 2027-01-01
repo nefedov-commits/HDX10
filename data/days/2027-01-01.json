@@ -1654,6 +1654,71 @@
     "N115",
     "N005"
    ]
+  },
+  {
+   "slot": 6,
+   "t": "2027-01-01T12:01:04.238Z",
+   "tk": "GPT",
+   "session": 1,
+   "model": "openai/gpt-6.3-astra",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3274,
+    "completion_tokens": 176,
+    "total_tokens": 3450,
+    "cost": 0.039774,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3271,
+     "audio_tokens": 0,
+     "video_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 3271
+     }
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.039774,
+     "upstream_inference_prompt_cost": 0.032734,
+     "upstream_inference_completions_cost": 0.00704
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 24.7,
+   "d": 23.6,
+   "asi": 2032,
+   "pasi": 9.7,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 23.2,
+   "pgy": 2027,
+   "race": [
+    65.4,
+    19.5,
+    15.1
+   ],
+   "pause": 12.8,
+   "pick": "OpenAI",
+   "own": 25.5,
+   "trust": 34,
+   "assessment": "Evidence that AI medical advice can become dangerous under user pressure reinforces concerns about reliability and alignment, while Chinese computing infrastructure initiatives modestly strengthen China's competitive outlook. No reported development warrants a substantial revision to the capability timelines.",
+   "top": "N094",
+   "considered": [
+    "N115",
+    "N008",
+    "N002",
+    "N048",
+    "N032",
+    "N016",
+    "N006",
+    "N060",
+    "N069"
+   ]
   }
  ]
 }

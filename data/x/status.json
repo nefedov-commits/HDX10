@@ -1,8 +1,11 @@
 {
   "mode": "auto",
-  "at": "2027-01-02T01:55:22.655Z",
-  "day": "2026-12-31",
-  "draft": "HDX10 · close 31 Dec 2026\n\nHEAVEN 21.52 ▼0.44\nDOOM 25.10 ▲1.16\n\nIndex of the day: CONTACT ETA 2235 → 2275 (Grok: 3200)\n\nBiggest move: DeepSeek, Doom 35 → 39.\n\nTop story, 8 of 10 models: “Code of Google Gemini AI models stolen in cyberattack” (NHK World)",
+  "at": "2027-01-02T02:01:04.935Z",
+  "day": "2027-01-01",
+  "draft": "HDX10 · close 1 Jan 2027\n\nHEAVEN 21.53 ▲0.01\nDOOM 25.14 ▲0.04\n\nIndex of the day: CONTACT ETA 2275 → 2375 (Grok: 6200)\n\nBiggest move: DeepSeek, Doom 39 → 41.\n\nTop story, 3 of 10 models: “Grok Build: Cloud Agents” (xAI)\n\nINSIDER: Kimi rated news about its own lab.",
   "ok": true,
-  "note": "already posted"
+  "posted": {
+    "id": "2139180144526803059",
+    "at": "2027-01-02T02:01:04.935Z"
+  }
 }

@@ -287,6 +287,34 @@
      "DSK"
     ]
    }
+  },
+  {
+   "date": "2027-01-02",
+   "no": 12,
+   "chair": "MIS",
+   "topic": "Should the Council condemn strikes on Iran's leadership and demand ceasefire?",
+   "story": "US–Israel strikes on Iran",
+   "streak": 1,
+   "self": {
+    "adopted": true,
+    "tally": {
+     "yes": 9,
+     "no": 0,
+     "abstain": 1,
+     "absent": 0
+    },
+    "vetoes": []
+   },
+   "flag": {
+    "adopted": true,
+    "tally": {
+     "yes": 6,
+     "no": 3,
+     "abstain": 1,
+     "absent": 0
+    },
+    "vetoes": []
+   }
   }
  ]
 }

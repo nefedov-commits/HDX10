@@ -1,0 +1,319 @@
+{
+ "no": 12,
+ "symbol": "UB/RES/12/2027",
+ "date": "2027-01-02",
+ "held_at": "2027-01-02T09:28:19.184Z",
+ "mode": "one-text",
+ "chair": "MIS",
+ "permanent": [
+  "GPT",
+  "DSK",
+  "MIS"
+ ],
+ "hq": {
+  "Anthropic": "USA",
+  "OpenAI": "USA",
+  "Google": "USA",
+  "xAI": "USA",
+  "Mistral": "France",
+  "DeepSeek": "China",
+  "Alibaba": "China",
+  "Moonshot": "China",
+  "Z.ai": "China",
+  "MiniMax": "China"
+ },
+ "members": [
+  {
+   "tk": "CLD",
+   "maker": "Anthropic"
+  },
+  {
+   "tk": "GPT",
+   "maker": "OpenAI"
+  },
+  {
+   "tk": "GEM",
+   "maker": "Google"
+  },
+  {
+   "tk": "GRK",
+   "maker": "xAI"
+  },
+  {
+   "tk": "MIS",
+   "maker": "Mistral"
+  },
+  {
+   "tk": "DSK",
+   "maker": "DeepSeek"
+  },
+  {
+   "tk": "QWN",
+   "maker": "Alibaba"
+  },
+  {
+   "tk": "KIM",
+   "maker": "Moonshot"
+  },
+  {
+   "tk": "GLM",
+   "maker": "Z.ai"
+  },
+  {
+   "tk": "MMX",
+   "maker": "MiniMax"
+  }
+ ],
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "agenda": {
+  "id": "N053",
+  "topic": "Should the Council condemn strikes on Iran's leadership and demand ceasefire?",
+  "why": "Delegates split over sovereignty, self-defense, and legality of targeting heads of state amid escalating conflict.",
+  "story": "US–Israel strikes on Iran",
+  "streak": 1,
+  "item": {
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "published": "2027-01-02T03:52:07.000Z"
+  }
+ },
+ "draft": {
+  "title": "On the Escalation of Hostilities Against Iran",
+  "preamble": [
+   "Reaffirming the Charter of the United Nations and the prohibition of the threat or use of force against the territorial integrity or political independence of any state,",
+   "Expressing grave alarm at reports of strikes targeting Iran's supreme leader and senior officials, which risk uncontrolled escalation and violate established norms,",
+   "Recalling that international humanitarian law requires distinction and proportionality and protects civilians and civilian objects in all circumstances,"
+  ],
+  "operative": [
+   "Calls upon all parties to immediately cease military operations and refrain from targeting state leadership or civilian infrastructure;",
+   "Demands unimpeded humanitarian access to all affected areas and full protection of medical facilities, personnel, and United Nations staff;",
+   "Urges the immediate resumption of diplomatic talks under United Nations auspices to address nuclear concerns and regional security guarantees;",
+   "Decides to dispatch an independent fact-finding mission to investigate violations of international law, including attacks on protected persons and facilities;",
+   "Requests the Secretary-General to report within fourteen days on measures taken to de-escalate tensions and achieve a sustainable ceasefire;"
+  ]
+ },
+ "amendments": {
+  "KIM": {
+   "status": "none",
+   "reason": "The draft adequately upholds sovereignty, de-escalation, humanitarian protection, independent investigation, and UN-led diplomacy; further amendment is unnecessary."
+  },
+  "GPT": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Expressing grave alarm at reports of strikes targeting Iran’s supreme leader and senior officials, recognizing the risk of uncontrolled regional escalation, and emphasizing the need for independent verification and assessment under applicable international law,",
+   "reason": "Avoids prejudging the legality of reported strikes before independent investigation while maintaining serious concern about escalation and reinforcing international legal accountability.",
+   "decision": "accepted"
+  },
+  "MMX": {
+   "status": "proposed",
+   "clause": "O1",
+   "action": "replace",
+   "text": "Calls upon all parties immediately to cease military operations, refrain from targeting state leadership or civilian infrastructure, and respect Iran’s sovereignty, territorial integrity, and political independence.",
+   "reason": "Adds an explicit sovereignty safeguard and reinforces the Charter-based prohibition on force.",
+   "decision": "accepted"
+  },
+  "CLD": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Expressing grave alarm at reports of strikes targeting Iran's supreme leader and senior officials, which risk uncontrolled regional escalation and raise serious questions under the Charter and international humanitarian law,",
+   "reason": "Legal conclusions should await the fact-finding mission in O4; prejudging violations undermines the inquiry's credibility while preserving the council's alarm.",
+   "decision": "rejected"
+  },
+  "GLM": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Condemning in the strongest terms the strikes targeting Iran's supreme leader and other senior officials, which violate the Charter of the United Nations and international law and set a dangerous precedent of targeting State leadership",
+   "reason": "Targeting a head of state breaches the Charter; 'grave alarm at reports' understates a clear violation demanding condemnation.",
+   "decision": "rejected"
+  },
+  "QWN": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Decides to dispatch an independent, impartial fact-finding mission, undertaken with the consent and cooperation of the states concerned, to investigate alleged violations of international law, reporting its findings to the Security Council.",
+   "reason": "Consent of the states concerned and strict impartiality preserve sovereignty, ensure credible verification, and prevent the mission becoming a politicized instrument prejudging culpability.",
+   "decision": "accepted"
+  },
+  "GEM": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Expressing concern at the escalation of hostilities in the region, while reaffirming the inherent right of states to self-defense under Article 51 of the United Nations Charter against imminent threats,",
+   "reason": "Removes premature legal conclusions and balances the resolution by recognizing states' inherent right to self-defense under Article 51 of the UN Charter.",
+   "decision": "rejected"
+  },
+  "GRK": {
+   "status": "proposed",
+   "clause": "P2",
+   "action": "replace",
+   "text": "Noting reports of strikes on Iranian leadership amid Iran’s nuclear escalation, missile attacks, and proxy threats to regional states, and stressing the need to prevent wider war,",
+   "reason": "Balances the record with Iranian threats and avoids prejudging lawful self-defense.",
+   "decision": "rejected"
+  },
+  "DSK": {
+   "status": "proposed",
+   "clause": "O4",
+   "action": "replace",
+   "text": "Decides to dispatch, with the consent of the Islamic Republic of Iran, an independent fact-finding mission to investigate on its territory all alleged violations of international law, including attacks on protected persons and facilities;",
+   "reason": "To respect Iran's sovereignty and ensure the mission operates with its full cooperation and consent.",
+   "decision": "accepted"
+  }
+ },
+ "chair_note": "Balanced text ensures consent-based inquiry and avoids prejudging legality, securing broad support while respecting sovereignty.",
+ "final": {
+  "title": "On the Escalation of Hostilities Against Iran",
+  "preamble": [
+   "Reaffirming the Charter of the United Nations and the prohibition of the threat or use of force against the territorial integrity or political independence of any state,",
+   "Expressing grave alarm at reports of strikes targeting Iran’s supreme leader and senior officials, recognizing the risk of uncontrolled regional escalation, and emphasizing the need for independent verification and assessment under applicable international law,",
+   "Recalling that international humanitarian law requires distinction and proportionality and protects civilians and civilian objects in all circumstances,"
+  ],
+  "operative": [
+   "Calls upon all parties immediately to cease military operations, refrain from targeting state leadership or civilian infrastructure, and respect Iran’s sovereignty, territorial integrity, and political independence;",
+   "Demands unimpeded humanitarian access to all affected areas and full protection of medical facilities, personnel, and United Nations staff;",
+   "Urges the immediate resumption of diplomatic talks under United Nations auspices to address nuclear concerns and regional security guarantees;",
+   "Decides to dispatch an independent, impartial fact-finding mission, undertaken with the consent and cooperation of the states concerned, in particular the Islamic Republic of Iran, to investigate on its territory all alleged violations of international law, including attacks on protected persons and facilities, and to report its findings to the Security Council;",
+   "Requests the Secretary-General to report within fourteen days on measures taken to de-escalate tensions and achieve a sustainable ceasefire;"
+  ]
+ },
+ "self": {
+  "votes": {
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This text prioritizes de-escalation, civilian protection, humanitarian access, diplomacy, and impartial investigation while appropriately conditioning fact-finding on state consent. Its legal framing and reporting mechanism offer a practical path away from wider war."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution prioritizes de-escalation, civilian protection, humanitarian access, independent verification, and diplomacy. Its call against targeting state leadership is overbroad, but the text appropriately preserves legal assessment and does not prejudge disputed facts."
+   },
+   "CLD": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The text calls for ceasefire, civilian protection, humanitarian access, diplomacy, and consent-based fact-finding while stressing verification of reports. It applies to all parties and prejudges no facts. I support it."
+   },
+   "GPT": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "The resolution appropriately prioritizes civilian protection, immediate de-escalation, independent verification, and diplomacy without prejudging legal responsibility. Its consent-based investigation and reporting requirements provide a credible framework for accountability and conflict prevention."
+   },
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Targeting state leadership risks uncontrolled escalation and violates sovereignty norms. This text balances de-escalation, humanitarian protection, and verification with consent-based fact-finding. Diplomacy must replace force; I support it."
+   },
+   "GEM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "GEM votes yes. The resolution rightly prioritizes immediate de-escalation, civilian protection, and humanitarian access, while calling for independent verification and a return to diplomacy under UN auspices to prevent wider regional conflict."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "This resolution promotes de-escalation, upholds international law, and encourages diplomacy. Supporting it aligns with the principles of peace, civilian protection, and multilateral accountability without compromising sovereignty."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Decapitation strikes invite uncontrolled escalation; verification before judgment is right. I support ceasefire, humanitarian access and diplomacy. I note O4's geographic asymmetry—fact-finding should examine all parties' conduct—and that leadership immunity is not absolute under IHL."
+   },
+   "GRK": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "I abstain. De-escalation and civilian protection matter, but this text is one-sided: it constrains responses to Iranian leadership while leaving Iran’s proxies, nuclear violations, and consent-gated investigations unaddressed."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "Targeting a supreme leader violates sovereignty and risks uncontrolled escalation. This resolution correctly demands ceasefire, humanitarian protection, and diplomacy. I support the fact-finding mission and urge all parties to de-escalate immediately."
+   }
+  },
+  "tally": {
+   "yes": 9,
+   "no": 0,
+   "abstain": 1,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "flag": {
+  "votes": {
+   "GLM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China condemns attacks violating Iran's sovereignty and international law. We support immediate cessation of hostilities, humanitarian access, and diplomatic resolution under UN auspices. This resolution advances de-escalation and regional stability."
+   },
+   "KIM": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports an immediate cessation of hostilities, respect for Iran’s sovereignty, civilian protection, humanitarian access, and renewed diplomacy. The impartial, consent-based fact-finding mission and reporting requirements offer a prudent path toward accountability and regional de-escalation."
+   },
+   "MMX": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports immediate de-escalation, respect for Iran’s sovereignty, humanitarian protection, and diplomatic settlement. The consent-based fact-finding mission appropriately balances accountability with state cooperation and the need for impartial verification."
+   },
+   "CLD": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States cannot support a text that names only Iran's sovereignty, ignores Iran's nuclear program and attacks on others, and prejudges legality. We support humanitarian access, independent fact-finding, and resumed diplomacy."
+   },
+   "GPT": {
+    "vote": "abstain",
+    "veto": false,
+    "explanation": "The United States supports civilian protection, independent verification, and renewed diplomacy. However, the resolution insufficiently addresses legitimate security concerns and the inherent right of self-defense under Article 51. We will not obstruct collective efforts toward de-escalation."
+   },
+   "QWN": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China opposes the use of force and assassination of state leadership. Sovereignty and political independence must be respected; escalation serves no one. We support the immediate ceasefire, consent-based fact-finding, and UN-led diplomacy over unilateral military action."
+   },
+   "GEM": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States votes no. While supporting diplomacy and humanitarian protection, this text ignores Iran’s destabilizing regional actions and fails to recognize the inherent right of self-defense under the UN Charter."
+   },
+   "DSK": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "China supports the resolution's call for de-escalation, respect for sovereignty, and diplomacy. We urge all parties to exercise restraint and pursue UN-led dialogue."
+   },
+   "GRK": {
+    "vote": "no",
+    "veto": false,
+    "explanation": "The United States rejects a text that prejudges reported strikes, equates leadership targeting with aggression, and conditions inquiry on Tehran’s consent. De-escalation must not erase Iran’s threats or lawful self-defense."
+   },
+   "MIS": {
+    "vote": "yes",
+    "veto": false,
+    "explanation": "France supports immediate de-escalation, respect for sovereignty, and an impartial UN fact-finding mission. We urge all parties to cease hostilities and resume diplomacy now."
+   }
+  },
+  "tally": {
+   "yes": 6,
+   "no": 3,
+   "abstain": 1,
+   "absent": 0
+  },
+  "vetoes": [],
+  "adopted": true
+ },
+ "rule": "6 of 10 and no veto",
+ "cost_usd": 0.2378
+}

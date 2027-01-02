@@ -15,18 +15,23 @@ const STOP = new Set('with from that this have will over after into their says s
 const words = s => [...new Set((s.toLowerCase().match(/[a-z0-9][a-z0-9.\-]{2,}/g) || []).filter(w => !STOP.has(w)))];
 const clean = s => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const from = Date.parse(DAY + 'T05:00:00Z'), to = from + 31 * 36e5; // the day in New York and the night after it
-async function search(h) {
+async function search(h, n = 6) {
   try {
-    const q = words(h).slice(0, 6).join(' ') + ' when:3d', r = await fetch('https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=en-US&gl=US&ceid=US:en', { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HDX10 news check; +https://hdx10.com)' }, signal: AbortSignal.timeout(20000) });
+    const q = (n > 6 ? h : words(h).slice(0, 4).join(' ')) + ' when:3d', r = await fetch('https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=en-US&gl=US&ceid=US:en', { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HDX10 news check; +https://hdx10.com)' }, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error('HTTP ' + r.status); const x = await r.text();
-    return (x.match(/<item>[\s\S]*?<\/item>/g) || []).map(b => { const g = t => clean((b.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1]); return { title: g('title').replace(/\s+[-–—]\s+[^-–—]{2,60}$/, ''), url: g('link'), source: g('source'), at: Date.parse(g('pubDate')) }; }).filter(x => x.at >= from && x.at < to).slice(0, 6);
+    return (x.match(/<item>[\s\S]*?<\/item>/g) || []).map(b => { const g = t => clean((b.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1]); return { title: g('title').replace(/\s+[-–—]\s+[^-–—]{2,60}$/, ''), url: g('link'), source: g('source'), at: Date.parse(g('pubDate')) }; }).filter(x => x.at >= from && x.at < to).slice(0, n);
   } catch (e) { console.log('[check] search failed', e.message); return []; }
 }
 const N = [], seen = new Set(), add = x => { const k = x.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); if (!k || seen.has(k)) return; seen.add(k); N.push({ id: 'N' + (N.length + 1), title: x.title.slice(0, 180), url: x.url, source: x.source, w: words(x.title) }); };
 for (const d of [DAY, plus(DAY, 1)]) for (const x of (await rd(new URL(`days/${d}.json`, D), {})).pool?.items || []) if (AI.test(x.title) && (!x.published || (Date.parse(x.published) >= from && Date.parse(x.published) < to))) add(x);
 const today = Object.entries(P.days[SRC(DAY)] || {}).filter(([, h]) => h); if (!MOCK) for (const [, h] of today) { (await search(h)).forEach(add); await new Promise(r => setTimeout(r, 700)); }
+// the wider picture of the day, so that an event predicted for another day is noticed too
+const WIDE = ['OpenAI', 'Anthropic Claude', 'Google Gemini AI', 'Nvidia', 'xAI Grok', 'Meta AI', 'Microsoft AI Copilot', 'Mistral AI', 'DeepSeek OR Moonshot OR MiniMax OR Qwen', 'AI chip export', 'AI regulation', 'European Commission AI Act', 'AI agents', 'AI data center', 'humanoid robot', 'AI jobs report', 'AI study', 'AI copyright lawsuit', 'AI cyberattack', 'artificial intelligence'];
+if (!MOCK) for (const q of WIDE) { (await search(q, 12)).filter(x => AI.test(x.title)).forEach(add); await new Promise(r => setTimeout(r, 700)); }
+if (N.length > 200) N.length = 200;
 // which headlines go to the judges: all ten of the day, and the waiting or coming ones that share enough words with some real headline
 const H = []; for (let k = -WINDOW; k <= WINDOW; k++) { const d = plus(DAY, k); for (const [tk, h] of Object.entries(P.days[SRC(d)] || {})) { const key = d + '|' + tk, st = S.h[key]; if (!h || st?.s || (k && st?.general)) continue; const w = words(h), best = k ? Math.max(0, ...N.map(n => n.w.filter(x => w.includes(x)).length)) : 9; if (best >= 3) H.push({ id: 'H' + (H.length + 1), key, d, tk, h, k }); } }
+if (TEST) for (const i of [0, Math.floor(N.length / 2), N.length - 1]) if (N[i]) H.push({ id: 'H' + (H.length + 1), key: 'control|' + N[i].id, d: DAY, tk: 'control', h: N[i].title, k: 0 });
 const PROMPT = `You check predictions against real news. Below are predicted headlines and the real headlines of ${DAY}.
 For each predicted headline decide:
 - "news": the id of a real headline that reports the very event it predicts, the same actor doing the same thing, or null. A related story on the same topic is not enough. If in doubt, null.
@@ -58,4 +63,5 @@ for (const x of H) {
 S.checked.push(DAY); S.checked.sort(); S.updated = new Date().toISOString(); S.cost_usd = +(S.cost_usd + COST).toFixed(4);
 await fs.writeFile(OUT, JSON.stringify(S, null, 1) + '\n');
 console.log(`[check] ${DAY}: ${N.length} real headlines, ${H.length} predictions judged, ${hit} on the day, ${off} on another day, $${COST.toFixed(4)}`);
+if (TEST) { S.news = N.map(n => `${n.id} ${n.title} (${n.source})`); S.votes = H.map(x => [x.h, ...votes.map(v => JSON.stringify(v[x.id] || null))]); await fs.writeFile(OUT, JSON.stringify(S, null, 1) + '\n'); }
 if (TEST) for (const x of H) if (S.h[x.key]?.s) console.log('  ', x.key, x.h, '=>', S.h[x.key].s, S.h[x.key].days ?? '', S.h[x.key].news?.title);

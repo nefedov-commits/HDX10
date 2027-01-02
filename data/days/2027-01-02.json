@@ -1521,6 +1521,66 @@
     "N041",
     "N075"
    ]
+  },
+  {
+   "slot": 5,
+   "t": "2027-01-02T11:01:04.496Z",
+   "tk": "GEM",
+   "session": 1,
+   "model": "google/gemini-4-neon",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3535,
+    "completion_tokens": 1223,
+    "total_tokens": 4758,
+    "cost": 0.02895,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02895,
+     "upstream_inference_prompt_cost": 0.010605,
+     "upstream_inference_completions_cost": 0.018345
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 998,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 28.6,
+   "d": 19.8,
+   "asi": 2034,
+   "pasi": 5.2,
+   "py": 2027,
+   "agi": 2031,
+   "pagi": 18,
+   "pgy": 2027,
+   "race": [
+    64.1,
+    25.5,
+    10.4
+   ],
+   "pause": 16.5,
+   "pick": "Google",
+   "own": 33,
+   "trust": 45,
+   "assessment": "The sharp escalation of US-Israel strikes on Iran and retaliatory attacks across the Gulf further diminishes the prospects for binding international AI governance, nudging pause probability down and existential risk slightly up. Meanwhile, steady open-source coding and multimodal releases from Chinese labs slightly strengthen China's position in the AI race without altering core timelines.",
+   "top": "N033",
+   "considered": [
+    "N002",
+    "N001",
+    "N011",
+    "N088",
+    "N025",
+    "N105",
+    "N107",
+    "N023"
+   ]
   }
  ]
 }

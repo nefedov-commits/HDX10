@@ -8,7 +8,7 @@ const rd = async (u, d) => { try { return JSON.parse(await fs.readFile(u, 'utf8'
 const NY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()), DAY = process.env.PC_DAY || (TEST ? '2027-01-01' : plus(NY, -1)), SRC = d => TEST && d === DAY ? START : d, WINDOW = 30, START = '2027-01-02', OUT = new URL(TEST ? 'everyday-check-test.json' : 'everyday/status.json', D);
 const P = await rd(new URL('everyday/papers.json', D), null); if (!P) { console.log('[check] no papers yet'); process.exit(0); }
 if (!TEST && (DAY < START || DAY > plus('2027-12-31', WINDOW))) { console.log('[check] nothing to check on', DAY); process.exit(0); }
-const S = await rd(OUT, { checked: [], h: {}, cost_usd: 0 }); if (S.checked.includes(DAY)) { console.log('[check]', DAY, 'already done'); process.exit(0); }
+const S = TEST ? { checked: [], h: {}, cost_usd: 0 } : await rd(OUT, { checked: [], h: {}, cost_usd: 0 }); if (S.checked.includes(DAY)) { console.log('[check]', DAY, 'already done'); process.exit(0); }
 const MODELS = (await rd(new URL('state.json', D), {})).models, JUDGES = ['DSK', 'GLM', 'KIM'];
 const AI = /\b(AI|A\.I\.|OpenAI|Anthropic|Claude|ChatGPT|GPT|Gemini|Grok|xAI|DeepMind|DeepSeek|Qwen|Kimi|Moonshot|MiniMax|Mistral|Nvidia|AMD|TSMC|chatbots?|superintelligence|artificial intelligence|language models?|data cent(er|re)s?|robots?|humanoids?|chips?)\b/i;
 const STOP = new Set('with from that this have will over after into their says said news amid more than about against first new its and the for models model company companies launches launch announces announce releases release report reports unveils publishes'.split(' '));

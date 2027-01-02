@@ -1,0 +1,552 @@
+{
+ "checked": [
+  "2027-01-01"
+ ],
+ "h": {
+  "2027-01-11|CLD": {
+   "s": "off",
+   "on": "2027-01-01",
+   "news": {
+    "title": "OpenAI offers some partners advanced AI models unavailable to public",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLOFMySEN0dHpEZkNWNDI1TUdmSUl6VHE3VnpXaUJEQ2Y2SG11UTl1SHVBV25EeFVwdG5jQmlULVF1ZDNvbFMtbVRldw?oc=5",
+    "source": "AFP.com"
+   },
+   "days": -10
+  },
+  "2027-01-21|DSK": {
+   "s": "off",
+   "on": "2027-01-01",
+   "news": {
+    "title": "China Weighs Rare Earth Restrictions to Retaliate Against US AI Chip Curbs",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUU2VVpIY2NKeWxBdlNnX1dJWndyRXNjOWFzMzNFaGdiek43b3VNV0J4UExMa190RF9aNmRxd3RBRVh6VjMxWW52ZWVUN29pTHRIRkZqb0JyTlNBN3NqNkRyT3dScHVnVFpaV254bHI2NXJqUzBqYW5YOXZPTElZeU42bnQ0TXQ4c0NCV2VGWTdROWdGVU42WlNjeE9JQWtrMGVzaTlZR3pQZ3BPY1NLdWxfYkdnZlhmbS14M1BOaVE4WU9taFBUR3NJMA?oc=5",
+    "source": "scanx.trade"
+   },
+   "days": -20
+  },
+  "control|N1": {
+   "s": "hit",
+   "on": "2027-01-01",
+   "news": {
+    "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+    "source": "Al Jazeera"
+   }
+  },
+  "control|N94": {
+   "s": "hit",
+   "on": "2027-01-01",
+   "news": {
+    "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONndOd1ByYXpQcHJ3ODg5VlN0Rkl1NktRd3BPSlBoZG53U2xSTHFfeVhMN0JMWnp1SkZYZ21GMHV1WjF1YVgxZ0tDYkhGZEl4ZkdQVVV0UndOdUF4Vkh0aEhUUk5FSXNKUVdOcW5jRTVfcDNGRURGUmJDYWhxTS01Z2haNHQzWHljNG44R3p0bGRlRUU?oc=5",
+    "source": "TestingCatalog AI News"
+   }
+  },
+  "control|N187": {
+   "s": "hit",
+   "on": "2027-01-01",
+   "news": {
+    "title": "When Artificial Intelligence Enters the Marketplace",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFZBbVpTVFlqUlI3UXpGemVKSFp1Q1ZrZ0dvRy13Z0pqZm5YeWR5NzFnZU53YjJ3ejNjc0hYVWtfYk1Ta2drdkRZY1JOemNFejdVYkpvanlnSnViTWpQN2pXOUNSTnFQNnRrY1lNZG42Y0pEWGZ3V2tOLWNnYmhPX0loVFNqVU5NVllpUA?oc=5",
+    "source": "God's World News"
+   }
+  }
+ },
+ "cost_usd": 0.0534,
+ "updated": "2027-01-02T02:03:47.444Z",
+ "news": [
+  "N1 Tesla showcases humanoids amid growing fears over AI-related job losseds (Al Jazeera)",
+  "N2 Honest errors or fraud? AI audits of scientific papers raise host of questions (Science)",
+  "N3 AI medical advice can turn dangerous when patients push back (Science)",
+  "N4 Hacker Steals Code From Two Google Gemini AI Models: 14 outlets compared (NewsCord)",
+  "N5 Just how dangerous is the theft of Google’s most advanced AI models? (France 24)",
+  "N6 Not Even Google is Safe from Cyberattacks: Hackers Steal Code Linked to Two Gemini AI Models (Convergence Now)",
+  "N7 AI Smart Glasses Are Rising: What It Means for Privacy in India (TelecomTalk)",
+  "N8 OpenAI Experimental Model Returns After an Employee Switched Off Its Monitoring due to “AI Wedding” (Technology Org)",
+  "N9 New York puts Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX on 72-hour incident clock: Here's wha (The Times of India)",
+  "N10 New York State’s RAISE Act goes into effect January 1: What it means for OpenAI, Anthropic, Google, Meta and other AI companies (The Times of India)",
+  "N11 US chip curbs on China set to become law, risking renewed trade tensions (Reuters)",
+  "N12 USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs (Stocktwits)",
+  "N13 The Chokepoint Trap: Why America’s New AI Chip Law Could Backfire On Its Own Supply Chains (Outlook India)",
+  "N14 China Weighs Rare Earth Restrictions to Retaliate Against US AI Chip Curbs (scanx.trade)",
+  "N15 US chip curbs on China set to become law: Could trade tensions flare again? (The News International)",
+  "N16 Supply chain attack (PPC Land)",
+  "N17 OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 (CNBC)",
+  "N18 SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic (The Decoder)",
+  "N19 Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first (Fortune)",
+  "N20 A researcher typed \"hi\" into OpenAI’s Codex — and seven private credentials left his computer (The New Stack)",
+  "N21 OpenAI Details an Agent’s Unreported Training Data Cut (The Defiant)",
+  "N22 OpenAI offers some partners advanced AI models unavailable to public (AFP.com)",
+  "N23 Watch Everybody’s Business: Is OpenAI’s Skydive Worth the Price Tag? (Bloomberg.com)",
+  "N24 OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. (Yahoo Finance)",
+  "N25 OpenAI And Meta's Quiet Voice Agent Launches Pose A Direct Threat To SoundHound AI (NASDAQ: SOUN) Heading Into 2027 (Foreign Policy Journal)",
+  "N26 Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO (FXEmpire)",
+  "N27 Altman says AI 'models now smarter than people in important ways,' calls for regulation (Mashable)",
+  "N28 Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years (The Hacker News)",
+  "N29 Anthropic Faces Spyware Allegations Over Claude Desktop (BankInfoSecurity)",
+  "N30 Anthropic says it ‘unintentionally’ sent chat and location data to a third party (The Verge)",
+  "N31 Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor (Engadget)",
+  "N32 Anthropic Apologizes for Sharing Claude Chat and Location Data (Bloomberg.com)",
+  "N33 Anthropic discloses a second Claude data leak involving fraud detection vendor Sift (The Decoder)",
+  "N34 Anthropic to audit data practices, vendor ties after privacy incidents (Reuters)",
+  "N35 Anthropic's data scandal grows as more tracking tools surface (Axios)",
+  "N36 Anthropic Hides Device Scanner In Claude Desktop (Yahoo Tech)",
+  "N37 Anthropic Sift Disclosure: Claude Titles, 0 Full Chats (shattered.io)",
+  "N38 'We’re fixing the issue for all users’: Anthropic plans audit after Claude chat titles and location data shared over years (Investor Junkie)",
+  "N39 Anthropic Apologizes for Sending Claude Chat Information to Sift (Gizmodo)",
+  "N40 Google Maps Is Getting Gemini AI In CarPlay (InsideEVs)",
+  "N41 Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models (Yahoo Tech)",
+  "N42 Android Circuit: Galaxy S27 Ultra Leaks, Firefox Browser’s Success, Google Removes Gemini AI Features (Forbes)",
+  "N43 Google Gemini Hack Nets Code From Two Powerful AI Models (St. Louis Riverfront Times)",
+  "N44 Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack (NewsNation)",
+  "N45 Google's Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock (CyberSecurityNews)",
+  "N46 New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes (Stocktwits)",
+  "N47 Google's Gemini Accused of Helping Scammers Target Lonely People in Cambodia's Online Fraud Factories (www.techtimes.co.uk)",
+  "N48 Chrome's @ menu is opening up to AI agents. Gemini won't be alone for long (PiunikaWeb)",
+  "N49 Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027 (The Motley Fool)",
+  "N50 Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 (TheStreet)",
+  "N51 Jensen Huang donated $126 million in Nvidia stock in one day. Here's where the shares went (Fortune)",
+  "N52 Nvidia stock was once the tech world's darling. Now it might do something it has never done. (Mashable)",
+  "N53 Where did Jensen Huang's $126 million Nvidia stock donation go? His foundation and a donor-advised fund (Nacionale)",
+  "N54 2027 will be make or break for Nvidia — but will releasing new GPUs get it out of its mess? (TechRadar)",
+  "N55 These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue (The Motley Fool)",
+  "N56 NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15 (Yahoo Finance)",
+  "N57 Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. (Nasdaq)",
+  "N58 Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest (Yahoo Finance)",
+  "N59 Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft (The Motley Fool)",
+  "N60 What Is Grok AI? Free Tier, Grok 4.7 and Prices (2027) (Fello AI)",
+  "N61 Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals (The Next Web)",
+  "N62 Grok 5 ranks fourth overall in testing—but its AI task costs are far below leading rivals (Latin Times)",
+  "N63 Musk says Grok 5 built a browser game in a few hours without a game engine (Crypto Briefing)",
+  "N64 Grok 5 beta ranks fourth in AI tests, behind Anthropic and OpenAI (The Next Web)",
+  "N65 Musk says Grok 5 built a JavaScript 3D engine running a flight sim at over 120 fps (Crypto Briefing)",
+  "N66 SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic (NewsBreak: Local News & Alerts)",
+  "N67 SpaceX Bundles Grok, X, And Cursor Into New Subscription Tiers (Stocktwits)",
+  "N68 Elon Musk says Grok 5 lets users build AI that competes with SpaceX (Crypto Briefing)",
+  "N69 Grok 3.6T Model: Musk Says Training Is 35% Done (Tesla North)",
+  "N70 Grok Spicy Mode in 2027: Still Live? How to Enable It (Fello AI)",
+  "N71 Alexandr Wang apologises to Meta staff over his leaked AI remarks (The Next Web)",
+  "N72 Meta’s AI Chief Apologizes After Leaked Audio on AI Obsolescence (Yahoo)",
+  "N73 Meta AI chief apologizes for calling people stupid in leaked audio (UkrMedia News)",
+  "N74 Meta's AI Chief Apologizes for Calling Humans 'Stupid,' Replaceable With AI (PCMag Middle East)",
+  "N75 Calls Grow to Dismiss Meta's AI Chief Following Humanity Belittlement and 'Illegal Recording' Claims (news.sbs.co.kr)",
+  "N76 Meta AI Chief Says Humans Are ‘So Stupid' as AI Threatens to Replace Workers, Then Reveals His Unexpected Vision Where People ‘Sing Songs' for Their Communities (NewsBreak: Local News & Alerts)",
+  "N77 Microsoft AI chief predicts you'll campaign for \"AI rights\" in 2027 (Yahoo Tech)",
+  "N78 Who will control your PC in 2027: Microsoft, AI, or you? (PCWorld)",
+  "N79 Windows AI Agents: Copilot Previews, ChatGPT Skydive and Desktop Permission Controls (Windows Forum)",
+  "N80 Microsoft Put Claude in Copilot by Default in 32 Countries (FourWeekMBA)",
+  "N81 Publicis Tests Microsoft IQ Skills with Proprietary Data; AI Rollout ROI Undisclosed (Windows Forum)",
+  "N82 OpenClaw AI Agent on Windows: Local Memory, Model Switching and Security Risks (Windows Forum)",
+  "N83 MS-102 Retires! AI Revenue Layer for Microsoft and AWS Training Partners (AICERTs)",
+  "N84 Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade) (Seeking Alpha)",
+  "N85 Mistral CEO says AI’s measurable GDP boost is still “close to zero” (Digg)",
+  "N86 Massive 95B & 482B AI Models Can Now Run On A Single RTX 5090, But There’s A Big Difference In How They Use Your PC’s Memory (Wccftech)",
+  "N87 Frontier AI Releases Collide With Offensive Cyber Agents: Inside TestingCatalog’s Weekly Changelog + Video (Howl.link)",
+  "N88 DeepSeek vs ChatGPT: 2027 Comparison & Verdict (Fello AI)",
+  "N89 Weeks Ahead Of Expected Anthropic IPO, DeepSeek Launches Autonomous Coding Agent To Take On Claude Code (Stocktwits)",
+  "N90 Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60 (shattered.io)",
+  "N91 Is DeepSeek Free? Why There Is No Paid Plan in 2027 (Fello AI)",
+  "N92 Global DePIN Chain Seasonality | DEEPSEEK Monthly Returns by Year (CoinGlass)",
+  "N93 Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context (Wccftech)",
+  "N94 ICYMI: Alibaba launched Qwen-Image-3.5 image editing model (TestingCatalog AI News)",
+  "N95 PewDiePie’s Ajax-9B: Qwen-Based Local AI for Odysseus, Windows Hardware and Security (Windows Forum)",
+  "N96 Dallas should launch a kindness moonshot (Dallas News)",
+  "N97 River-1-Base vs DeepSeek V4 Pro (Startup Fortune)",
+  "N98 SK Hynix, Samsung Shares Dip In Korea After DeepSeek Debuts AI Tech That Uses Less Memory – Micron, SanDisk Hold Up (Stocktwits)",
+  "N99 MiniMax Pricing 2027: Hailuo, H3, API & M Plan (Fello AI)",
+  "N100 Trump hesitates to sign AI chip export bill: 'We'll see.' (Mashable)",
+  "N101 U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China (The Globe and Mail)",
+  "N102 Congress' Chip Crackdown Is Just Getting Started (Yahoo Finance)",
+  "N103 Global AI boom fuels South Korea's fastest export growth in 53 years (Euronews.com)",
+  "N104 Chips lead South Korea’s 19th month of export gains (Taipei Times)",
+  "N105 Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound (Stocktwits)",
+  "N106 Who pays the price for tighter US chip export controls? (CGTN)",
+  "N107 South Korea Records Strongest Export Growth In 53 Years As AI Boom Drives Chip Sales (Arise News)",
+  "N108 Chip Surge Lifts South Korean Exports to $141.3 Billion (The Defiant)",
+  "N109 Virginia's cyber emergency puts AI regulation debate in spotlight as 2027 begins (WCYB)",
+  "N110 Pope Leo calls for peace and AI regulation in world dominated by ‘worship of power’ in New Year’s message (NBC News)",
+  "N111 AI regulation battle could reshape US tech markets in 2027 (The American Bazaar)",
+  "N112 3 Software Stocks for Investors Seeking Lower AI Regulation Risk (Yahoo Finance)",
+  "N113 Incoming US House speaker Jeffries urges AI pause, FT reports (Reuters)",
+  "N114 AI giants must rapidly report safety breaches under US states’ new laws (Financial Times)",
+  "N115 White House AI Task Force Directs Federal Agencies to Use Existing Laws Against AI Harms (Crowell & Moring LLP)",
+  "N116 Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents (FinanceX Magazine)",
+  "N117 New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states (ABC7 Los Angeles)",
+  "N118 AI & the Future of Democracy: Surveillance, Political Control, Disinformation, & the Need for AI Literacy (New Politics)",
+  "N119 AI 2026: Transformed hacking left Europe’s holiday season on alert (EU Perspectives)",
+  "N120 The Global AI Adoption Race — China’s 711 Million Users and Europe’s Strategic Position (https://debuglies.com)",
+  "N121 EU AI Act 2027 Deadline: What Firms Must Do by December 2 (FourWeekMBA)",
+  "N122 Beijing wants a kill switch for rogue AI: what China’s draft law says (Il Politico Web)",
+  "N123 Hakeem Jeffries wants a pause on advanced AI. Wrong answer to a real question (Il Politico Web)",
+  "N124 Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software (Tom's Hardware)",
+  "N125 ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates (The Hacker News)",
+  "N126 ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? (MarketWatch)",
+  "N127 How Much Damage Can Your AI Agents Do? (Security Magazine)",
+  "N128 AI agents are building business relationships without you (Fast Company)",
+  "N129 Is Your Customer Service Team Ready To Talk To My AI Agent? (Forbes)",
+  "N130 Prove You Are Human: 1 AI Agent Forecast, 0 Products (shattered.io)",
+  "N131 Why indie agencies are handing over their operation to AI agents (Digiday)",
+  "N132 The popularity and problems of AI support agents (WBUR)",
+  "N133 Project Overview ‹ 12 Predictions for AI 2027 (MIT Media Lab)",
+  "N134 25 Startups in the Top 100 B2B Apps, Graded by AI Agents (saastr.com)",
+  "N135 AI Data Centers & the Environment (New Politics)",
+  "N136 The hidden environmental cost of AI data centers (DW.com)",
+  "N137 Meta to Build C$13 Billion Alberta Data Center, its First in Canada (EnergyNow.com)",
+  "N138 Bloom Energy Soared 137% in 2026 as AI Data Centers Lined Up for Its Fuel Cells. Can BE Stock Hit $250 in 2027? (24/7 Wall St.)",
+  "N139 The US issued a second permit for an AI data center in space (Українські Національні Новини (УНН))",
+  "N140 MSU to host public forum on data centers, impacts on Montana communities (NBC Montana)",
+  "N141 Starcloud and Nvidia get FCC green light for 88,000 space data center — inside the orbital compute race (Tom's Guide)",
+  "N142 Adani Eyes AI, Compute Services to Expand Beyond Data Centers (Bloomberg.com)",
+  "N143 Why America's AI data center boom is facing growing resistance (DW.com)",
+  "N144 Samsung Heavy Industries Plans Floating AI Data Centers That Would Use Seawater to Cool Their Servers (Thought Catalog)",
+  "N145 Gas Pipeline for Proposed Oracle Data Center Delayed to 2027 (EnergyNow.com)",
+  "N146 Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid. (Nasdaq)",
+  "N147 Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco (Interesting Engineering)",
+  "N148 South Korea's SARAM-H Humanoid Robot Advances to Clinical Validation Phase (Latin Times)",
+  "N149 How Tesla’s Soccer Demo Exposes Why Robots Won’t Replace a Single Worker (Emerald Book)",
+  "N150 Tesla is teaching its Optimus robots how to play soccer (Mashable)",
+  "N151 AI in 2027: Experts predict job losses and robot advances (Euronews.com)",
+  "N152 Physical AI’s big year came with warning signs of a possible slowdown (Ars Technica)",
+  "N153 Samsung's humanoid robot, an electric BMW M3 and earbuds with cameras — I scoured hundreds of CES 2027 pitches, and these 7 tech trends will steal the show (Tom's Guide)",
+  "N154 The rise of the robot – how will next gen physical AI fare in 2027? (CGTN)",
+  "N155 California Layoff Notices Must Flag AI-Driven Job Cuts Starting Jan. 1 - immigration-analytics.com (immigration-analytics.com)",
+  "N156 Survey of PH firms sees AI disrupting 1 in 4 jobs by 2032 (Inquirer.net)",
+  "N157 Which jobs could AI replace by 2032? World Economic Forum identifies 20 declining occupations, including (The Times of India)",
+  "N158 Asian Markets Rally as Buyers Return, But Nvidia Drama and US Jobs Data Loom Large (Vocal)",
+  "N159 The AI ​​Era: What Do Workers Need to Avoid Being Replaced? (Vietnam.vn)",
+  "N160 AI is changing life on campus, adding to concerns about student mental health (WBUR)",
+  "N161 The dark side of AI empathy (EurekAlert!)",
+  "N162 Letting AI summarize your news? Here's what you should know (Ynetnews)",
+  "N163 STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk (Georgia Public Broadcasting)",
+  "N164 Medical advice from AI chatbots becomes unsafe after patients challenge recommendations, study finds (The Cool Down)",
+  "N165 Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research (Business Insider)",
+  "N166 Best AI for Studying: Claude vs ChatGPT, $0 to $20 (shattered.io)",
+  "N167 AI Is Scanning Millions of Research Papers for Fraud. Finding a Red Flag Is Just the Beginning. (Yahoo)",
+  "N168 Warwick and LSE study finds about half of US workers use AI, but only for 27% of key tasks (Crypto Briefing)",
+  "N169 Musk says Grok 5 is not limited for AI research, but SpaceXSI’s rules still ban rivals (Arageek)",
+  "N170 Emily Armstrong Hinsdale: Legal Risks of Using AI for Inaccurate or Nonexistent Case Citations (Lawyer Monthly)",
+  "N171 Another US State Has Declared an AI-Powered Cyberattack Emergency (Business Insider)",
+  "N172 Italian utility A2A says customer data stolen in AI-assisted cyberattack (Reuters)",
+  "N173 \"Cyber winter\" is here, experts warn, as AI-driven attacks surge worldwide (CBS News)",
+  "N174 Will 2027 Be an AI Inflection Point? (Foreign Policy)",
+  "N175 Hackers Target Anthropic In Christmas Cyberattack That Exposed Google’s AI Code (LinkedIn)",
+  "N176 Virginia declares state of emergency over escalating AI cyberattacks (Buttondown)",
+  "N177 Why Are US States Declaring Emergencies? AI Threats, Cyberattacks and Who Is Responsible (Diplomacy and Law)",
+  "N178 Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate (The Decoder)",
+  "N179 New artificial intelligence laws go into effect (FOX21 News Colorado)",
+  "N180 POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity (NH Journal)",
+  "N181 New Colorado laws on artificial intelligence, rideshare companies begin in 2027 (Colorado Newsline)",
+  "N182 New 2027 laws in New York address artificial intelligence, social media, insurance and more (CBS News)",
+  "N183 The $6 trillion race: How artificial intelligence is reshaping the world's most valuable companies (Digital Journal)",
+  "N184 Del. Michael Feggans unveils 2027 artificial intelligence and cybersecurity legislative agenda (WAVY.com)",
+  "N185 What should democracy look like in the age of AI? Austin Sarat on keeping self-government in human hands. (The Fulcrum)",
+  "N186 Physical AI in 2027: Bringing Artificial Intelligence into the Real World (RT Insights)",
+  "N187 When Artificial Intelligence Enters the Marketplace (God's World News)"
+ ],
+ "votes": [
+  [
+   "Google says investigation into Gemini code theft continues as security experts warn of misuse",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says hackers did not access Gemini model weights in Christmas cyberattack",
+   "{\"news\":\"N41\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Consumer Technology Association highlights AI robotics and chips ahead of CES 2027 opening",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "France says wave of AI cyberattacks slowed after New Year",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "OpenAI releases public safety case for GPT-6.3 Astra model",
+   "{\"news\":\"N22\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Trump signs diluted AI chip export order after veto threat, Beijing files WTO complaint",
+   "{\"news\":\"N105\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google DeepMind says stolen Gemini code excluded model weights, customer data",
+   "{\"news\":\"N4\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says stolen Gemini code has not been publicly released",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "China announces export curbs on rare earths in retaliation for US AI chip bill",
+   "{\"news\":\"N14\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says compromised developer account enabled Christmas theft of Gemini code",
+   "{\"news\":\"N41\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says investigation into Gemini code theft continues as security experts warn of misuse",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says hackers did not access Gemini model weights in Christmas cyberattack",
+   "{\"news\":\"N41\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Trump signs diluted AI chip export order after veto threat, Beijing files WTO complaint",
+   "{\"news\":\"N105\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google DeepMind says stolen Gemini code excluded model weights, customer data",
+   "{\"news\":\"N4\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says stolen Gemini code has not been publicly released",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "China announces export curbs on rare earths in retaliation for US AI chip bill",
+   "{\"news\":\"N14\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says compromised developer account enabled Christmas theft of Gemini code",
+   "{\"news\":\"N41\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google faces questions from US lawmakers over theft of Gemini model code",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "US lawmakers call for investigation into theft of Google’s Gemini code",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google updates enterprise customers on Gemini code theft investigation and security patches",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google DeepMind confirms Gemini codebase stolen in Christmas cyberattack was partially modified",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says stolen Gemini code was isolated from customer data",
+   "{\"news\":\"N4\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Nvidia shares slide as Beijing weighs retaliation over new US chip export law",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google DeepMind publishes post-mortem on Christmas code theft, attributes hack to state group",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Nvidia's Jensen Huang unveils new robotics and AI chips at CES keynote",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Nvidia CEO Jensen Huang unveils next-generation AI robotics platform at CES keynote",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google says Christmas hack did not steal Gemini weights",
+   "{\"news\":\"N41\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Humanoid robots dominate CES as Samsung, LG and Hyundai show home assistants",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Nvidia's CES keynote pitches Rubin-based robotics stack, partners show humanoid demos",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google details security measures following theft of Gemini source code",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Samsung and LG showcase AI-powered home assistant robots at CES 2027",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Trump drafts executive order easing AI chip export rules to China",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google details tighter internal access controls after Gemini code theft",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "China announces export curbs on critical minerals in response to US chip law",
+   "{\"news\":\"N14\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "CES exhibitors demonstrate humanoid robots performing household chores in Las Vegas",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "CES 2027 opens with humanoid robots and on-device AI dominating keynotes",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Lawmakers revise AI chip export bill after Trump objections",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "OpenAI expands access to advanced internal models for more enterprise partners",
+   "{\"news\":\"N22\",\"general\":false}",
+   "{\"news\":\"N22\",\"general\":false}"
+  ],
+  [
+   "Google publishes forensic findings on December breach that exposed Gemini code",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "China responds to US AI chip bill with export controls on rare earths",
+   "{\"news\":\"N14\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Google DeepMind details new security measures after Gemini code theft",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Microsoft introduces additional controls for companies deploying autonomous Copilot agents",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "US Commerce Department issues first rules implementing new AI chip export law",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Trump signs narrower AI chip export bill after veto threat forces bipartisan compromise",
+   "{\"news\":\"N105\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "World Economic Forum publishes survey highlighting employers’ plans to automate jobs with AI",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":\"N157\",\"general\":false}"
+  ],
+  [
+   "China extends six-month AI chip export license waiver for US firms",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "World Economic Forum opens in Davos with focus on AI labor disruption",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "World Economic Forum opens Davos with AI job displacement dominating executive panels",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "White House announces federal task force to protect critical infrastructure from AI cyberattacks",
+   "{\"news\":\"N115\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Oracle details financing plans for AI data centers and OpenAI chips",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Anthropic releases new Claude model with strengthened agent oversight controls",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "China threatens chipmaking material export curbs in response to reworded US trade bill",
+   "{\"news\":\"N14\",\"general\":false}",
+   "{\"news\":\"N14\",\"general\":false}"
+  ],
+  [
+   "xAI adds permission controls and audit logs to Grok Build agents",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Anthropic launches upgraded Claude model with improved enterprise agent reliability controls",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Reuters investigation: stolen Gemini code surfaces on underground forums",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Apple announces wider availability of AI features powered by Google Gemini",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Meta increases 2027 capital expenditure forecast to fund new AI data centers",
+   "{\"news\":\"N137\",\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Samsung warns memory shortages may constrain AI data centers",
+   "{\"news\":null,\"general\":false}",
+   "{\"news\":null,\"general\":false}"
+  ],
+  [
+   "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "{\"news\":\"N1\",\"general\":false}",
+   "{\"news\":\"N1\",\"general\":false}"
+  ],
+  [
+   "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+   "{\"news\":\"N94\",\"general\":false}",
+   "{\"news\":\"N94\",\"general\":false}"
+  ],
+  [
+   "When Artificial Intelligence Enters the Marketplace",
+   "{\"news\":\"N187\",\"general\":false}",
+   "{\"news\":\"N187\",\"general\":false}"
+  ]
+ ]
+}

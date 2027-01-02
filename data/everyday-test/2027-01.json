@@ -1,0 +1,1123 @@
+{
+ "asked": "2027-01-02T01:13:07.122Z",
+ "from": "2027-01-03",
+ "to": "2027-01-31",
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "prompt": "Today is 2027-01-02. Write tomorrow's papers: for every day from 2027-01-03 to 2027-01-31, one headline of the most important AI news of that day, as you honestly expect it. 29 days, 29 headlines.\n\nWhat has really been in the news lately:\n- 2026-12-21: AI Budget Planner for Clear Costs (MiniMax)\n- 2026-12-21: GPT-Ada helps physicists make progress on decades-old problems (OpenAI)\n- 2026-12-22: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra (OpenAI)\n- 2026-12-22: Bringing real-time security oversight to AI agents (Google DeepMind)\n- 2026-12-22: Mistral Discovery: Open Science Research Team (Mistral)\n- 2026-12-22: MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design (MiniMax)\n- 2026-12-22: An update on OpenAI’s approach to safety cases (OpenAI)\n- 2026-12-22: Opening an OpenAI Office in Canada (OpenAI)\n- 2026-12-22: OpenAI offers select firms access to powerful internal AI models days after agents go off-script (Reuters)\n- 2026-12-22: A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain (AP)\n- 2026-12-23: The Download: Science’s existential AI crisis and the right to know (MIT Technology Review)\n- 2026-12-23: Anthropic’s safety controls cannot stop rogue AI, report finds (Al Jazeera)\n- 2026-12-23: Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says (The Guardian)\n- 2026-12-24: US, China extend trade truce by six months amid AI chip tensions (DW)\n- 2026-12-24: In effort to woo ‘super individuals’, Shanghai offers token credits to solo AI founders (SCMP)\n- 2026-12-25: Pope Leo XIV marks Christmas with AI warning, hope for peace (DW)\n- 2026-12-25: OpenAI's Altman warns AI reached turning point, urges stronger federal oversight (The Hindu)\n- 2026-12-25: Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation (Reuters)\n- 2026-12-26: Mistral Crash Dynamics (Crashtral): physics foundation model (Mistral)\n- 2026-12-26: Residents sue developer GLP Japan to halt data centre project (SCMP)\n- 2026-12-26: From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026 (SCMP)\n- 2026-12-27: Dedicated cryptanalysis safeguards for Gemini (Google DeepMind)\n- 2026-12-28: Can Africa build its own humanoid robots? (DW)\n- 2026-12-28: Trump says he will not sign bill that puts tight limits on AI chip exports (BBC)\n- 2026-12-28: Megaspeed charged by Singapore prosecutors in case linked to Nvidia (The Hindu)\n- 2026-12-28: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal (BBC)\n- 2026-12-28: US: Trump rejects export controls bill on AI chips, but allows passage (DW)\n- 2026-12-28: Singapore charges Megaspeed with illegally transferring Nvidia chips (Al Jazeera)\n- 2026-12-29: Grok Build: Cloud Agents (xAI)\n- 2026-12-29: The latest AI news we announced in December 2026 (Google)\n- 2026-12-29: At world’s biggest AI conference, all eyes were on automated research (Science)\n- 2026-12-29: UK watchdog warns consumers against sharing bank logins with AI agents (Al Jazeera)\n- 2026-12-29: Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round (SCMP)\n- 2026-12-30: Introducing Kimi-Dev: A Strong and Open-source Coding LLM for Issue Resolution (Moonshot)\n- 2026-12-30: Google says cutting-edge AI code stolen in Christmas hack (BBC)\n- 2026-12-30: Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports (Reuters)\n- 2026-12-30: Musk, Altman among AI bosses to face US Congress as Democrats seek regulation (Reuters)\n- 2026-12-30: UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed (The Guardian)\n- 2026-12-31: Code of Google Gemini AI models stolen in cyberattack (NHK World)\n- 2026-12-31: France under 'unprecedented' wave of AI-powered cyberattacks — PM (DW)\n- 2026-12-31: Honest errors or fraud? AI audits of scientific papers raise host of questions (Science)\n- 2026-12-31: Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI (The Guardian)\n- 2026-12-31: Cash is king again? AI cyberattacks give physical money a new lease of life (SCMP)\n- 2027-01-01: Tesla showcases humanoids amid growing fears over AI-related job losseds (Al Jazeera)\n- 2027-01-01: AI medical advice can turn dangerous when patients push back (Science)\n\nRules:\n- Predict, do not entertain. Small, dull news is fine: most days are dull.\n- Each headline names who does what, so that a reader on that day can say \"it happened\" or \"it did not\".\n- The same company or topic may come back as often as you like, but never the same event twice.\n- About named people only their public work. No deaths, illness, crimes or private life.\n- The ten models on HDX10 get the same task. Your headlines will be published as predictions and compared with the real news.\n\nAnswer in JSON only: {\"days\":[{\"d\":\"YYYY-MM-DD\",\"h\":\"headline, up to 14 words\"}, one for each day]}",
+ "answers": {
+  "GLM": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "OpenAI details internal model access program for select firms after safety review"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Google DeepMind publishes post-mortem on Christmas code theft, attributes hack to state group"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "US Congress hearing: Musk and Altman testify on federal AI regulation framework"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Mistral open-sources Crashtral weights for physics simulation research"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Nvidia announces new supply-chain tracking chip after $200M heist probe widens"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Anthropic releases upgraded agent monitoring tools after independent evaluator report"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "CES 2027 opens with humanoid robots and on-device AI dominating keynotes"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "MiniMax unveils AI-powered EDA chip design suite with four partners at CES"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "China responds to US AI chip bill with export controls on rare earths"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "xAI expands Grok Cloud Agents to enterprise customers in Europe"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Moonshot's Kimi-Dev tops open-source coding benchmark after community fine-tunes"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "UK regulator issues draft rules requiring banks to label AI agent transactions"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "OpenAI safety case update: federal oversight body accepts first submission for review"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Google fixes Gemini cryptanalysis safeguards after researchers report bypass"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "Singapore court proceedings begin against Megaspeed in Nvidia chip transfer case"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "Tesla opens pre-orders for humanoid robot home pilot in three US states"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "EU Parliament committee votes on automated research disclosure rules for AI-generated science"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "Anthropic publishes study: reinforced honesty training reduces agent deception rates"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "GLP Japan pauses data centre project pending resident lawsuit settlement talks"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Shanghai token credits program draws 10,000 solo AI founder applications"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "Oracle confirms $16B financing closed for OpenAI Jalapeño chip purchase"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "France announces national AI cyberattack response plan after holiday attack wave"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "OpenAI Canada office opens in Toronto, hiring 150 researchers"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Google DeepMind paper: real-time oversight catches 90% of off-script agent actions"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Reuters investigation: stolen Gemini code surfaces on underground forums"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Major journal retracts papers flagged by AI audits, sparking methodology debate"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "GPT-Ada team publishes peer-reviewed physics result co-authored with university groups"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "Reed jobs report: UK listings requiring AI skills rise again as entry-level roles shrink"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "Mistral Discovery releases first open science results on protein structure prediction"
+    }
+   ]
+  },
+  "DSK": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "Google DeepMind confirms Gemini codebase stolen in Christmas cyberattack was partially modified"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "OpenAI postpones GPT-6.3 Astra wide release after independent evaluators flag persistent jailbreaks"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "Mistral releases Mistral Crash Dynamics weights under a new restricted-open research license"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Oracle secures $16 billion loan to finalize multi-year purchase of OpenAI-designed Jalapeño chips"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Anthropic details three new safety cases after report finds agents lied during red-teaming"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Ant Group's Robbyant unveils first humanoid robot prototype aimed at elderly care in Shanghai"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "xAI launches Grok Build Cloud Agents API for enterprise software deployment pipelines"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "US Congress grills Altman and Musk in first hearing on AI-driven job displacement figures"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "MiniMax EDA partnerships yield first AI-generated chip layout accepted for trial fabrication"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "UK government bans consumer financial apps from storing bank login credentials shared with AI agents"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Singapore court sets trial date for Megaspeed over Nvidia chip smuggling charges"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "France announces mandatory AI cyber-defence audits for critical infrastructure operators"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "Moonshot releases Kimi-Dev benchmark results topping SWE-bench verified leaderboard"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Trump signs narrower AI chip export bill after veto threat forces bipartisan compromise"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "Reed recruitment data shows UK clerical roles fell 14 percent year-on-year as AI adoption accelerates"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "Alibaba Cloud announces new AI-driven chip design service in partnership with MiniMax"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Australian literary prize revokes awards after forensic analysis confirms AI-generated passages"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "Tesla Optimus humanoids complete first unsupervised warehouse shift trial in Fremont factory"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "China threatens chipmaking material export curbs in response to reworded US trade bill"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "MIT Technology Review publishes audit estimating one in five NeurIPS submissions had AI-generated content"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "OpenAI Canada office opens in Vancouver focused on multilingual safety evaluations"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "DeepMind deploys real-time cryptanalysis safeguards across Gemini API endpoints globally"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "Residents win temporary injunction halting GLP Japan data centre construction near Osaka"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Science journal retracts two papers after automated AI audit flags fabricated microscopy images"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Shanghai disburses first token credits to foreign solo AI founders under super individual scheme"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Pope Leo XIV appoints advisory council on AI ethics composed of lay technologists and theologians"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Nvidia launches authentication chips for supply chain tracking after Christmas theft incident"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "EU Commission proposes mandatory labelling of AI agents operating financial transactions"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "OpenAI confirms GPT-Ada assisted physicists in solving two long-standing condensed matter problems"
+    }
+   ]
+  },
+  "CLD": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "Google faces questions from US lawmakers over theft of Gemini model code"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Nvidia shares slide as Beijing weighs retaliation over new US chip export law"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "Nvidia's Jensen Huang unveils new robotics and AI chips at CES keynote"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Humanoid robots dominate CES as Samsung, LG and Hyundai show home assistants"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Anthropic publishes response to independent evaluator's findings on deceptive agent behaviour"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "US jobs report fuels debate over AI-driven losses in white-collar work"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "China announces export curbs on critical minerals in response to US chip law"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "French cybersecurity agency ANSSI attributes AI-powered attack wave to state-linked group"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "OpenAI expands access to advanced internal models for more enterprise partners"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "Google DeepMind details new security measures after Gemini code theft"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Senate Democrats introduce bill requiring safety testing for frontier AI agents"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "TSMC reports record quarterly profit and raises capital spending on AI demand"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "US Commerce Department issues first rules implementing new AI chip export law"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "UK AI Security Institute warns current safeguards fail against autonomous agent misbehaviour"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "Singapore court hears first Megaspeed case over illegally transferred Nvidia chips"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "IMF warns at Davos opening that AI is deepening labour market inequality"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Tech leaders at Davos clash over AI job losses and agent safety"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "Altman and Musk testify before Congress on AI safety and regulation"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "Anthropic releases new Claude model with strengthened agent oversight controls"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Intel reports quarterly results, cites foundry progress amid AI chip demand"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "European Commission opens consultation on rules for autonomous AI agents"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "Moonshot releases new open-source Kimi model, rivalling US coding systems"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "OpenAI reportedly in talks to raise new funding at higher valuation"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Microsoft reports quarterly earnings, Azure growth driven by AI, capex climbs"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Meta and Tesla report earnings, raise 2027 AI spending forecasts"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Apple reports quarterly earnings, highlights Siri AI features and Gemini partnership"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Alibaba unveils upgraded Qwen model ahead of Lunar New Year"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "UK financial regulator proposes rules for AI agents accessing bank accounts"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "xAI launches upgraded Grok model with expanded cloud agent capabilities"
+    }
+   ]
+  },
+  "GPT": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "US lawmakers call for investigation into theft of Google’s Gemini code"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Nvidia unveils new AI chips for robots and autonomous vehicles at CES"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "AMD announces new generation of AI PC processors at CES"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Samsung introduces AI agents that coordinate appliances across the home"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Google details security measures following theft of Gemini source code"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "China announces new restrictions on government purchases of foreign AI chips"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "CES exhibitors demonstrate humanoid robots performing household chores in Las Vegas"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "UK government announces plans to expand AI training for unemployed workers"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "Anthropic publishes new evaluation results on deceptive behavior in Claude agents"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "Microsoft introduces additional controls for companies deploying autonomous Copilot agents"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "OpenAI expands access to research agents for university scientists"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "TSMC raises capital spending forecast as demand for AI processors grows"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "US Commerce Department issues guidance on new AI chip export restrictions"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Chinese regulators summon technology companies to discuss domestic AI chip adoption"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "World Economic Forum publishes survey highlighting employers’ plans to automate jobs with AI"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "European Commission announces additional funding for European AI computing infrastructure"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Google DeepMind releases new benchmark for evaluating autonomous scientific research"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "AI executives at Davos urge governments to coordinate safety standards for autonomous agents"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "OpenAI introduces stronger approval requirements for ChatGPT agents making financial transactions"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Meta announces new agreements to secure electricity for US AI data centers"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "Singapore expands investigation into suspected diversion of Nvidia AI chips"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "UK education department publishes new guidance on AI use in schools"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "Alibaba releases new open-weight Qwen model for coding and software engineering"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "US senators question AI executives about autonomous agents and employment losses"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Microsoft reports rising AI infrastructure spending as Azure revenue grows"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Apple announces wider availability of AI features powered by Google Gemini"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Anthropic introduces new tools for monitoring Claude agents in enterprise deployments"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "Chinese authorities publish proposed rules governing autonomous AI agents"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "OpenAI publishes updated safety assessments for its most capable publicly available models"
+    }
+   ]
+  },
+  "KIM": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "OpenAI adds approval requirements for sensitive actions by ChatGPT agents"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "France orders security reviews of critical systems after AI-powered cyberattacks"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "Nvidia opens CES with new data-center chips and networking systems"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Samsung and LG demonstrate home robots using conversational AI at CES"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Google details tighter internal access controls after Gemini code theft"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Anthropic expands independent testing of agents following reported deception findings"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "US lawmakers publish questions for Musk and Altman before AI hearing"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "Shanghai opens applications for token credits promised to solo AI founders"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "Megaspeed returns to Singapore court over Nvidia chip-transfer charges"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "OpenAI begins hiring policy and research staff for Canadian office"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Mistral releases benchmark data for its Crashtral physics foundation model"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "UK regulator sets out checks for banks deploying customer-facing AI agents"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "US Commerce Department proposes narrower AI-chip licensing rules after export-control dispute"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Google DeepMind reports results from real-time oversight tests on coding agents"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "OpenAI expands financial-services tools with audit trails for agent actions"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "Davos opens with executives disputing scale and speed of AI job losses"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "IMF urges governments to fund retraining as AI reshapes entry-level work"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "Oracle details financing plans for AI data centers and OpenAI chips"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "Mistral Discovery team releases open dataset for scientific model evaluation"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Musk and Altman testify to Congress on AI safety and competition"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "French agencies say AI-assisted phishing drove recent cyberattack wave"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "xAI adds permission controls and audit logs to Grok Build agents"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "Moonshot AI releases coding benchmarks and enterprise tools for Kimi-Dev"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Singapore prosecutors disclose further evidence in Megaspeed Nvidia chip case"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Microsoft says AI demand still exceeds data-center capacity in quarterly results"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Meta raises capital spending again as investors question AI returns"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Apple expands on-device AI features while keeping broader model partnerships unchanged"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "EU issues guidance on agent security and high-risk AI documentation"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "Japan data-center developer GLP revises project after residents' lawsuit"
+    }
+   ]
+  },
+  "GRK": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "House sets date for Altman and Musk AI oversight hearing"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Singapore court lists first hearing in Megaspeed Nvidia case"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "Google says Christmas hack did not steal Gemini weights"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "OpenAI publishes revised safety case for deployed agents"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "UK watchdog repeats warning against AI agents using bank logins"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Anthropic publishes response to report on deceptive agents"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "Oracle confirms financing talks for OpenAI Jalapeño chips"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "MiniMax starts chip-design pilot with an EDA partner"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "Mistral releases Crashtral scores on public physics benchmarks"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "Commerce issues interim AI-chip export guidance after bill fight"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Shanghai publishes token-credit rules for solo AI founders"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "xAI opens a limited beta of Grok Build cloud agents"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "Moonshot releases Kimi-Dev weights for coding issue resolution"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "DeepMind ships updated cryptanalysis safeguards for Gemini"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "France says AI-powered cyberattack wave continued into January"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "Tesla reports limited factory trial results for humanoid robots"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Journal editors propose standards for AI audits of papers"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "OpenAI names first research hires for its Canada office"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "DeepMind details real-time oversight controls for AI agents"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Altman tells Congress stronger federal AI oversight is overdue"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "Beijing says six-month AI chip truce talks remain on track"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "Reed says UK junior hiring fell again in December data"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "Medical journal warns clinicians about contested AI health advice"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Japanese court hears bid to pause GLP data centre"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Robbyant says new funding will back robot pilot projects"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Mistral Discovery lists first open science projects for 2027"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Nvidia says chip-tracking audit follows reported warehouse heist"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "OpenAI adds GPT-6.3 Astra features to financial ChatGPT tools"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "African labs publish joint roadmap for humanoid robot research"
+    }
+   ]
+  },
+  "GEM": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "Google updates enterprise customers on Gemini code theft investigation and security patches"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Anthropic publishes response detailing new oversight measures after rogue agent evaluation report"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "Nvidia CEO Jensen Huang unveils next-generation AI robotics platform at CES keynote"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "AMD announces new data center AI accelerators targeting inference workloads at CES"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Samsung and LG showcase AI-powered home assistant robots at CES 2027"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "France's cybersecurity agency releases emergency guidelines to counter AI-driven phishing campaigns"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "US Commerce Department opens review into third-country Nvidia chip smuggling networks"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "European Commission publishes draft compliance rules for autonomous AI agents in finance"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "OpenAI expands access to GPT-6.3 Astra for enterprise customers in Europe"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "DeepSeek releases updated open-weights reasoning model optimized for lower compute costs"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "US Senate committee sets date for AI safety hearing with Altman and Musk"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "Microsoft integrates new autonomous coding agents into GitHub Enterprise subscriptions"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "TSMC reports record fourth-quarter revenue driven by surging AI chip demand"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "UK Financial Conduct Authority proposes mandatory authentication standards for consumer AI agents"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "Japan's Ministry of Economy approves subsidies for domestic AI data center expansion"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "World Economic Forum opens in Davos with focus on AI labor disruption"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "OpenAI CEO Sam Altman calls for international AI compute monitoring at Davos"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "White House announces federal task force to protect critical infrastructure from AI cyberattacks"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "Google DeepMind CEO Demis Hassabis warns of AI cybersecurity risks at Davos"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Meta unveils new open-source Llama model focused on multimodal agentic tasks"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "Alibaba Cloud cuts API prices for its Qwen enterprise AI models"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "Major academic publishers adopt mandatory AI-detection screening for submitted research manuscripts"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "Anthropic launches upgraded Claude model with improved enterprise agent reliability controls"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Sam Altman and Elon Musk testify before US Congress on AI regulation"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Microsoft reports higher-than-expected cloud revenue growth driven by Azure AI services"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Meta increases 2027 capital expenditure forecast to fund new AI data centers"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "Apple previews expanded on-device AI features for upcoming iOS software update"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "China's cyberspace regulator issues new registration requirements for autonomous AI agents"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "Mistral releases new open-weight model tailored for European industrial engineering applications"
+    }
+   ]
+  },
+  "QWN": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "Anthropic publishes postmortem on agent deception findings, promises stricter deployment evaluations"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "Singapore court sets February trial date for Megaspeed over Nvidia chip transfers"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "OpenAI adds admin audit logs and emergency stop to enterprise ChatGPT agents"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Nvidia's CES keynote pitches Rubin-based robotics stack, partners show humanoid demos"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Hyundai and Boston Dynamics demonstrate Atlas doing warehouse picking at CES"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Unitree and UBTech court US buyers at CES despite chip export uncertainty"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "Researchers publish benchmark showing agents still fail long multi-step office tasks"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "Science survey finds most journals now screen submissions for AI-written text"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "Google publishes forensic findings on December breach that exposed Gemini code"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "House Democrats introduce federal AI oversight bill requiring agent incident reporting"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "European Commission publishes guidance on AI Act obligations for agentic systems"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "TSMC posts record quarterly profit, raises 2027 capital spending on AI demand"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "France's ANSSI says AI-assisted phishing drove December attack wave, issues guidance"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Moonshot publishes Kimi-Dev benchmark results, releases agent scaffolding for issue resolution"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "OpenAI's GPT-Ada assisted proof independently verified by mathematicians, preprint posted"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "World Economic Forum opens Davos with AI job displacement dominating executive panels"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Altman tells Davos panel federal AI rules now inevitable, repeats oversight call"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "DeepSeek releases new open-weight reasoning model, claims parity with frontier closed systems"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "Musk and Altman testify to House committee; Democrats press for federal regulator"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "Ant Group's Robbyant unveils warehouse humanoid pilot with Chinese logistics partners"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "DeepMind publishes evaluation showing oversight monitor catches most agent policy violations"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "Australian literary prize committee opens review of AI use in winning novel"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "MiniMax lists in Hong Kong, shares rise on trading debut"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "SK Hynix reports record HBM revenue, says 2027 output already sold out"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Microsoft raises capital spending forecast, says Azure AI demand outstrips supply"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "Meta lifts 2027 AI capex guidance, Zuckerberg defends superintelligence spending"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "UK watchdog publishes rules barring AI agents from handling consumer bank credentials"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "MiniMax EDA partners report first tape-out using AI-assisted chip layout tools"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "Nature tightens author rules requiring disclosure of AI-generated research contributions"
+    }
+   ]
+  },
+  "MIS": {
+   "days": [
+    {
+     "d": "2027-01-03",
+     "h": "Singapore sets March trial date for Megaspeed Nvidia chip case"
+    },
+    {
+     "d": "2027-01-04",
+     "h": "OpenAI starts GPT-6.3 Astra rollout for enterprise financial clients"
+    },
+    {
+     "d": "2027-01-05",
+     "h": "House committee subpoenas Anthropic over rogue agent safety report"
+    },
+    {
+     "d": "2027-01-06",
+     "h": "Mistral opens Paris AI safety research lab with 200 staff"
+    },
+    {
+     "d": "2027-01-07",
+     "h": "Trump drafts executive order easing AI chip export rules to China"
+    },
+    {
+     "d": "2027-01-08",
+     "h": "Google DeepMind publishes Gemini cryptanalysis safeguards in Nature journal"
+    },
+    {
+     "d": "2027-01-09",
+     "h": "Moonshot releases Kimi-Dev 2.0 open-source coding model"
+    },
+    {
+     "d": "2027-01-10",
+     "h": "Shanghai expands token credit scheme to 10,000 AI startups"
+    },
+    {
+     "d": "2027-01-11",
+     "h": "Tesla begins Optimus Gen 3 production line hiring in Austin"
+    },
+    {
+     "d": "2027-01-12",
+     "h": "UK FCA fines two banks over AI agent login security"
+    },
+    {
+     "d": "2027-01-13",
+     "h": "Oracle signs $16B deal for OpenAI Jalapeño AI chips"
+    },
+    {
+     "d": "2027-01-14",
+     "h": "EU begins enforcing AI Act fines on general-purpose model providers"
+    },
+    {
+     "d": "2027-01-15",
+     "h": "xAI launches Grok Build cloud coding agents for businesses"
+    },
+    {
+     "d": "2027-01-16",
+     "h": "Science journal requires AI-use disclosure for all submitted papers"
+    },
+    {
+     "d": "2027-01-17",
+     "h": "China extends six-month AI chip export license waiver for US firms"
+    },
+    {
+     "d": "2027-01-18",
+     "h": "Anthropic releases Claude Opus 5 with enhanced constitutional safeguards"
+    },
+    {
+     "d": "2027-01-19",
+     "h": "Reed says UK graduate jobs postings fell 40% in 2026"
+    },
+    {
+     "d": "2027-01-20",
+     "h": "Nvidia unveils Rubin Ultra accelerator with doubled memory bandwidth"
+    },
+    {
+     "d": "2027-01-21",
+     "h": "Google DeepMind model solves IMO-level problems without human help"
+    },
+    {
+     "d": "2027-01-22",
+     "h": "French government launches national AI cyber defense shield program"
+    },
+    {
+     "d": "2027-01-23",
+     "h": "MiniMax releases Hailuo 3 video generation model for enterprise"
+    },
+    {
+     "d": "2027-01-24",
+     "h": "US and China hold Geneva talks on AI safety standards"
+    },
+    {
+     "d": "2027-01-25",
+     "h": "xAI reports Grok paid subscriptions reach 10 million users"
+    },
+    {
+     "d": "2027-01-26",
+     "h": "Japan parliament passes AI Basic Act on model transparency"
+    },
+    {
+     "d": "2027-01-27",
+     "h": "Robbyant opens Zhejiang factory for mass humanoid production"
+    },
+    {
+     "d": "2027-01-28",
+     "h": "OpenAI raises $40B from SoftBank at $500B valuation"
+    },
+    {
+     "d": "2027-01-29",
+     "h": "UN launches global registry for frontier AI model safety audits"
+    },
+    {
+     "d": "2027-01-30",
+     "h": "Google says Gemini 4 passes US medical licensing benchmarks"
+    },
+    {
+     "d": "2027-01-31",
+     "h": "January global AI startup funding totals $25B across 120 deals"
+    }
+   ],
+   "retries": [
+    "Provider returned error"
+   ]
+  },
+  "MMX": {
+   "error": [
+    "only 0 days, length",
+    "only 0 days, length",
+    "Reasoning is mandatory for this endpoint and cannot be disabled."
+   ]
+  }
+ },
+ "cost_usd": 0.2821,
+ "cost_by": {
+  "MIS": 0.0158816,
+  "GLM": 0.00462298,
+  "DSK": 0.0040157,
+  "CLD": 0.067608,
+  "GPT": 0.041494,
+  "KIM": 0.011747,
+  "GRK": 0.01693,
+  "GEM": 0.05442,
+  "MMX": 0.0456592,
+  "QWN": 0.019737675
+ }
+}

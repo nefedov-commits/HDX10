@@ -5,7 +5,7 @@
 import fs from 'node:fs/promises';
 const D = new URL('../data/', import.meta.url), KEY = process.env.OPENROUTER_API_KEY, MOCK = process.env.HDX_MOCK === '1', TEST = process.env.PC_TEST === '1';
 const rd = async (u, d) => { try { return JSON.parse(await fs.readFile(u, 'utf8')); } catch { return d; } }, iso = t => new Date(t).toISOString().slice(0, 10), plus = (d, n) => iso(Date.parse(d) + n * 864e5), gap = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
-const NY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()), DAY = process.env.PC_DAY || plus(NY, -1), WINDOW = 30, OUT = new URL(TEST ? 'everyday-check-test.json' : 'everyday/status.json', D), START = '2027-01-02';
+const NY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()), DAY = process.env.PC_DAY || (TEST ? '2027-01-01' : plus(NY, -1)), SRC = d => TEST && d === DAY ? START : d, WINDOW = 30, START = '2027-01-02', OUT = new URL(TEST ? 'everyday-check-test.json' : 'everyday/status.json', D);
 const P = await rd(new URL('everyday/papers.json', D), null); if (!P) { console.log('[check] no papers yet'); process.exit(0); }
 if (!TEST && (DAY < START || DAY > plus('2027-12-31', WINDOW))) { console.log('[check] nothing to check on', DAY); process.exit(0); }
 const S = await rd(OUT, { checked: [], h: {}, cost_usd: 0 }); if (S.checked.includes(DAY)) { console.log('[check]', DAY, 'already done'); process.exit(0); }
@@ -24,9 +24,9 @@ async function search(h) {
 }
 const N = [], seen = new Set(), add = x => { const k = x.title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); if (!k || seen.has(k)) return; seen.add(k); N.push({ id: 'N' + (N.length + 1), title: x.title.slice(0, 180), url: x.url, source: x.source, w: words(x.title) }); };
 for (const d of [DAY, plus(DAY, 1)]) for (const x of (await rd(new URL(`days/${d}.json`, D), {})).pool?.items || []) if (AI.test(x.title) && (!x.published || (Date.parse(x.published) >= from && Date.parse(x.published) < to))) add(x);
-const today = Object.entries(P.days[DAY] || {}).filter(([, h]) => h); if (!MOCK) for (const [, h] of today) { (await search(h)).forEach(add); await new Promise(r => setTimeout(r, 700)); }
+const today = Object.entries(P.days[SRC(DAY)] || {}).filter(([, h]) => h); if (!MOCK) for (const [, h] of today) { (await search(h)).forEach(add); await new Promise(r => setTimeout(r, 700)); }
 // which headlines go to the judges: all ten of the day, and the waiting or coming ones that share enough words with some real headline
-const H = []; for (let k = -WINDOW; k <= WINDOW; k++) { const d = plus(DAY, k); for (const [tk, h] of Object.entries(P.days[d] || {})) { const key = d + '|' + tk, st = S.h[key]; if (!h || st?.s || (k && st?.general)) continue; const w = words(h), best = k ? Math.max(0, ...N.map(n => n.w.filter(x => w.includes(x)).length)) : 9; if (best >= 3) H.push({ id: 'H' + (H.length + 1), key, d, tk, h, k }); } }
+const H = []; for (let k = -WINDOW; k <= WINDOW; k++) { const d = plus(DAY, k); for (const [tk, h] of Object.entries(P.days[SRC(d)] || {})) { const key = d + '|' + tk, st = S.h[key]; if (!h || st?.s || (k && st?.general)) continue; const w = words(h), best = k ? Math.max(0, ...N.map(n => n.w.filter(x => w.includes(x)).length)) : 9; if (best >= 3) H.push({ id: 'H' + (H.length + 1), key, d, tk, h, k }); } }
 const PROMPT = `You check predictions against real news. Below are predicted headlines and the real headlines of ${DAY}.
 For each predicted headline decide:
 - "news": the id of a real headline that reports the very event it predicts, the same actor doing the same thing, or null. A related story on the same topic is not enough. If in doubt, null.

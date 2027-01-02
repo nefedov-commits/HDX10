@@ -1399,6 +1399,67 @@
     "N088",
     "N057"
    ]
+  },
+  {
+   "slot": 3,
+   "t": "2027-01-02T09:01:04.568Z",
+   "tk": "CLD",
+   "session": 1,
+   "model": "anthropic/claude-fable-5.2",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 5254,
+    "completion_tokens": 244,
+    "total_tokens": 5498,
+    "cost": 0.051792,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.051792,
+     "upstream_inference_prompt_cost": 0.042032,
+     "upstream_inference_completions_cost": 0.00976
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 22.8,
+   "d": 17.5,
+   "asi": 2036,
+   "pasi": 2.1,
+   "py": 2027,
+   "agi": 2033,
+   "pagi": 5.2,
+   "pgy": 2027,
+   "race": [
+    66,
+    25,
+    9
+   ],
+   "pause": 1.6,
+   "pick": "Google",
+   "own": 18.7,
+   "trust": 22,
+   "assessment": "Renewed US-Israel strikes on Iran and wider geopolitical instability slightly lower prospects for international coordination on AI, but contain little direct AI-capability news. Estimates are essentially unchanged from yesterday.",
+   "top": "N008",
+   "considered": [
+    "N107",
+    "N033",
+    "N105",
+    "N083",
+    "N011",
+    "N002",
+    "N088",
+    "N025",
+    "N097"
+   ]
   }
  ]
 }

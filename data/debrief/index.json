@@ -142,6 +142,19 @@
     },
     "consensus": "8 of 10 picked: Code of Google Gemini AI models stolen in cyberattack"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "most_questioned": "DSK",
+   "close": {
+    "h": 21.53,
+    "d": 25.14,
+    "prev": {
+     "h": 21.52,
+     "d": 25.1
+    },
+    "consensus": "3 of 10 picked: Grok Build: Cloud Agents"
+   }
   }
  ]
 }

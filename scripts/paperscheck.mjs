@@ -34,7 +34,7 @@ const H = []; for (let k = -WINDOW; k <= WINDOW; k++) { const d = plus(DAY, k); 
 if (TEST) for (const i of [0, Math.floor(N.length / 2), N.length - 1]) if (N[i]) H.push({ id: 'H' + (H.length + 1), key: 'control|' + N[i].id, d: DAY, tk: 'control', h: N[i].title, k: 0 });
 const PROMPT = `You check predictions against real news. Below are predicted headlines and the real headlines of ${DAY}.
 For each predicted headline decide:
-- "news": the id of a real headline that reports the very event it predicts, the same actor doing the same thing, or null. A related story on the same topic is not enough. If in doubt, null.
+- "news": the id of a real headline that reports the very event it predicts, the same actor doing the same thing, or null. A related story on the same topic is not enough. Something planned, considered or demanded is not the same as something done. If in doubt, null.
 - "general": true if the prediction is so general that it would come true in almost any month, otherwise false.
 
 PREDICTED
@@ -46,7 +46,8 @@ ${N.map(x => `${x.id}: ${x.title} (${x.source})`).join('\n') || 'none'}
 Answer in JSON only: {"r":{"H1":{"news":"N5" or null,"general":true or false}, ...}}`;
 let COST = 0; const parse = t => { const s = String(t || ''), a = s.indexOf('{'), b = s.lastIndexOf('}'); try { return JSON.parse(s.slice(a, b + 1)); } catch { return null; } };
 async function judge(tk) {
-  for (const mode of [{ reasoning: { effort: 'low' }, max_tokens: 9000 }, { reasoning: { enabled: false }, max_tokens: 6000 }]) try {
+  const low = { reasoning: { effort: 'low' }, max_tokens: 9000 }, none = { reasoning: { enabled: false }, max_tokens: 6000 };
+  for (const mode of tk === 'DSK' ? [none, low] : [low, none]) try {
     const r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { Authorization: `Bearer ${KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': 'https://hdx10.com', 'X-Title': 'HDX10 Tomorrows Papers check' }, body: JSON.stringify({ model: MODELS[tk], messages: [{ role: 'user', content: PROMPT }], ...mode, usage: { include: true } }), signal: AbortSignal.timeout(240000) });
     const j = await r.json().catch(() => ({})); COST += Number(j.usage?.cost) || 0; if (!r.ok || j.error) throw new Error(j.error?.message || 'HTTP ' + r.status);
     const a = parse(j.choices?.[0]?.message?.content)?.r; if (!a || Object.keys(a).length < H.length * 0.6) throw new Error('unreadable'); return a;

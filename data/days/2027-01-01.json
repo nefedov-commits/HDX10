@@ -2347,6 +2347,55 @@
    "own": 6,
    "trust": 30,
    "assessment": "The pool is holiday filler plus incremental lab releases (image editing, a coding LLM, cloud agents) rather than any capability discontinuity, so I trim near-term AGI odds and push median ASI out a year while keeping the structural view unchanged. Escalating tariff wars and US strikes on Cuba underline how fragmented great-power coordination is, making a binding frontier-AI pause by 2030 close to negligible and leaving misalignment/loss-of-control risk weighted above the benign outcome."
+  },
+  {
+   "slot": 19,
+   "t": "2027-01-02T01:01:18.384Z",
+   "tk": "GRK",
+   "session": 2,
+   "model": "x-ai/grok-4.7",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 4514,
+    "completion_tokens": 1222,
+    "total_tokens": 5736,
+    "cost": 0.014632,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1152,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.014632,
+     "upstream_inference_prompt_cost": 0.0073,
+     "upstream_inference_completions_cost": 0.007332
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1078,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 9.5,
+   "d": 27,
+   "asi": 2044,
+   "pasi": 0.4,
+   "py": 2027,
+   "agi": 2032,
+   "pagi": 3.5,
+   "pgy": 2027,
+   "race": [
+    46.5,
+    35.5,
+    18
+   ],
+   "pause": 1.2,
+   "pick": "Google",
+   "own": 12,
+   "trust": 18,
+   "assessment": "The news pool is unchanged from this morning, so capability timelines barely move. Geopolitical strain and an intensifying lab race make a binding pause less plausible and slightly raise the chance that control is lost before benefits are locked in."
   }
  ]
 }

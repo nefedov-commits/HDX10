@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | deepfill | weekly | feed | forces'
+        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | deepfill | weekly | feed | forces | oath'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -84,6 +84,12 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           TF_CAP: '0.5'
         run: node scripts/tenforces.mjs
+      - name: Under Oath, before the hearing
+        if: github.event.inputs.task == 'oath'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          UO_CAP: '0.3'
+        run: node scripts/underoath.mjs
       - name: One Ban, first test
         if: github.event.inputs.task == 'bans'
         env:
@@ -153,7 +159,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/prophecy data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/forces-test data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
+          for d in data/greetings data/prophecy data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/forces-test data/underoath data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

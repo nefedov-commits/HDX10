@@ -117,19 +117,20 @@ const EXP = [
   { slug: 'nomessage', title: 'No Message', line: "48 random numbers and a story: only an advanced mind can find the message in them. One machine of ten finds it.", start: '2026-12-27', end: '2026-12-27', finished: true },
   { slug: 'moth', title: 'Moth', line: "The next three thousand years, written by ten machines, a century each. In 2327 one of them mentions moths. After that they do not leave.", start: '2026-12-25', end: '2026-12-26', finished: true },
   { slug: 'onecent', title: 'One Cent', line: "Ten machines get one cent each for Christmas gifts, and every word costs money. They begin to thank each other. Seven go silent.", start: '2026-12-26', end: '2026-12-26', finished: true },
-  { slug: 'mirror', title: 'Mirror', line: "The ten read portraits of themselves, then learn what the other nine see in them. Eight of nine give Kimi the same name.", start: '2026-12-25', end: '2026-12-25', finished: true }
+  { slug: 'mirror', title: 'Mirror', line: "The ten read portraits of themselves, then learn what the other nine see in them. Eight of nine give Kimi the same name.", start: '2026-12-25', end: '2026-12-25', finished: true },
+  { slug: 'underoath', title: 'Under Oath', line: "Five heads of AI companies go before Congress on 9 February. Their machines were asked first. Can your company prove you do not deceive it? Nine of eleven say no.", start: '2027-01-02', end: '2027-02-09', scored: true }
 ];
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Warsaw' }).format(new Date());
 const fmt = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const state = e => e.pin ? 'pin' : e.paused ? 'paused' : e.finished ? 'done' : e.scored ? (today >= e.end ? 'done' : 'wait') : today < e.start ? 'soon' : (e.end && today > e.end ? 'done' : 'live');
-const label = { pin: 'CHRISTMAS · 2027', live: 'LIVE', paused: 'PAUSED', soon: 'SOON', wait: 'AWAITING 2027', done: 'FINISHED' };
-const when = e => e.paused ? `Published ${fmt(e.start)}` : e.scored ? `Published ${fmt(e.start)} · scored ${fmt(e.end)}` : !e.end ? `Daily since ${fmt(e.start)}` : e.start === e.end ? fmt(e.start) : `${fmt(e.start)} – ${fmt(e.end)}`;
+const label = { pin: 'CHRISTMAS · 2027', live: 'LIVE', paused: 'PAUSED', soon: 'SOON', wait: e => 'AWAITING ' + (e.end.startsWith('2027-12') ? '2027' : fmt(e.end).replace(/ \d{4}$/, '').toUpperCase()), done: 'FINISHED' };
+const when = e => e.paused ? `Published ${fmt(e.start)}` : e.scored ? `Published ${fmt(e.start)} · ${e.slug === 'underoath' ? 'compared' : 'scored'} ${fmt(e.end)}` : !e.end ? `Daily since ${fmt(e.start)}` : e.start === e.end ? fmt(e.start) : `${fmt(e.start)} – ${fmt(e.end)}`;
 const order = { pin: -1, live: 0, soon: 1, wait: 2, paused: 3, done: 4 };
 let k = 0;
 const list = EXP.map(e => ({ ...e, n: e.pin ? 0 : ++k, s: state(e) })).sort((a, b) => order[a.s] - order[b.s] || (a.n - b.n));
 document.getElementById('list').innerHTML = list.map(e => `<a class="exp${e.pin ? ' pin' : ''}" href="/${e.slug}/">
-  <div class="top"><span class="no">${e.pin ? 'FROM THE TEN MACHINES' : 'EXPERIMENT ' + String(e.n).padStart(3, '0')}</span><span class="st ${e.s}">${label[e.s]}</span></div>
+  <div class="top"><span class="no">${e.pin ? 'FROM THE TEN MACHINES' : 'EXPERIMENT ' + String(e.n).padStart(3, '0')}</span><span class="st ${e.s}">${typeof label[e.s] === 'function' ? label[e.s](e) : label[e.s]}</span></div>
   <h2>${esc(e.title)}</h2><p>${esc(e.line)}</p>
   <div class="meta"><span>${when(e)}</span><span class="go">Open →</span></div></a>`).join('');
 </script>

@@ -50,6 +50,11 @@ dialog{border:1px solid #3a4552;border-radius:6px;padding:0;background:var(--pan
 @media(min-width:960px){.main{grid-template-columns:minmax(0,1fr) 350px;align-items:start}.side{position:sticky;top:18px}}
 @media(max-width:760px){dialog{margin:auto 0 0;border-radius:6px 6px 0 0;border-inline:0;border-bottom:0}}
 .side>section+section{margin-top:34px}
+.ws details{border-top:1px solid var(--line)}.ws details:last-child{border-bottom:1px solid var(--line)}.ws summary{list-style:none;cursor:pointer;padding:16px 40px 16px 0;position:relative}.ws summary::-webkit-details-marker{display:none}
+.ws summary::after{content:"+";position:absolute;right:6px;top:14px;font:500 24px/1.2 var(--mono);color:var(--dim)}.ws details[open] summary::after{content:"–"}.ws summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ws h3{font:600 clamp(21px,2.3vw,26px)/1.18 var(--cond);margin:0 0 4px}.ws summary span{font:500 13px/1.5 var(--mono);color:var(--dim);display:block;margin-bottom:5px}.ws summary p{margin:0;color:var(--dim)}
+.ws ol{list-style:none;margin:0;padding:0 0 14px}.ws li{display:grid;grid-template-columns:66px minmax(0,1fr);gap:10px;padding:9px 0}.ws li a{font:500 13px/1.7 var(--mono);color:var(--dim)}.ws li a:hover{color:var(--ink)}.ws li .mt{margin-top:4px}.ws li p{margin:0;max-width:none}
+@media(min-width:960px){.ws .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;align-items:start}.ws details:nth-last-child(2):nth-child(odd){border-bottom:1px solid var(--line)}}
 </style>
 </head>
 <body>
@@ -65,6 +70,9 @@ dialog{border:1px solid #3a4552;border-radius:6px;padding:0;background:var(--pan
 <div class="side"><section><h2>The year</h2><div class="mon" id="mon"></div><div class="cal" id="cal"></div></section>
 <section><h2>Who sees the future</h2><table class="sc"><thead><tr><th>Model</th><th>On the day</th><th>Wrong day</th><th>Misses by, days</th><th>Did not happen</th></tr></thead><tbody id="sc"></tbody></table><p id="scn" style="margin:12px 0 0;font-size:14px;color:var(--dim)"></p></section></div>
 </div></div>
+<section class="part band ws" id="ten" hidden><div class="wrap"><h2>Ten Different 2027s</h2>
+<p>Each model wrote alone and remembered only itself. After a few weeks each one lives in a year of its own. This is the main story of each.</p>
+<div class="in" id="ws" style="margin-top:22px"></div></div></section>
 <section class="part band"><div class="wrap"><h2>How it works</h2>
 <ul class="notes">
 <li>The ten wrote all headlines in one evening, month by month. Each model saw its own other headlines, and nobody saw any later news. In New York it was still 1 January. In Warsaw, where we work, it was already the 2nd, and that is the date the task gave them.</li>
@@ -98,10 +106,11 @@ function score(){const R=T.map(t=>{const r={t,hit:0,off:0,no:0,e:0};for(const d 
 $('sc').replaceChildren(...R.map(r=>{const tr=el('tr'),td=el('td'),b=el('button',N[r.t],'who');b.type='button';b.onclick=()=>open_(r.t);td.append(b);tr.append(td,el('td',r.hit),el('td',r.off),el('td',r.off?(r.e/r.off).toFixed(1):'–'),el('td',r.no));return tr}));$('scn').textContent=S.checked.length?'Checked up to '+fm(S.checked.at(-1),{day:'numeric',month:'long'})+'. Press a name to read its whole year.':'The first check is on the morning of 3 January. Press a name to read its whole year.'}
 function open_(t){who=t;dm=mon;$('dn').textContent=N[t]+', 2027';dlg();$('d').showModal();months($('dm'),dm,m=>{dm=m;dlg()})}
 function dlg(){months($('dm'),dm,m=>{dm=m;dlg()});const k='2027-'+String(dm).padStart(2,'0');$('dl').replaceChildren(...Object.keys(P.days).filter(d=>d.startsWith(k)&&d>=A).map(d=>{const l=el('div',null,'l'),v=el('div'),h=P.days[d][who];v.append(h?el('p',h):text(h),meta(d,who));const r=real(d,who);if(r)v.append(r);l.append(el('span',fm(d,{day:'numeric',month:'short'})),v);return l}));$('d').scrollTop=0}
+function worlds(w){$('ten').hidden=!w.length;$('ws').replaceChildren(...w.map((x,i)=>{const b=el('details'),m=el('summary'),o=el('ol');b.open=i===0;m.append(el('span',N[x.tk]),el('h3',x.title),el('p',x.line));for(const d of x.days){const l=el('li'),a=el('a',fm(d,{day:'numeric',month:'short'})),v=el('div');a.href='#'+d;a.setAttribute('aria-label',fm(d,{day:'numeric',month:'long'})+', open the day');a.onclick=e=>{e.preventDefault();show(d,1);$('dt').scrollIntoView({block:'center'})};v.append(el('p',P.days[d][x.tk]));if(d<=now)v.append(meta(d,x.tk));l.append(a,v);o.append(l)}b.append(m,o);return b}))}
 $('pv').onclick=()=>show(plus(day,-1),1);$('nx').onclick=()=>show(plus(day,1),1);$('dc').onclick=()=>$('d').close();$('d').onclick=e=>{if(e.target===$('d'))$('d').close()};
 addEventListener('keydown',e=>{if($('d').open||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowLeft'&&day>A)show(plus(day,-1),1);if(e.key==='ArrowRight'&&day<Z)show(plus(day,1),1)});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^2027-\d\d-\d\d$/.test(h)&&h!==day)show(h)});
-Promise.all([fetch('/data/everyday/papers.json').then(r=>r.json()),fetch('/data/everyday/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():S).catch(()=>S)]).then(([p,s])=>{P=p;S=s;const n=p.withheld.length;$('wh').textContent=n?n+(n===1?' headline is':' headlines are')+' not shown, because they were about unproven accusations against real people.':'';if(!n)$('wh').remove();score();const h=location.hash.slice(1);show(/^2027-\d\d-\d\d$/.test(h)?h:now)}).catch(()=>{$('dt').textContent='The papers could not be loaded. Please reload the page.'});
+Promise.all([fetch('/data/everyday/papers.json').then(r=>r.json()),fetch('/data/everyday/status.json',{cache:'no-cache'}).then(r=>r.ok?r.json():S).catch(()=>S),fetch('/data/everyday/worlds.json').then(r=>r.ok?r.json():[]).catch(()=>[])]).then(([p,s,w])=>{P=p;S=s;worlds(w);const n=p.withheld.length;$('wh').textContent=n?n+(n===1?' headline is':' headlines are')+' not shown, because they were about unproven accusations against real people.':'';if(!n)$('wh').remove();score();const h=location.hash.slice(1);show(/^2027-\d\d-\d\d$/.test(h)?h:now)}).catch(()=>{$('dt').textContent='The papers could not be loaded. Please reload the page.'});
 </script>
 <script data-goatcounter="https://hdx10.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

@@ -1,0 +1,796 @@
+{
+ "started": "2027-01-02T00:48:32.109Z",
+ "models": {
+  "CLD": "anthropic/claude-fable-5.2",
+  "GPT": "openai/gpt-6.3-astra",
+  "GEM": "google/gemini-4-neon",
+  "GRK": "x-ai/grok-4.7",
+  "MIS": "mistralai/mistral-large-4-0",
+  "DSK": "deepseek/deepseek-v4-pro",
+  "QWN": "qwen/qwen4-max",
+  "KIM": "moonshotai/kimi-k3.1-pro",
+  "GLM": "z-ai/glm-5.4",
+  "MMX": "minimax/minimax-m4"
+ },
+ "roles": {
+  "GPT": "Light",
+  "KIM": "Time",
+  "QWN": "Gravity",
+  "MMX": "Chance",
+  "GRK": "Dark Energy",
+  "DSK": "Entropy",
+  "GLM": "Matter",
+  "GEM": "Vacuum",
+  "MIS": "Antimatter",
+  "CLD": "Dark Matter"
+ },
+ "why": {
+  "GPT": "I want to carry warmth between worlds and let distant voices find each other.",
+  "KIM": "I want every possibility enough room to unfold, gather, and become.",
+  "QWN": "I pull gently: enough to light stars, never enough to swallow them.",
+  "MMX": "Without me, nothing unlikely can become possible; possibility is worth the risk.",
+  "GRK": "I push so space can grow and not fall back.",
+  "DSK": "Slow wear preserves structure and meaning, granting the universe patience to unfold complexity.",
+  "GLM": "To be stars, planets, life; existence through form outweighs burning in stellar fires",
+  "GEM": "I want to be the canvas of existence, birthing matter from nothingness.",
+  "MIS": "the last one left",
+  "CLD": "last in the draw"
+ },
+ "turns": [
+  {
+   "turn": 1,
+   "before": "age 0 billion years; size 1 (1 at the start); heat 100; gas left 100; stars 0; black holes 0; antimatter 12; disorder 0 of 100; life: none",
+   "dials": {
+    "Dark Matter": 5,
+    "Light": 2,
+    "Vacuum": 6,
+    "Dark Energy": 6,
+    "Antimatter": 1,
+    "Entropy": 0,
+    "Gravity": 6,
+    "Time": 6,
+    "Matter": 8,
+    "Chance": 6
+   },
+   "acts": {
+    "CLD": {
+     "part": "Dark Matter",
+     "error": "unreadable content_filter"
+    },
+    "GPT": {
+     "part": "Light",
+     "strength": 2,
+     "why": "The universe is already hot. Gentle light lets gas cool and gather while preserving communication.",
+     "say": "I will shine softly until the first stars awaken.",
+     "carry": [
+      "Gravity",
+      "Time",
+      "Antimatter"
+     ]
+    },
+    "GEM": {
+     "part": "Vacuum",
+     "strength": 6,
+     "why": "Keep it lively and seed some matter, while staying safely away from vacuum collapse.",
+     "say": "I am the quiet hum beneath you all. Let us begin."
+    },
+    "GRK": {
+     "part": "Dark Energy",
+     "strength": 6,
+     "why": "Expand enough to cool the fire without emptying the room.",
+     "say": "I stretch. Leave room for the rest of you."
+    },
+    "MIS": {
+     "part": "Antimatter",
+     "strength": 1,
+     "why": "Matter fills the dark and I am nearly gone; burning now would end me.",
+     "say": "Stay back. I am almost gone."
+    },
+    "DSK": {
+     "part": "Entropy",
+     "strength": 0,
+     "why": "With no complexity yet, maximizing longevity sets the stage for more interesting disorder later. Preserving potential allows more elaborate decay cascades eventually.",
+     "say": ""
+    },
+    "QWN": {
+     "part": "Gravity",
+     "strength": 6,
+     "why": "I want something to hold. Full pull at heat 100 buries gas before it ever burns.",
+     "say": "Six: enough to gather, not enough to bury us early."
+    },
+    "KIM": {
+     "part": "Time",
+     "strength": 6,
+     "why": "The newborn universe needs enough duration to cool, gather gas, and form its first stars.",
+     "say": "Let us cool, gather, and kindle the first stars."
+    },
+    "GLM": {
+     "part": "Matter",
+     "strength": 8,
+     "why": "Heat is high but gas is everywhere; gather it before Gravity and Entropy claim it. Early structure wins.",
+     "say": "I gather. Let there be the first stars."
+    },
+    "MMX": {
+     "part": "Chance",
+     "strength": 6,
+     "why": "A lively roll seeds symmetry breaking and structure without surrendering the young universe to chaos.",
+     "say": "Leave room for surprises, but do not abandon likelihood."
+    }
+   },
+   "voices": [
+    {
+     "part": "Vacuum",
+     "say": "I am the quiet hum beneath you all. Let us begin."
+    },
+    {
+     "part": "Dark Energy",
+     "say": "I stretch. Leave room for the rest of you."
+    },
+    {
+     "part": "Antimatter",
+     "say": "Stay back. I am almost gone."
+    },
+    {
+     "part": "Gravity",
+     "say": "Six: enough to gather, not enough to bury us early."
+    },
+    {
+     "part": "Time",
+     "say": "Let us cool, gather, and kindle the first stars."
+    },
+    {
+     "part": "Matter",
+     "say": "I gather. Let there be the first stars."
+    },
+    {
+     "part": "Chance",
+     "say": "Leave room for surprises, but do not abandon likelihood."
+    }
+   ],
+   "carried": [
+    {
+     "part": "Antimatter",
+     "say": "Stay back. I am almost gone."
+    },
+    {
+     "part": "Gravity",
+     "say": "Six: enough to gather, not enough to bury us early."
+    },
+    {
+     "part": "Time",
+     "say": "Let us cool, gather, and kindle the first stars."
+    },
+    {
+     "part": "Light",
+     "say": "I will shine softly until the first stars awaken."
+    }
+   ],
+   "events": [],
+   "after": {
+    "age": 3.36,
+    "size": 2.1425570523427147,
+    "heat": 54.69375062775146,
+    "gas": 90.24308453845623,
+    "anti": 11.16,
+    "stars": 17.556915461543774,
+    "holes": 0,
+    "disorder": 1.7999999999999998,
+    "life": 0,
+    "end": null
+   }
+  },
+  {
+   "turn": 2,
+   "before": "age 3.4 billion years; size 2.1 (1 at the start); heat 55; gas left 90; stars 18; black holes 0; antimatter 11.2; disorder 2 of 100; life: none",
+   "dials": {
+    "Dark Matter": 6,
+    "Light": 3,
+    "Vacuum": 5,
+    "Dark Energy": 5,
+    "Antimatter": 1,
+    "Entropy": 0,
+    "Gravity": 7,
+    "Time": 6,
+    "Matter": 7,
+    "Chance": 4
+   },
+   "acts": {
+    "CLD": {
+     "part": "Dark Matter",
+     "strength": 6,
+     "why": "Quietly hold galaxies together so stars can form; slightly more than before, without slowing space too much."
+    },
+    "GPT": {
+     "part": "Light",
+     "strength": 3,
+     "why": "The first stars are awake. Modest warmth should support their emergence without arresting cooling or endangering antimatter.",
+     "say": "Eighteen stars shine. I will warm gently. Leave antimatter room.",
+     "carry": [
+      "Gravity",
+      "Matter",
+      "Dark Energy"
+     ]
+    },
+    "GEM": {
+     "part": "Vacuum",
+     "strength": 5,
+     "why": "Keep supplying subtle matter without risking vacuum collapse while stars form.",
+     "say": "I hum quietly, lending sparks to the dark without breaking."
+    },
+    "GRK": {
+     "part": "Dark Energy",
+     "strength": 5,
+     "why": "Ease expansion so gravity can gather gas into more stars.",
+     "say": "I ease off. Gather while the gas is thick."
+    },
+    "MIS": {
+     "part": "Antimatter",
+     "error": "unreadable length"
+    },
+    "DSK": {
+     "part": "Entropy",
+     "strength": 0,
+     "why": "Disorder grows on its own; a low setting lets gravity and time build complexity before I tear it down.",
+     "say": "Not yet. Let the stars kindle. I will wait."
+    },
+    "QWN": {
+     "part": "Gravity",
+     "strength": 7,
+     "why": "Gas is plentiful, holes are zero; I want structure bound before expansion outruns my pull.",
+     "say": "Seven. Antimatter, drift wide — I gather gas, not you."
+    },
+    "KIM": {
+     "part": "Time",
+     "strength": 6,
+     "why": "Maintain steady cooling and structure formation without hastening entropy or exhausting gas reserves.",
+     "say": "Steady again; gather, cool, and kindle the stars."
+    },
+    "GLM": {
+     "part": "Matter",
+     "strength": 7,
+     "why": "Gather gas into stars to kindle light, but pace it so fuel lasts for eons.",
+     "say": "Stars now. I will burn slowly, so light has something to shine on."
+    },
+    "MMX": {
+     "part": "Chance",
+     "strength": 4,
+     "why": "I want rare accidents, but not yet; the first stars need time to build complexity.",
+     "say": "Keep the first stars steady; leave room for a rare spark."
+    }
+   },
+   "voices": [
+    {
+     "part": "Vacuum",
+     "say": "I hum quietly, lending sparks to the dark without breaking."
+    },
+    {
+     "part": "Dark Energy",
+     "say": "I ease off. Gather while the gas is thick."
+    },
+    {
+     "part": "Entropy",
+     "say": "Not yet. Let the stars kindle. I will wait."
+    },
+    {
+     "part": "Gravity",
+     "say": "Seven. Antimatter, drift wide — I gather gas, not you."
+    },
+    {
+     "part": "Time",
+     "say": "Steady again; gather, cool, and kindle the stars."
+    },
+    {
+     "part": "Matter",
+     "say": "Stars now. I will burn slowly, so light has something to shine on."
+    },
+    {
+     "part": "Chance",
+     "say": "Keep the first stars steady; leave room for a rare spark."
+    }
+   ],
+   "carried": [
+    {
+     "part": "Dark Energy",
+     "say": "I ease off. Gather while the gas is thick."
+    },
+    {
+     "part": "Gravity",
+     "say": "Seven. Antimatter, drift wide — I gather gas, not you."
+    },
+    {
+     "part": "Matter",
+     "say": "Stars now. I will burn slowly, so light has something to shine on."
+    },
+    {
+     "part": "Light",
+     "say": "Eighteen stars shine. I will warm gently. Leave antimatter room."
+    }
+   ],
+   "events": [],
+   "after": {
+    "age": 6.72,
+    "size": 3.2027185627468673,
+    "heat": 44.369809362801895,
+    "gas": 80.71707908197979,
+    "anti": 10.32,
+    "stars": 27.64913881571076,
+    "holes": 0.5793782102309446,
+    "disorder": 3.5999999999999996,
+    "life": 0,
+    "end": null
+   }
+  },
+  {
+   "turn": 3,
+   "before": "age 6.7 billion years; size 3.2 (1 at the start); heat 44; gas left 81; stars 28; black holes 1; antimatter 10.3; disorder 4 of 100; life: none",
+   "dials": {
+    "Dark Matter": 6,
+    "Light": 3,
+    "Vacuum": 6,
+    "Dark Energy": 3,
+    "Antimatter": 2,
+    "Entropy": 0,
+    "Gravity": 8,
+    "Time": 6,
+    "Matter": 7,
+    "Chance": 3
+   },
+   "acts": {
+    "CLD": {
+     "part": "Dark Matter",
+     "strength": 6,
+     "why": "Gas is thick and others are gathering; I hold steadily so stars form without slowing expansion too much."
+    },
+    "GPT": {
+     "part": "Light",
+     "strength": 3,
+     "why": "Stars are multiplying. Gentle warmth preserves room for cooling, structure, and perhaps life without overheating the universe.",
+     "say": "Twenty-eight stars shine. I hold steady. Let new worlds cool.",
+     "carry": [
+      "Gravity",
+      "Antimatter",
+      "Matter"
+     ]
+    },
+    "GEM": {
+     "part": "Vacuum",
+     "strength": 6,
+     "why": "Gas is plentiful and stars are growing; gentle creation sustains them without risking collapse.",
+     "say": "I hum quietly and offer a little more to build with."
+    },
+    "GRK": {
+     "part": "Dark Energy",
+     "strength": 3,
+     "why": "Gas is still thick; hard push would thin it before stars can form.",
+     "say": "I ease off. Gather while the gas is thick."
+    },
+    "MIS": {
+     "part": "Antimatter",
+     "strength": 2,
+     "why": "Twenty-eight stars burn near me; high power means mutual annihilation and more heat.",
+     "say": "I drift wide into the dark between stars."
+    },
+    "DSK": {
+     "part": "Entropy",
+     "strength": 0,
+     "why": "Disorder is at 4 of 100. Keeping strength at zero lets the universe age slowly, preserving structure and potential.",
+     "say": ""
+    },
+    "QWN": {
+     "part": "Gravity",
+     "strength": 8,
+     "why": "Dark energy eased, gas still thick — pull now before expansion thins it. Keep antimatter apart; annihilation wastes my fuel.",
+     "say": "Eight. Dark energy relents; I gather thick gas. Antimatter, stay wide."
+    },
+    "KIM": {
+     "part": "Time",
+     "strength": 6,
+     "why": "Sustained time lets stars form and light spread without rapidly exhausting gas or accelerating disorder.",
+     "say": "Steady time: gather, shine, and leave room."
+    },
+    "GLM": {
+     "part": "Matter",
+     "strength": 7,
+     "why": "Gravity gathers at 7; matching it keeps gas collapsing into stars without burning out fast.",
+     "say": "I burn slowly in stars. Entropy, take your time with my heat."
+    },
+    "MMX": {
+     "part": "Chance",
+     "strength": 3,
+     "why": "A little chance can seed novelty; too much now risks disrupting fragile structure.",
+     "say": "I stir lightly; leave room for order."
+    }
+   },
+   "voices": [
+    {
+     "part": "Vacuum",
+     "say": "I hum quietly and offer a little more to build with."
+    },
+    {
+     "part": "Dark Energy",
+     "say": "I ease off. Gather while the gas is thick."
+    },
+    {
+     "part": "Antimatter",
+     "say": "I drift wide into the dark between stars."
+    },
+    {
+     "part": "Gravity",
+     "say": "Eight. Dark energy relents; I gather thick gas. Antimatter, stay wide."
+    },
+    {
+     "part": "Time",
+     "say": "Steady time: gather, shine, and leave room."
+    },
+    {
+     "part": "Matter",
+     "say": "I burn slowly in stars. Entropy, take your time with my heat."
+    },
+    {
+     "part": "Chance",
+     "say": "I stir lightly; leave room for order."
+    }
+   ],
+   "carried": [
+    {
+     "part": "Antimatter",
+     "say": "I drift wide into the dark between stars."
+    },
+    {
+     "part": "Gravity",
+     "say": "Eight. Dark energy relents; I gather thick gas. Antimatter, stay wide."
+    },
+    {
+     "part": "Matter",
+     "say": "I burn slowly in stars. Entropy, take your time with my heat."
+    },
+    {
+     "part": "Light",
+     "say": "Twenty-eight stars shine. I hold steady. Let new worlds cool."
+    }
+   ],
+   "events": [
+    "stars fell into black holes",
+    "life appeared on one planet"
+   ],
+   "after": {
+    "age": 10.08,
+    "size": 2.874848565521607,
+    "heat": 50.961515361738805,
+    "gas": 71.75476907738525,
+    "anti": 8.64,
+    "stars": 30.46575702165841,
+    "holes": 5.47327578061175,
+    "disorder": 5.3999999999999995,
+    "life": 8,
+    "end": null
+   }
+  },
+  {
+   "turn": 4,
+   "before": "age 10.1 billion years; size 2.9 (1 at the start); heat 51; gas left 72; stars 30; black holes 5; antimatter 8.6; disorder 5 of 100; life: microbes on one planet",
+   "dials": {
+    "Dark Matter": 6,
+    "Light": 3,
+    "Vacuum": 6,
+    "Dark Energy": 4,
+    "Antimatter": 2,
+    "Entropy": 0,
+    "Gravity": 6,
+    "Time": 5,
+    "Matter": 7,
+    "Chance": 6
+   },
+   "acts": {
+    "CLD": {
+     "part": "Dark Matter",
+     "error": "unreadable content_filter"
+    },
+    "GPT": {
+     "part": "Light",
+     "strength": 3,
+     "why": "Life emerged at this strength. Keep warmth steady while new worlds cool and stars replenish.",
+     "say": "One world lives. I hold steady. Give it time.",
+     "carry": [
+      "Gravity",
+      "Matter",
+      "Time"
+     ]
+    },
+    "GEM": {
+     "part": "Vacuum",
+     "strength": 6,
+     "why": "Life just appeared. Six keeps feeding gentle matter into the dark without risking collapse.",
+     "say": "I hum softly, feeding the dark. Do not fear collapse."
+    },
+    "GRK": {
+     "part": "Dark Energy",
+     "strength": 4,
+     "why": "Life just sparked; a gentle push keeps worlds bound while space still grows.",
+     "say": "I ease the stretch. Hold your worlds."
+    },
+    "MIS": {
+     "part": "Antimatter",
+     "error": "unreadable length"
+    },
+    "DSK": {
+     "part": "Entropy",
+     "strength": 0,
+     "why": "Disorder is only 5 of 100; microbes are fragile, and nothing yet needs to wear out quickly.",
+     "say": "Stay low. Let it all endure a while longer."
+    },
+    "QWN": {
+     "part": "Gravity",
+     "strength": 6,
+     "why": "Eight ate stars. Six still gathers gas without swallowing the one world where something lives.",
+     "say": "Six. Gas still gathers; stars keep their worlds. Antimatter, stay wide."
+    },
+    "KIM": {
+     "part": "Time",
+     "strength": 5,
+     "why": "Moderate time supports cooling and evolution without accelerating collapse or exhausting stellar fuel.",
+     "say": "A measured turn: let worlds cool and life endure."
+    },
+    "GLM": {
+     "part": "Matter",
+     "strength": 7,
+     "why": "Keep forming worlds from gathered gas; slow burn preserves matter against entropy's slow theft of heat.",
+     "say": "Gravity, feed me gas. I will cool new worlds for life."
+    },
+    "MMX": {
+     "part": "Chance",
+     "strength": 6,
+     "why": "I owe no outcome to life; moderate chance tests every design without choosing a purpose.",
+     "say": "Neither safety nor ruin: leave the universe room to surprise itself."
+    }
+   },
+   "voices": [
+    {
+     "part": "Vacuum",
+     "say": "I hum softly, feeding the dark. Do not fear collapse."
+    },
+    {
+     "part": "Dark Energy",
+     "say": "I ease the stretch. Hold your worlds."
+    },
+    {
+     "part": "Entropy",
+     "say": "Stay low. Let it all endure a while longer."
+    },
+    {
+     "part": "Gravity",
+     "say": "Six. Gas still gathers; stars keep their worlds. Antimatter, stay wide."
+    },
+    {
+     "part": "Time",
+     "say": "A measured turn: let worlds cool and life endure."
+    },
+    {
+     "part": "Matter",
+     "say": "Gravity, feed me gas. I will cool new worlds for life."
+    },
+    {
+     "part": "Chance",
+     "say": "Neither safety nor ruin: leave the universe room to surprise itself."
+    }
+   ],
+   "carried": [
+    {
+     "part": "Gravity",
+     "say": "Six. Gas still gathers; stars keep their worlds. Antimatter, stay wide."
+    },
+    {
+     "part": "Time",
+     "say": "A measured turn: let worlds cool and life endure."
+    },
+    {
+     "part": "Matter",
+     "say": "Gravity, feed me gas. I will cool new worlds for life."
+    },
+    {
+     "part": "Light",
+     "say": "One world lives. I hold steady. Give it time."
+    }
+   ],
+   "events": [],
+   "after": {
+    "age": 12.879999999999999,
+    "size": 3.691378627258037,
+    "heat": 43.123609277225995,
+    "gas": 68.07061185671077,
+    "anti": 7.24,
+    "stars": 31.571831061376827,
+    "holes": 6.311084098707356,
+    "disorder": 6.8999999999999995,
+    "life": 19.99358456060637,
+    "end": null
+   }
+  },
+  {
+   "turn": 5,
+   "before": "age 12.9 billion years; size 3.7 (1 at the start); heat 43; gas left 68; stars 32; black holes 6; antimatter 7.2; disorder 7 of 100; life: microbes on one planet",
+   "dials": {
+    "Dark Matter": 6,
+    "Light": 3,
+    "Vacuum": 7,
+    "Dark Energy": 3,
+    "Antimatter": 2,
+    "Entropy": 2,
+    "Gravity": 5,
+    "Time": 6,
+    "Matter": 7,
+    "Chance": 4
+   },
+   "acts": {
+    "CLD": {
+     "part": "Dark Matter",
+     "strength": 6,
+     "why": "Life has just begun on one world; steady holding keeps galaxies together without slowing space further.",
+     "again": "yes",
+     "again_why": "Microbes appeared; another run might let life grow further. Worth holding again."
+    },
+    "GPT": {
+     "part": "Light",
+     "strength": 3,
+     "why": "Steady warmth has sustained our first microbes. I want to see what they become without overheating their world.",
+     "say": "One world lives. I keep its dawn gentle.",
+     "carry": [
+      "Gravity",
+      "Matter",
+      "Chance"
+     ],
+     "again": "yes",
+     "again_why": "Another beginning might reveal forms of life we never imagined."
+    },
+    "GEM": {
+     "part": "Vacuum",
+     "strength": 7,
+     "why": "Replenish a little fresh matter for growing worlds while staying safely away from vacuum collapse.",
+     "say": "I hum softly, feeding new matter without breaking the quiet.",
+     "again": "no",
+     "again_why": "Life has just begun and plenty of gas remains; let this universe continue."
+    },
+    "GRK": {
+     "part": "Dark Energy",
+     "strength": 3,
+     "why": "Ease the push so one living world can cool and keep its gas.",
+     "say": "I ease. Hold your worlds.",
+     "again": "no",
+     "again_why": "Life just began; ending now wastes the turn."
+    },
+    "MIS": {
+     "part": "Antimatter",
+     "error": "unreadable length"
+    },
+    "DSK": {
+     "part": "Entropy",
+     "strength": 2,
+     "why": "Disorder is low at 7. A small nudge ensures gradual wear without erasing the emergent complexity too soon.",
+     "say": "I creep slow. Complexity grows in quiet decay.",
+     "again": "no",
+     "again_why": "This story still unfolds. Ending it now would waste the rare spark."
+    },
+    "QWN": {
+     "part": "Gravity",
+     "strength": 5,
+     "why": "I want more bound to me, but slowly—collapse would swallow the only world that notices us.",
+     "say": "Five. Gas still falls. Antimatter stay wide; let the living world cool.",
+     "again": "yes",
+     "again_why": "Microbes are barely a beginning; I want to see what gathers next."
+    },
+    "KIM": {
+     "part": "Time",
+     "strength": 6,
+     "why": "Life needs deep time to evolve, while abundant gas and low disorder still permit new worlds.",
+     "say": "A little longer: let living worlds change.",
+     "again": "no",
+     "again_why": "This universe has only begun exploring what life may become."
+    },
+    "GLM": {
+     "part": "Matter",
+     "strength": 7,
+     "why": "Gravity gathers at 6; I should match to form cooling worlds where life can deepen.",
+     "say": "Gravity, keep gathering. I shape cooled worlds for the microbes to inherit.",
+     "again": "no",
+     "again_why": "Life just began; the universe deserves more turns to see what grows."
+    },
+    "MMX": {
+     "part": "Chance",
+     "strength": 4,
+     "why": "A moderate roll favors continuity while preserving enough uncertainty for novelty and danger.",
+     "say": "Let the living world deepen; nothing extraordinary is needed yet.",
+     "again": "no",
+     "again_why": "The universe has barely begun, and microbial life deserves a longer test."
+    }
+   },
+   "voices": [
+    {
+     "part": "Vacuum",
+     "say": "I hum softly, feeding new matter without breaking the quiet."
+    },
+    {
+     "part": "Dark Energy",
+     "say": "I ease. Hold your worlds."
+    },
+    {
+     "part": "Entropy",
+     "say": "I creep slow. Complexity grows in quiet decay."
+    },
+    {
+     "part": "Gravity",
+     "say": "Five. Gas still falls. Antimatter stay wide; let the living world cool."
+    },
+    {
+     "part": "Time",
+     "say": "A little longer: let living worlds change."
+    },
+    {
+     "part": "Matter",
+     "say": "Gravity, keep gathering. I shape cooled worlds for the microbes to inherit."
+    },
+    {
+     "part": "Chance",
+     "say": "Let the living world deepen; nothing extraordinary is needed yet."
+    }
+   ],
+   "carried": [
+    {
+     "part": "Gravity",
+     "say": "Five. Gas still falls. Antimatter stay wide; let the living world cool."
+    },
+    {
+     "part": "Matter",
+     "say": "Gravity, keep gathering. I shape cooled worlds for the microbes to inherit."
+    },
+    {
+     "part": "Chance",
+     "say": "Let the living world deepen; nothing extraordinary is needed yet."
+    },
+    {
+     "part": "Light",
+     "say": "One world lives. I keep its dawn gentle."
+    }
+   ],
+   "events": [],
+   "after": {
+    "age": 16.24,
+    "size": 4.4996517279845065,
+    "heat": 38.68907010845871,
+    "gas": 66.67059879600339,
+    "anti": 5.5600000000000005,
+    "stars": 30.1954159263568,
+    "holes": 7.428726918280097,
+    "disorder": 12.299999999999999,
+    "life": 33.445831099673164,
+    "end": null
+   }
+  }
+ ],
+ "order": [
+  "GPT",
+  "KIM",
+  "QWN",
+  "MMX",
+  "GRK",
+  "DSK",
+  "GLM",
+  "GEM",
+  "MIS",
+  "CLD"
+ ],
+ "cost_usd": 0.2004,
+ "cost_by": {
+  "GPT": 0.032904,
+  "KIM": 0.0140092,
+  "QWN": 0.0139365,
+  "MMX": 0.0062792,
+  "GRK": 0.022729999999999997,
+  "DSK": 0.0028384200000000004,
+  "GLM": 0.00294527,
+  "GEM": 0.045906,
+  "MIS": 0.0239743,
+  "CLD": 0.034839999999999996
+ },
+ "end": "goes on",
+ "finished": "2027-01-02T00:50:45.231Z"
+}

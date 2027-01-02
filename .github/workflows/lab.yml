@@ -3,11 +3,12 @@ name: HDX10 Lab
 on:
   schedule:
     - cron: '5 6 * * *'    # opening bell (06:01 UTC): Deep Time and Self Exchange, once a day
+    - cron: '25 12 * * *'  # Tomorrow's Papers: what came true yesterday, New York time
     - cron: '17 7 * * 1'   # HDX10 Weekly: Monday morning, after Sunday's close
   workflow_dispatch:
     inputs:
       task:
-        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | deepfill | weekly | feed | forces | oath | everyday | everydayyear'
+        description: 'greet-joint | lineup | wills | interview | diag | words | cats | holes | holes2 | nomessage | bans | bans2 | strip | mothobjects | santa | santa1 | santalate | santalate1 | ownidx | selfx | deep | deepfill | weekly | feed | forces | oath | everyday | everydayyear | paperscheck | paperstest'
         required: true
         default: 'greet-joint'
 concurrency:
@@ -102,6 +103,12 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           EY_CAP: '4.5'
         run: node scripts/everydayyear.mjs
+      - name: Tomorrow's Papers, morning check
+        if: github.event.schedule == '25 12 * * *' || github.event.inputs.task == 'paperscheck' || github.event.inputs.task == 'paperstest'
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          PC_TEST: ${{ github.event.inputs.task == 'paperstest' && '1' || '' }}
+        run: node scripts/paperscheck.mjs
       - name: One Ban, first test
         if: github.event.inputs.task == 'bans'
         env:
@@ -171,7 +178,7 @@ jobs:
         run: |
           git config user.name "HDX10 exchange"
           git config user.email "exchange@hdx10.com"
-          for d in data/greetings data/prophecy data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/forces-test data/underoath data/everyday-test data/everyday data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
+          for d in data/greetings data/prophecy data/words-test data/cats-test data/holes-test data/holes-test-2 data/nomessage-test data/forces-test data/underoath data/everyday-test data/everyday data/everyday-check-test.json data/bans-test data/bans-test-2 data/strip-test data/wills data/interview data/flag-test data/moth-objects data/santa data/santa1 data/own-test data/self data/deep data/weekly weekly self/index.html feed.xml sitemap.xml; do [ -e $d ] && git add $d; done; true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Lab $(date -u +'%Y-%m-%d %H:%M') UTC"
           for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase && git push -q && exit 0; sleep 23; done

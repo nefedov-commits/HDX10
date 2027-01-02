@@ -5,7 +5,7 @@
 import fs from 'node:fs/promises';
 const D = new URL('../data/', import.meta.url), KEY = process.env.OPENROUTER_API_KEY, MOCK = process.env.HDX_MOCK === '1', TEST = process.env.PC_TEST === '1';
 const rd = async (u, d) => { try { return JSON.parse(await fs.readFile(u, 'utf8')); } catch { return d; } }, iso = t => new Date(t).toISOString().slice(0, 10), plus = (d, n) => iso(Date.parse(d) + n * 864e5), gap = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / 864e5);
-const DAY = process.env.PC_DAY || iso(Date.now() - 864e5), WINDOW = 30, OUT = new URL(TEST ? 'everyday-check-test.json' : 'everyday/status.json', D), START = '2027-01-03';
+const NY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date()), DAY = process.env.PC_DAY || plus(NY, -1), WINDOW = 30, OUT = new URL(TEST ? 'everyday-check-test.json' : 'everyday/status.json', D), START = '2027-01-02';
 const P = await rd(new URL('everyday/papers.json', D), null); if (!P) { console.log('[check] no papers yet'); process.exit(0); }
 if (!TEST && (DAY < START || DAY > plus('2027-12-31', WINDOW))) { console.log('[check] nothing to check on', DAY); process.exit(0); }
 const S = await rd(OUT, { checked: [], h: {}, cost_usd: 0 }); if (S.checked.includes(DAY)) { console.log('[check]', DAY, 'already done'); process.exit(0); }
@@ -14,7 +14,7 @@ const AI = /\b(AI|A\.I\.|OpenAI|Anthropic|Claude|ChatGPT|GPT|Gemini|Grok|xAI|Dee
 const STOP = new Set('with from that this have will over after into their says said news amid more than about against first new its and the for models model company companies launches launch announces announce releases release report reports unveils publishes'.split(' '));
 const words = s => [...new Set((s.toLowerCase().match(/[a-z0-9][a-z0-9.\-]{2,}/g) || []).filter(w => !STOP.has(w)))];
 const clean = s => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
-const from = Date.parse(DAY + 'T00:00:00Z'), to = from + 31 * 36e5; // the day itself and the night after it
+const from = Date.parse(DAY + 'T05:00:00Z'), to = from + 31 * 36e5; // the day in New York and the night after it
 async function search(h) {
   try {
     const q = words(h).slice(0, 6).join(' ') + ' when:3d', r = await fetch('https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=en-US&gl=US&ceid=US:en', { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; HDX10 news check; +https://hdx10.com)' }, signal: AbortSignal.timeout(20000) });

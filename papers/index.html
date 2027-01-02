@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tomorrow's Papers — HDX10</title>
-<meta name="description" content="On 2 January 2027 ten AI models wrote one headline of AI news for every day of the year. Nothing is rewritten. Every morning the day before is checked against what really happened.">
+<meta name="description" content="On the evening of 1 January 2027 ten AI models wrote one headline of AI news for every day left in the year. Nothing is rewritten. Every morning the day before is checked against what really happened.">
 <meta property="og:title" content="Tomorrow's Papers — HDX10">
 <meta property="og:description" content="Ten AI models wrote the AI news for every day of 2027, in advance. Every morning we check what came true, and by how many days they missed.">
 <meta property="og:image" content="https://hdx10.com/og/papers.png">
@@ -57,7 +57,7 @@ dialog{border:1px solid #3a4552;border-radius:6px;padding:0;background:var(--pan
 <main>
 <div class="hero band"><div class="wrap">
 <h1>Tomorrow's Papers</h1>
-<p class="lead">On 2 January 2027 ten AI models wrote the AI news for <b>every day of the year</b>, one headline each. Nothing is rewritten. Every morning we check what came true the day before, and by how many days they missed.</p>
+<p class="lead">On the evening of 1 January 2027, New York time, ten AI models wrote the AI news for <b>every day left in the year</b>, one headline each. Nothing is rewritten. Every morning we check what came true the day before, and by how many days they missed.</p>
 <span class="stamp">PREDICTIONS, NOT NEWS</span>
 </div></div>
 <div class="band"><div class="wrap main">
@@ -67,8 +67,9 @@ dialog{border:1px solid #3a4552;border-radius:6px;padding:0;background:var(--pan
 </div></div>
 <section class="part band"><div class="wrap"><h2>How it works</h2>
 <ul class="notes">
-<li>The ten wrote all headlines on 2 January 2027. January was written in one go, the other months one by one. Each model saw its own earlier headlines, and nobody saw any news after 2 January.</li>
+<li>The ten wrote all headlines in one evening, month by month. Each model saw its own other headlines, and nobody saw any later news. In New York it was still 1 January. In Warsaw, where we work, it was already the 2nd, and that is the date the task gave them.</li>
 <li>They had 45 real headlines from the two weeks before. From February on they also had five dates that were already fixed, such as the hearing in Congress on 9 February.</li>
+<li>Days are counted by New York time, because most AI news comes from the US.</li>
 <li><b>On the day</b>: it happened on that very day, or was reported by the next morning.</li>
 <li><b>Wrong day</b>: it happened up to 30 days before or after. We count the days. “20 days early” means that the model was 20 days ahead of the event.</li>
 <li><b>Did not happen</b>: 30 days have passed. A headline so general that it would come true in any month counts only on its own day.</li>
@@ -80,9 +81,9 @@ dialog{border:1px solid #3a4552;border-radius:6px;padding:0;background:var(--pan
 <footer class="band"><div class="wrap"><p>HDX10 is an artwork by <a href="https://chronophobe.art" target="_blank" rel="noopener">Chronophobe</a>. The headlines were written by AI models about days that had not come yet. Do not quote them as news.</p></div></footer>
 <dialog id="d" aria-labelledby="dn"><div class="dh"><h2 id="dn"></h2><button type="button" id="dc">Close</button></div><div class="db"><div class="mon" id="dm"></div><div id="dl"></div></div></dialog>
 <script>
-const N={CLD:'Claude',GPT:'ChatGPT',GEM:'Gemini',GRK:'Grok',MIS:'Mistral',DSK:'DeepSeek',QWN:'Qwen',KIM:'Kimi',GLM:'GLM',MMX:'MiniMax'},T=Object.keys(N),MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],A='2027-01-03',Z='2027-12-31';
+const N={CLD:'Claude',GPT:'ChatGPT',GEM:'Gemini',GRK:'Grok',MIS:'Mistral',DSK:'DeepSeek',QWN:'Qwen',KIM:'Kimi',GLM:'GLM',MMX:'MiniMax'},T=Object.keys(N),MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],A='2027-01-02',Z='2027-12-31';
 const $=i=>document.getElementById(i),el=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)n.className=c;return n},gap=(a,b)=>Math.round((Date.parse(a)-Date.parse(b))/864e5),plus=(d,n)=>new Date(Date.parse(d)+n*864e5).toISOString().slice(0,10),fm=(d,o)=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',...o});
-const now=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Warsaw'}).format(new Date());
+const now=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date());
 let P,S={h:{},checked:[]},day,mon,dm,who;
 const clamp=d=>d<A?A:d>Z?Z:d,pl=n=>n+(n===1?' day':' days');
 function state(d,t){const s=S.h[d+'|'+t]||{};if(s.s==='hit')return['hit','HAPPENED'];if(s.s==='off')return['off',pl(Math.abs(s.days)).toUpperCase()+(s.days>0?' EARLY':' LATE')];if(s.s==='no')return['no','DID NOT HAPPEN'];if(d>now)return['',''];if(!S.checked.includes(d))return['',d===now?'today, checked tomorrow':'waiting for the check'];const l=30-gap(now,d);return l<0?['no','DID NOT HAPPEN']:['','not on its day. Open for '+pl(l)]}
@@ -94,7 +95,7 @@ $('pv').disabled=day===A;$('nx').disabled=day===Z;const s=gap(day,A)%T.length;$(
 function months(box,cur,f){box.replaceChildren(...MO.map((m,i)=>{const b=el('button',m);b.type='button';b.setAttribute('aria-pressed',cur===i+1);b.onclick=()=>f(i+1);return b}));const b=box.children[cur-1];box.scrollLeft=b.offsetLeft-box.offsetLeft-60}
 function cal(){months($('mon'),mon,m=>{mon=m;cal()});const k=String(mon).padStart(2,'0'),f=(new Date('2027-'+k+'-01T12:00:00Z').getUTCDay()+6)%7,c=['M','T','W','T','F','S','S'].map(x=>el('span',x));for(let i=0;i<f;i++)c.push(el('span'));for(let d='2027-'+k+'-01';d.slice(5,7)===k;d=plus(d,1)){const b=el('button',+d.slice(8));b.type='button';b.setAttribute('aria-label',fm(d,{day:'numeric',month:'long'}));if(d<A)b.disabled=true,b.style.opacity=.3;if(d===day)b.setAttribute('aria-current','date');if(d<=now)b.className='past';const v=T.map(t=>S.h[d+'|'+t]?.s),i=el('i');for(const q of v)if(q==='hit'||q==='off')i.append(el('b',null,q==='off'?'o':''));if(i.children.length)b.append(i);b.onclick=()=>show(d,1);c.push(b)}$('cal').replaceChildren(...c)}
 function score(){const R=T.map(t=>{const r={t,hit:0,off:0,no:0,e:0};for(const d in P.days){const c=state(d,t)[0];if(c==='hit')r.hit++;else if(c==='no')r.no++;else if(c==='off'){r.off++;r.e+=Math.abs(S.h[d+'|'+t].days)}}return r}).sort((a,b)=>b.hit-a.hit||b.off-a.off);
-$('sc').replaceChildren(...R.map(r=>{const tr=el('tr'),td=el('td'),b=el('button',N[r.t],'who');b.type='button';b.onclick=()=>open_(r.t);td.append(b);tr.append(td,el('td',r.hit),el('td',r.off),el('td',r.off?(r.e/r.off).toFixed(1):'–'),el('td',r.no));return tr}));$('scn').textContent=S.checked.length?'Checked up to '+fm(S.checked.at(-1),{day:'numeric',month:'long'})+'. Press a name to read its whole year.':'The first check is on the morning of 4 January. Press a name to read its whole year.'}
+$('sc').replaceChildren(...R.map(r=>{const tr=el('tr'),td=el('td'),b=el('button',N[r.t],'who');b.type='button';b.onclick=()=>open_(r.t);td.append(b);tr.append(td,el('td',r.hit),el('td',r.off),el('td',r.off?(r.e/r.off).toFixed(1):'–'),el('td',r.no));return tr}));$('scn').textContent=S.checked.length?'Checked up to '+fm(S.checked.at(-1),{day:'numeric',month:'long'})+'. Press a name to read its whole year.':'The first check is on the morning of 3 January. Press a name to read its whole year.'}
 function open_(t){who=t;dm=mon;$('dn').textContent=N[t]+', 2027';dlg();$('d').showModal();months($('dm'),dm,m=>{dm=m;dlg()})}
 function dlg(){months($('dm'),dm,m=>{dm=m;dlg()});const k='2027-'+String(dm).padStart(2,'0');$('dl').replaceChildren(...Object.keys(P.days).filter(d=>d.startsWith(k)&&d>=A).map(d=>{const l=el('div',null,'l'),v=el('div'),h=P.days[d][who];v.append(h?el('p',h):text(h),meta(d,who));const r=real(d,who);if(r)v.append(r);l.append(el('span',fm(d,{day:'numeric',month:'short'})),v);return l}));$('d').scrollTop=0}
 $('pv').onclick=()=>show(plus(day,-1),1);$('nx').onclick=()=>show(plus(day,1),1);$('dc').onclick=()=>$('d').close();$('d').onclick=e=>{if(e.target===$('d'))$('d').close()};

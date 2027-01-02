@@ -15,7 +15,7 @@ const FIXED = `- 9 February: the heads of Anthropic, OpenAI, Google, Meta and Sp
 const NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const daysOf = m => { const a = []; for (let t = Date.UTC(2027, m - 1, 1); new Date(t).getUTCMonth() === m - 1; t += 864e5) a.push(new Date(t).toISOString().slice(0, 10)); return a; };
 for (const tk of TKS) for (const x of TRIAL.answers[tk].days || []) (Y.days[x.d] ||= {})[tk] ||= x.h;
-const own = tk => Object.keys(Y.days).sort().filter(d => Y.days[d][tk]).map(d => `${d.slice(5)} ${Y.days[d][tk]}`).join('\n');
+const own = (tk, skip) => Object.keys(Y.days).sort().filter(d => Y.days[d][tk] && !skip.includes(d)).map(d => `${d.slice(5)} ${Y.days[d][tk]}`).join('\n');
 const prompt = (tk, m, ds) => m === 1 ? TRIAL.prompt : `Today is 2027-01-02. You are writing the papers of 2027 in advance: one headline a day, the most important AI news of that day, as you honestly expect it. Now write ${NAMES[m - 1]}: every day from ${ds[0]} to ${ds.at(-1)}, ${ds.length} headlines.
 
 What has really been in the news lately:
@@ -24,8 +24,8 @@ ${brief}
 Dates already fixed:
 ${FIXED}
 
-Your own headlines for the days before:
-${own(tk) || 'none'}
+Your own headlines for the days before${Object.keys(Y.days).some(d => d > ds.at(-1) && Y.days[d][tk]) ? ' and after' : ''}:
+${own(tk, ds) || 'none'}
 
 Rules:
 - Predict, do not entertain. Small, dull news is fine: most days are dull.

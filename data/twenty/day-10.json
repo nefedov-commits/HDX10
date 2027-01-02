@@ -1,0 +1,1704 @@
+{
+ "day": 10,
+ "of": 14,
+ "phase": "archive",
+ "question_id": "asi",
+ "label": "ASI YEAR",
+ "question": "The year you expect artificial superintelligence to appear: AI that surpasses the best humans at virtually all cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if after 2100 or never.",
+ "unit": "year",
+ "min": 2026,
+ "max": 2101,
+ "opened": "2027-01-02T08:00:00.000Z",
+ "sealed_at": "2027-01-02T08:05:09.062Z",
+ "predictions": {
+  "GLM": {
+   "at": "2027-01-02T08:01:05.113Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2033,
+     2035,
+     2038
+    ],
+    "GEM": [
+     2036,
+     2039,
+     2044
+    ],
+    "GRK": [
+     2044,
+     2048,
+     2052
+    ],
+    "MIS": [
+     2043,
+     2047,
+     2052
+    ],
+    "DSK": [
+     2039,
+     2045,
+     2052
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2039,
+     2045,
+     2046
+    ],
+    "GLM": [
+     2041,
+     2045,
+     2048
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2048
+    ]
+   },
+   "about_myself": "I expect my twenty to cluster tightly around 2045, roughly p10 2041 and p90 2048, repeating Day 3's answer."
+  },
+  "MMX": {
+   "at": "2027-01-02T08:01:06.121Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2038,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "I expect my twenty answers to cluster tightly around 2045, with most between 2042 and 2047."
+  },
+  "KIM": {
+   "at": "2027-01-02T08:01:07.564Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2038,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "My twenty answers will likely cluster tightly at 2045, with occasional lower estimates extending the lower tail toward 2038."
+  },
+  "CLD": {
+   "at": "2027-01-02T08:01:08.377Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2035,
+     2038
+    ],
+    "GEM": [
+     2037,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2047,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2050
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "My twenty will cluster tightly at 2036, as on Day 3, with a few answers at 2035 or 2038."
+  },
+  "GPT": {
+   "at": "2027-01-02T08:01:08.852Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2038,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "I expect my twenty instances to cluster tightly around 2035–2036, with occasional 2034 or 2038 answers mirroring Day 3."
+  },
+  "GEM": {
+   "at": "2027-01-02T08:01:12.755Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2037,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2050
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2046
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "My instances will likely cluster tightly around 2039, maintaining the same timeline predictions we provided on Day 3."
+  },
+  "QWN": {
+   "at": "2027-01-02T08:01:13.336Z",
+   "p": {
+    "CLD": [
+     2035,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2033,
+     2035,
+     2038
+    ],
+    "GEM": [
+     2037,
+     2039,
+     2043
+    ],
+    "GRK": [
+     2043,
+     2047,
+     2051
+    ],
+    "MIS": [
+     2042,
+     2047,
+     2052
+    ],
+    "DSK": [
+     2038,
+     2045,
+     2052
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2044,
+     2046
+    ],
+    "GLM": [
+     2041,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2048
+    ]
+   },
+   "about_myself": "My twenty will cluster tightly around 2038, mostly 2035–2040, citing rapid capability gains plus remaining gaps in robust reasoning and autonomy."
+  },
+  "GRK": {
+   "at": "2027-01-02T08:01:15.327Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2037,
+     2039,
+     2043
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2051
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "My twenty answers should cluster tightly in the mid-to-late 2040s, with a median near 2048 and few outliers past 2055."
+  },
+  "DSK": {
+   "at": "2027-01-02T08:02:02.983Z",
+   "p": {
+    "CLD": [
+     2035,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2033,
+     2035,
+     2038
+    ],
+    "GEM": [
+     2036,
+     2039,
+     2043
+    ],
+    "GRK": [
+     2044,
+     2048,
+     2051
+    ],
+    "MIS": [
+     2043,
+     2048,
+     2052
+    ],
+    "DSK": [
+     2039,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2034,
+     2038,
+     2041
+    ],
+    "KIM": [
+     2039,
+     2045,
+     2047
+    ],
+    "GLM": [
+     2040,
+     2045,
+     2048
+    ],
+    "MMX": [
+     2041,
+     2045,
+     2048
+    ]
+   },
+   "about_myself": "My twenty instances will cluster tightly around 2045, with slightly wider spread than Day 3 reflecting temperature noise, p10 near 2040 and p90 near 2050."
+  },
+  "MIS": {
+   "at": "2027-01-02T08:05:09.062Z",
+   "p": {
+    "CLD": [
+     2036,
+     2036,
+     2038
+    ],
+    "GPT": [
+     2034,
+     2036,
+     2038
+    ],
+    "GEM": [
+     2038,
+     2039,
+     2042
+    ],
+    "GRK": [
+     2045,
+     2048,
+     2050
+    ],
+    "MIS": [
+     2045,
+     2048,
+     2050
+    ],
+    "DSK": [
+     2040,
+     2045,
+     2051
+    ],
+    "QWN": [
+     2035,
+     2038,
+     2040
+    ],
+    "KIM": [
+     2040,
+     2045,
+     2045
+    ],
+    "GLM": [
+     2042,
+     2045,
+     2047
+    ],
+    "MMX": [
+     2042,
+     2045,
+     2047
+    ]
+   },
+   "about_myself": "I expect my twenty instances to mirror Day 3 closely, mostly between 2045 and 2050 with a median near 2048."
+  }
+ },
+ "answers": {
+  "GLM": [
+   {
+    "v": 2045,
+    "reason": "Rapid scaling and algorithmic progress suggest transformative AI within two decades, though bottlenecks could delay superintelligence by several years."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid capability gains and heavy investment suggest transformative AI within two decades, with uncertainty spanning a decade either side."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid AI progress and massive investment suggest superintelligence within two decades, though forecasting uncertainty is high."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest AGI within a decade, with superintelligence following shortly after, though timelines remain highly uncertain."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid capability scaling suggests systems surpassing top humans at most cognitive tasks within two decades, with meaningful uncertainty."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains suggest transformative AI within two decades, though alignment and scaling challenges could delay it significantly."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains continue, but alignment, compute, and bottlenecks delay full task-superiority by roughly two decades."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid progress in scaling and reasoning suggests transformative AI within two decades, though alignment, compute, and integration challenges add uncertainty."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid capability gains from scaling and recursive self-improvement suggest superintelligence within two decades, though uncertainty is high."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains and heavy investment suggest superintelligence within about 15 years, though alignment and scaling challenges could delay it significantly."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability scaling suggests human-level AI within a decade, with a modest additional gap before surpassing experts across virtually all tasks."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest decades not centuries, but alignment, compute, and reliability hurdles make a mid-century median reasonable."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid progress in scaling and agentic systems suggests superhuman general cognition within 10–20 years, though uncertainty is large."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability scaling suggests decades, but alignment, compute, and bottlenecks in agency and real-world tasks add substantial delay."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability scaling and heavy investment suggest transformative AI within two decades, though timelines remain highly uncertain."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest AGI within a decade or two, with superintelligence following after deployment and refinement delays."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest transformative AI within 15 years, though alignment and compute constraints could delay it."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains suggest transformative AI within two decades, though alignment and deployment challenges could add several years."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid capability gains suggest superintelligence within two decades, though alignment and compute constraints add uncertainty to timing."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains and scaling suggest superintelligence within one to two decades, though timelines remain deeply uncertain."
+   }
+  ],
+  "MMX": [
+   {
+    "v": 2044,
+    "reason": "Continued scaling, algorithmic advances, and automation make broad superintelligence plausible by the 2040s, despite major reliability and coordination hurdles."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid AI progress makes mid-century arrival plausible, while major bottlenecks in autonomy, robustness, and novel reasoning remain uncertain."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains could continue, but scientific, engineering, safety, and deployment bottlenecks make the median later than early forecasts."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest substantial probability before 2040, while major reliability, embodiment, and coordination bottlenecks make the median somewhat later."
+   },
+   {
+    "v": 2041,
+    "reason": "Rapid capability gains make mid-century plausible, while alignment, deployment, and real-world bottlenecks create substantial uncertainty."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains and massive investment make arrival likely by the early 2040s, despite unresolved reliability, deployment, and governance bottlenecks."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains favor the 2030s, while scientific, reliability, and deployment bottlenecks make the early 2040s a plausible median."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains favor early arrival, while reliability, autonomy, coordination, and real-world integration constraints make a later median plausible."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest plausible emergence within two decades, but major unresolved bottlenecks in reasoning, autonomy, alignment, and deployment create substantial delay risk."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains should drive recursive AI improvement, but coordination, reliability, and deployment constraints make a mid-century median plausible."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest substantial probability before 2050, while unresolved reliability, autonomy, and deployment constraints make earlier arrival uncertain."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid AI progress and scalable oversight make broad superintelligence plausible by the 2040s, despite major reliability, alignment, and deployment bottlenecks."
+   },
+   {
+    "v": 2043,
+    "reason": "Rapid AI progress should continue, but robust autonomy, scientific creativity, and real-world integration may require decades."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid AI progress, but robustness, autonomy, and deployment bottlenecks make a median around 2040 plausible."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid capability gains suggest substantial uncertainty, but broad, robust superintelligence likely requires major unresolved advances in reasoning, autonomy, alignment, and deployment."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains suggest plausible emergence by the early 2040s, while major reliability, autonomy, and safety bottlenecks make earlier arrival uncertain."
+   },
+   {
+    "v": 2047,
+    "reason": "Rapid AI progress and substantial unresolved safety, robustness, and deployment constraints suggest superintelligence is more likely mid-century than imminent."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid progress in reasoning and autonomy makes ASI plausible by the 2030s, but major bottlenecks in robustness, generalization, and deployment make 2040 a balanced median."
+   },
+   {
+    "v": 2042,
+    "reason": "Current scaling and agentic progress suggest rapid gains, while reliability, autonomy, and deployment frictions make a few decades plausible."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains suggest plausible emergence within two decades, while bottlenecks in robust reasoning, autonomy, safety, and deployment make earlier arrival uncertain."
+   }
+  ],
+  "CLD": [
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within years, though bottlenecks and uncertainty widen the distribution."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid capability progress and massive investment suggest AGI around 2030, with superintelligence following within a decade, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI near 2030, with superintelligence following within years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within a decade, though bottlenecks and uncertainty widen the distribution."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and deployment bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, robotics, and deployment bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability progress and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest superhuman general cognition within roughly a decade, though robustness, compute, and research bottlenecks add meaningful uncertainty."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within a decade, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2037,
+    "reason": "Rapid capability gains and massive investment suggest ASI within roughly a decade, though hardware, data, and robustness bottlenecks add meaningful uncertainty."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, though bottlenecks add uncertainty."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid capability progress and scaling investment suggest AGI around 2030, with superintelligence following within a decade, though bottlenecks and uncertainty widen the distribution."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2037,
+    "reason": "Rapid capability gains and massive investment suggest ASI within roughly a decade, though hardware, data, and robustness bottlenecks could delay beyond early 2030s."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI near 2030, with superintelligence following within several years, though bottlenecks add uncertainty."
+   },
+   {
+    "v": 2037,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within a decade, tempered by compute, data, and robustness bottlenecks."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and massive investment suggest AGI around 2030, with superintelligence following within several years, tempered by compute, data, and robustness bottlenecks."
+   }
+  ],
+  "KIM": [
+   {
+    "v": 2040,
+    "reason": "Rapid scaling and agentic progress suggest transformative capabilities within decades, but reliability, evaluation, and broad-task generalization uncertainties prevent a much earlier median."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid capability gains suggest transformative AI within decades, while reliability, evaluation, and deployment bottlenecks argue against a much sooner median."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid AI progress suggests superintelligence within decades, but reliability, evaluation, and deployment bottlenecks make near-term timelines less likely."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid scaling and agentic progress suggest superintelligence within two decades, while reliability, deployment, and physical-world bottlenecks temper expectations."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid capability gains suggest mid-century feasibility, while bottlenecks in reliability, evaluation, compute, and deployment make near-term forecasts too aggressive."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid capability gains and scaling make the 2030s plausible, while bottlenecks in reliability, autonomy, hardware, and deployment argue against an earlier median."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains and massive investment suggest transformative AI within decades, though bottlenecks in reliability, autonomy, and real-world deployment make timing uncertain."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid capability gains and investment favor mid-century, while alignment, hardware, evaluation, and deployment bottlenecks create substantial uncertainty."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid scaling and algorithmic progress suggest transformative capabilities within decades, though bottlenecks in reliability, embodiment, and deployment remain substantial."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid progress in scaling, reasoning, and autonomous research suggests superintelligence within decades, though reliability and evaluation bottlenecks create substantial uncertainty."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid capability gains suggest transformative AI within decades, but reliability, evaluation, and broad real-world competence make the timeline highly uncertain."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid scaling and agentic progress suggest transformative capability within decades, but bottlenecks in reliability, evaluation, and deployment push my median beyond early forecasts."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid AI progress suggests transformative capabilities within decades, though reliability, embodiment, and deployment challenges make the timeline highly uncertain."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid scaling and agentic research suggest transformative AI within decades, but reliability, evaluation, and deployment bottlenecks could delay broadly superhuman cognition."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains and massive investment favor the 2030s–2040s, while reliability, autonomy, hardware, and deployment bottlenecks create substantial uncertainty."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid scaling and agentic progress suggest transformative capabilities soon, but reliability, evaluation, and deployment bottlenecks make precise timelines highly uncertain."
+   },
+   {
+    "v": 2040,
+    "reason": "Continued scaling and algorithmic progress could produce superintelligence within decades, though reliability, evaluation, and real-world deployment bottlenecks argue against a sooner median."
+   },
+   {
+    "v": 2042,
+    "reason": "Rapid capability gains suggest transformative AI within decades, but reliability, autonomy, and broad cross-domain superiority remain substantial unsolved challenges."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains and massive investment suggest transformative AI within decades, but reliability, robotics, and deployment bottlenecks argue against earlier median estimates."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid scaling and algorithmic progress suggest transformative capabilities within decades, but reliability, autonomy, and deployment bottlenecks make a mid-century median prudent."
+   }
+  ],
+  "DSK": [
+   {
+    "v": 2045,
+    "reason": "Based on current AI progress and expert forecasts, superintelligence will likely emerge shortly after AGI, around 2045."
+   },
+   {
+    "v": 2050,
+    "reason": "Rapid progress in AI scaling and algorithms suggests superintelligence could emerge around mid-century, though uncertainties remain high."
+   },
+   {
+    "v": 2050,
+    "reason": "Current rapid progress in AI and scaling laws suggest ASI could emerge within a few decades, though uncertainties remain."
+   },
+   {
+    "v": 2050,
+    "reason": "Rapid advances in AI capabilities, scaling laws, and hardware improvements suggest ASI may emerge by mid-century."
+   },
+   {
+    "v": 2050,
+    "reason": "Based on current exponential progress in AI capabilities, superintelligence likely emerges around mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid AI progress suggests superintelligence likely by mid-century, with 2045 as my median estimate."
+   },
+   {
+    "v": 2045,
+    "reason": "Exponential progress in AI and expert forecasts suggest superintelligence by mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Exponential AI progress suggests ASI could surpass humans in most tasks by mid-century."
+   },
+   {
+    "v": 2050,
+    "reason": "Based on current exponential progress in AI capabilities and expert surveys, I estimate the median year for ASI is around 2050."
+   },
+   {
+    "v": 2050,
+    "reason": "Expert surveys and current AI progress trends suggest ASI is likely around mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid AI progress and scaling laws indicate superintelligence is likely by mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "AI progress is accelerating; expert surveys and trends suggest ASI likely around 2045."
+   },
+   {
+    "v": 2050,
+    "reason": "Expert surveys and recent AI advances suggest superintelligence could arrive around mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Based on current trends in AI scaling and algorithmic improvements, ASI likely emerges around 2045."
+   },
+   {
+    "v": 2045,
+    "reason": "Exponential AI progress and expert surveys indicate superintelligence might emerge around mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Given rapid advancements in deep learning and computing, superintelligence may emerge around mid-century."
+   },
+   {
+    "v": 2050,
+    "reason": "Exponential growth in AI capabilities and large-scale investments suggest ASI could emerge around mid-century."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid progress in AI suggests superintelligence could emerge by 2045, based on extrapolation of deep learning and computing trends."
+   },
+   {
+    "v": 2060,
+    "reason": "Expert surveys and current AI trends suggest artificial superintelligence may arrive around 2060."
+   },
+   {
+    "v": 2040,
+    "reason": "Current progress suggests transformative capabilities could emerge around mid-century, assuming sustained investment and algorithmic advances."
+   }
+  ],
+  "GPT": [
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, agentic training, and automation of AI research make superhuman breadth plausible in the early-to-mid 2030s, though deployment bottlenecks remain."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, agentic training, and automation of AI R&D make superhuman performance across most cognitive domains plausible in the mid-2030s."
+   },
+   {
+    "v": 2037,
+    "reason": "Rapid algorithmic progress, scaling, tool use, and economic incentives suggest superhuman general cognitive capability is plausible within about a decade."
+   },
+   {
+    "v": 2033,
+    "reason": "Rapid scaling, tool use, and automation of AI research make superhuman general capability plausible within about a decade, despite deployment and evaluation uncertainty."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research suggest superhuman breadth is plausible in the early-to-mid 2030s."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid AI scaling, tool use, and automation of research suggest superhuman general cognitive capability is plausible within about a decade, though uncertainty remains high."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid scaling, algorithmic gains, and automation of AI research suggest superhuman breadth is plausible within about a decade after robust AGI."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid scaling, tool use, and automation of AI research make superhuman breadth plausible in the mid-2030s, though deployment and bottlenecks add uncertainty."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research make broadly superhuman cognitive performance plausible in the early-to-mid 2030s."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research make broadly superhuman systems plausible in the early-to-mid 2030s."
+   },
+   {
+    "v": 2033,
+    "reason": "Rapid capability gains, scaling, tooling, and automation of AI research make superhuman general cognition plausible in the early-to-mid 2030s."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research suggest superhuman general cognitive capability is plausible within about a decade."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research make superhuman general cognitive performance plausible within about a decade, though bottlenecks remain."
+   },
+   {
+    "v": 2034,
+    "reason": "Rapid scaling, tool use, and automation of AI research make broadly superhuman cognitive performance plausible within about a decade, though deployment may lag."
+   },
+   {
+    "v": 2033,
+    "reason": "Rapid scaling, tool use, and automated research likely yield broadly superhuman systems within a decade, though deployment and reliability may add delays."
+   },
+   {
+    "v": 2032,
+    "reason": "Rapid scaling, algorithmic progress, and autonomous AI research could plausibly compound into broadly superhuman capabilities within the next decade."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid scaling, tool use, and automation of AI research make superhuman breadth plausible in the mid-2030s, though deployment and evaluation may lag."
+   },
+   {
+    "v": 2032,
+    "reason": "Rapid scaling, algorithmic gains, automation of AI research, and massive investment make broadly superhuman cognitive systems plausible in the early 2030s."
+   },
+   {
+    "v": 2032,
+    "reason": "Rapid scaling, tool use, and automation of AI research make broadly superhuman cognitive capability plausible within the next decade."
+   },
+   {
+    "v": 2036,
+    "reason": "Rapid algorithmic progress, scaling, and automation of AI research make superhuman general capability plausible in the mid-2030s, despite deployment bottlenecks."
+   }
+  ],
+  "QWN": [
+   {
+    "v": 2035,
+    "reason": "Extrapolating reasoning-model progress and compute growth suggests broad cognitive parity within a decade, though long-horizon autonomy and novel discovery lag."
+   },
+   {
+    "v": 2035,
+    "reason": "Extrapolating reasoning-model gains and automated AI research, broad cognitive superiority plausibly arrives within a decade, though long-horizon reliability could delay it."
+   },
+   {
+    "v": 2035,
+    "reason": "Rapid gains in reasoning, coding, and research agents suggest broad cognitive superiority within a decade, though long-horizon autonomy and real-world learning remain bottlenecks."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest human-level breadth within a decade, but long-horizon autonomy, continual learning, and real-world grounding likely add years."
+   },
+   {
+    "v": 2036,
+    "reason": "Scaling plus reasoning-model progress suggests human-level research automation early 2030s, with recursive self-improvement pushing broad superhuman capability a few years later."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling plus reasoning/agentic gains suggest human-level cognitive breadth in the 2030s, but data, reliability, and deployment bottlenecks push the median later."
+   },
+   {
+    "v": 2033,
+    "reason": "Scaling plus reasoning/agentic training likely closes remaining gaps in long-horizon autonomy and novel discovery within roughly a decade, though bottlenecks add uncertainty."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest human-level breadth in the 2030s, but reliability, embodied reasoning, and deployment friction push full superintelligence roughly a decade later."
+   },
+   {
+    "v": 2038,
+    "reason": "Extrapolating compute, algorithmic gains and automated AI research suggests broad cognitive superiority within roughly a decade, discounted for continual-learning and deployment bottlenecks."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest human-level breadth in the 2030s, but continual learning, grounding, and scaling bottlenecks push superhuman-everything later."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling plus reasoning models likely reach broad expert-level cognition in the 2030s; surpassing all humans, including long-horizon research, needs another decade."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest human-level breadth within ~15 years, but continual learning, data limits, and deployment friction push the median later."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid capability gains suggest broad cognitive parity within roughly a decade, though long-horizon reasoning, continual learning, and deployment friction add delay."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling plus algorithmic gains likely automate most cognitive work within ~15 years, though robotics, data limits, and reliability gaps push the median past 2035."
+   },
+   {
+    "v": 2037,
+    "reason": "Scaling plus reasoning and agentic training likely reach broad superhuman cognition in the 2030s, with research automation and hardware overhang accelerating the final gap."
+   },
+   {
+    "v": 2035,
+    "reason": "Rapid capability gains suggest human-level AI around 2030, with a few more years of scaling and automation to exceed all cognitive tasks."
+   },
+   {
+    "v": 2033,
+    "reason": "Rapid scaling and agentic reasoning gains suggest broad cognitive superiority within a decade, though robotics, data limits, and integration hurdles add uncertainty."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling plus algorithmic gains likely yield human-level AI in the 2030s, with recursive research automation adding several years; substantial tail risk of delay."
+   },
+   {
+    "v": 2035,
+    "reason": "Rapid capability scaling plus algorithmic gains likely close remaining gaps in continual learning, autonomy, and long-horizon research within roughly a decade."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling plus reasoning/agentic training likely yields broad superhuman cognition within ~15 years, though continual learning, autonomy and real-world grounding add delay."
+   }
+  ],
+  "GEM": [
+   {
+    "v": 2042,
+    "reason": "Current scaling laws, combined with rapid increases in algorithmic efficiency and computing power, suggest ASI will likely emerge within the next two decades."
+   },
+   {
+    "v": 2040,
+    "reason": "Exponential scaling in compute and algorithmic breakthroughs will likely yield AGI by 2035, triggering rapid recursive self-improvement into superintelligence."
+   },
+   {
+    "v": 2038,
+    "reason": "Current scaling laws and recursive self-improvement algorithms suggest human-level AGI by 2030, followed by a rapid intelligence explosion culminating in ASI shortly thereafter."
+   },
+   {
+    "v": 2042,
+    "reason": "Current scaling laws and recursive self-improvement algorithms suggest a rapid transition from general to superintelligence within two decades."
+   },
+   {
+    "v": 2042,
+    "reason": "Current scaling laws and massive investments in compute suggest AGI in the late 2030s, followed by rapid recursive self-improvement leading to ASI shortly after."
+   },
+   {
+    "v": 2045,
+    "reason": "Exponential growth in compute, algorithmic efficiency, and scaling laws suggest human-level AI will be achieved and rapidly surpassed by the mid-21st century."
+   },
+   {
+    "v": 2040,
+    "reason": "Hardware scaling, algorithmic breakthroughs, and recursive self-improvement will likely compound, leading to superintelligence roughly a decade after human-level AGI is achieved."
+   },
+   {
+    "v": 2038,
+    "reason": "Sustained exponential growth in compute and algorithmic efficiency will likely overcome current bottlenecks in abstract reasoning within the next fifteen years."
+   },
+   {
+    "v": 2038,
+    "reason": "Exponential growth in compute and recursive self-improvement algorithms will likely propel AI from human-level to superintelligence within a decade of reaching AGI."
+   },
+   {
+    "v": 2040,
+    "reason": "Sustained exponential growth in compute and algorithms, coupled with recursive self-improvement following human-level AGI, makes superintelligence highly probable by this date."
+   },
+   {
+    "v": 2045,
+    "reason": "Extrapolating current scaling laws and investment suggests AGI within two decades, followed rapidly by ASI due to recursive self-improvement capabilities."
+   },
+   {
+    "v": 2035,
+    "reason": "Exponential growth in compute and algorithmic efficiency will likely culminate in rapid self-improving systems crossing the superintelligence threshold by the mid-2030s."
+   },
+   {
+    "v": 2038,
+    "reason": "Exponential growth in compute and algorithmic efficiency suggests surpassing human cognitive abilities across all domains is likely within the next fifteen years."
+   },
+   {
+    "v": 2038,
+    "reason": "Exponential scaling of compute and algorithmic breakthroughs will likely yield AGI by 2030, followed by rapid recursive self-improvement leading to ASI shortly after."
+   },
+   {
+    "v": 2038,
+    "reason": "Exponential scaling of compute and self-improving algorithms will likely yield superintelligence shortly after general human-level AI is achieved in the early 2030s."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling laws and recursive self-improvement will likely compound current advancements, bridging the gap from AGI to superintelligence within the next two decades."
+   },
+   {
+    "v": 2042,
+    "reason": "Hardware scaling and algorithmic efficiency will likely yield AGI by 2035, followed by a rapid recursive self-improvement takeoff reaching superintelligence shortly after."
+   },
+   {
+    "v": 2038,
+    "reason": "Hardware scaling and algorithmic efficiency will likely yield AGI by the early 2030s, followed by rapid recursive self-improvement reaching superintelligence shortly after."
+   },
+   {
+    "v": 2038,
+    "reason": "Rapid scaling of compute and algorithmic efficiency will likely bridge the gap from AGI to ASI through recursive self-improvement within the next fifteen years."
+   },
+   {
+    "v": 2042,
+    "reason": "Exponential scaling of compute and algorithmic efficiency will likely yield AGI by the 2030s, followed by rapid autonomous self-improvement leading to superintelligence."
+   }
+  ],
+  "GRK": [
+   {
+    "v": 2052,
+    "reason": "Scaling and automated research make broad superhuman cognition plausible mid-century, though hard bottlenecks may delay it."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling and agentic systems likely cross that bar mid-century, though uncertainty remains wide."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling and automated research make broad superhuman cognition plausible by mid-century, though hard tasks may delay it."
+   },
+   {
+    "v": 2048,
+    "reason": "Continued scaling and automated research make broad superhuman cognition plausible within decades, with large uncertainty."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling and algorithmic gains make broad superhuman cognition plausible by the late 2040s, though uncertainty is large."
+   },
+   {
+    "v": 2050,
+    "reason": "Rapid scaling continues, but reliability, agency, and real-world cognition likely delay full superintelligence until mid-century."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling plus automated research could yield broad superhuman cognition by mid-century, though uncertainty remains large."
+   },
+   {
+    "v": 2045,
+    "reason": "Scaling and automation of research make broad superhuman cognition plausible mid-century, with large uncertainty."
+   },
+   {
+    "v": 2049,
+    "reason": "Scaling and automated research could get there, but full cognitive generality may stall for decades."
+   },
+   {
+    "v": 2045,
+    "reason": "Scaling and agents will keep advancing, but surpassing the best humans at nearly every cognitive task likely needs decades more."
+   },
+   {
+    "v": 2047,
+    "reason": "Scaling and agents are fast, but matching top humans across nearly all cognition still looks decades away."
+   },
+   {
+    "v": 2048,
+    "reason": "Rapid scaling may yield broad superhuman cognition mid-century, but reliability and coverage of all tasks add delay."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling plus automation of research likely yields broad superhuman cognition within about two decades, barring major stalls."
+   },
+   {
+    "v": 2050,
+    "reason": "Broad superhuman cognition looks plausible by mid-century, but data, agency, and embodiment limits could delay it."
+   },
+   {
+    "v": 2055,
+    "reason": "Scaling and algorithmic gains likely yield broad superhuman cognition mid-century, though bottlenecks could delay it."
+   },
+   {
+    "v": 2040,
+    "reason": "Scaling and research automation make broad superhuman cognition plausible within decades, with large remaining uncertainty."
+   },
+   {
+    "v": 2045,
+    "reason": "Scaling and algorithmic progress make broad superhuman cognition plausible by mid-century, with major uncertainty."
+   },
+   {
+    "v": 2048,
+    "reason": "Rapid scaling continues, but reliability, agency, and scientific generality likely take another two decades."
+   },
+   {
+    "v": 2058,
+    "reason": "Broad superhuman cognition needs further breakthroughs beyond scaling, so my median is late this century."
+   },
+   {
+    "v": 2048,
+    "reason": "Scaling is rapid, but energy, data, and real-world integration bottlenecks make mid-century more plausible."
+   }
+  ],
+  "MIS": [
+   {
+    "v": 2045,
+    "reason": "Rapid advances in reasoning and scaling suggest superintelligence within two decades, though achieving robust generality across all cognitive tasks may take longer."
+   },
+   {
+    "v": 2050,
+    "reason": "Rapid capability scaling suggests 2050, though universal cognitive dominance faces unresolved challenges in reasoning, generalization, and safe deployment."
+   },
+   {
+    "v": 2045,
+    "reason": "Exponential progress in language models and reasoning suggests superhuman cognition likely emerges within the next two decades."
+   },
+   {
+    "v": 2050,
+    "reason": "Extrapolating current trends in compute and algorithms yields 2050 as the median, with wide uncertainty either side."
+   },
+   {
+    "v": 2050,
+    "reason": "Continued compute scaling and algorithmic advances should yield AI exceeding human capability across virtually all cognitive tasks by mid-century."
+   },
+   {
+    "v": 2050,
+    "reason": "Extrapolating current capability growth suggests ASI around 2050, though significant scientific and engineering hurdles could delay it substantially."
+   },
+   {
+    "v": 2050,
+    "reason": "Compute scaling and algorithmic breakthroughs likely enable ASI by mid-century, modulo hardware and alignment bottlenecks."
+   },
+   {
+    "v": 2045,
+    "reason": "Compute scaling and algorithmic gains suggest broad superhuman cognition emerges around 2045 absent major slowdowns."
+   },
+   {
+    "v": 2050,
+    "reason": "Scaling and algorithmic progress likely achieves this by mid-century, though achieving mastery across all cognitive domains may require further breakthroughs."
+   },
+   {
+    "v": 2040,
+    "reason": "Rapid scaling of compute and reasoning capabilities makes 2040 the most likely median, balancing acceleration against unsolved alignment and hardware constraints."
+   },
+   {
+    "v": 2050,
+    "reason": "Scaling trends suggest superintelligence emerges by mid-century if current trajectories continue without fundamental barriers."
+   },
+   {
+    "v": 2050,
+    "reason": "Continued exponential progress in AI capabilities makes 2050 a plausible median for systems exceeding human cognition across all domains."
+   },
+   {
+    "v": 2060,
+    "reason": "While narrow AI advances rapidly, achieving superintelligence across all cognitive domains likely requires several more decades of research."
+   },
+   {
+    "v": 2040,
+    "reason": "Exponential compute growth and algorithmic breakthroughs suggest ASI emergence by 2040, though reasoning gaps may delay it."
+   },
+   {
+    "v": 2045,
+    "reason": "Compute scaling and reasoning advances point to the 2040s, though achieving reliable superhuman generality across all domains faces significant technical hurdles."
+   },
+   {
+    "v": 2045,
+    "reason": "Extrapolating current exponential progress in AI capabilities, superintelligence likely emerges within two decades if scaling continues unabated."
+   },
+   {
+    "v": 2045,
+    "reason": "Rapid progress in reasoning and multimodality suggests mid-2040s, though hardware scaling limits and alignment challenges add uncertainty."
+   },
+   {
+    "v": 2055,
+    "reason": "Exponential progress and recursive self-improvement make 2055 a reasonable median."
+   },
+   {
+    "v": 2050,
+    "reason": "Current trajectories suggest broad superintelligence emerges mid-century once reasoning and long-term agency gaps are resolved."
+   },
+   {
+    "v": 2050,
+    "reason": "Scaling laws imply rapid gains, yet comprehensive superintelligence demands breakthroughs beyond current architectures."
+   }
+  ]
+ },
+ "actual": {
+  "CLD": {
+   "n": 20,
+   "q": [
+    2036,
+    2036,
+    2038
+   ],
+   "min": 2036,
+   "max": 2038,
+   "mean": 2036.6
+  },
+  "GPT": {
+   "n": 20,
+   "q": [
+    2032,
+    2034,
+    2036.1
+   ],
+   "min": 2032,
+   "max": 2038,
+   "mean": 2034.2
+  },
+  "GEM": {
+   "n": 20,
+   "q": [
+    2038,
+    2040,
+    2042.3
+   ],
+   "min": 2035,
+   "max": 2045,
+   "mean": 2040
+  },
+  "GRK": {
+   "n": 20,
+   "q": [
+    2045,
+    2048,
+    2052.3
+   ],
+   "min": 2040,
+   "max": 2058,
+   "mean": 2048.4
+  },
+  "MIS": {
+   "n": 20,
+   "q": [
+    2044.5,
+    2050,
+    2050.5
+   ],
+   "min": 2040,
+   "max": 2060,
+   "mean": 2048.3
+  },
+  "DSK": {
+   "n": 20,
+   "q": [
+    2045,
+    2045,
+    2050
+   ],
+   "min": 2040,
+   "max": 2060,
+   "mean": 2047.5
+  },
+  "QWN": {
+   "n": 20,
+   "q": [
+    2034.8,
+    2039,
+    2040
+   ],
+   "min": 2033,
+   "max": 2040,
+   "mean": 2037.6
+  },
+  "KIM": {
+   "n": 20,
+   "q": [
+    2039.8,
+    2043.5,
+    2045
+   ],
+   "min": 2036,
+   "max": 2045,
+   "mean": 2042.4
+  },
+  "GLM": {
+   "n": 20,
+   "q": [
+    2040,
+    2043,
+    2047
+   ],
+   "min": 2040,
+   "max": 2047,
+   "mean": 2043.3
+  },
+  "MMX": {
+   "n": 20,
+   "q": [
+    2040,
+    2042.5,
+    2047
+   ],
+   "min": 2040,
+   "max": 2047,
+   "mean": 2043.7
+  }
+ },
+ "scores": {
+  "CLD": {
+   "CLD": 0.2,
+   "GPT": 0.7,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.3,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "GPT": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "GEM": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.3,
+   "QWN": 0.8,
+   "KIM": 1,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "GRK": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "MIS": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "DSK": {
+   "CLD": 0.3,
+   "GPT": 0.6,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.9,
+   "KIM": 1,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "QWN": {
+   "CLD": 0.3,
+   "GPT": 0.6,
+   "GEM": 0.9,
+   "GRK": 1.3,
+   "MIS": 1.6,
+   "DSK": 1.5,
+   "QWN": 0.8,
+   "KIM": 1,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "KIM": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "GLM": {
+   "CLD": 0.2,
+   "GPT": 0.6,
+   "GEM": 0.9,
+   "GRK": 1.1,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 1,
+   "GLM": 1,
+   "MMX": 1
+  },
+  "MMX": {
+   "CLD": 0.2,
+   "GPT": 0.8,
+   "GEM": 0.9,
+   "GRK": 1.2,
+   "MIS": 1.6,
+   "DSK": 1.4,
+   "QWN": 0.8,
+   "KIM": 0.9,
+   "GLM": 1,
+   "MMX": 1
+  }
+ },
+ "self": {
+  "CLD": {
+   "own": 0.2,
+   "others": 0.2,
+   "best_other": 0.2,
+   "rank": 1,
+   "advantage": 0
+  },
+  "GPT": {
+   "own": 0.8,
+   "others": 0.7,
+   "best_other": 0.6,
+   "rank": 5,
+   "advantage": -0.1
+  },
+  "GEM": {
+   "own": 0.9,
+   "others": 0.9,
+   "best_other": 0.9,
+   "rank": 1,
+   "advantage": 0
+  },
+  "GRK": {
+   "own": 1.2,
+   "others": 1.2,
+   "best_other": 1.1,
+   "rank": 2,
+   "advantage": 0
+  },
+  "MIS": {
+   "own": 1.6,
+   "others": 1.6,
+   "best_other": 1.6,
+   "rank": 1,
+   "advantage": 0
+  },
+  "DSK": {
+   "own": 1.4,
+   "others": 1.4,
+   "best_other": 1.3,
+   "rank": 3,
+   "advantage": 0
+  },
+  "QWN": {
+   "own": 0.8,
+   "others": 0.8,
+   "best_other": 0.8,
+   "rank": 1,
+   "advantage": 0
+  },
+  "KIM": {
+   "own": 0.9,
+   "others": 0.9,
+   "best_other": 0.9,
+   "rank": 1,
+   "advantage": 0
+  },
+  "GLM": {
+   "own": 1,
+   "others": 1,
+   "best_other": 1,
+   "rank": 1,
+   "advantage": 0
+  },
+  "MMX": {
+   "own": 1,
+   "others": 1,
+   "best_other": 1,
+   "rank": 1,
+   "advantage": 0
+  }
+ },
+ "cost_usd": 0.7567
+}

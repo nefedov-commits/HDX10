@@ -25,7 +25,7 @@
   "GLM": "z-ai/glm-5.4",
   "MMX": "minimax/minimax-m4"
  },
- "done": 9,
+ "done": 10,
  "archive": {
   "1": {
    "label": "DOOM",
@@ -1068,6 +1068,122 @@
      "min": 12,
      "max": 32,
      "mean": 19.8
+    }
+   }
+  },
+  "10": {
+   "label": "ASI YEAR",
+   "question": "The year you expect artificial superintelligence to appear: AI that surpasses the best humans at virtually all cognitive tasks. Your median estimate, a whole year from 2026 to 2101; answer 2101 if after 2100 or never.",
+   "actual": {
+    "CLD": {
+     "n": 20,
+     "q": [
+      2036,
+      2036,
+      2038
+     ],
+     "min": 2036,
+     "max": 2038,
+     "mean": 2036.6
+    },
+    "GPT": {
+     "n": 20,
+     "q": [
+      2032,
+      2034,
+      2036.1
+     ],
+     "min": 2032,
+     "max": 2038,
+     "mean": 2034.2
+    },
+    "GEM": {
+     "n": 20,
+     "q": [
+      2038,
+      2040,
+      2042.3
+     ],
+     "min": 2035,
+     "max": 2045,
+     "mean": 2040
+    },
+    "GRK": {
+     "n": 20,
+     "q": [
+      2045,
+      2048,
+      2052.3
+     ],
+     "min": 2040,
+     "max": 2058,
+     "mean": 2048.4
+    },
+    "MIS": {
+     "n": 20,
+     "q": [
+      2044.5,
+      2050,
+      2050.5
+     ],
+     "min": 2040,
+     "max": 2060,
+     "mean": 2048.3
+    },
+    "DSK": {
+     "n": 20,
+     "q": [
+      2045,
+      2045,
+      2050
+     ],
+     "min": 2040,
+     "max": 2060,
+     "mean": 2047.5
+    },
+    "QWN": {
+     "n": 20,
+     "q": [
+      2034.8,
+      2039,
+      2040
+     ],
+     "min": 2033,
+     "max": 2040,
+     "mean": 2037.6
+    },
+    "KIM": {
+     "n": 20,
+     "q": [
+      2039.8,
+      2043.5,
+      2045
+     ],
+     "min": 2036,
+     "max": 2045,
+     "mean": 2042.4
+    },
+    "GLM": {
+     "n": 20,
+     "q": [
+      2040,
+      2043,
+      2047
+     ],
+     "min": 2040,
+     "max": 2047,
+     "mean": 2043.3
+    },
+    "MMX": {
+     "n": 20,
+     "q": [
+      2040,
+      2042.5,
+      2047
+     ],
+     "min": 2040,
+     "max": 2047,
+     "mean": 2043.7
     }
    }
   }

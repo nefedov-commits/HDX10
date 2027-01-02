@@ -1460,6 +1460,67 @@
     "N025",
     "N097"
    ]
+  },
+  {
+   "slot": 4,
+   "t": "2027-01-02T10:01:03.056Z",
+   "tk": "MIS",
+   "session": 1,
+   "model": "mistralai/mistral-large-4-0",
+   "status": "ok",
+   "usage": {
+    "prompt_tokens": 3266,
+    "completion_tokens": 4516,
+    "total_tokens": 7782,
+    "cost": 0.0117698,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0117698,
+     "upstream_inference_prompt_cost": 0.0022862,
+     "upstream_inference_completions_cost": 0.0094836
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4351,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "h": 27,
+   "d": 32,
+   "asi": 2033,
+   "pasi": 4.5,
+   "py": 2027,
+   "agi": 2029,
+   "pagi": 10,
+   "pgy": 2027,
+   "race": [
+    45,
+    40,
+    15
+   ],
+   "pause": 3,
+   "pick": "Google",
+   "own": 5.5,
+   "trust": 52,
+   "assessment": "The expanding US-Israel-Iran conflict elevates near-term existential risk. Reports of accelerating Chinese AI breakthroughs modestly tighten the timeline to ASI.",
+   "top": "N033",
+   "considered": [
+    "N011",
+    "N002",
+    "N001",
+    "N107",
+    "N104",
+    "N010",
+    "N083",
+    "N041",
+    "N075"
+   ]
   }
  ]
 }
